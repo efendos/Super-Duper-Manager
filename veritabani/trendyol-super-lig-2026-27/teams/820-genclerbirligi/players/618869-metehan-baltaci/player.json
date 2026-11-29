@@ -1,0 +1,254 @@
+{
+ "id": 618869,
+ "transfermarkt_id": 618869,
+ "name": "Metehan Baltacı",
+ "name_in_home_country": null,
+ "slug": "metehan-baltaci",
+ "profile_url": "https://www.transfermarkt.com.tr/metehan-baltaci/profil/spieler/618869",
+ "jersey_number": 90,
+ "position": "Stoper",
+ "position_detail": "Stoper",
+ "position_full": "Defans - Stoper",
+ "birth_date": "03.11.2002",
+ "birth_date_iso": "2002-11-03",
+ "age": 23,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 189,
+ "birthplace": "İstanbul, Türkiye",
+ "birthplace_city": "İstanbul",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Gençlerbirliği SK",
+ "joined": "21.08.2026",
+ "joined_from": "Galatasaray SK",
+ "transfer_fee": "?",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 1500000,
+ "agent": "FutureBall",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": true,
+  "parent_club": "Galatasaray SK",
+  "loan_end": "2027-06-30",
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": "2029-06-30",
+  "loan_fee_note": "Kiralık",
+  "source": "transfermarkt_profil+transfer_kaydi"
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/618869-1671037619.png?lm=4711",
+ "photo_file": "players/618869-metehan-baltaci/photo.png",
+ "photo_path": "teams/820-genclerbirligi/players/618869-metehan-baltaci/photo.png",
+ "positions_playable": {
+  "primary": "Stoper",
+  "primary_code": "CB",
+  "primary_category": "Stoper",
+  "confidence": "yüksek",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sağ Bek",
+    "code": "RB",
+    "category": "Bek",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CB"
+   ],
+   "positions_raw": [
+    "DC"
+   ],
+   "ca": 110,
+   "pa": 131,
+   "ca_stars": null,
+   "kaynak": "eski kulüp kadrosu (FM26: Galatasaray (eski kulüp))"
+  },
+  "sm": {
+   "positions": [
+    "CB",
+    "RB",
+    "CDM"
+   ],
+   "positions_raw": "D(RC),DM(C)",
+   "rating": 78,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 69,
+ "ovr_detail": {
+  "method": "FM+SM konsensüs",
+  "components": {
+   "fm": 66.2,
+   "sm": 64
+  },
+  "weights": {
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 72,
+   "uzun_pas": 70,
+   "ara_pas": 62,
+   "sut": 40,
+   "bitiricilik": 43,
+   "kafa_vurusu": 75,
+   "vole": 48,
+   "dripling": 54,
+   "top_kontrolu": 73,
+   "ilk_dokunus": 69,
+   "calim": 36,
+   "top_kapma": 73,
+   "markaj": 75,
+   "ortalar": 60,
+   "duran_top": 56,
+   "korner": 54,
+   "penalti": 50
+  },
+  "fiziksel": {
+   "hiz": 63,
+   "hizlanma": 66,
+   "patlayici_guc": 69,
+   "dayaniklilik": 67,
+   "guc": 71,
+   "ziplama": 73,
+   "ceviklik": 61,
+   "denge": 69,
+   "reaksiyon": 73,
+   "esneklik": 60,
+   "koordinasyon": 70,
+   "hava_topu_gucu": 68,
+   "toparlanma": 61,
+   "sprint_dayanikliligi": 62,
+   "mucadele_gucu": 67,
+   "hava_mucadelesi": 80,
+   "vucut_kontrolu": 64
+  },
+  "mental": {
+   "pozisyon_alma": 71,
+   "oyun_gorusu": 55,
+   "karar_alma": 66,
+   "konsantrasyon": 65,
+   "sogukkanlilik": 61,
+   "agresiflik": 58,
+   "liderlik": 52,
+   "calisma_azmi": 65,
+   "cesaret": 47,
+   "takim_oyunu": 72,
+   "tutarlilik": 59,
+   "saha_okuma": 70,
+   "kararlilik": 69,
+   "bos_alan_bulma": 44,
+   "baski_yonetimi": 65,
+   "caliskanlik": 64,
+   "onsezi": 66
+  },
+  "meta": {
+   "anchor_ovr": 66,
+   "derived_ovr": 66,
+   "drift": 0,
+   "role_profile": "CB74+FB19+DM7",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 72,
+ "potential_detail": {
+  "age": 23,
+  "method": "fm_pa",
+  "fm_pa": 131,
+  "fm_pa_calibrated": 74,
+  "age_factor": 0.7,
+  "growth": 5.6,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense Centre-Back",
+   "uyum": 71,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Düello ve hava toplarında fiziksel üstünlük",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Top Süren Stoper",
+   "fm_role": "Ball Playing Defender",
+   "uyum": 70,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Savunmadan oyun kurar, uzun toplarla hücumu başlatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Konumcu Stoper",
+   "fm_role": "Positional Defender",
+   "uyum": 69,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Yer tutuşu ve saha okumayla pozisyonları kapatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 48,
+  "uyum": 62,
+  "baski_direnci": 53,
+  "sadakat": 53,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

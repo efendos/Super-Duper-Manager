@@ -1,0 +1,245 @@
+{
+ "id": 1092022,
+ "fotmob_id": 1092022,
+ "name": "Bünyamin Balat",
+ "name_in_home_country": null,
+ "slug": "bunyamin-balat",
+ "profile_url": "https://www.fotmob.com/players/1092022/bunyamin-balat",
+ "jersey_number": 11,
+ "position": "Orta Saha",
+ "position_detail": "Ofansif Orta Saha",
+ "position_full": "Orta Saha - Ofansif Orta Saha",
+ "birth_date": "05.01.1997",
+ "birth_date_iso": "1997-01-05",
+ "age": 29,
+ "height_cm": 175,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Mardin 1969 Spor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 50000,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/1092022.png",
+ "photo_file": "players/1092022-bunyamin-balat/photo.webp",
+ "photo_path": "teams/1088486-mardin-1969-spor/players/1092022-bunyamin-balat/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Ofansif Orta Saha",
+  "primary_code": "CAM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "CF",
+    "position": "Forvet Arkası",
+    "category": "Forvet",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": "Sınırlı süre: birincil mevki FotMob verisinden, alternatifler türetme"
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "AM"
+   ],
+   "positions_raw": [
+    "Attacking Midfielder"
+   ],
+   "minutes_played": 238,
+   "matches_played": 7,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 52,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 50000,
+   "dakika": 238,
+   "yas": 29
+  },
+  "anchor": 52,
+  "derived": 57.7,
+  "drift": 5.7,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 52,
+   "derived_ovr": 57.7,
+   "drift": 5.7,
+   "role_profile": "AM52",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 63,
+   "uzun_pas": 48,
+   "ara_pas": 57,
+   "sut": 54,
+   "bitiricilik": 54,
+   "kafa_vurusu": 52,
+   "vole": 46,
+   "dripling": 55,
+   "top_kontrolu": 54,
+   "ilk_dokunus": 59,
+   "calim": 63,
+   "top_kapma": 53,
+   "markaj": 45,
+   "ortalar": 51,
+   "duran_top": 57,
+   "korner": 43,
+   "penalti": 46
+  },
+  "fiziksel": {
+   "hiz": 48,
+   "hizlanma": 45,
+   "patlayici_guc": 52,
+   "dayaniklilik": 52,
+   "guc": 50,
+   "ziplama": 46,
+   "ceviklik": 44,
+   "denge": 48,
+   "reaksiyon": 49,
+   "esneklik": 42,
+   "koordinasyon": 48,
+   "hava_topu_gucu": 49,
+   "toparlanma": 51,
+   "sprint_dayanikliligi": 46,
+   "mucadele_gucu": 43,
+   "hava_mucadelesi": 46,
+   "vucut_kontrolu": 46
+  },
+  "mental": {
+   "pozisyon_alma": 53,
+   "oyun_gorusu": 56,
+   "karar_alma": 48,
+   "konsantrasyon": 51,
+   "sogukkanlilik": 64,
+   "agresiflik": 63,
+   "liderlik": 54,
+   "calisma_azmi": 48,
+   "caliskanlik": 44,
+   "cesaret": 61,
+   "takim_oyunu": 47,
+   "tutarlilik": 48,
+   "saha_okuma": 47,
+   "kararlilik": 43,
+   "bos_alan_bulma": 57,
+   "baski_yonetimi": 46,
+   "onsezi": 57
+  }
+ },
+ "potential": 52,
+ "potential_detail": {
+  "age": 29,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 0,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 58,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Pas çeşitliliği ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Akan Forvet",
+   "fm_role": "Poacher (ST)",
+   "uyum": 57,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Derinlikte boş alan arayan bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward (ST)",
+   "uyum": 55,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Kutular arasında bitiriciliğiyle etkili",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 66,
+  "uyum": 55,
+  "baski_direnci": 56,
+  "sadakat": 49,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "id": 631369,
+ "fotmob_id": 631369,
+ "name": "Santeri Hostikka",
+ "name_in_home_country": null,
+ "slug": "santeri-hostikka",
+ "profile_url": "https://www.fotmob.com/players/631369/santeri-hostikka",
+ "jersey_number": 7,
+ "position": "Orta Saha",
+ "position_detail": "Sağ Orta Saha",
+ "position_full": "Orta Saha - Sağ Orta Saha",
+ "birth_date": "30.09.1997",
+ "birth_date_iso": "1997-09-30",
+ "age": 28,
+ "height_cm": 183,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Finlandiya",
+ "nationalities": [
+  "Finlandiya"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Ümraniyespor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 120897,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/631369.png",
+ "photo_file": "players/631369-santeri-hostikka/photo.webp",
+ "photo_path": "teams/281460-umraniyespor/players/631369-santeri-hostikka/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Sağ Orta Saha",
+  "primary_code": "RM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "RM",
+    "position": "Sağ Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "RW",
+    "position": "Sağ Kanat",
+    "category": "Kanat",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "RM",
+    "LM",
+    "AM",
+    "LW",
+    "ST"
+   ],
+   "positions_raw": [
+    "Right Midfielder",
+    "Left Midfielder",
+    "Attacking Midfielder",
+    "Left Winger",
+    "Striker"
+   ],
+   "minutes_played": 897,
+   "matches_played": 13,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 56,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 120897,
+   "dakika": 897,
+   "yas": 28
+  },
+  "anchor": 56,
+  "derived": 63.6,
+  "drift": 7.6,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 56,
+   "derived_ovr": 63.6,
+   "drift": 7.6,
+   "role_profile": "WM56",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 58,
+   "uzun_pas": 55,
+   "ara_pas": 54,
+   "sut": 49,
+   "bitiricilik": 50,
+   "kafa_vurusu": 49,
+   "vole": 49,
+   "dripling": 65,
+   "top_kontrolu": 56,
+   "ilk_dokunus": 65,
+   "calim": 59,
+   "top_kapma": 56,
+   "markaj": 51,
+   "ortalar": 70,
+   "duran_top": 64,
+   "korner": 52,
+   "penalti": 44
+  },
+  "fiziksel": {
+   "hiz": 66,
+   "hizlanma": 54,
+   "patlayici_guc": 54,
+   "dayaniklilik": 58,
+   "guc": 58,
+   "ziplama": 53,
+   "ceviklik": 53,
+   "denge": 54,
+   "reaksiyon": 52,
+   "esneklik": 51,
+   "koordinasyon": 51,
+   "hava_topu_gucu": 51,
+   "toparlanma": 52,
+   "sprint_dayanikliligi": 55,
+   "mucadele_gucu": 58,
+   "hava_mucadelesi": 47,
+   "vucut_kontrolu": 57
+  },
+  "mental": {
+   "pozisyon_alma": 60,
+   "oyun_gorusu": 47,
+   "karar_alma": 58,
+   "konsantrasyon": 57,
+   "sogukkanlilik": 46,
+   "agresiflik": 50,
+   "liderlik": 55,
+   "calisma_azmi": 62,
+   "caliskanlik": 61,
+   "cesaret": 56,
+   "takim_oyunu": 49,
+   "tutarlilik": 48,
+   "saha_okuma": 62,
+   "kararlilik": 55,
+   "bos_alan_bulma": 47,
+   "baski_yonetimi": 47,
+   "onsezi": 46
+  }
+ },
+ "potential": 57,
+ "potential_detail": {
+  "age": 28,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 1,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box (CM)",
+   "uyum": 59,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "İki kutu arasında kesintisiz çalışır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 58,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Pas çeşitliliği ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 60,
+  "uyum": 63,
+  "baski_direnci": 53,
+  "sadakat": 53,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

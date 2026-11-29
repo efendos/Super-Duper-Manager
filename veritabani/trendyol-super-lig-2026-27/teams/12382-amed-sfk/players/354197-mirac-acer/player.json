@@ -1,0 +1,284 @@
+{
+ "id": 354197,
+ "transfermarkt_id": 354197,
+ "name": "Miraç Acer",
+ "name_in_home_country": null,
+ "slug": "mirac-acer",
+ "profile_url": "https://www.transfermarkt.com.tr/mirac-acer/profil/spieler/354197",
+ "jersey_number": 3,
+ "position": "Stoper",
+ "position_detail": "Stoper",
+ "position_full": "Defans - Stoper",
+ "birth_date": "03.08.1996",
+ "birth_date_iso": "1996-08-03",
+ "age": 30,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 181,
+ "birthplace": "Trabzon, Türkiye",
+ "birthplace_city": "Trabzon",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Amed SK",
+ "joined": "03.02.2025",
+ "joined_from": "Şanlıurfaspor",
+ "transfer_fee": "?",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 125000,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": {
+  "club": "Mardin 1969 Spor",
+  "returned_date": "30.06.2026"
+ },
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/354197-1782907675.png?lm=4711",
+ "photo_file": "players/354197-mirac-acer/photo.png",
+ "photo_path": "teams/12382-amed-sfk/players/354197-mirac-acer/photo.png",
+ "positions_playable": {
+  "primary": "Stoper",
+  "primary_code": "CB",
+  "primary_category": "Stoper",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sağ Bek",
+    "code": "RB",
+    "category": "Bek",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Sağ Orta Saha",
+    "code": "RM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CB"
+   ],
+   "positions_raw": [
+    "DC"
+   ],
+   "ca": 90,
+   "pa": 105,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "RB",
+   "alt_positions": [
+    "CB"
+   ],
+   "ovr": 56,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CB",
+    "RB",
+    "CDM",
+    "RM"
+   ],
+   "positions_raw": "D(RC),DM,M(R)",
+   "rating": 70,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 61,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 56,
+   "fm": 60.3,
+   "sm": 57.9
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 56,
+   "uzun_pas": 64,
+   "ara_pas": 49,
+   "sut": 38,
+   "bitiricilik": 37,
+   "kafa_vurusu": 69,
+   "vole": 40,
+   "dripling": 39,
+   "top_kontrolu": 59,
+   "ilk_dokunus": 62,
+   "calim": 40,
+   "top_kapma": 67,
+   "markaj": 66,
+   "ortalar": 54,
+   "duran_top": 52,
+   "korner": 44,
+   "penalti": 48
+  },
+  "fiziksel": {
+   "hiz": 57,
+   "hizlanma": 60,
+   "patlayici_guc": 62,
+   "dayaniklilik": 66,
+   "guc": 63,
+   "ziplama": 65,
+   "ceviklik": 53,
+   "denge": 58,
+   "reaksiyon": 55,
+   "esneklik": 57,
+   "koordinasyon": 57,
+   "hava_topu_gucu": 62,
+   "toparlanma": 58,
+   "sprint_dayanikliligi": 62,
+   "mucadele_gucu": 60,
+   "hava_mucadelesi": 71,
+   "vucut_kontrolu": 53
+  },
+  "mental": {
+   "pozisyon_alma": 59,
+   "oyun_gorusu": 50,
+   "karar_alma": 57,
+   "konsantrasyon": 57,
+   "sogukkanlilik": 58,
+   "agresiflik": 43,
+   "liderlik": 52,
+   "calisma_azmi": 58,
+   "cesaret": 60,
+   "takim_oyunu": 55,
+   "tutarlilik": 61,
+   "saha_okuma": 64,
+   "kararlilik": 60,
+   "bos_alan_bulma": 43,
+   "baski_yonetimi": 54,
+   "caliskanlik": 59,
+   "onsezi": 60
+  },
+  "meta": {
+   "anchor_ovr": 58,
+   "derived_ovr": 58,
+   "drift": 0,
+   "role_profile": "CB72+FB18+DM7+WM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 58,
+ "potential_detail": {
+  "age": 30,
+  "method": "fm_pa",
+  "fm_pa": 105,
+  "fm_pa_calibrated": 64.6,
+  "age_factor": 0.05,
+  "growth": 0.3,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense Centre-Back",
+   "uyum": 65,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Düello ve hava toplarında fiziksel üstünlük",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Savunmacı Bek",
+   "fm_role": "Defensive Full-Back",
+   "uyum": 61,
+   "pozisyonlar": [
+    "RB"
+   ],
+   "aciklama": "Önce savunma: kanatını kapatır, az risk alır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Çapa",
+   "fm_role": "Anchor Man",
+   "uyum": 61,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Savunma önünde sabit durur, dengeyi korur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 67,
+  "uyum": 50,
+  "baski_direnci": 54,
+  "sadakat": 57,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "id": 613725,
+ "transfermarkt_id": 613725,
+ "name": "İsmail Yüksek",
+ "name_in_home_country": "İsmail Yüksek",
+ "slug": "ismail-yuksek",
+ "profile_url": "https://www.transfermarkt.com.tr/ismail-yuksek/profil/spieler/613725",
+ "jersey_number": 5,
+ "position": "Orta Saha",
+ "position_detail": "Ön Libero",
+ "position_full": "Orta saha - Ön Libero",
+ "birth_date": "26.01.1999",
+ "birth_date_iso": "1999-01-26",
+ "age": 27,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 183,
+ "birthplace": "Bursa, Türkiye",
+ "birthplace_city": "Bursa",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Fenerbahçe SK",
+ "joined": "19.08.2020",
+ "joined_from": "Gölcükspor",
+ "transfer_fee": "65 bin €",
+ "contract_until": "30.06.2028",
+ "market_value_eur": 15000000,
+ "agent": "FutureBall",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/613725-1765458019.jpg?lm=4711",
+ "photo_file": "players/613725-ismail-yuksek/photo.png",
+ "photo_path": "teams/36-fenerbahce/players/613725-ismail-yuksek/photo.png",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Merkez Orta Saha",
+    "code": "CM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CDM",
+    "CM"
+   ],
+   "positions_raw": [
+    "DM",
+    "MC"
+   ],
+   "ca": 135,
+   "pa": 136,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CDM",
+   "alt_positions": [
+    "CM"
+   ],
+   "ovr": 77,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CDM",
+    "CM"
+   ],
+   "positions_raw": "DM,M(C)",
+   "rating": 88,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 77,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 77,
+   "fm": 75.6,
+   "sm": 77
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 78,
+   "uzun_pas": 80,
+   "ara_pas": 73,
+   "sut": 58,
+   "bitiricilik": 57,
+   "kafa_vurusu": 80,
+   "vole": 68,
+   "dripling": 72,
+   "top_kontrolu": 76,
+   "ilk_dokunus": 78,
+   "calim": 43,
+   "top_kapma": 83,
+   "markaj": 88,
+   "ortalar": 64,
+   "duran_top": 72,
+   "korner": 60,
+   "penalti": 60
+  },
+  "fiziksel": {
+   "hiz": 73,
+   "hizlanma": 70,
+   "patlayici_guc": 75,
+   "dayaniklilik": 85,
+   "guc": 68,
+   "ziplama": 66,
+   "ceviklik": 70,
+   "denge": 76,
+   "reaksiyon": 78,
+   "esneklik": 73,
+   "koordinasyon": 79,
+   "hava_topu_gucu": 78,
+   "toparlanma": 76,
+   "sprint_dayanikliligi": 86,
+   "mucadele_gucu": 72,
+   "hava_mucadelesi": 72,
+   "vucut_kontrolu": 76
+  },
+  "mental": {
+   "pozisyon_alma": 81,
+   "oyun_gorusu": 77,
+   "karar_alma": 82,
+   "konsantrasyon": 77,
+   "sogukkanlilik": 79,
+   "agresiflik": 59,
+   "liderlik": 58,
+   "calisma_azmi": 76,
+   "cesaret": 51,
+   "takim_oyunu": 81,
+   "tutarlilik": 75,
+   "saha_okuma": 86,
+   "kararlilik": 80,
+   "bos_alan_bulma": 65,
+   "baski_yonetimi": 74,
+   "caliskanlik": 81,
+   "onsezi": 85
+  },
+  "meta": {
+   "anchor_ovr": 76,
+   "derived_ovr": 75.9,
+   "drift": -0.1,
+   "role_profile": "DM80+CM20",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 76,
+ "potential_detail": {
+  "age": 27,
+  "method": "fm_pa",
+  "fm_pa": 136,
+  "fm_pa_calibrated": 76.1,
+  "age_factor": 0.3,
+  "growth": 0,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Duvar",
+    "ea_playstyle": "Jockey",
+    "aciklama": "Savunmada güçlü gövde kullanır",
+    "kaynak": "çıkarım (stat eşiği)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Çapa",
+   "fm_role": "Anchor Man",
+   "uyum": 81,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Savunma önünde sabit durur, dengeyi korur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Derin Oyun Kurucu",
+   "fm_role": "Deep-Lying Playmaker",
+   "uyum": 78,
+   "pozisyonlar": [
+    "CDM",
+    "CM"
+   ],
+   "aciklama": "Savunma önünden tempoyu ve yönü belirler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box Midfielder",
+   "uyum": 78,
+   "pozisyonlar": [
+    "CDM",
+    "CM"
+   ],
+   "aciklama": "İki yönde de sahayı baştan sona koşar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 53,
+  "uyum": 50,
+  "baski_direnci": 58,
+  "sadakat": 67,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

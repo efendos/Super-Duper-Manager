@@ -1,0 +1,226 @@
+{
+ "id": 2355391,
+ "fotmob_id": 2355391,
+ "name": "Yekta Sonmez",
+ "name_in_home_country": null,
+ "slug": "yekta-sonmez",
+ "profile_url": "https://www.fotmob.com/players/2355391/yekta-sonmez",
+ "jersey_number": 20,
+ "position": "Orta Saha",
+ "position_detail": "Ofansif Orta Saha",
+ "position_full": "Orta Saha - Ofansif Orta Saha",
+ "birth_date": "13.01.2001",
+ "birth_date_iso": "2001-01-13",
+ "age": 25,
+ "height_cm": 182,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Pendikspor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 154182,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/2355391.png",
+ "photo_file": "players/2355391-yekta-sonmez/photo.webp",
+ "photo_path": "teams/95745-pendikspor/players/2355391-yekta-sonmez/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Ofansif Orta Saha",
+  "primary_code": "CAM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "AM"
+   ],
+   "positions_raw": [
+    "Attacking Midfielder"
+   ],
+   "minutes_played": 400,
+   "matches_played": 12,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 57,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 154182,
+   "dakika": 400,
+   "yas": 25
+  },
+  "anchor": 57,
+  "derived": 65.1,
+  "drift": 8.1,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 57,
+   "derived_ovr": 65.1,
+   "drift": 8.1,
+   "role_profile": "AM57",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 62,
+   "uzun_pas": 49,
+   "ara_pas": 66,
+   "sut": 60,
+   "bitiricilik": 55,
+   "kafa_vurusu": 54,
+   "vole": 51,
+   "dripling": 65,
+   "top_kontrolu": 62,
+   "ilk_dokunus": 59,
+   "calim": 66,
+   "top_kapma": 57,
+   "markaj": 43,
+   "ortalar": 58,
+   "duran_top": 68,
+   "korner": 51,
+   "penalti": 55
+  },
+  "fiziksel": {
+   "hiz": 54,
+   "hizlanma": 49,
+   "patlayici_guc": 56,
+   "dayaniklilik": 54,
+   "guc": 48,
+   "ziplama": 49,
+   "ceviklik": 56,
+   "denge": 55,
+   "reaksiyon": 56,
+   "esneklik": 61,
+   "koordinasyon": 55,
+   "hava_topu_gucu": 59,
+   "toparlanma": 58,
+   "sprint_dayanikliligi": 54,
+   "mucadele_gucu": 58,
+   "hava_mucadelesi": 54,
+   "vucut_kontrolu": 49
+  },
+  "mental": {
+   "pozisyon_alma": 50,
+   "oyun_gorusu": 72,
+   "karar_alma": 50,
+   "konsantrasyon": 56,
+   "sogukkanlilik": 64,
+   "agresiflik": 51,
+   "liderlik": 61,
+   "calisma_azmi": 56,
+   "caliskanlik": 49,
+   "cesaret": 62,
+   "takim_oyunu": 57,
+   "tutarlilik": 59,
+   "saha_okuma": 56,
+   "kararlilik": 52,
+   "bos_alan_bulma": 61,
+   "baski_yonetimi": 64,
+   "onsezi": 63
+  }
+ },
+ "potential": 60,
+ "potential_detail": {
+  "age": 25,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 3,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 65,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Pas çeşitliliği ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box (CM)",
+   "uyum": 56,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "İki kutu arasında kesintisiz çalışır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 55,
+  "uyum": 52,
+  "baski_direnci": 64,
+  "sadakat": 45,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

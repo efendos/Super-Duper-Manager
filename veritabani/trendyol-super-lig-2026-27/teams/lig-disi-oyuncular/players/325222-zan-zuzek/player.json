@@ -1,0 +1,259 @@
+{
+ "id": 325222,
+ "transfermarkt_id": 325222,
+ "name": "Zan Zuzek",
+ "name_in_home_country": "Žan Žužek",
+ "slug": "zan-zuzek",
+ "profile_url": "https://www.transfermarkt.com.tr/zan-zuzek/profil/spieler/325222",
+ "jersey_number": 4,
+ "position": "Stoper",
+ "position_detail": "Stoper",
+ "position_full": "Defans - Stoper",
+ "birth_date": "26.01.1997",
+ "birth_date_iso": "1997-01-26",
+ "age": 29,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 186,
+ "birthplace": "Ljubljana, Slovenya",
+ "birthplace_city": "Ljubljana",
+ "birthplace_country": "Slovenya",
+ "nationality": "Slovenya",
+ "nationalities": [
+  "Slovenya"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "NK Celje",
+ "joined": "02.09.2026",
+ "joined_from": "Gençlerbirliği",
+ "transfer_fee": null,
+ "contract_until": null,
+ "market_value_eur": 700000,
+ "agent": "FairSport",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/325222-1754985392.png?lm=4711",
+ "photo_file": "players/325222-zan-zuzek/photo.webp",
+ "photo_path": "teams/lig-disi-oyuncular/players/325222-zan-zuzek/photo.webp",
+ "positions_playable": {
+  "primary": "Stoper",
+  "primary_code": "CB",
+  "primary_category": "Stoper",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CB"
+   ],
+   "positions_raw": [
+    "DC"
+   ],
+   "ca": 105,
+   "pa": 115,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CB",
+   "alt_positions": [],
+   "ovr": 67,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CB",
+    "CDM"
+   ],
+   "positions_raw": "D,DM(C)",
+   "rating": 80,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 70,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 67,
+   "fm": 64.6,
+   "sm": 66.1
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 61,
+   "uzun_pas": 66,
+   "ara_pas": 52,
+   "sut": 40,
+   "bitiricilik": 38,
+   "kafa_vurusu": 74,
+   "vole": 47,
+   "dripling": 48,
+   "top_kontrolu": 65,
+   "ilk_dokunus": 64,
+   "calim": 30,
+   "top_kapma": 73,
+   "markaj": 81,
+   "ortalar": 55,
+   "duran_top": 55,
+   "korner": 51,
+   "penalti": 58
+  },
+  "fiziksel": {
+   "hiz": 57,
+   "hizlanma": 59,
+   "patlayici_guc": 66,
+   "dayaniklilik": 70,
+   "guc": 69,
+   "ziplama": 65,
+   "ceviklik": 60,
+   "denge": 67,
+   "reaksiyon": 69,
+   "esneklik": 60,
+   "koordinasyon": 66,
+   "hava_topu_gucu": 71,
+   "toparlanma": 62,
+   "sprint_dayanikliligi": 64,
+   "mucadele_gucu": 71,
+   "hava_mucadelesi": 79,
+   "vucut_kontrolu": 66
+  },
+  "mental": {
+   "pozisyon_alma": 77,
+   "oyun_gorusu": 67,
+   "karar_alma": 66,
+   "konsantrasyon": 68,
+   "sogukkanlilik": 67,
+   "agresiflik": 50,
+   "liderlik": 61,
+   "calisma_azmi": 69,
+   "cesaret": 63,
+   "takim_oyunu": 71,
+   "tutarlilik": 70,
+   "saha_okuma": 76,
+   "kararlilik": 75,
+   "bos_alan_bulma": 52,
+   "baski_yonetimi": 69,
+   "caliskanlik": 73,
+   "onsezi": 78
+  },
+  "meta": {
+   "anchor_ovr": 66,
+   "derived_ovr": 66,
+   "drift": 0,
+   "role_profile": "CB80+DM20",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 66,
+ "potential_detail": {
+  "age": 29,
+  "method": "fm_pa",
+  "fm_pa": 115,
+  "fm_pa_calibrated": 67.9,
+  "age_factor": 0.15,
+  "growth": 0.3,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Konumcu Stoper",
+   "fm_role": "Positional Defender",
+   "uyum": 73,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Yer tutuşu ve saha okumayla pozisyonları kapatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Çapa",
+   "fm_role": "Anchor Man",
+   "uyum": 73,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Savunma önünde sabit durur, dengeyi korur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense Centre-Back",
+   "uyum": 71,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Düello ve hava toplarında fiziksel üstünlük",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 53,
+  "uyum": 53,
+  "baski_direnci": 56,
+  "sadakat": 66,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "transfer_update": "iki paket dışındaki NK Celje kulübüne transfer oldu (02.09.2026)"
+}

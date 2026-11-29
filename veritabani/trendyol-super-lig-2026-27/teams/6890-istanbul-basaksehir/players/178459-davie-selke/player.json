@@ -1,0 +1,248 @@
+{
+ "id": 178459,
+ "transfermarkt_id": 178459,
+ "name": "Davie Selke",
+ "name_in_home_country": null,
+ "slug": "davie-selke",
+ "profile_url": "https://www.transfermarkt.com.tr/davie-selke/profil/spieler/178459",
+ "jersey_number": 9,
+ "position": "Forvet",
+ "position_detail": "Santrafor",
+ "position_full": "Forvet - Santrafor",
+ "birth_date": "20.01.1995",
+ "birth_date_iso": "1995-01-20",
+ "age": 31,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 195,
+ "birthplace": "Schorndorf, Almanya",
+ "birthplace_city": "Schorndorf",
+ "birthplace_country": "Almanya",
+ "nationality": "Almanya",
+ "nationalities": [
+  "Almanya"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "İstanbul Başakşehir FK",
+ "joined": "11.07.2025",
+ "joined_from": "Hamburger SV",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 2800000,
+ "agent": "Sports eXcellence ...",
+ "outfitter": "Puma",
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "1 yıl uzatma",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/178459-1759748059.jpg?lm=4711",
+ "photo_file": "players/178459-davie-selke/photo.png",
+ "photo_path": "teams/6890-istanbul-basaksehir/players/178459-davie-selke/photo.png",
+ "positions_playable": {
+  "primary": "Santrafor",
+  "primary_code": "ST",
+  "primary_category": "Forvet",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": [
+    "ST"
+   ],
+   "ca": 120,
+   "pa": 135,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "ST",
+   "alt_positions": [],
+   "ovr": 72,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": "F(C)",
+   "rating": 85,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 70,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 72,
+   "fm": 69.7,
+   "sm": 72.5
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 63,
+   "uzun_pas": 53,
+   "ara_pas": 61,
+   "sut": 78,
+   "bitiricilik": 80,
+   "kafa_vurusu": 74,
+   "vole": 74,
+   "dripling": 55,
+   "top_kontrolu": 72,
+   "ilk_dokunus": 74,
+   "calim": 55,
+   "top_kapma": 58,
+   "markaj": 58,
+   "ortalar": 53,
+   "duran_top": 71,
+   "korner": 53,
+   "penalti": 73
+  },
+  "fiziksel": {
+   "hiz": 72,
+   "hizlanma": 75,
+   "patlayici_guc": 74,
+   "dayaniklilik": 62,
+   "guc": 72,
+   "ziplama": 76,
+   "ceviklik": 62,
+   "denge": 74,
+   "reaksiyon": 73,
+   "esneklik": 70,
+   "koordinasyon": 72,
+   "hava_topu_gucu": 81,
+   "toparlanma": 70,
+   "sprint_dayanikliligi": 69,
+   "mucadele_gucu": 68,
+   "hava_mucadelesi": 84,
+   "vucut_kontrolu": 76
+  },
+  "mental": {
+   "pozisyon_alma": 59,
+   "oyun_gorusu": 53,
+   "karar_alma": 73,
+   "konsantrasyon": 78,
+   "sogukkanlilik": 74,
+   "agresiflik": 56,
+   "liderlik": 51,
+   "calisma_azmi": 65,
+   "cesaret": 51,
+   "takim_oyunu": 63,
+   "tutarlilik": 65,
+   "saha_okuma": 64,
+   "kararlilik": 68,
+   "bos_alan_bulma": 73,
+   "baski_yonetimi": 75,
+   "caliskanlik": 64,
+   "onsezi": 61
+  },
+  "meta": {
+   "anchor_ovr": 71,
+   "derived_ovr": 70.9,
+   "drift": -0.1,
+   "role_profile": "ST100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 71,
+ "potential_detail": {
+  "age": 31,
+  "method": "fm_pa",
+  "fm_pa": 135,
+  "fm_pa_calibrated": 75.6,
+  "age_factor": 0.05,
+  "growth": 0.2,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward",
+   "uyum": 77,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Sürekli gol pozisyonu arayan, hatırlı bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hedef Adam",
+   "fm_role": "Target Forward",
+   "uyum": 75,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Uzun toplarda göğüsleyip topu tutar, ekibe katılır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Akan Forvet",
+   "fm_role": "Poacher",
+   "uyum": 74,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Altıpas içinde pozisyon kokar, tek dokunuşla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 53,
+  "uyum": 62,
+  "baski_direnci": 58,
+  "sadakat": 55,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

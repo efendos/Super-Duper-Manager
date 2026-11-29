@@ -1,0 +1,224 @@
+{
+ "id": 1303364,
+ "transfermarkt_id": 1303364,
+ "name": "Eyüp Değirmenci",
+ "name_in_home_country": null,
+ "slug": "eyup-degirmenci",
+ "profile_url": "https://www.transfermarkt.com.tr/eyup-degirmenci/profil/spieler/1303364",
+ "jersey_number": 21,
+ "position": "Orta Saha",
+ "position_detail": "Ön Libero",
+ "position_full": "Orta saha - Ön Libero",
+ "birth_date": "16.04.2007",
+ "birth_date_iso": "2007-04-16",
+ "age": 19,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 183,
+ "birthplace": "Samsun, Türkiye",
+ "birthplace_city": "Samsun",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Malatyaspor",
+ "joined": "04.09.2026",
+ "joined_from": "Samsunspor",
+ "transfer_fee": null,
+ "contract_until": null,
+ "market_value_eur": null,
+ "agent": "Orso Sports ...",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/1303364-1758538477.png?lm=4711",
+ "photo_file": "players/1303364-eyup-degirmenci/photo.webp",
+ "photo_path": "teams/lig-disi-oyuncular/players/1303364-eyup-degirmenci/photo.webp",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sağ Bek",
+    "code": "RB",
+    "category": "Bek",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CDM"
+   ],
+   "positions_raw": [
+    "DM"
+   ],
+   "ca": 55,
+   "pa": 98,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "sm": {
+   "positions": [
+    "CB",
+    "RB",
+    "CDM"
+   ],
+   "positions_raw": "D(RC),DM(C)",
+   "rating": 65,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 55,
+ "ovr_detail": {
+  "method": "FM+SM konsensüs",
+  "components": {
+   "fm": 53.5,
+   "sm": 56.1
+  },
+  "weights": {
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 57,
+   "uzun_pas": 58,
+   "ara_pas": 50,
+   "sut": 39,
+   "bitiricilik": 40,
+   "kafa_vurusu": 58,
+   "vole": 42,
+   "dripling": 50,
+   "top_kontrolu": 56,
+   "ilk_dokunus": 57,
+   "calim": 34,
+   "top_kapma": 63,
+   "markaj": 58,
+   "ortalar": 46,
+   "duran_top": 48,
+   "korner": 45,
+   "penalti": 49
+  },
+  "fiziksel": {
+   "hiz": 54,
+   "hizlanma": 61,
+   "patlayici_guc": 65,
+   "dayaniklilik": 58,
+   "guc": 57,
+   "ziplama": 57,
+   "ceviklik": 55,
+   "denge": 54,
+   "reaksiyon": 59,
+   "esneklik": 50,
+   "koordinasyon": 55,
+   "hava_topu_gucu": 58,
+   "toparlanma": 57,
+   "sprint_dayanikliligi": 64,
+   "mucadele_gucu": 60,
+   "hava_mucadelesi": 60,
+   "vucut_kontrolu": 53
+  },
+  "mental": {
+   "pozisyon_alma": 58,
+   "oyun_gorusu": 50,
+   "karar_alma": 47,
+   "konsantrasyon": 48,
+   "sogukkanlilik": 54,
+   "agresiflik": 62,
+   "liderlik": 34,
+   "calisma_azmi": 54,
+   "cesaret": 54,
+   "takim_oyunu": 57,
+   "tutarlilik": 47,
+   "saha_okuma": 53,
+   "kararlilik": 54,
+   "bos_alan_bulma": 44,
+   "baski_yonetimi": 48,
+   "caliskanlik": 58,
+   "onsezi": 57
+  },
+  "meta": {
+   "anchor_ovr": 54,
+   "derived_ovr": 54,
+   "drift": 0,
+   "role_profile": "DM74+CB19+FB7",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 61,
+ "potential_detail": {
+  "age": 19,
+  "method": "fm_pa",
+  "fm_pa": 98,
+  "fm_pa_calibrated": 62.5,
+  "age_factor": 0.85,
+  "growth": 7.2,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [],
+ "gizli_statlar": {
+  "profesyonellik": 51,
+  "uyum": 59,
+  "baski_direnci": 53,
+  "sadakat": 53,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "transfer_update": "iki paket dışındaki Malatyaspor kulübüne transfer oldu (04.09.2026)"
+}

@@ -1,0 +1,230 @@
+{
+ "id": 1670232,
+ "fotmob_id": 1670232,
+ "name": "Tomás Cruz",
+ "name_in_home_country": null,
+ "slug": "tomas-cruz",
+ "profile_url": "https://www.fotmob.com/players/1670232/tomas-cruz",
+ "jersey_number": 6,
+ "position": "Orta Saha",
+ "position_detail": "Ön Libero",
+ "position_full": "Orta Saha - Ön Libero",
+ "birth_date": "26.06.2005",
+ "birth_date_iso": "2005-06-26",
+ "age": 21,
+ "height_cm": 178,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Lüksemburg",
+ "nationalities": [
+  "Lüksemburg"
+ ],
+ "foot": null,
+ "current_club": "Bodrum FK",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2029",
+ "market_value_eur": 597277,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/1670232.png",
+ "photo_file": "players/1670232-tomas-cruz/photo.webp",
+ "photo_path": "teams/658811-bodrum-fk/players/1670232-tomas-cruz/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CDM",
+    "position": "Ön Libero",
+    "category": "Orta Saha",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "DM",
+    "CM",
+    "AM"
+   ],
+   "positions_raw": [
+    "Defensive Midfielder",
+    "Central Midfielder",
+    "Attacking Midfielder"
+   ],
+   "minutes_played": 637,
+   "matches_played": 9,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 63,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 597277,
+   "dakika": 637,
+   "yas": 21
+  },
+  "anchor": 63,
+  "derived": 65.0,
+  "drift": 2.0,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 63,
+   "derived_ovr": 65.0,
+   "drift": 2.0,
+   "role_profile": "DM63+CM80",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 66,
+   "uzun_pas": 63,
+   "ara_pas": 64,
+   "sut": 47,
+   "bitiricilik": 46,
+   "kafa_vurusu": 61,
+   "vole": 53,
+   "dripling": 55,
+   "top_kontrolu": 62,
+   "ilk_dokunus": 62,
+   "calim": 62,
+   "top_kapma": 67,
+   "markaj": 71,
+   "ortalar": 64,
+   "duran_top": 48,
+   "korner": 65,
+   "penalti": 53
+  },
+  "fiziksel": {
+   "hiz": 59,
+   "hizlanma": 60,
+   "patlayici_guc": 62,
+   "dayaniklilik": 60,
+   "guc": 65,
+   "ziplama": 65,
+   "ceviklik": 54,
+   "denge": 57,
+   "reaksiyon": 59,
+   "esneklik": 52,
+   "koordinasyon": 64,
+   "hava_topu_gucu": 60,
+   "toparlanma": 61,
+   "sprint_dayanikliligi": 64,
+   "mucadele_gucu": 69,
+   "hava_mucadelesi": 54,
+   "vucut_kontrolu": 62
+  },
+  "mental": {
+   "pozisyon_alma": 62,
+   "oyun_gorusu": 56,
+   "karar_alma": 56,
+   "konsantrasyon": 59,
+   "sogukkanlilik": 56,
+   "agresiflik": 69,
+   "liderlik": 56,
+   "calisma_azmi": 57,
+   "caliskanlik": 52,
+   "cesaret": 59,
+   "takim_oyunu": 53,
+   "tutarlilik": 50,
+   "saha_okuma": 58,
+   "kararlilik": 56,
+   "bos_alan_bulma": 51,
+   "baski_yonetimi": 47,
+   "onsezi": 68
+  }
+ },
+ "potential": 71,
+ "potential_detail": {
+  "age": 21,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 8,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box (CM)",
+   "uyum": 60,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "İki kutu arasında kesintisiz çalışır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 59,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Pas çeşitliliği ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 52,
+  "uyum": 65,
+  "baski_direnci": 60,
+  "sadakat": 49,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

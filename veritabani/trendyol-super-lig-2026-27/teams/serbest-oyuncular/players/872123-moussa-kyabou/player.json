@@ -1,0 +1,263 @@
+{
+ "id": 872123,
+ "transfermarkt_id": 872123,
+ "name": "Moussa Kyabou",
+ "name_in_home_country": null,
+ "slug": "moussa-kyabou",
+ "profile_url": "https://www.transfermarkt.com.tr/moussa-kyabou/profil/spieler/872123",
+ "jersey_number": 18,
+ "position": "Orta Saha",
+ "position_detail": "Ön Libero",
+ "position_full": "Orta saha - Ön Libero",
+ "birth_date": "18.04.1998",
+ "birth_date_iso": "1998-04-18",
+ "age": 28,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 183,
+ "birthplace": "Bamako, Mali",
+ "birthplace_city": "Bamako",
+ "birthplace_country": "Mali",
+ "nationality": "Mali",
+ "nationalities": [
+  "Mali"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": null,
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": null,
+ "market_value_eur": 400000,
+ "agent": "Ahmet Caliskan",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/872123-1754988345.png?lm=4711",
+ "photo_file": "players/872123-moussa-kyabou/photo.webp",
+ "photo_path": "teams/serbest-oyuncular/players/872123-moussa-kyabou/photo.webp",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Merkez Orta Saha",
+    "code": "CM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CDM"
+   ],
+   "positions_raw": [
+    "DM"
+   ],
+   "ca": 105,
+   "pa": 114,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CDM",
+   "alt_positions": [
+    "CM"
+   ],
+   "ovr": 62,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CDM",
+    "CM"
+   ],
+   "positions_raw": "DM,M(C)",
+   "rating": 78,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 65,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 62,
+   "fm": 64.6,
+   "sm": 64
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 64,
+   "uzun_pas": 66,
+   "ara_pas": 62,
+   "sut": 52,
+   "bitiricilik": 48,
+   "kafa_vurusu": 70,
+   "vole": 56,
+   "dripling": 56,
+   "top_kontrolu": 67,
+   "ilk_dokunus": 70,
+   "calim": 44,
+   "top_kapma": 72,
+   "markaj": 76,
+   "ortalar": 58,
+   "duran_top": 69,
+   "korner": 56,
+   "penalti": 53
+  },
+  "fiziksel": {
+   "hiz": 57,
+   "hizlanma": 60,
+   "patlayici_guc": 63,
+   "dayaniklilik": 67,
+   "guc": 63,
+   "ziplama": 58,
+   "ceviklik": 64,
+   "denge": 61,
+   "reaksiyon": 66,
+   "esneklik": 54,
+   "koordinasyon": 61,
+   "hava_topu_gucu": 64,
+   "toparlanma": 62,
+   "sprint_dayanikliligi": 65,
+   "mucadele_gucu": 69,
+   "hava_mucadelesi": 65,
+   "vucut_kontrolu": 65
+  },
+  "mental": {
+   "pozisyon_alma": 66,
+   "oyun_gorusu": 62,
+   "karar_alma": 67,
+   "konsantrasyon": 61,
+   "sogukkanlilik": 61,
+   "agresiflik": 67,
+   "liderlik": 69,
+   "calisma_azmi": 63,
+   "cesaret": 62,
+   "takim_oyunu": 68,
+   "tutarlilik": 63,
+   "saha_okuma": 72,
+   "kararlilik": 64,
+   "bos_alan_bulma": 57,
+   "baski_yonetimi": 63,
+   "caliskanlik": 68,
+   "onsezi": 71
+  },
+  "meta": {
+   "anchor_ovr": 63,
+   "derived_ovr": 63.1,
+   "drift": 0.1,
+   "role_profile": "DM80+CM20",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 64,
+ "potential_detail": {
+  "age": 28,
+  "method": "fm_pa",
+  "fm_pa": 114,
+  "fm_pa_calibrated": 67.5,
+  "age_factor": 0.15,
+  "growth": 0.7,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Yıkıcı Ön Libero",
+   "fm_role": "Ball-Winning Midfielder",
+   "uyum": 65,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Top kapma ve pres düzenlemesinde uzman",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Çapa",
+   "fm_role": "Anchor Man",
+   "uyum": 64,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Savunma önünde sabit durur, dengeyi korur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box Midfielder",
+   "uyum": 64,
+   "pozisyonlar": [
+    "CDM",
+    "CM"
+   ],
+   "aciklama": "İki yönde de sahayı baştan sona koşar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 54,
+  "uyum": 65,
+  "baski_direnci": 57,
+  "sadakat": 55,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "transfer_update": "serbest oyuncu (takımsız) — 06.09.2026 tarihinde Gençlerbirliği kulübünden ayrıldı; takım alanı boş bırakıldı"
+}

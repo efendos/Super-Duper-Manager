@@ -1,0 +1,203 @@
+{
+ "id": 1175619,
+ "transfermarkt_id": 1175619,
+ "name": "Mahmut Can Kara",
+ "name_in_home_country": null,
+ "slug": "mahmut-can-kara",
+ "profile_url": "https://www.transfermarkt.com.tr/mahmut-can-kara/profil/spieler/1175619",
+ "jersey_number": null,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "01.01.2006",
+ "birth_date_iso": "2006-01-01",
+ "age": 20,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 190,
+ "birthplace": "Antalya, Türkiye",
+ "birthplace_city": "Antalya",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Alanyaspor",
+ "joined": "01.07.2026",
+ "joined_from": "Alanyaspor U19",
+ "transfer_fee": null,
+ "contract_until": "30.06.2028",
+ "market_value_eur": null,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/1175619-1756134716.png?lm=4711",
+ "photo_file": "players/1175619-mahmut-can-kara/photo.png",
+ "photo_path": "teams/11282-alanyaspor/players/1175619-mahmut-can-kara/photo.png",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "düşük",
+  "sources_count": 1,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Kaleci",
+    "code": "GK",
+    "category": "Kaleci",
+    "sources": [
+     "TM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "sm": {
+   "positions": [],
+   "positions_raw": null,
+   "rating": null,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 60,
+ "ovr_detail": {
+  "method": "tahmini (piyasa değeri + yaş)",
+  "components": {
+   "market_value_eur": null,
+   "age": 20
+  },
+  "scale": "40-99",
+  "note": "FM/FC/SM kaynaklarında veri bulunamadı"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "count": 45,
+  "teknik": {
+   "pas": 52,
+   "top_kontrolu": 66,
+   "ilk_dokunus": 55,
+   "top_kapma": 65,
+   "markaj": 59,
+   "uzun_degaj": 57,
+   "degaj_isabeti": 60,
+   "oyun_kurma": 60,
+   "top_tutma": 66,
+   "kurtaris": 67,
+   "refleks_kurtaris": 63,
+   "cizgi_kurtarisi": 64,
+   "duran_top_kurtarma": 50,
+   "penalti_kurtarma": 49,
+   "yumruklama": 61,
+   "ortalar_hakimiyeti": 62
+  },
+  "fiziksel": {
+   "hiz": 41,
+   "hizlanma": 38,
+   "patlayici_guc": 58,
+   "dayaniklilik": 59,
+   "guc": 57,
+   "ziplama": 60,
+   "ceviklik": 61,
+   "denge": 58,
+   "reaksiyon": 64,
+   "esneklik": 60,
+   "koordinasyon": 58,
+   "hava_topu_gucu": 58,
+   "toparlanma": 53,
+   "sprint_dayanikliligi": 59,
+   "mucadele_gucu": 54,
+   "hava_mucadelesi": 59,
+   "vucut_kontrolu": 62
+  },
+  "mental": {
+   "pozisyon_alma": 59,
+   "oyun_gorusu": 57,
+   "karar_alma": 55,
+   "konsantrasyon": 64,
+   "sogukkanlilik": 59,
+   "agresiflik": 65,
+   "liderlik": 63,
+   "calisma_azmi": 57,
+   "cesaret": 48,
+   "tutarlilik": 68,
+   "saha_okuma": 59,
+   "kararlilik": 62,
+   "baski_yonetimi": 57,
+   "caliskanlik": 58,
+   "onsezi": 56,
+   "defans_orgutleme": 61,
+   "cikis_zamanlamasi": 61
+  },
+  "meta": {
+   "anchor_ovr": 60,
+   "derived_ovr": 59.9,
+   "drift": -0.1,
+   "role_profile": "GK100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 69,
+ "potential_detail": {
+  "age": 20,
+  "method": "tahmini",
+  "growth": 9,
+  "mv_percentile": 0.5,
+  "kaynak": "yaş eğrisi + piyasa değeri yüzdeliği (FM/FC/SM PA kaynağı yok)"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [
+  {
+   "role": "Çizgi Kalecisi",
+   "fm_role": "Shot Stopper",
+   "uyum": 64,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Refleksi ve çizgi üstü kurtarışlarıyla ayırt edilir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hava Hakimi Kaleci",
+   "fm_role": "Aerial Keeper",
+   "uyum": 62,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ortalarda hava topu hakimiyetiyle güven verir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 48,
+  "uyum": 58,
+  "baski_direnci": 58,
+  "sadakat": 62,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

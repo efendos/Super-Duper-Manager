@@ -1,0 +1,286 @@
+{
+ "id": 236471,
+ "transfermarkt_id": 236471,
+ "name": "Ozan Tufan",
+ "name_in_home_country": null,
+ "slug": "ozan-tufan",
+ "profile_url": "https://www.transfermarkt.com.tr/ozan-tufan/profil/spieler/236471",
+ "jersey_number": 11,
+ "position": "Orta Saha",
+ "position_detail": "Merkez Orta Saha",
+ "position_full": "Orta saha - Merkez Orta Saha",
+ "birth_date": "23.03.1995",
+ "birth_date_iso": "1995-03-23",
+ "age": 31,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 179,
+ "birthplace": "Bursa, Türkiye",
+ "birthplace_city": "Bursa",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Trabzonspor",
+ "joined": "01.07.2024",
+ "joined_from": "Hull City",
+ "transfer_fee": "2.00 mil. €",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 1500000,
+ "agent": "FutureBall",
+ "outfitter": "adidas",
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Kulüp taraflı 1 yıl",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/236471-1756296765.png?lm=4711",
+ "photo_file": "players/236471-ozan-tufan/photo.png",
+ "photo_path": "teams/449-trabzonspor/players/236471-ozan-tufan/photo.png",
+ "positions_playable": {
+  "primary": "Ofansif Orta Saha",
+  "primary_code": "CAM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ofansif Orta Saha",
+    "code": "CAM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sağ Bek",
+    "code": "RB",
+    "category": "Bek",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Merkez Orta Saha",
+    "code": "CM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CAM"
+   ],
+   "positions_raw": [
+    "AMC"
+   ],
+   "ca": 120,
+   "pa": 140,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CDM",
+   "alt_positions": [
+    "CAM",
+    "RB",
+    "CM"
+   ],
+   "ovr": 72,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "RB",
+    "CDM",
+    "CM",
+    "CAM"
+   ],
+   "positions_raw": "D(R),DM(RC),M,AM(C)",
+   "rating": 84,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 71,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 72,
+   "fm": 69.7,
+   "sm": 71.1
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 79,
+   "uzun_pas": 67,
+   "ara_pas": 79,
+   "sut": 75,
+   "bitiricilik": 67,
+   "kafa_vurusu": 66,
+   "vole": 68,
+   "dripling": 76,
+   "top_kontrolu": 78,
+   "ilk_dokunus": 75,
+   "calim": 70,
+   "top_kapma": 72,
+   "markaj": 75,
+   "ortalar": 69,
+   "duran_top": 78,
+   "korner": 64,
+   "penalti": 67
+  },
+  "fiziksel": {
+   "hiz": 65,
+   "hizlanma": 59,
+   "patlayici_guc": 74,
+   "dayaniklilik": 74,
+   "guc": 58,
+   "ziplama": 58,
+   "ceviklik": 75,
+   "denge": 70,
+   "reaksiyon": 69,
+   "esneklik": 65,
+   "koordinasyon": 69,
+   "hava_topu_gucu": 60,
+   "toparlanma": 64,
+   "sprint_dayanikliligi": 67,
+   "mucadele_gucu": 63,
+   "hava_mucadelesi": 62,
+   "vucut_kontrolu": 69
+  },
+  "mental": {
+   "pozisyon_alma": 69,
+   "oyun_gorusu": 77,
+   "karar_alma": 73,
+   "konsantrasyon": 71,
+   "sogukkanlilik": 73,
+   "agresiflik": 59,
+   "liderlik": 61,
+   "calisma_azmi": 69,
+   "cesaret": 49,
+   "takim_oyunu": 71,
+   "tutarlilik": 65,
+   "saha_okuma": 78,
+   "kararlilik": 73,
+   "bos_alan_bulma": 75,
+   "baski_yonetimi": 71,
+   "caliskanlik": 73,
+   "onsezi": 75
+  },
+  "meta": {
+   "anchor_ovr": 71,
+   "derived_ovr": 71,
+   "drift": 0,
+   "role_profile": "AM72+DM18+FB7+CM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 71,
+ "potential_detail": {
+  "age": 31,
+  "method": "fm_pa",
+  "fm_pa": 140,
+  "fm_pa_calibrated": 77.8,
+  "age_factor": 0.05,
+  "growth": 0.3,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "İçe Kat Eden Bek",
+   "fm_role": "Inverted Wing-Back",
+   "uyum": 78,
+   "pozisyonlar": [
+    "RB"
+   ],
+   "aciklama": "Orta sahaya kat edip pas trafiğine girer",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 78,
+   "pozisyonlar": [
+    "CAM",
+    "CM"
+   ],
+   "aciklama": "Pas variety ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Serbest Rol",
+   "fm_role": "Trequartista",
+   "uyum": 76,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Serbest gezerek yaratıcılığını konuşturur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 59,
+  "uyum": 46,
+  "baski_direnci": 59,
+  "sadakat": 56,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

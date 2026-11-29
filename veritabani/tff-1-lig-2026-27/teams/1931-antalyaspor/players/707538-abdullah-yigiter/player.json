@@ -1,0 +1,226 @@
+{
+ "id": 707538,
+ "fotmob_id": 707538,
+ "name": "Abdullah Yiğiter",
+ "name_in_home_country": null,
+ "slug": "abdullah-yigiter",
+ "profile_url": "https://www.fotmob.com/players/707538/abdullah-yigiter",
+ "jersey_number": 21,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "20.02.2000",
+ "birth_date_iso": "2000-02-20",
+ "age": 26,
+ "height_cm": 189,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Antalyaspor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 142478,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/707538.png",
+ "photo_file": "players/707538-abdullah-yigiter/photo.webp",
+ "photo_path": "teams/1931-antalyaspor/players/707538-abdullah-yigiter/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "yüksek",
+  "sources_count": 1,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "GK",
+    "position": "Kaleci",
+    "category": "Kaleci",
+    "sources": [
+     "FotMob"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "GK"
+   ],
+   "positions_raw": [
+    "Keeper"
+   ],
+   "minutes_played": 318,
+   "matches_played": 4,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 57,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 142478,
+   "dakika": 318,
+   "yas": 26
+  },
+  "anchor": 57,
+  "derived": 64.3,
+  "drift": 7.3,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "count": 50,
+  "meta": {
+   "anchor_ovr": 57,
+   "derived_ovr": 64.3,
+   "drift": 7.3,
+   "role_profile": "GK57",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 49,
+   "uzun_degaj": 62,
+   "degaj_isabeti": 61,
+   "oyun_kurma": 50,
+   "top_tutma": 64,
+   "kurtaris": 66,
+   "refleks_kurtaris": 69,
+   "cizgi_kurtarisi": 68,
+   "duran_top_kurtarma": 53,
+   "penalti_kurtarma": 57,
+   "top_kapma": 56,
+   "markaj": 58,
+   "yumruklama": 66,
+   "ortalar_hakimiyeti": 63,
+   "ilk_dokunus": 56,
+   "top_kontrolu": 52
+  },
+  "fiziksel": {
+   "hiz": 50,
+   "hizlanma": 49,
+   "patlayici_guc": 54,
+   "dayaniklilik": 58,
+   "guc": 51,
+   "ziplama": 58,
+   "ceviklik": 49,
+   "denge": 49,
+   "reaksiyon": 61,
+   "esneklik": 50,
+   "koordinasyon": 56,
+   "hava_topu_gucu": 51,
+   "toparlanma": 55,
+   "sprint_dayanikliligi": 51,
+   "mucadele_gucu": 56,
+   "hava_mucadelesi": 50,
+   "vucut_kontrolu": 50
+  },
+  "mental": {
+   "pozisyon_alma": 64,
+   "oyun_gorusu": 51,
+   "karar_alma": 58,
+   "konsantrasyon": 64,
+   "sogukkanlilik": 61,
+   "agresiflik": 53,
+   "liderlik": 52,
+   "calisma_azmi": 48,
+   "caliskanlik": 59,
+   "cesaret": 69,
+   "defans_orgutleme": 59,
+   "tutarlilik": 57,
+   "saha_okuma": 51,
+   "kararlilik": 66,
+   "cikis_zamanlamasi": 60,
+   "baski_yonetimi": 56,
+   "onsezi": 48
+  }
+ },
+ "potential": 61,
+ "potential_detail": {
+  "age": 26,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 4,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Çizgi Kalecisi",
+   "fm_role": "Shot Stopper (GK)",
+   "uyum": 66,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Çizgide refleksle kurtarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hava Hakimi Kaleci",
+   "fm_role": "Aerial Keeper (GK)",
+   "uyum": 63,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Toplu havada hakim",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Ayaklı Kaleci",
+   "fm_role": "Ball Playing Keeper (GK)",
+   "uyum": 57,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ayaktopuyla oyun kurar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 64,
+  "uyum": 60,
+  "baski_direnci": 62,
+  "sadakat": 45,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

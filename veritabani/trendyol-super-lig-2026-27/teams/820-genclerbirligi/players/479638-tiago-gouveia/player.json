@@ -1,0 +1,295 @@
+{
+ "id": 479638,
+ "transfermarkt_id": 479638,
+ "name": "Tiago Gouveia",
+ "name_in_home_country": "Tiago Maria Antunes Gouveia",
+ "slug": "tiago-gouveia",
+ "profile_url": "https://www.transfermarkt.com.tr/tiago-gouveia/profil/spieler/479638",
+ "jersey_number": 7,
+ "position": "Kanat",
+ "position_detail": "Sağ Kanat",
+ "position_full": "Forvet - Sağ Kanat",
+ "birth_date": "18.06.2001",
+ "birth_date_iso": "2001-06-18",
+ "age": 25,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 176,
+ "birthplace": "Cascais, Portekiz",
+ "birthplace_city": "Cascais",
+ "birthplace_country": "Portekiz",
+ "nationality": "Portekiz",
+ "nationalities": [
+  "Portekiz"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Gençlerbirliği SK",
+ "joined": "20.08.2026",
+ "joined_from": "SL Benfica",
+ "transfer_fee": "?",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 3500000,
+ "agent": "CAA Stellar",
+ "outfitter": "Nike",
+ "loan": {
+  "is_loaned": true,
+  "parent_club": "SL Benfica",
+  "loan_end": "2027-06-30",
+  "buy_option": true,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Satın alma opsiyonu",
+  "parent_club_contract_until": "2028-06-30",
+  "loan_fee_note": "Kiralık",
+  "source": "transfermarkt_profil+transfer_kaydi"
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/479638-1757513051.jpg?lm=4711",
+ "photo_file": "players/479638-tiago-gouveia/photo.png",
+ "photo_path": "teams/820-genclerbirligi/players/479638-tiago-gouveia/photo.png",
+ "positions_playable": {
+  "primary": "Sağ Kanat",
+  "primary_code": "RW",
+  "primary_category": "Kanat",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Sağ Kanat",
+    "code": "RW",
+    "category": "Kanat",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sol Kanat Beki",
+    "code": "LWB",
+    "category": "Bek",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Sol Orta Saha",
+    "code": "LM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC"
+    ]
+   },
+   {
+    "rank": 5,
+    "position": "Sağ Orta Saha",
+    "code": "RM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "LWB",
+    "RW",
+    "LW"
+   ],
+   "positions_raw": [
+    "WBL",
+    "AMR",
+    "AML"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 3,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "RW",
+   "alt_positions": [
+    "LW",
+    "LM",
+    "RM"
+   ],
+   "ovr": 73,
+   "kaynak": "eski kulüp EA sayfası (SL Benfica) — EA FC 27"
+  },
+  "sm": {
+   "positions": [
+    "RW",
+    "LW"
+   ],
+   "positions_raw": "AM,F(RL)",
+   "rating": 83,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 73,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 73,
+   "sm": 69.7
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 75,
+   "uzun_pas": 58,
+   "ara_pas": 73,
+   "sut": 76,
+   "bitiricilik": 82,
+   "kafa_vurusu": 53,
+   "vole": 62,
+   "dripling": 82,
+   "top_kontrolu": 74,
+   "ilk_dokunus": 80,
+   "calim": 78,
+   "top_kapma": 54,
+   "markaj": 55,
+   "ortalar": 78,
+   "duran_top": 63,
+   "korner": 61,
+   "penalti": 66
+  },
+  "fiziksel": {
+   "hiz": 78,
+   "hizlanma": 80,
+   "patlayici_guc": 78,
+   "dayaniklilik": 67,
+   "guc": 69,
+   "ziplama": 58,
+   "ceviklik": 79,
+   "denge": 77,
+   "reaksiyon": 75,
+   "esneklik": 70,
+   "koordinasyon": 79,
+   "hava_topu_gucu": 57,
+   "toparlanma": 71,
+   "sprint_dayanikliligi": 73,
+   "mucadele_gucu": 61,
+   "hava_mucadelesi": 55,
+   "vucut_kontrolu": 84
+  },
+  "mental": {
+   "pozisyon_alma": 58,
+   "oyun_gorusu": 75,
+   "karar_alma": 64,
+   "konsantrasyon": 68,
+   "sogukkanlilik": 69,
+   "agresiflik": 57,
+   "liderlik": 61,
+   "calisma_azmi": 63,
+   "cesaret": 56,
+   "takim_oyunu": 65,
+   "tutarlilik": 64,
+   "saha_okuma": 66,
+   "kararlilik": 59,
+   "bos_alan_bulma": 70,
+   "baski_yonetimi": 71,
+   "caliskanlik": 62,
+   "onsezi": 66
+  },
+  "meta": {
+   "anchor_ovr": 72,
+   "derived_ovr": 72,
+   "drift": 0,
+   "role_profile": "W90+WB7+WM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 74,
+ "potential_detail": {
+  "age": 25,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 3,
+  "fm_pa_calibrated": 78.7,
+  "age_factor": 0.5,
+  "growth": 2.1,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (3★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "eski kulüp EA sayfası (SL Benfica)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "İçe Kat Eden Kanat",
+   "fm_role": "Inverted Winger",
+   "uyum": 79,
+   "pozisyonlar": [
+    "RW",
+    "LW"
+   ],
+   "aciklama": "Rakip ceza sahasına içeri kat eder, şutla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "İçe Kat Eden Bek",
+   "fm_role": "Inverted Wing-Back",
+   "uyum": 76,
+   "pozisyonlar": [
+    "LWB"
+   ],
+   "aciklama": "Orta sahaya kat edip pas trafiğine girer",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Klasik Kanat",
+   "fm_role": "Traditional Winger",
+   "uyum": 76,
+   "pozisyonlar": [
+    "RW",
+    "LW"
+   ],
+   "aciklama": "Ta çizgide kalır, ortaya ve geriye ortalar çıkarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 64,
+  "uyum": 61,
+  "baski_direnci": 58,
+  "sadakat": 46,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "id": 529869,
+ "fotmob_id": 529869,
+ "name": "Ramzi Safuri",
+ "name_in_home_country": null,
+ "slug": "ramzi-safuri",
+ "profile_url": "https://www.fotmob.com/players/529869/ramzi-safuri",
+ "jersey_number": 8,
+ "position": "Orta Saha",
+ "position_detail": "Ön Libero",
+ "position_full": "Orta Saha - Ön Libero",
+ "birth_date": "21.10.1995",
+ "birth_date_iso": "1995-10-21",
+ "age": 30,
+ "height_cm": 183,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "İsrail",
+ "nationalities": [
+  "İsrail"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Antalyaspor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 182948,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/529869.png",
+ "photo_file": "players/529869-ramzi-safuri/photo.webp",
+ "photo_path": "teams/1931-antalyaspor/players/529869-ramzi-safuri/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CDM",
+    "position": "Ön Libero",
+    "category": "Orta Saha",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "DM",
+    "CM",
+    "AM"
+   ],
+   "positions_raw": [
+    "Defensive Midfielder",
+    "Central Midfielder",
+    "Attacking Midfielder"
+   ],
+   "minutes_played": 559,
+   "matches_played": 8,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 58,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 182948,
+   "dakika": 559,
+   "yas": 30
+  },
+  "anchor": 58,
+  "derived": 65.7,
+  "drift": 7.7,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 58,
+   "derived_ovr": 65.7,
+   "drift": 7.7,
+   "role_profile": "DM58+CM80",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 60,
+   "uzun_pas": 64,
+   "ara_pas": 56,
+   "sut": 48,
+   "bitiricilik": 47,
+   "kafa_vurusu": 49,
+   "vole": 58,
+   "dripling": 54,
+   "top_kontrolu": 56,
+   "ilk_dokunus": 58,
+   "calim": 56,
+   "top_kapma": 62,
+   "markaj": 69,
+   "ortalar": 55,
+   "duran_top": 52,
+   "korner": 47,
+   "penalti": 61
+  },
+  "fiziksel": {
+   "hiz": 57,
+   "hizlanma": 56,
+   "patlayici_guc": 50,
+   "dayaniklilik": 59,
+   "guc": 57,
+   "ziplama": 53,
+   "ceviklik": 57,
+   "denge": 56,
+   "reaksiyon": 55,
+   "esneklik": 51,
+   "koordinasyon": 52,
+   "hava_topu_gucu": 60,
+   "toparlanma": 51,
+   "sprint_dayanikliligi": 57,
+   "mucadele_gucu": 61,
+   "hava_mucadelesi": 53,
+   "vucut_kontrolu": 49
+  },
+  "mental": {
+   "pozisyon_alma": 69,
+   "oyun_gorusu": 57,
+   "karar_alma": 68,
+   "konsantrasyon": 69,
+   "sogukkanlilik": 58,
+   "agresiflik": 64,
+   "liderlik": 54,
+   "calisma_azmi": 52,
+   "caliskanlik": 59,
+   "cesaret": 51,
+   "takim_oyunu": 56,
+   "tutarlilik": 51,
+   "saha_okuma": 71,
+   "kararlilik": 49,
+   "bos_alan_bulma": 59,
+   "baski_yonetimi": 56,
+   "onsezi": 57
+  }
+ },
+ "potential": 58,
+ "potential_detail": {
+  "age": 30,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 0,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box (CM)",
+   "uyum": 58,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "İki kutu arasında kesintisiz çalışır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 57,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Pas çeşitliliği ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 68,
+  "uyum": 61,
+  "baski_direnci": 59,
+  "sadakat": 60,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

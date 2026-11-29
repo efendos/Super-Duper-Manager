@@ -1,0 +1,240 @@
+{
+ "id": 1677037,
+ "fotmob_id": 1677037,
+ "name": "Halil Can Ayan",
+ "name_in_home_country": null,
+ "slug": "halil-can-ayan",
+ "profile_url": "https://www.fotmob.com/players/1677037/halil-can-ayan",
+ "jersey_number": 22,
+ "position": "Stoper",
+ "position_detail": "Stoper",
+ "position_full": "Stoper",
+ "birth_date": "26.02.2002",
+ "birth_date_iso": "2002-02-26",
+ "age": 24,
+ "height_cm": 183,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Ankara Keçiörengücü",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2028",
+ "market_value_eur": 259314,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/1677037.png",
+ "photo_file": "players/1677037-halil-can-ayan/photo.webp",
+ "photo_path": "teams/8387-ankara-keciorengucu/players/1677037-halil-can-ayan/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Stoper",
+  "primary_code": "CB",
+  "primary_category": "Stoper",
+  "confidence": "yüksek",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CB",
+    "position": "Stoper",
+    "category": "Stoper",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CDM",
+    "position": "Ön Libero",
+    "category": "Orta Saha",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "CB",
+    "DM",
+    "AM"
+   ],
+   "positions_raw": [
+    "Center Back",
+    "Defensive Midfielder",
+    "Attacking Midfielder"
+   ],
+   "minutes_played": 403,
+   "matches_played": 11,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 60,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 259314,
+   "dakika": 403,
+   "yas": 24
+  },
+  "anchor": 60,
+  "derived": 68.2,
+  "drift": 8.2,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 60,
+   "derived_ovr": 68.2,
+   "drift": 8.2,
+   "role_profile": "CB60+DM80",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 55,
+   "uzun_pas": 66,
+   "ara_pas": 58,
+   "sut": 43,
+   "bitiricilik": 39,
+   "kafa_vurusu": 70,
+   "vole": 60,
+   "dripling": 54,
+   "top_kontrolu": 54,
+   "ilk_dokunus": 58,
+   "calim": 50,
+   "top_kapma": 71,
+   "markaj": 70,
+   "ortalar": 51,
+   "duran_top": 63,
+   "korner": 67,
+   "penalti": 61
+  },
+  "fiziksel": {
+   "hiz": 60,
+   "hizlanma": 60,
+   "patlayici_guc": 59,
+   "dayaniklilik": 59,
+   "guc": 63,
+   "ziplama": 69,
+   "ceviklik": 55,
+   "denge": 55,
+   "reaksiyon": 53,
+   "esneklik": 66,
+   "koordinasyon": 58,
+   "hava_topu_gucu": 54,
+   "toparlanma": 62,
+   "sprint_dayanikliligi": 59,
+   "mucadele_gucu": 72,
+   "hava_mucadelesi": 70,
+   "vucut_kontrolu": 57
+  },
+  "mental": {
+   "pozisyon_alma": 64,
+   "oyun_gorusu": 51,
+   "karar_alma": 64,
+   "konsantrasyon": 68,
+   "sogukkanlilik": 57,
+   "agresiflik": 69,
+   "liderlik": 46,
+   "calisma_azmi": 60,
+   "caliskanlik": 53,
+   "cesaret": 55,
+   "takim_oyunu": 52,
+   "tutarlilik": 55,
+   "saha_okuma": 58,
+   "kararlilik": 59,
+   "bos_alan_bulma": 61,
+   "baski_yonetimi": 58,
+   "onsezi": 70
+  }
+ },
+ "potential": 62,
+ "potential_detail": {
+  "age": 24,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 2,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense CB (CB)",
+   "uyum": 69,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Mücadele gücüyle topu temizler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Konumcu Stoper",
+   "fm_role": "Positional Defender (CB)",
+   "uyum": 66,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Pozisyon disipliniyle koridor kapatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Top Süren Stoper",
+   "fm_role": "Ball Playing Defender (CB)",
+   "uyum": 62,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Ayaktopuyla savunmadan oyun kurar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 61,
+  "uyum": 62,
+  "baski_direnci": 54,
+  "sadakat": 54,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

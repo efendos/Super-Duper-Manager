@@ -1,0 +1,293 @@
+{
+ "id": 320637,
+ "transfermarkt_id": 320637,
+ "name": "Florin Ștefan",
+ "name_in_home_country": "Florin Bogdan Ştefan",
+ "slug": "florin-tefan",
+ "profile_url": "https://www.transfermarkt.com.tr/florin-stefan/profil/spieler/320637",
+ "jersey_number": 96,
+ "position": "Bek",
+ "position_detail": "Sol Bek",
+ "position_full": "Defans - Sol Bek",
+ "birth_date": "09.05.1996",
+ "birth_date_iso": "1996-05-09",
+ "age": 30,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 183,
+ "birthplace": "Slatina, Romanya",
+ "birthplace_city": "Slatina",
+ "birthplace_country": "Romanya",
+ "nationality": "Romanya",
+ "nationalities": [
+  "Romanya"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Gaziantep FK",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 700000,
+ "agent": "Temsilcisi yok",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/320637-1785332350.png?lm=4711",
+ "photo_file": "players/320637-florin-tefan/photo.webp",
+ "photo_path": "teams/2832-gaziantep-fk/players/320637-florin-tefan/photo.webp",
+ "positions_playable": {
+  "primary": "Sol Bek",
+  "primary_code": "LB",
+  "primary_category": "Bek",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Sol Bek",
+    "code": "LB",
+    "category": "Bek",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sol Orta Saha",
+    "code": "LM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sol Kanat Beki",
+    "code": "LWB",
+    "category": "Bek",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "FC"
+    ]
+   },
+   {
+    "rank": 5,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "LB",
+    "LWB"
+   ],
+   "positions_raw": [
+    "DL",
+    "WBL"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 2,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "LB",
+   "alt_positions": [
+    "LM",
+    "LW"
+   ],
+   "ovr": 66,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "LB",
+    "CDM",
+    "LM"
+   ],
+   "positions_raw": "D,DM,M(L)",
+   "rating": 80,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 66,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 66,
+   "sm": 66.1
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 72,
+   "uzun_pas": 60,
+   "ara_pas": 67,
+   "sut": 51,
+   "bitiricilik": 48,
+   "kafa_vurusu": 58,
+   "vole": 54,
+   "dripling": 63,
+   "top_kontrolu": 71,
+   "ilk_dokunus": 71,
+   "calim": 50,
+   "top_kapma": 71,
+   "markaj": 76,
+   "ortalar": 77,
+   "duran_top": 53,
+   "korner": 54,
+   "penalti": 42
+  },
+  "fiziksel": {
+   "hiz": 69,
+   "hizlanma": 69,
+   "patlayici_guc": 70,
+   "dayaniklilik": 72,
+   "guc": 65,
+   "ziplama": 59,
+   "ceviklik": 63,
+   "denge": 70,
+   "reaksiyon": 67,
+   "esneklik": 56,
+   "koordinasyon": 70,
+   "hava_topu_gucu": 60,
+   "toparlanma": 60,
+   "sprint_dayanikliligi": 73,
+   "mucadele_gucu": 64,
+   "hava_mucadelesi": 57,
+   "vucut_kontrolu": 72
+  },
+  "mental": {
+   "pozisyon_alma": 68,
+   "oyun_gorusu": 62,
+   "karar_alma": 64,
+   "konsantrasyon": 68,
+   "sogukkanlilik": 65,
+   "agresiflik": 46,
+   "liderlik": 59,
+   "calisma_azmi": 70,
+   "cesaret": 50,
+   "takim_oyunu": 63,
+   "tutarlilik": 66,
+   "saha_okuma": 72,
+   "kararlilik": 71,
+   "bos_alan_bulma": 63,
+   "baski_yonetimi": 65,
+   "caliskanlik": 68,
+   "onsezi": 69
+  },
+  "meta": {
+   "anchor_ovr": 66,
+   "derived_ovr": 65.9,
+   "drift": -0.1,
+   "role_profile": "FB72+WM18+WB7+W3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 66,
+ "potential_detail": {
+  "age": 30,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 2,
+  "fm_pa_calibrated": 64,
+  "age_factor": 0.05,
+  "growth": 0,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (2★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 2,
+   "foot": "Left",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Kat Eden Bek",
+   "fm_role": "Wing-Back",
+   "uyum": 73,
+   "pozisyonlar": [
+    "LB",
+    "LWB"
+   ],
+   "aciklama": "Kanattan sürekli bindirme yapar, ortalar çalar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Savunmacı Bek",
+   "fm_role": "Defensive Full-Back",
+   "uyum": 69,
+   "pozisyonlar": [
+    "LB",
+    "LWB"
+   ],
+   "aciklama": "Önce savunma: kanatını kapatır, az risk alır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Çapa",
+   "fm_role": "Anchor Man",
+   "uyum": 69,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Savunma önünde sabit durur, dengeyi korur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 60,
+  "uyum": 53,
+  "baski_direnci": 50,
+  "sadakat": 51,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "transfer_update": "serbest kalmadı — Gaziantep FK ile sözleşme yeniledi (30.06.2027; web doğrulaması)"
+}

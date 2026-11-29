@@ -1,0 +1,304 @@
+{
+ "id": 260166,
+ "transfermarkt_id": 260166,
+ "name": "Ui-jo Hwang",
+ "name_in_home_country": "황의조",
+ "slug": "ui-jo-hwang",
+ "profile_url": "https://www.transfermarkt.com.tr/ui-jo-hwang/profil/spieler/260166",
+ "jersey_number": 16,
+ "position": "Orta Saha",
+ "position_detail": "On Numara",
+ "position_full": "Orta saha - On Numara",
+ "birth_date": "28.08.1992",
+ "birth_date_iso": "1992-08-28",
+ "age": 34,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 185,
+ "birthplace": "Seongnam, Gyeonggi, Güney Kore",
+ "birthplace_city": "Seongnam, Gyeonggi",
+ "birthplace_country": "Güney Kore",
+ "nationality": "Güney Kore",
+ "nationalities": [
+  "Güney Kore"
+ ],
+ "foot": "Çift ayak",
+ "current_club": "Alanyaspor",
+ "joined": "06.09.2024",
+ "joined_from": "Nottingham Forest",
+ "transfer_fee": "?",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 500000,
+ "agent": "CAA Base Ltd",
+ "outfitter": "adidas",
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/260166-1761656009.jpg?lm=4711",
+ "photo_file": "players/260166-ui-jo-hwang/photo.png",
+ "photo_path": "teams/11282-alanyaspor/players/260166-ui-jo-hwang/photo.png",
+ "positions_playable": {
+  "primary": "Ofansif Orta Saha",
+  "primary_code": "CAM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ofansif Orta Saha",
+    "code": "CAM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Sol Orta Saha",
+    "code": "LM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC"
+    ]
+   },
+   {
+    "rank": 5,
+    "position": "Sağ Kanat",
+    "code": "RW",
+    "category": "Kanat",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CAM",
+    "ST"
+   ],
+   "positions_raw": [
+    "AMC",
+    "ST"
+   ],
+   "ca": 115,
+   "pa": 130,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CAM",
+   "alt_positions": [
+    "ST",
+    "LM",
+    "LW"
+   ],
+   "ovr": 70,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CAM",
+    "RW",
+    "LW",
+    "ST"
+   ],
+   "positions_raw": "AM,F(RLC)",
+   "rating": 82,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 68,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 70,
+   "fm": 67.9,
+   "sm": 68.5
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 74,
+   "uzun_pas": 59,
+   "ara_pas": 75,
+   "sut": 75,
+   "bitiricilik": 74,
+   "kafa_vurusu": 57,
+   "vole": 71,
+   "dripling": 74,
+   "top_kontrolu": 77,
+   "ilk_dokunus": 73,
+   "calim": 54,
+   "top_kapma": 60,
+   "markaj": 59,
+   "ortalar": 63,
+   "duran_top": 64,
+   "korner": 49,
+   "penalti": 76
+  },
+  "fiziksel": {
+   "hiz": 70,
+   "hizlanma": 61,
+   "patlayici_guc": 72,
+   "dayaniklilik": 63,
+   "guc": 62,
+   "ziplama": 66,
+   "ceviklik": 72,
+   "denge": 73,
+   "reaksiyon": 73,
+   "esneklik": 65,
+   "koordinasyon": 75,
+   "hava_topu_gucu": 59,
+   "toparlanma": 64,
+   "sprint_dayanikliligi": 62,
+   "mucadele_gucu": 61,
+   "hava_mucadelesi": 58,
+   "vucut_kontrolu": 75
+  },
+  "mental": {
+   "pozisyon_alma": 59,
+   "oyun_gorusu": 76,
+   "karar_alma": 69,
+   "konsantrasyon": 66,
+   "sogukkanlilik": 70,
+   "agresiflik": 65,
+   "liderlik": 56,
+   "calisma_azmi": 60,
+   "cesaret": 58,
+   "takim_oyunu": 66,
+   "tutarlilik": 71,
+   "saha_okuma": 68,
+   "kararlilik": 63,
+   "bos_alan_bulma": 75,
+   "baski_yonetimi": 70,
+   "caliskanlik": 60,
+   "onsezi": 68
+  },
+  "meta": {
+   "anchor_ovr": 69,
+   "derived_ovr": 69.1,
+   "drift": 0.1,
+   "role_profile": "AM72+ST18+W7+WM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 69,
+ "potential_detail": {
+  "age": 34,
+  "method": "fm_pa",
+  "fm_pa": 130,
+  "fm_pa_calibrated": 73.6,
+  "age_factor": 0.05,
+  "growth": 0.2,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Zayıf Ayak 4★",
+    "ea_playstyle": "Weak Foot",
+    "aciklama": "EA FC 27 zayıf ayak yıldızı",
+    "kaynak": "takım sayfası (EA FC 27)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 4,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Oyun Kuran Kanat",
+   "fm_role": "Wide Playmaker",
+   "uyum": 76,
+   "pozisyonlar": [
+    "LW",
+    "LM"
+   ],
+   "aciklama": "Kanattan pas oyununu yönetir, yavaşlar tempo kurar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Derin Forvet",
+   "fm_role": "Deep-Lying Forward",
+   "uyum": 76,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Geri çekilip topu alır, kanatları ve ortayı besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 75,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Pas variety ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 62,
+  "uyum": 65,
+  "baski_direnci": 56,
+  "sadakat": 52,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

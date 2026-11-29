@@ -1,0 +1,307 @@
+{
+ "id": 375137,
+ "transfermarkt_id": 375137,
+ "name": "Ismail Jakobs",
+ "name_in_home_country": "Ismail Joshua Jakobs",
+ "slug": "ismail-jakobs",
+ "profile_url": "https://www.transfermarkt.com.tr/ismail-jakobs/profil/spieler/375137",
+ "jersey_number": 4,
+ "position": "Bek",
+ "position_detail": "Sol Bek",
+ "position_full": "Defans - Sol Bek",
+ "birth_date": "17.08.1999",
+ "birth_date_iso": "1999-08-17",
+ "age": 27,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 184,
+ "birthplace": "Köln, Almanya",
+ "birthplace_city": "Köln",
+ "birthplace_country": "Almanya",
+ "nationality": "Senegal",
+ "nationalities": [
+  "Senegal"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Galatasaray SK",
+ "joined": "01.07.2025",
+ "joined_from": "AS Monaco",
+ "transfer_fee": "8.00 mil. €",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 8000000,
+ "agent": "FOKUS",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/375137-1779995347.png?lm=4711",
+ "photo_file": "players/375137-ismail-jakobs/photo.png",
+ "photo_path": "teams/141-galatasaray/players/375137-ismail-jakobs/photo.png",
+ "positions_playable": {
+  "primary": "Sol Bek",
+  "primary_code": "LB",
+  "primary_category": "Bek",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Sol Bek",
+    "code": "LB",
+    "category": "Bek",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sol Orta Saha",
+    "code": "LM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sol Kanat Beki",
+    "code": "LWB",
+    "category": "Bek",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 5,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "LB",
+    "LWB"
+   ],
+   "positions_raw": [
+    "DL",
+    "WBL"
+   ],
+   "ca": 130,
+   "pa": 135,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "LB",
+   "alt_positions": [
+    "LM"
+   ],
+   "ovr": 75,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "LB",
+    "CDM",
+    "LM",
+    "LW"
+   ],
+   "positions_raw": "D,DM,M,AM(L)",
+   "rating": 86,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 74,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 75,
+   "fm": 73.6,
+   "sm": 73.9
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 78,
+   "uzun_pas": 63,
+   "ara_pas": 73,
+   "sut": 45,
+   "bitiricilik": 47,
+   "kafa_vurusu": 66,
+   "vole": 58,
+   "dripling": 66,
+   "top_kontrolu": 73,
+   "ilk_dokunus": 78,
+   "calim": 54,
+   "top_kapma": 74,
+   "markaj": 82,
+   "ortalar": 84,
+   "duran_top": 64,
+   "korner": 49,
+   "penalti": 53
+  },
+  "fiziksel": {
+   "hiz": 86,
+   "hizlanma": 84,
+   "patlayici_guc": 80,
+   "dayaniklilik": 87,
+   "guc": 69,
+   "ziplama": 77,
+   "ceviklik": 79,
+   "denge": 82,
+   "reaksiyon": 81,
+   "esneklik": 70,
+   "koordinasyon": 79,
+   "hava_topu_gucu": 69,
+   "toparlanma": 76,
+   "sprint_dayanikliligi": 85,
+   "mucadele_gucu": 72,
+   "hava_mucadelesi": 68,
+   "vucut_kontrolu": 81
+  },
+  "mental": {
+   "pozisyon_alma": 77,
+   "oyun_gorusu": 67,
+   "karar_alma": 70,
+   "konsantrasyon": 68,
+   "sogukkanlilik": 73,
+   "agresiflik": 59,
+   "liderlik": 60,
+   "calisma_azmi": 79,
+   "cesaret": 52,
+   "takim_oyunu": 72,
+   "tutarlilik": 60,
+   "saha_okuma": 73,
+   "kararlilik": 72,
+   "bos_alan_bulma": 76,
+   "baski_yonetimi": 73,
+   "caliskanlik": 75,
+   "onsezi": 76
+  },
+  "meta": {
+   "anchor_ovr": 74,
+   "derived_ovr": 74,
+   "drift": 0,
+   "role_profile": "FB72+WM18+WB7+DM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 74,
+ "potential_detail": {
+  "age": 27,
+  "method": "fm_pa",
+  "fm_pa": 135,
+  "fm_pa_calibrated": 75.6,
+  "age_factor": 0.3,
+  "growth": 0.5,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Hız Ustası",
+    "ea_playstyle": "Rapid",
+    "aciklama": "Son derece hızlı koşar",
+    "kaynak": "çıkarım (stat eşiği)"
+   },
+   {
+    "ad": "Kırbaç Ortası",
+    "ea_playstyle": "Whipped Pass",
+    "aciklama": "Dönerek isabetli ortalar",
+    "kaynak": "çıkarım (stat eşiği)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Left",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Kat Eden Bek",
+   "fm_role": "Wing-Back",
+   "uyum": 85,
+   "pozisyonlar": [
+    "LB",
+    "LWB"
+   ],
+   "aciklama": "Kanattan sürekli bindirme yapar, ortalar çalar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box Midfielder",
+   "uyum": 81,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "İki yönde de sahayı baştan sona koşar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Savunmacı Bek",
+   "fm_role": "Defensive Full-Back",
+   "uyum": 76,
+   "pozisyonlar": [
+    "LB",
+    "LWB"
+   ],
+   "aciklama": "Önce savunma: kanatını kapatır, az risk alır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 65,
+  "uyum": 51,
+  "baski_direnci": 53,
+  "sadakat": 63,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

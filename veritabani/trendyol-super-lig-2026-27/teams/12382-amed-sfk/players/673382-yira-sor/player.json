@@ -1,0 +1,301 @@
+{
+ "id": 673382,
+ "transfermarkt_id": 673382,
+ "name": "Yira Sor",
+ "name_in_home_country": "Yira Collins Sor",
+ "slug": "yira-sor",
+ "profile_url": "https://www.transfermarkt.com.tr/yira-sor/profil/spieler/673382",
+ "jersey_number": 11,
+ "position": "Kanat",
+ "position_detail": "Sol Kanat",
+ "position_full": "Forvet - Sol Kanat",
+ "birth_date": "24.07.2000",
+ "birth_date_iso": "2000-07-24",
+ "age": 26,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 178,
+ "birthplace": "Lagos, Nijerya",
+ "birthplace_city": "Lagos",
+ "birthplace_country": "Nijerya",
+ "nationality": "Nijerya",
+ "nationalities": [
+  "Nijerya"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Amed SK",
+ "joined": "09.08.2026",
+ "joined_from": "KRC Genk",
+ "transfer_fee": "3.00 mil. €",
+ "contract_until": "30.06.2029",
+ "market_value_eur": 2500000,
+ "agent": "CAA Base Ltd",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/673382-1714038500.png?lm=4711",
+ "photo_file": "players/673382-yira-sor/photo.png",
+ "photo_path": "teams/12382-amed-sfk/players/673382-yira-sor/photo.png",
+ "positions_playable": {
+  "primary": "Sol Kanat",
+  "primary_code": "LW",
+  "primary_category": "Kanat",
+  "confidence": "orta",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sağ Kanat",
+    "code": "RW",
+    "category": "Kanat",
+    "sources": [
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Sol Orta Saha",
+    "code": "LM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC"
+    ]
+   },
+   {
+    "rank": 5,
+    "position": "Ofansif Orta Saha",
+    "code": "CAM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RW",
+    "LW"
+   ],
+   "positions_raw": [
+    "AMR",
+    "AML"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 2,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "ST",
+   "alt_positions": [
+    "LW",
+    "LM",
+    "CAM"
+   ],
+   "ovr": 71,
+   "kaynak": "eski kulüp EA sayfası (KRC Genk) — EA FC 27"
+  },
+  "sm": {
+   "positions": [
+    "RW",
+    "LW",
+    "ST"
+   ],
+   "positions_raw": "AM(RL),F(RLC)",
+   "rating": 82,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 71,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 71,
+   "sm": 68.5
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 64,
+   "uzun_pas": 57,
+   "ara_pas": 68,
+   "sut": 73,
+   "bitiricilik": 72,
+   "kafa_vurusu": 53,
+   "vole": 66,
+   "dripling": 70,
+   "top_kontrolu": 75,
+   "ilk_dokunus": 75,
+   "calim": 76,
+   "top_kapma": 53,
+   "markaj": 59,
+   "ortalar": 73,
+   "duran_top": 56,
+   "korner": 61,
+   "penalti": 59
+  },
+  "fiziksel": {
+   "hiz": 80,
+   "hizlanma": 82,
+   "patlayici_guc": 75,
+   "dayaniklilik": 63,
+   "guc": 58,
+   "ziplama": 55,
+   "ceviklik": 71,
+   "denge": 76,
+   "reaksiyon": 79,
+   "esneklik": 74,
+   "koordinasyon": 74,
+   "hava_topu_gucu": 50,
+   "toparlanma": 69,
+   "sprint_dayanikliligi": 71,
+   "mucadele_gucu": 63,
+   "hava_mucadelesi": 46,
+   "vucut_kontrolu": 74
+  },
+  "mental": {
+   "pozisyon_alma": 62,
+   "oyun_gorusu": 68,
+   "karar_alma": 67,
+   "konsantrasyon": 67,
+   "sogukkanlilik": 76,
+   "agresiflik": 52,
+   "liderlik": 49,
+   "calisma_azmi": 63,
+   "cesaret": 63,
+   "takim_oyunu": 66,
+   "tutarlilik": 69,
+   "saha_okuma": 64,
+   "kararlilik": 63,
+   "bos_alan_bulma": 72,
+   "baski_yonetimi": 67,
+   "caliskanlik": 68,
+   "onsezi": 69
+  },
+  "meta": {
+   "anchor_ovr": 70,
+   "derived_ovr": 70,
+   "drift": 0,
+   "role_profile": "W90+ST7+WM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 72,
+ "potential_detail": {
+  "age": 26,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 3,
+  "fm_pa_calibrated": 78.7,
+  "age_factor": 0.3,
+  "growth": 1.5,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (3★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Yetenek Hareketleri 4★",
+    "ea_playstyle": "Skill Moves",
+    "aciklama": "EA FC 27 yetenek hareketi yıldızı",
+    "kaynak": "eski kulüp EA sayfası (KRC Genk)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 4,
+   "weak_foot": 2,
+   "foot": "Right",
+   "kaynak": "eski kulüp EA sayfası (KRC Genk)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Gölge Forvet",
+   "fm_role": "Shadow Striker",
+   "uyum": 75,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Forvetin arkasından gizli koşularla gol arar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Klasik Kanat",
+   "fm_role": "Traditional Winger",
+   "uyum": 74,
+   "pozisyonlar": [
+    "LW",
+    "RW"
+   ],
+   "aciklama": "Ta çizgide kalır, ortaya ve geriye ortalar çıkarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "İçe Kat Eden Kanat",
+   "fm_role": "Inverted Winger",
+   "uyum": 73,
+   "pozisyonlar": [
+    "LW",
+    "RW"
+   ],
+   "aciklama": "Rakip ceza sahasına içeri kat eder, şutla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 60,
+  "uyum": 58,
+  "baski_direnci": 64,
+  "sadakat": 48,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

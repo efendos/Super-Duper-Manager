@@ -1,0 +1,245 @@
+{
+ "id": 576566,
+ "transfermarkt_id": 576566,
+ "name": "Zafer Görgen",
+ "name_in_home_country": null,
+ "slug": "zafer-gorgen",
+ "profile_url": "https://www.transfermarkt.com.tr/zafer-gorgen/profil/spieler/576566",
+ "jersey_number": 30,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "21.06.2000",
+ "birth_date_iso": "2000-06-21",
+ "age": 26,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 189,
+ "birthplace": "Muğla, Türkiye",
+ "birthplace_city": "Muğla",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Çaykur Rizespor",
+ "joined": "30.01.2019",
+ "joined_from": "Manisaspor",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 800000,
+ "agent": "FutureBall",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": {
+  "club": "Gaziantep FK",
+  "returned_date": "30.06.2026"
+ },
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/576566-1693407126.png?lm=4711",
+ "photo_file": "players/576566-zafer-gorgen/photo.png",
+ "photo_path": "teams/126-caykur-rizespor/players/576566-zafer-gorgen/photo.png",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Kaleci",
+    "code": "GK",
+    "category": "Kaleci",
+    "sources": [
+     "FC",
+     "FM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "GK"
+   ],
+   "positions_raw": [
+    "GK"
+   ],
+   "ca": 115,
+   "pa": 126,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "GK",
+   "alt_positions": [],
+   "ovr": 68,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [],
+   "positions_raw": null,
+   "rating": null,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 69,
+ "ovr_detail": {
+  "method": "FC+FM konsensüs",
+  "components": {
+   "fc": 68,
+   "fm": 67.9
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "count": 45,
+  "teknik": {
+   "pas": 64,
+   "top_kontrolu": 67,
+   "ilk_dokunus": 66,
+   "top_kapma": 72,
+   "markaj": 67,
+   "uzun_degaj": 68,
+   "degaj_isabeti": 70,
+   "oyun_kurma": 64,
+   "top_tutma": 73,
+   "kurtaris": 79,
+   "refleks_kurtaris": 68,
+   "cizgi_kurtarisi": 70,
+   "duran_top_kurtarma": 62,
+   "penalti_kurtarma": 54,
+   "yumruklama": 76,
+   "ortalar_hakimiyeti": 68
+  },
+  "fiziksel": {
+   "hiz": 42,
+   "hizlanma": 44,
+   "patlayici_guc": 68,
+   "dayaniklilik": 71,
+   "guc": 66,
+   "ziplama": 69,
+   "ceviklik": 66,
+   "denge": 70,
+   "reaksiyon": 68,
+   "esneklik": 68,
+   "koordinasyon": 66,
+   "hava_topu_gucu": 70,
+   "toparlanma": 59,
+   "sprint_dayanikliligi": 67,
+   "mucadele_gucu": 69,
+   "hava_mucadelesi": 71,
+   "vucut_kontrolu": 64
+  },
+  "mental": {
+   "pozisyon_alma": 70,
+   "oyun_gorusu": 65,
+   "karar_alma": 67,
+   "konsantrasyon": 70,
+   "sogukkanlilik": 71,
+   "agresiflik": 59,
+   "liderlik": 65,
+   "calisma_azmi": 62,
+   "cesaret": 67,
+   "tutarlilik": 71,
+   "saha_okuma": 70,
+   "kararlilik": 66,
+   "baski_yonetimi": 63,
+   "caliskanlik": 66,
+   "onsezi": 68,
+   "defans_orgutleme": 70,
+   "cikis_zamanlamasi": 68
+  },
+  "meta": {
+   "anchor_ovr": 68,
+   "derived_ovr": 68,
+   "drift": 0,
+   "role_profile": "GK100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 68,
+ "potential_detail": {
+  "age": 26,
+  "method": "fm_pa",
+  "fm_pa": 126,
+  "fm_pa_calibrated": 72,
+  "age_factor": 0.05,
+  "growth": 0.2,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 1,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Çizgi Kalecisi",
+   "fm_role": "Shot Stopper",
+   "uyum": 72,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Refleksi ve çizgi üstü kurtarışlarıyla ayırt edilir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hava Hakimi Kaleci",
+   "fm_role": "Aerial Keeper",
+   "uyum": 70,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ortalarda hava topu hakimiyetiyle güven verir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Süpürücü Kaleci",
+   "fm_role": "Sweeper Keeper",
+   "uyum": 66,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ceza sahasını terk edip topu ayakla temizler, oyun kurar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 52,
+  "uyum": 47,
+  "baski_direnci": 60,
+  "sadakat": 74,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

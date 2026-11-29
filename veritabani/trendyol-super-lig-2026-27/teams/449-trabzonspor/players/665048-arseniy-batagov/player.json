@@ -1,0 +1,248 @@
+{
+ "id": 665048,
+ "transfermarkt_id": 665048,
+ "name": "Arseniy Batagov",
+ "name_in_home_country": "Батагов Арсеній Павлович",
+ "slug": "arseniy-batagov",
+ "profile_url": "https://www.transfermarkt.com.tr/arseniy-batagov/profil/spieler/665048",
+ "jersey_number": 44,
+ "position": "Stoper",
+ "position_detail": "Stoper",
+ "position_full": "Defans - Stoper",
+ "birth_date": "05.03.2002",
+ "birth_date_iso": "2002-03-05",
+ "age": 24,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 185,
+ "birthplace": "Berezivka, Kharkiv Oblast, Ukrayna",
+ "birthplace_city": "Berezivka, Kharkiv Oblast",
+ "birthplace_country": "Ukrayna",
+ "nationality": "Ukrayna",
+ "nationalities": [
+  "Ukrayna"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Trabzonspor",
+ "joined": "06.08.2024",
+ "joined_from": "Zorya Luhansk",
+ "transfer_fee": "1.83 mil. €",
+ "contract_until": "30.06.2028",
+ "market_value_eur": 11000000,
+ "agent": "ProStar",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Kulüp taraflı 1 yıl",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/665048-1756305501.png?lm=4711",
+ "photo_file": "players/665048-arseniy-batagov/photo.png",
+ "photo_path": "teams/449-trabzonspor/players/665048-arseniy-batagov/photo.png",
+ "positions_playable": {
+  "primary": "Stoper",
+  "primary_code": "CB",
+  "primary_category": "Stoper",
+  "confidence": "yüksek",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fc": {
+   "position": "CB",
+   "alt_positions": [],
+   "ovr": 76,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CB",
+    "CDM"
+   ],
+   "positions_raw": "D,DM(C)",
+   "rating": 86,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 79,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 76,
+   "sm": 73.9
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 75,
+   "uzun_pas": 78,
+   "ara_pas": 58,
+   "sut": 40,
+   "bitiricilik": 44,
+   "kafa_vurusu": 89,
+   "vole": 51,
+   "dripling": 47,
+   "top_kontrolu": 79,
+   "ilk_dokunus": 71,
+   "calim": 38,
+   "top_kapma": 88,
+   "markaj": 90,
+   "ortalar": 61,
+   "duran_top": 68,
+   "korner": 49,
+   "penalti": 57
+  },
+  "fiziksel": {
+   "hiz": 65,
+   "hizlanma": 65,
+   "patlayici_guc": 77,
+   "dayaniklilik": 82,
+   "guc": 78,
+   "ziplama": 80,
+   "ceviklik": 69,
+   "denge": 78,
+   "reaksiyon": 78,
+   "esneklik": 69,
+   "koordinasyon": 69,
+   "hava_topu_gucu": 77,
+   "toparlanma": 75,
+   "sprint_dayanikliligi": 74,
+   "mucadele_gucu": 79,
+   "hava_mucadelesi": 85,
+   "vucut_kontrolu": 71
+  },
+  "mental": {
+   "pozisyon_alma": 84,
+   "oyun_gorusu": 65,
+   "karar_alma": 80,
+   "konsantrasyon": 74,
+   "sogukkanlilik": 75,
+   "agresiflik": 66,
+   "liderlik": 57,
+   "calisma_azmi": 80,
+   "cesaret": 57,
+   "takim_oyunu": 79,
+   "tutarlilik": 79,
+   "saha_okuma": 83,
+   "kararlilik": 84,
+   "bos_alan_bulma": 51,
+   "baski_yonetimi": 74,
+   "caliskanlik": 80,
+   "onsezi": 81
+  },
+  "meta": {
+   "anchor_ovr": 75,
+   "derived_ovr": 74.9,
+   "drift": -0.1,
+   "role_profile": "CB80+DM20",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 78,
+ "potential_detail": {
+  "age": 24,
+  "method": "tahmini",
+  "growth": 3.1,
+  "mv_percentile": 0.91,
+  "kaynak": "yaş eğrisi + piyasa değeri yüzdeliği (FM/FC/SM PA kaynağı yok)"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Hava Kralı",
+    "ea_playstyle": "Power Header",
+    "aciklama": "Hava toplarında baskın",
+    "kaynak": "çıkarım (stat eşiği)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Left",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense Centre-Back",
+   "uyum": 84,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Düello ve hava toplarında fiziksel üstünlük",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Çapa",
+   "fm_role": "Anchor Man",
+   "uyum": 82,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Savunma önünde sabit durur, dengeyi korur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Konumcu Stoper",
+   "fm_role": "Positional Defender",
+   "uyum": 81,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Yer tutuşu ve saha okumayla pozisyonları kapatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 62,
+  "uyum": 65,
+  "baski_direnci": 52,
+  "sadakat": 53,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

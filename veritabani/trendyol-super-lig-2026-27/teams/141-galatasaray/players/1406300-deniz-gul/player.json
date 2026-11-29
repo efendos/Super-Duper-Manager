@@ -1,0 +1,232 @@
+{
+ "id": 1406300,
+ "fotmob_id": 1406300,
+ "transfermarkt_id": null,
+ "name": "Deniz Gül",
+ "name_in_home_country": null,
+ "slug": "deniz-gul",
+ "profile_url": "https://www.fotmob.com/players/1406300/deniz-gul",
+ "jersey_number": 21,
+ "position": "Forvet",
+ "position_detail": "Santrafor",
+ "position_full": "Forvet - Santrafor",
+ "birth_date": "02.07.2004",
+ "birth_date_iso": "2004-07-02",
+ "age": 22,
+ "height_cm": 190,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Galatasaray",
+ "joined": "01.09.2026",
+ "joined_from": "FC Porto",
+ "transfer_fee": "Bonservis",
+ "contract_until": "30.06.2031",
+ "market_value_eur": 12551043,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/1406300.png",
+ "photo_file": "players/1406300-deniz-gul/photo.webp",
+ "photo_path": "teams/141-galatasaray/players/1406300-deniz-gul/photo.webp",
+ "transfer_update": "19.11.2026 güncellemesi: FC Porto kulübünden transfer edildi — kaynak: FotMob; bio/piyasa değeri FotMob, stat motoru paket motoru",
+ "positions_playable": {
+  "primary": "Santrafor",
+  "primary_code": "ST",
+  "primary_category": "Forvet",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "FM"
+    ]
+   }
+  ],
+  "note": "Yeni transfer — mevki kaynağı yalnızca FotMob"
+ },
+ "source_positions": {
+  "raw": [
+   "ST",
+   "LW"
+  ],
+  "mapped": [
+   "ST",
+   "LW"
+  ]
+ },
+ "ovr": 76,
+ "ovr_detail": {
+  "method": "piyasa değeri → OVR (SL paketi iç kalibrasyonu — fc/fm/sm konsensüsü yeni transferlerde uygulanamadı)",
+  "components": {
+   "piyasa_degeri": 12551043,
+   "kaynak": "FotMob marketValues"
+  },
+  "scale": "40-99",
+  "kaynak": "SL paketi iç kalibrasyon eğrisi (564 oyuncunun MV→OVR medyanları)"
+ },
+ "stats": {
+  "template": "outfield",
+  "meta": {
+   "anchor_ovr": 76,
+   "derived_ovr": 84.3,
+   "drift": 8.3,
+   "role_profile": "ST76",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması (paket motoru)"
+  },
+  "count": 51,
+  "teknik": {
+   "pas": 69,
+   "uzun_pas": 66,
+   "ara_pas": 71,
+   "sut": 90,
+   "bitiricilik": 85,
+   "kafa_vurusu": 77,
+   "vole": 80,
+   "dripling": 75,
+   "top_kontrolu": 73,
+   "ilk_dokunus": 80,
+   "calim": 80,
+   "top_kapma": 67,
+   "markaj": 62,
+   "ortalar": 75,
+   "duran_top": 71,
+   "korner": 76,
+   "penalti": 66
+  },
+  "fiziksel": {
+   "hiz": 84,
+   "hizlanma": 74,
+   "patlayici_guc": 77,
+   "dayaniklilik": 71,
+   "guc": 78,
+   "ziplama": 76,
+   "ceviklik": 68,
+   "denge": 79,
+   "reaksiyon": 69,
+   "esneklik": 67,
+   "koordinasyon": 73,
+   "hava_topu_gucu": 81,
+   "toparlanma": 74,
+   "sprint_dayanikliligi": 78,
+   "mucadele_gucu": 70,
+   "hava_mucadelesi": 78,
+   "vucut_kontrolu": 71
+  },
+  "mental": {
+   "pozisyon_alma": 69,
+   "oyun_gorusu": 69,
+   "karar_alma": 76,
+   "konsantrasyon": 73,
+   "sogukkanlilik": 89,
+   "agresiflik": 49,
+   "liderlik": 48,
+   "calisma_azmi": 72,
+   "caliskanlik": 77,
+   "cesaret": 62,
+   "takim_oyunu": 71,
+   "tutarlilik": 66,
+   "saha_okuma": 78,
+   "kararlilik": 72,
+   "bos_alan_bulma": 79,
+   "baski_yonetimi": 82,
+   "onsezi": 84
+  }
+ },
+ "potential": 81,
+ "potential_detail": {
+  "age": 22,
+  "method": "yaş eğrisi + süre sinyali (deterministik) — paket motoru",
+  "growth": 5
+ },
+ "gizli_statlar": {
+  "profesyonellik": 53,
+  "uyum": 45,
+  "baski_direnci": 60,
+  "sadakat": 51,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "playstyles": {
+  "rozetler": [
+   "Hız Ustası",
+   "Teknik Çalım",
+   "Klinik Bitirici",
+   "Hava Kralı"
+  ],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi yeni transferlerde mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Akan Forvet",
+   "fm_role": "Poacher (ST)",
+   "uyum": 85,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Derinlikte boş alan arayan bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward (ST)",
+   "uyum": 84,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Kutular arasında bitiriciliğiyle etkili",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hedef Adam",
+   "fm_role": "Target Forward (ST)",
+   "uyum": 78,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Uzun top ve hava topuyla hücumun çıkış noktası",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "age_reference_date": "2026-08-28"
+}

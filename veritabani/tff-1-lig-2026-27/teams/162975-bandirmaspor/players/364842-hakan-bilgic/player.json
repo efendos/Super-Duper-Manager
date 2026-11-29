@@ -1,0 +1,207 @@
+{
+ "id": 364842,
+ "fotmob_id": 364842,
+ "name": "Hakan Bilgiç",
+ "name_in_home_country": null,
+ "slug": "hakan-bilgic",
+ "profile_url": "https://www.fotmob.com/players/364842/hakan-bilgic",
+ "jersey_number": 77,
+ "position": "Bek",
+ "position_detail": "Sağ Bek",
+ "position_full": "Bek - Sağ Bek",
+ "birth_date": "30.10.1992",
+ "birth_date_iso": "1992-10-30",
+ "age": 33,
+ "height_cm": 184,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Bandırmaspor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 60203,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/364842.png",
+ "photo_file": "players/364842-hakan-bilgic/photo.webp",
+ "photo_path": "teams/162975-bandirmaspor/players/364842-hakan-bilgic/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Sağ Bek",
+  "primary_code": "RB",
+  "primary_category": "Bek",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "RB",
+    "position": "Sağ Bek",
+    "category": "Bek",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "RWB",
+    "position": "Sağ Kanat Beki",
+    "category": "Bek",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": "Sınırlı süre: birincil mevki FotMob verisinden, alternatifler türetme"
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "RB",
+    "LW"
+   ],
+   "positions_raw": [
+    "Right Back",
+    "Left Winger"
+   ],
+   "minutes_played": 264,
+   "matches_played": 4,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 51,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 60203,
+   "dakika": 264,
+   "yas": 33
+  },
+  "anchor": 51,
+  "derived": 54.9,
+  "drift": 3.9,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 51,
+   "derived_ovr": 54.9,
+   "drift": 3.9,
+   "role_profile": "FB51+W80",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 53,
+   "uzun_pas": 47,
+   "ara_pas": 51,
+   "sut": 34,
+   "bitiricilik": 36,
+   "kafa_vurusu": 47,
+   "vole": 45,
+   "dripling": 53,
+   "top_kontrolu": 49,
+   "ilk_dokunus": 55,
+   "calim": 58,
+   "top_kapma": 61,
+   "markaj": 57,
+   "ortalar": 56,
+   "duran_top": 55,
+   "korner": 41,
+   "penalti": 56
+  },
+  "fiziksel": {
+   "hiz": 47,
+   "hizlanma": 42,
+   "patlayici_guc": 43,
+   "dayaniklilik": 54,
+   "guc": 51,
+   "ziplama": 46,
+   "ceviklik": 42,
+   "denge": 48,
+   "reaksiyon": 52,
+   "esneklik": 50,
+   "koordinasyon": 51,
+   "hava_topu_gucu": 49,
+   "toparlanma": 46,
+   "sprint_dayanikliligi": 50,
+   "mucadele_gucu": 59,
+   "hava_mucadelesi": 49,
+   "vucut_kontrolu": 44
+  },
+  "mental": {
+   "pozisyon_alma": 68,
+   "oyun_gorusu": 50,
+   "karar_alma": 57,
+   "konsantrasyon": 54,
+   "sogukkanlilik": 57,
+   "agresiflik": 57,
+   "liderlik": 65,
+   "calisma_azmi": 58,
+   "caliskanlik": 55,
+   "cesaret": 60,
+   "takim_oyunu": 44,
+   "tutarlilik": 43,
+   "saha_okuma": 54,
+   "kararlilik": 48,
+   "bos_alan_bulma": 46,
+   "baski_yonetimi": 50,
+   "onsezi": 49
+  }
+ },
+ "potential": 51,
+ "potential_detail": {
+  "age": 33,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 0,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [],
+ "gizli_statlar": {
+  "profesyonellik": 56,
+  "uyum": 49,
+  "baski_direnci": 64,
+  "sadakat": 52,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

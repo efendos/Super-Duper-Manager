@@ -1,0 +1,248 @@
+{
+ "id": 934617,
+ "transfermarkt_id": 934617,
+ "name": "Emirhan Ünal",
+ "name_in_home_country": null,
+ "slug": "emirhan-unal",
+ "profile_url": "https://www.transfermarkt.com.tr/emirhan-unal/profil/spieler/934617",
+ "jersey_number": null,
+ "position": "Bek",
+ "position_detail": "Sağ Bek",
+ "position_full": "Defans - Sağ Bek",
+ "birth_date": "04.02.2005",
+ "birth_date_iso": "2005-02-04",
+ "age": 21,
+ "age_reference_date": "2026-08-28",
+ "height_cm": null,
+ "birthplace": "Bad Honnef, Almanya",
+ "birthplace_city": "Bad Honnef",
+ "birthplace_country": "Almanya",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Gençlerbirliği SK",
+ "joined": "15.08.2024",
+ "joined_from": "Wuppertaler SV U19",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2027",
+ "market_value_eur": null,
+ "agent": "Matchday",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/934617-1771796345.png?lm=4711",
+ "photo_file": "players/934617-emirhan-unal/photo.png",
+ "photo_path": "teams/820-genclerbirligi/players/934617-emirhan-unal/photo.png",
+ "positions_playable": {
+  "primary": "Sağ Bek",
+  "primary_code": "RB",
+  "primary_category": "Bek",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Sağ Bek",
+    "code": "RB",
+    "category": "Bek",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sağ Orta Saha",
+    "code": "RM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RB"
+   ],
+   "positions_raw": [
+    "DR"
+   ],
+   "ca": 60,
+   "pa": 78,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "RB",
+   "alt_positions": [],
+   "ovr": 57,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "RB",
+    "CDM",
+    "RM"
+   ],
+   "positions_raw": "D,DM,M(R)",
+   "rating": 60,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 57,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 57,
+   "fm": 54.2,
+   "sm": 55.8
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 56,
+   "uzun_pas": 50,
+   "ara_pas": 59,
+   "sut": 40,
+   "bitiricilik": 46,
+   "kafa_vurusu": 53,
+   "vole": 51,
+   "dripling": 53,
+   "top_kontrolu": 59,
+   "ilk_dokunus": 58,
+   "calim": 47,
+   "top_kapma": 64,
+   "markaj": 64,
+   "ortalar": 64,
+   "duran_top": 59,
+   "korner": 51,
+   "penalti": 39
+  },
+  "fiziksel": {
+   "hiz": 62,
+   "hizlanma": 65,
+   "patlayici_guc": 57,
+   "dayaniklilik": 59,
+   "guc": 53,
+   "ziplama": 57,
+   "ceviklik": 59,
+   "denge": 60,
+   "reaksiyon": 58,
+   "esneklik": 51,
+   "koordinasyon": 57,
+   "hava_topu_gucu": 52,
+   "toparlanma": 53,
+   "sprint_dayanikliligi": 62,
+   "mucadele_gucu": 59,
+   "hava_mucadelesi": 49,
+   "vucut_kontrolu": 62
+  },
+  "mental": {
+   "pozisyon_alma": 55,
+   "oyun_gorusu": 51,
+   "karar_alma": 57,
+   "konsantrasyon": 55,
+   "sogukkanlilik": 54,
+   "agresiflik": 55,
+   "liderlik": 61,
+   "calisma_azmi": 61,
+   "cesaret": 63,
+   "takim_oyunu": 58,
+   "tutarlilik": 39,
+   "saha_okuma": 57,
+   "kararlilik": 59,
+   "bos_alan_bulma": 50,
+   "baski_yonetimi": 52,
+   "caliskanlik": 64,
+   "onsezi": 58
+  },
+  "meta": {
+   "anchor_ovr": 56,
+   "derived_ovr": 56,
+   "drift": 0,
+   "role_profile": "FB74+DM19+WM7",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 57,
+ "potential_detail": {
+  "age": 21,
+  "method": "fm_pa",
+  "fm_pa": 78,
+  "fm_pa_calibrated": 57.5,
+  "age_factor": 0.85,
+  "growth": 1.3,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Kat Eden Bek",
+   "fm_role": "Wing-Back",
+   "uyum": 62,
+   "pozisyonlar": [
+    "RB"
+   ],
+   "aciklama": "Kanattan sürekli bindirme yapar, ortalar çalar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 50,
+  "uyum": 59,
+  "baski_direnci": 49,
+  "sadakat": 62,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

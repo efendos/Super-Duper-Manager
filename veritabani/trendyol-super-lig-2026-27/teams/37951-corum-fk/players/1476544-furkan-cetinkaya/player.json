@@ -1,0 +1,222 @@
+{
+ "id": 1476544,
+ "transfermarkt_id": 1476544,
+ "name": "Furkan Çetinkaya",
+ "name_in_home_country": null,
+ "slug": "furkan-cetinkaya",
+ "profile_url": "https://www.transfermarkt.com.tr/furkan-cetinkaya/profil/spieler/1476544",
+ "jersey_number": 45,
+ "position": "Orta Saha",
+ "position_detail": "On Numara",
+ "position_full": "Orta saha - On Numara",
+ "birth_date": "03.03.2009",
+ "birth_date_iso": "2009-03-03",
+ "age": 17,
+ "age_reference_date": "2026-08-28",
+ "height_cm": null,
+ "birthplace": "Bursa, Türkiye",
+ "birthplace_city": "Bursa",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Çorum FK",
+ "joined": "03.12.2025",
+ "joined_from": "Çorum FK Altyapı",
+ "transfer_fee": null,
+ "contract_until": "30.06.2028",
+ "market_value_eur": null,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/1476544-1786995430.png?lm=4711",
+ "photo_file": "players/1476544-furkan-cetinkaya/photo.png",
+ "photo_path": "teams/37951-corum-fk/players/1476544-furkan-cetinkaya/photo.png",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Merkez Orta Saha",
+    "code": "CM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sağ Orta Saha",
+    "code": "RM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CDM",
+    "RM"
+   ],
+   "positions_raw": [
+    "DM",
+    "MR"
+   ],
+   "ca": 55,
+   "pa": 98,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "sm": {
+   "positions": [
+    "CM"
+   ],
+   "positions_raw": "M(C)",
+   "rating": 63,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 53,
+ "ovr_detail": {
+  "method": "FM+SM konsensüs",
+  "components": {
+   "fm": 53.5,
+   "sm": 55.8
+  },
+  "weights": {
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 63,
+   "uzun_pas": 58,
+   "ara_pas": 54,
+   "sut": 44,
+   "bitiricilik": 43,
+   "kafa_vurusu": 57,
+   "vole": 48,
+   "dripling": 50,
+   "top_kontrolu": 56,
+   "ilk_dokunus": 54,
+   "calim": 45,
+   "top_kapma": 44,
+   "markaj": 49,
+   "ortalar": 46,
+   "duran_top": 55,
+   "korner": 40,
+   "penalti": 50
+  },
+  "fiziksel": {
+   "hiz": 56,
+   "hizlanma": 52,
+   "patlayici_guc": 54,
+   "dayaniklilik": 57,
+   "guc": 50,
+   "ziplama": 49,
+   "ceviklik": 52,
+   "denge": 54,
+   "reaksiyon": 56,
+   "esneklik": 53,
+   "koordinasyon": 52,
+   "hava_topu_gucu": 56,
+   "toparlanma": 55,
+   "sprint_dayanikliligi": 54,
+   "mucadele_gucu": 44,
+   "hava_mucadelesi": 48,
+   "vucut_kontrolu": 60
+  },
+  "mental": {
+   "pozisyon_alma": 54,
+   "oyun_gorusu": 51,
+   "karar_alma": 58,
+   "konsantrasyon": 53,
+   "sogukkanlilik": 56,
+   "agresiflik": 40,
+   "liderlik": 46,
+   "calisma_azmi": 57,
+   "cesaret": 54,
+   "takim_oyunu": 59,
+   "tutarlilik": 50,
+   "saha_okuma": 54,
+   "kararlilik": 57,
+   "bos_alan_bulma": 44,
+   "baski_yonetimi": 53,
+   "caliskanlik": 57,
+   "onsezi": 55
+  },
+  "meta": {
+   "anchor_ovr": 54,
+   "derived_ovr": 54,
+   "drift": 0,
+   "role_profile": "DM74+CM19+WM7",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 61,
+ "potential_detail": {
+  "age": 17,
+  "method": "fm_pa",
+  "fm_pa": 98,
+  "fm_pa_calibrated": 62.5,
+  "age_factor": 0.85,
+  "growth": 7.2,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [],
+ "gizli_statlar": {
+  "profesyonellik": 45,
+  "uyum": 59,
+  "baski_direnci": 59,
+  "sadakat": 51,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

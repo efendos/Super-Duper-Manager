@@ -1,0 +1,274 @@
+{
+ "id": 620696,
+ "transfermarkt_id": 620696,
+ "name": "Ibrahim Diabate",
+ "name_in_home_country": "Ibrahim Yalatif Diabate",
+ "slug": "ibrahim-diabate",
+ "profile_url": "https://www.transfermarkt.com.tr/ibrahim-diabate/profil/spieler/620696",
+ "jersey_number": 19,
+ "position": "Forvet",
+ "position_detail": "Santrafor",
+ "position_full": "Forvet - Santrafor",
+ "birth_date": "17.11.1999",
+ "birth_date_iso": "1999-11-17",
+ "age": 26,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 185,
+ "birthplace": "Bouaké, Fildişi Sahili",
+ "birthplace_city": "Bouaké",
+ "birthplace_country": "Fildişi Sahili",
+ "nationality": "Fildişi Sahili",
+ "nationalities": [
+  "Fildişi Sahili"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Erzurumspor FK",
+ "joined": "25.08.2026",
+ "joined_from": "GAIS",
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 1500000,
+ "agent": "Temsilcisi yok",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": true,
+  "parent_club": "GAIS",
+  "loan_end": "2027-06-30",
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": "2029-12-31",
+  "loan_fee_note": "Kiralık",
+  "source": "transfermarkt_profil+transfer_kaydi"
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/620696-1755680442.jpg?lm=4711",
+ "photo_file": "players/620696-ibrahim-diabate/photo.png",
+ "photo_path": "teams/39722-erzurumspor-fk/players/620696-ibrahim-diabate/photo.png",
+ "positions_playable": {
+  "primary": "Santrafor",
+  "primary_code": "ST",
+  "primary_category": "Forvet",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sağ Kanat",
+    "code": "RW",
+    "category": "Kanat",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": [
+    "ST"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 3,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "ST",
+   "alt_positions": [],
+   "ovr": 72,
+   "kaynak": "eski kulüp EA sayfası (GAIS) — EA FC 27"
+  },
+  "sm": {
+   "positions": [
+    "RW",
+    "LW",
+    "ST"
+   ],
+   "positions_raw": "AM(RL),F(RLC)",
+   "rating": 83,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 70,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 72,
+   "sm": 69.7
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 62,
+   "uzun_pas": 50,
+   "ara_pas": 65,
+   "sut": 81,
+   "bitiricilik": 80,
+   "kafa_vurusu": 72,
+   "vole": 76,
+   "dripling": 70,
+   "top_kontrolu": 74,
+   "ilk_dokunus": 83,
+   "calim": 66,
+   "top_kapma": 50,
+   "markaj": 55,
+   "ortalar": 56,
+   "duran_top": 83,
+   "korner": 53,
+   "penalti": 67
+  },
+  "fiziksel": {
+   "hiz": 80,
+   "hizlanma": 81,
+   "patlayici_guc": 79,
+   "dayaniklilik": 64,
+   "guc": 64,
+   "ziplama": 54,
+   "ceviklik": 67,
+   "denge": 68,
+   "reaksiyon": 82,
+   "esneklik": 68,
+   "koordinasyon": 73,
+   "hava_topu_gucu": 68,
+   "toparlanma": 71,
+   "sprint_dayanikliligi": 70,
+   "mucadele_gucu": 68,
+   "hava_mucadelesi": 68,
+   "vucut_kontrolu": 69
+  },
+  "mental": {
+   "pozisyon_alma": 53,
+   "oyun_gorusu": 62,
+   "karar_alma": 72,
+   "konsantrasyon": 74,
+   "sogukkanlilik": 76,
+   "agresiflik": 54,
+   "liderlik": 71,
+   "calisma_azmi": 63,
+   "cesaret": 59,
+   "takim_oyunu": 60,
+   "tutarlilik": 69,
+   "saha_okuma": 61,
+   "kararlilik": 67,
+   "bos_alan_bulma": 70,
+   "baski_yonetimi": 67,
+   "caliskanlik": 66,
+   "onsezi": 62
+  },
+  "meta": {
+   "anchor_ovr": 71,
+   "derived_ovr": 71,
+   "drift": 0,
+   "role_profile": "ST74+W26",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 72,
+ "potential_detail": {
+  "age": 26,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 3,
+  "fm_pa_calibrated": 78.7,
+  "age_factor": 0.3,
+  "growth": 1.4,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (3★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Ölü Top Ustası",
+    "ea_playstyle": "Dead Ball",
+    "aciklama": "Duran toplarda tehlikeli",
+    "kaynak": "çıkarım (stat eşiği)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "eski kulüp EA sayfası (GAIS)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward",
+   "uyum": 78,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Sürekli gol pozisyonu arayan, hatırlı bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Akan Forvet",
+   "fm_role": "Poacher",
+   "uyum": 74,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Altıpas içinde pozisyon kokar, tek dokunuşla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "İçe Kat Eden Kanat",
+   "fm_role": "Inverted Winger",
+   "uyum": 73,
+   "pozisyonlar": [
+    "RW",
+    "LW"
+   ],
+   "aciklama": "Rakip ceza sahasına içeri kat eder, şutla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 51,
+  "uyum": 60,
+  "baski_direnci": 54,
+  "sadakat": 50,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "id": 920118,
+ "transfermarkt_id": 920118,
+ "name": "Arif Şimşir",
+ "name_in_home_country": null,
+ "slug": "arif-simsir",
+ "profile_url": "https://www.transfermarkt.com.tr/arif-simsir/profil/spieler/920118",
+ "jersey_number": 54,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "31.05.2005",
+ "birth_date_iso": "2005-05-31",
+ "age": 21,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 195,
+ "birthplace": "Sakarya, Türkiye",
+ "birthplace_city": "Sakarya",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Çorum FK",
+ "joined": "08.07.2026",
+ "joined_from": "Altınordu FK",
+ "transfer_fee": "750 bin €",
+ "contract_until": "30.06.2029",
+ "market_value_eur": 200000,
+ "agent": "BRAVEFOOT",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "1 yıl uzatma",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/920118-1783585442.png?lm=4711",
+ "photo_file": "players/920118-arif-simsir/photo.png",
+ "photo_path": "teams/37951-corum-fk/players/920118-arif-simsir/photo.png",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Kaleci",
+    "code": "GK",
+    "category": "Kaleci",
+    "sources": [
+     "FC",
+     "FM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "GK"
+   ],
+   "positions_raw": [
+    "GK"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 1,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "GK",
+   "alt_positions": [],
+   "ovr": 51,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [],
+   "positions_raw": null,
+   "rating": null,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 52,
+ "ovr_detail": {
+  "method": "FC konsensüs",
+  "components": {
+   "fc": 51
+  },
+  "weights": {
+   "fc": 0.45
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "count": 45,
+  "teknik": {
+   "pas": 46,
+   "top_kontrolu": 43,
+   "ilk_dokunus": 47,
+   "top_kapma": 54,
+   "markaj": 50,
+   "uzun_degaj": 54,
+   "degaj_isabeti": 47,
+   "oyun_kurma": 51,
+   "top_tutma": 61,
+   "kurtaris": 65,
+   "refleks_kurtaris": 59,
+   "cizgi_kurtarisi": 53,
+   "duran_top_kurtarma": 56,
+   "penalti_kurtarma": 41,
+   "yumruklama": 44,
+   "ortalar_hakimiyeti": 56
+  },
+  "fiziksel": {
+   "hiz": 35,
+   "hizlanma": 38,
+   "patlayici_guc": 54,
+   "dayaniklilik": 50,
+   "guc": 52,
+   "ziplama": 53,
+   "ceviklik": 46,
+   "denge": 41,
+   "reaksiyon": 51,
+   "esneklik": 53,
+   "koordinasyon": 54,
+   "hava_topu_gucu": 48,
+   "toparlanma": 48,
+   "sprint_dayanikliligi": 49,
+   "mucadele_gucu": 56,
+   "hava_mucadelesi": 55,
+   "vucut_kontrolu": 44
+  },
+  "mental": {
+   "pozisyon_alma": 52,
+   "oyun_gorusu": 47,
+   "karar_alma": 52,
+   "konsantrasyon": 52,
+   "sogukkanlilik": 52,
+   "agresiflik": 59,
+   "liderlik": 61,
+   "calisma_azmi": 44,
+   "cesaret": 61,
+   "tutarlilik": 51,
+   "saha_okuma": 47,
+   "kararlilik": 47,
+   "baski_yonetimi": 45,
+   "caliskanlik": 51,
+   "onsezi": 48,
+   "defans_orgutleme": 46,
+   "cikis_zamanlamasi": 47
+  },
+  "meta": {
+   "anchor_ovr": 51,
+   "derived_ovr": 50.9,
+   "drift": -0.1,
+   "role_profile": "GK100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 57,
+ "potential_detail": {
+  "age": 21,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 2,
+  "fm_pa_calibrated": 64,
+  "age_factor": 0.5,
+  "growth": 5.7,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (2★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 1,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [],
+ "gizli_statlar": {
+  "profesyonellik": 50,
+  "uyum": 52,
+  "baski_direnci": 66,
+  "sadakat": 52,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

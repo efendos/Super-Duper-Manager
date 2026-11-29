@@ -1,0 +1,231 @@
+{
+ "id": 955592,
+ "fotmob_id": 955592,
+ "name": "Murat Akpınar",
+ "name_in_home_country": null,
+ "slug": "murat-akpnar",
+ "profile_url": "https://www.fotmob.com/players/955592/murat-akpnar",
+ "jersey_number": 6,
+ "position": "Orta Saha",
+ "position_detail": "Ön Libero",
+ "position_full": "Orta Saha - Ön Libero",
+ "birth_date": "24.01.1999",
+ "birth_date_iso": "1999-01-24",
+ "age": 27,
+ "height_cm": 173,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Kayserispor",
+ "joined": "04.09.2026",
+ "joined_from": "Erzurumspor FK",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 134718,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/955592.png",
+ "photo_file": "players/955592-murat-akpnar/photo.webp",
+ "photo_path": "teams/10182-kayserispor/players/955592-murat-akpnar/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CDM",
+    "position": "Ön Libero",
+    "category": "Orta Saha",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": "Sınırlı süre: birincil mevki FotMob verisinden, alternatifler türetme"
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "DM",
+    "CM",
+    "AM"
+   ],
+   "positions_raw": [
+    "Defensive Midfielder",
+    "Central Midfielder",
+    "Attacking Midfielder"
+   ],
+   "minutes_played": 178,
+   "matches_played": 8,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 56,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 134718,
+   "dakika": 178,
+   "yas": 27
+  },
+  "anchor": 56,
+  "derived": 66.3,
+  "drift": 10.3,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 56,
+   "derived_ovr": 66.3,
+   "drift": 10.3,
+   "role_profile": "DM56+CM80",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 64,
+   "uzun_pas": 58,
+   "ara_pas": 54,
+   "sut": 46,
+   "bitiricilik": 46,
+   "kafa_vurusu": 51,
+   "vole": 56,
+   "dripling": 51,
+   "top_kontrolu": 63,
+   "ilk_dokunus": 60,
+   "calim": 57,
+   "top_kapma": 66,
+   "markaj": 68,
+   "ortalar": 54,
+   "duran_top": 54,
+   "korner": 63,
+   "penalti": 54
+  },
+  "fiziksel": {
+   "hiz": 58,
+   "hizlanma": 51,
+   "patlayici_guc": 54,
+   "dayaniklilik": 57,
+   "guc": 50,
+   "ziplama": 46,
+   "ceviklik": 58,
+   "denge": 53,
+   "reaksiyon": 54,
+   "esneklik": 45,
+   "koordinasyon": 52,
+   "hava_topu_gucu": 56,
+   "toparlanma": 47,
+   "sprint_dayanikliligi": 48,
+   "mucadele_gucu": 68,
+   "hava_mucadelesi": 58,
+   "vucut_kontrolu": 51
+  },
+  "mental": {
+   "pozisyon_alma": 68,
+   "oyun_gorusu": 53,
+   "karar_alma": 64,
+   "konsantrasyon": 66,
+   "sogukkanlilik": 43,
+   "agresiflik": 62,
+   "liderlik": 62,
+   "calisma_azmi": 49,
+   "caliskanlik": 53,
+   "cesaret": 51,
+   "takim_oyunu": 49,
+   "tutarlilik": 47,
+   "saha_okuma": 68,
+   "kararlilik": 48,
+   "bos_alan_bulma": 49,
+   "baski_yonetimi": 48,
+   "onsezi": 59
+  }
+ },
+ "potential": 58,
+ "potential_detail": {
+  "age": 27,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 2,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box (CM)",
+   "uyum": 58,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "İki kutu arasında kesintisiz çalışır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 57,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Pas çeşitliliği ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 59,
+  "uyum": 55,
+  "baski_direnci": 54,
+  "sadakat": 45,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "transfer_update": "19.11.2026 güncellemesi: Erzurumspor FK'dan (Süper Lig paketi) Kayserispor'a transfer (04.09.2026, bedelsiz) — oyuncu zaten FotMob taramasıyla paketteydi; kaynağı doğrulanıp işaretlendi"
+}

@@ -1,0 +1,215 @@
+{
+ "id": 751562,
+ "fotmob_id": 751562,
+ "transfermarkt_id": null,
+ "name": "Ataberk Dadakdeniz",
+ "name_in_home_country": null,
+ "slug": "ataberk-dadakdeniz",
+ "profile_url": "https://www.fotmob.com/players/751562/ataberk-dadakdeniz",
+ "jersey_number": 35,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "05.08.1999",
+ "birth_date_iso": "1999-08-05",
+ "age": 27,
+ "height_cm": 186,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Gaziantep FK",
+ "joined": "04.09.2026",
+ "joined_from": "Sakaryaspor",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 251558,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/751562.png",
+ "photo_file": "players/751562-ataberk-dadakdeniz/photo.webp",
+ "photo_path": "teams/2832-gaziantep-fk/players/751562-ataberk-dadakdeniz/photo.webp",
+ "transfer_update": "19.11.2026 güncellemesi: Sakaryaspor kulübünden transfer edildi — kaynak: FotMob; bio/piyasa değeri FotMob, stat motoru paket motoru",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "orta",
+  "sources_count": 1,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Kaleci",
+    "code": "GK",
+    "category": "Kaleci",
+    "sources": [
+     "FM"
+    ]
+   }
+  ],
+  "note": "Yeni transfer — mevki kaynağı yalnızca FotMob"
+ },
+ "source_positions": {
+  "raw": [
+   "GK"
+  ],
+  "mapped": [
+   "GK"
+  ]
+ },
+ "ovr": 63,
+ "ovr_detail": {
+  "method": "piyasa değeri → OVR (SL paketi iç kalibrasyonu — fc/fm/sm konsensüsü yeni transferlerde uygulanamadı)",
+  "components": {
+   "piyasa_degeri": 251558,
+   "kaynak": "FotMob marketValues"
+  },
+  "scale": "40-99",
+  "kaynak": "SL paketi iç kalibrasyon eğrisi (564 oyuncunun MV→OVR medyanları)"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "meta": {
+   "anchor_ovr": 63,
+   "derived_ovr": 70.0,
+   "drift": 7.0,
+   "role_profile": "GK63",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması (paket motoru)"
+  },
+  "count": 50,
+  "teknik": {
+   "pas": 56,
+   "uzun_degaj": 67,
+   "degaj_isabeti": 65,
+   "oyun_kurma": 56,
+   "top_tutma": 68,
+   "kurtaris": 67,
+   "refleks_kurtaris": 73,
+   "cizgi_kurtarisi": 67,
+   "duran_top_kurtarma": 57,
+   "penalti_kurtarma": 65,
+   "top_kapma": 64,
+   "markaj": 64,
+   "yumruklama": 61,
+   "ortalar_hakimiyeti": 69,
+   "ilk_dokunus": 62,
+   "top_kontrolu": 62
+  },
+  "fiziksel": {
+   "hiz": 56,
+   "hizlanma": 57,
+   "patlayici_guc": 55,
+   "dayaniklilik": 60,
+   "guc": 64,
+   "ziplama": 56,
+   "ceviklik": 61,
+   "denge": 55,
+   "reaksiyon": 76,
+   "esneklik": 57,
+   "koordinasyon": 60,
+   "hava_topu_gucu": 65,
+   "toparlanma": 63,
+   "sprint_dayanikliligi": 59,
+   "mucadele_gucu": 65,
+   "hava_mucadelesi": 60,
+   "vucut_kontrolu": 63
+  },
+  "mental": {
+   "pozisyon_alma": 68,
+   "oyun_gorusu": 64,
+   "karar_alma": 60,
+   "konsantrasyon": 64,
+   "sogukkanlilik": 57,
+   "agresiflik": 53,
+   "liderlik": 66,
+   "calisma_azmi": 62,
+   "caliskanlik": 54,
+   "cesaret": 67,
+   "defans_orgutleme": 66,
+   "tutarlilik": 58,
+   "saha_okuma": 60,
+   "kararlilik": 70,
+   "cikis_zamanlamasi": 71,
+   "baski_yonetimi": 53,
+   "onsezi": 60
+  }
+ },
+ "potential": 69,
+ "potential_detail": {
+  "age": 27,
+  "method": "yaş eğrisi + süre sinyali (deterministik) — paket motoru",
+  "growth": 6
+ },
+ "gizli_statlar": {
+  "profesyonellik": 58,
+  "uyum": 53,
+  "baski_direnci": 70,
+  "sadakat": 53,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi yeni transferlerde mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Çizgi Kalecisi",
+   "fm_role": "Shot Stopper (GK)",
+   "uyum": 70,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Çizgide refleksle kurtarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hava Hakimi Kaleci",
+   "fm_role": "Aerial Keeper (GK)",
+   "uyum": 64,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Toplu havada hakim",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Süpürücü Kaleci",
+   "fm_role": "Sweeper Keeper (GK)",
+   "uyum": 61,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Alan dışına çıkarak temizler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "age_reference_date": "2026-08-28"
+}

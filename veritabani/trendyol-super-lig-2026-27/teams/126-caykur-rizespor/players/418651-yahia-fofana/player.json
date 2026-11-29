@@ -1,0 +1,242 @@
+{
+ "id": 418651,
+ "transfermarkt_id": 418651,
+ "name": "Yahia Fofana",
+ "name_in_home_country": null,
+ "slug": "yahia-fofana",
+ "profile_url": "https://www.transfermarkt.com.tr/yahia-fofana/profil/spieler/418651",
+ "jersey_number": 75,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "21.08.2000",
+ "birth_date_iso": "2000-08-21",
+ "age": 26,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 194,
+ "birthplace": "Paris, Fransa",
+ "birthplace_city": "Paris",
+ "birthplace_country": "Fransa",
+ "nationality": "Fildişi Sahili",
+ "nationalities": [
+  "Fildişi Sahili"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Çaykur Rizespor",
+ "joined": "02.09.2025",
+ "joined_from": "Angers SCO",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2028",
+ "market_value_eur": 6000000,
+ "agent": "Elite 19 sports ...",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/418651-1759315646.jpg?lm=4711",
+ "photo_file": "players/418651-yahia-fofana/photo.png",
+ "photo_path": "teams/126-caykur-rizespor/players/418651-yahia-fofana/photo.png",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Kaleci",
+    "code": "GK",
+    "category": "Kaleci",
+    "sources": [
+     "FC",
+     "FM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "GK"
+   ],
+   "positions_raw": [
+    "GK"
+   ],
+   "ca": 125,
+   "pa": 140,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "GK",
+   "alt_positions": [],
+   "ovr": 72,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [],
+   "positions_raw": null,
+   "rating": null,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 71,
+ "ovr_detail": {
+  "method": "FC+FM konsensüs",
+  "components": {
+   "fc": 72,
+   "fm": 71.6
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "count": 45,
+  "teknik": {
+   "pas": 73,
+   "top_kontrolu": 69,
+   "ilk_dokunus": 66,
+   "top_kapma": 73,
+   "markaj": 76,
+   "uzun_degaj": 73,
+   "degaj_isabeti": 70,
+   "oyun_kurma": 65,
+   "top_tutma": 76,
+   "kurtaris": 81,
+   "refleks_kurtaris": 78,
+   "cizgi_kurtarisi": 68,
+   "duran_top_kurtarma": 80,
+   "penalti_kurtarma": 58,
+   "yumruklama": 72,
+   "ortalar_hakimiyeti": 69
+  },
+  "fiziksel": {
+   "hiz": 41,
+   "hizlanma": 46,
+   "patlayici_guc": 74,
+   "dayaniklilik": 71,
+   "guc": 63,
+   "ziplama": 71,
+   "ceviklik": 69,
+   "denge": 67,
+   "reaksiyon": 73,
+   "esneklik": 82,
+   "koordinasyon": 70,
+   "hava_topu_gucu": 70,
+   "toparlanma": 69,
+   "sprint_dayanikliligi": 72,
+   "mucadele_gucu": 59,
+   "hava_mucadelesi": 71,
+   "vucut_kontrolu": 70
+  },
+  "mental": {
+   "pozisyon_alma": 76,
+   "oyun_gorusu": 73,
+   "karar_alma": 73,
+   "konsantrasyon": 79,
+   "sogukkanlilik": 69,
+   "agresiflik": 57,
+   "liderlik": 60,
+   "calisma_azmi": 69,
+   "cesaret": 46,
+   "tutarlilik": 71,
+   "saha_okuma": 74,
+   "kararlilik": 76,
+   "baski_yonetimi": 71,
+   "caliskanlik": 66,
+   "onsezi": 77,
+   "defans_orgutleme": 70,
+   "cikis_zamanlamasi": 75
+  },
+  "meta": {
+   "anchor_ovr": 72,
+   "derived_ovr": 72,
+   "drift": 0,
+   "role_profile": "GK100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 72,
+ "potential_detail": {
+  "age": 26,
+  "method": "fm_pa",
+  "fm_pa": 140,
+  "fm_pa_calibrated": 77.8,
+  "age_factor": 0.05,
+  "growth": 0.3,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 1,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Çizgi Kalecisi",
+   "fm_role": "Shot Stopper",
+   "uyum": 78,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Refleksi ve çizgi üstü kurtarışlarıyla ayırt edilir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Süpürücü Kaleci",
+   "fm_role": "Sweeper Keeper",
+   "uyum": 72,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ceza sahasını terk edip topu ayakla temizler, oyun kurar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hava Hakimi Kaleci",
+   "fm_role": "Aerial Keeper",
+   "uyum": 71,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ortalarda hava topu hakimiyetiyle güven verir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 50,
+  "uyum": 60,
+  "baski_direnci": 57,
+  "sadakat": 56,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

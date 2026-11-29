@@ -1,0 +1,267 @@
+{
+ "id": 284876,
+ "transfermarkt_id": 284876,
+ "name": "Paolo Fernandes",
+ "name_in_home_country": "Paolo Fernandes Cantin",
+ "slug": "paolo-fernandes",
+ "profile_url": "https://www.transfermarkt.com.tr/paolo-fernandes/profil/spieler/284876",
+ "jersey_number": 22,
+ "position": "Kanat",
+ "position_detail": "Sağ Kanat",
+ "position_full": "Forvet - Sağ Kanat",
+ "birth_date": "09.08.1998",
+ "birth_date_iso": "1998-08-09",
+ "age": 28,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 167,
+ "birthplace": "Zaragoza, İspanya",
+ "birthplace_city": "Zaragoza",
+ "birthplace_country": "İspanya",
+ "nationality": "İspanya",
+ "nationalities": [
+  "İspanya"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Alanyaspor",
+ "joined": "24.08.2026",
+ "joined_from": "AEK",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 1000000,
+ "agent": "Goal Management",
+ "outfitter": "adidas",
+ "loan": {
+  "is_loaned": true,
+  "parent_club": "AEK",
+  "loan_end": "2027-06-30",
+  "buy_option": true,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Satın alma opsiyonu",
+  "parent_club_contract_until": "2028-06-30",
+  "loan_fee_note": "Kiralık",
+  "source": "transfermarkt_profil+transfer_kaydi"
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/284876-1728416083.png?lm=4711",
+ "photo_file": "players/284876-paolo-fernandes/photo.png",
+ "photo_path": "teams/11282-alanyaspor/players/284876-paolo-fernandes/photo.png",
+ "positions_playable": {
+  "primary": "Sağ Kanat",
+  "primary_code": "RW",
+  "primary_category": "Kanat",
+  "confidence": "düşük",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "RW",
+    "position": "Sağ Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "LW",
+    "position": "Sol Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "TM mevkisi 'Sağ Kanat' ve kariyeri kanat/ofansif orta saha; CM birincil sıralaması yanlıştı — RW birincil yapıldı (yalnız kaynak SM'nin M(C) öncelikli listesi futbol bilgisiyle aşıldı)."
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RW",
+    "LW",
+    "CAM"
+   ],
+   "positions_raw": [
+    "AMR",
+    "AML",
+    "AMC"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 3,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "sm": {
+   "positions": [
+    "CM",
+    "CAM",
+    "RW",
+    "LW"
+   ],
+   "positions_raw": "M(C),AM(RLC)",
+   "rating": 82,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 69,
+ "ovr_detail": {
+  "method": "SM konsensüs",
+  "components": {
+   "sm": 68.5
+  },
+  "weights": {
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 69,
+   "uzun_pas": 55,
+   "ara_pas": 73,
+   "sut": 71,
+   "bitiricilik": 71,
+   "kafa_vurusu": 59,
+   "vole": 63,
+   "dripling": 76,
+   "top_kontrolu": 78,
+   "ilk_dokunus": 73,
+   "calim": 77,
+   "top_kapma": 45,
+   "markaj": 55,
+   "ortalar": 74,
+   "duran_top": 58,
+   "korner": 66,
+   "penalti": 73
+  },
+  "fiziksel": {
+   "hiz": 74,
+   "hizlanma": 76,
+   "patlayici_guc": 77,
+   "dayaniklilik": 64,
+   "guc": 52,
+   "ziplama": 52,
+   "ceviklik": 77,
+   "denge": 73,
+   "reaksiyon": 67,
+   "esneklik": 70,
+   "koordinasyon": 67,
+   "hava_topu_gucu": 48,
+   "toparlanma": 67,
+   "sprint_dayanikliligi": 68,
+   "mucadele_gucu": 53,
+   "hava_mucadelesi": 48,
+   "vucut_kontrolu": 76
+  },
+  "mental": {
+   "pozisyon_alma": 52,
+   "oyun_gorusu": 62,
+   "karar_alma": 66,
+   "konsantrasyon": 62,
+   "sogukkanlilik": 66,
+   "agresiflik": 52,
+   "liderlik": 45,
+   "calisma_azmi": 61,
+   "cesaret": 51,
+   "takim_oyunu": 57,
+   "tutarlilik": 67,
+   "saha_okuma": 64,
+   "kararlilik": 52,
+   "bos_alan_bulma": 64,
+   "baski_yonetimi": 64,
+   "caliskanlik": 62,
+   "onsezi": 59
+  },
+  "meta": {
+   "anchor_ovr": 68,
+   "derived_ovr": 67.9,
+   "drift": -0.1,
+   "role_profile": "W75+AM18+CM7",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 69,
+ "potential_detail": {
+  "age": 28,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 3,
+  "fm_pa_calibrated": 78.7,
+  "age_factor": 0.15,
+  "growth": 0.7,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (3★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [
+  {
+   "role": "İçe Kat Eden Kanat",
+   "fm_role": "Inverted Winger",
+   "uyum": 74,
+   "pozisyonlar": [
+    "RW",
+    "LW"
+   ],
+   "aciklama": "Rakip ceza sahasına içeri kat eder, şutla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Serbest Rol",
+   "fm_role": "Trequartista",
+   "uyum": 73,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Serbest gezerek yaratıcılığını konuşturur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Klasik Kanat",
+   "fm_role": "Traditional Winger",
+   "uyum": 73,
+   "pozisyonlar": [
+    "RW",
+    "LW"
+   ],
+   "aciklama": "Ta çizgide kalır, ortaya ve geriye ortalar çıkarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 68,
+  "uyum": 57,
+  "baski_direnci": 61,
+  "sadakat": 45,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

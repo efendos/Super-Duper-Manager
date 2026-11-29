@@ -1,0 +1,240 @@
+{
+ "id": 525438,
+ "transfermarkt_id": 525438,
+ "name": "Horațiu Moldovan",
+ "name_in_home_country": "Horațiu Alexandru Moldovan",
+ "slug": "hora-iu-moldovan",
+ "profile_url": "https://www.transfermarkt.com.tr/horatiu-moldovan/profil/spieler/525438",
+ "jersey_number": 31,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "20.01.1998",
+ "birth_date_iso": "1998-01-20",
+ "age": 28,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 193,
+ "birthplace": "Cluj-Napoca, Romanya",
+ "birthplace_city": "Cluj-Napoca",
+ "birthplace_country": "Romanya",
+ "nationality": "Romanya",
+ "nationalities": [
+  "Romanya"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Eyüpspor",
+ "joined": "14.07.2026",
+ "joined_from": "Atlético Madrid",
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 1800000,
+ "agent": "Temsilcisi yok",
+ "outfitter": "Nike",
+ "loan": {
+  "is_loaned": true,
+  "parent_club": "Atlético Madrid",
+  "loan_end": "2027-06-30",
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": "2027-06-30",
+  "loan_fee_note": "Kiralık",
+  "source": "transfermarkt_profil+transfer_kaydi"
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/525438-1718199207.jpg?lm=4711",
+ "photo_file": "players/525438-hora-iu-moldovan/photo.png",
+ "photo_path": "teams/7160-eyupspor/players/525438-hora-iu-moldovan/photo.png",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Kaleci",
+    "code": "GK",
+    "category": "Kaleci",
+    "sources": [
+     "FC",
+     "FM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "GK"
+   ],
+   "positions_raw": [
+    "GK"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 3,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "GK",
+   "alt_positions": [],
+   "ovr": 70,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [],
+   "positions_raw": null,
+   "rating": null,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 70,
+ "ovr_detail": {
+  "method": "FC konsensüs",
+  "components": {
+   "fc": 70
+  },
+  "weights": {
+   "fc": 0.45
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "count": 45,
+  "teknik": {
+   "pas": 69,
+   "top_kontrolu": 64,
+   "ilk_dokunus": 69,
+   "top_kapma": 76,
+   "markaj": 66,
+   "uzun_degaj": 77,
+   "degaj_isabeti": 71,
+   "oyun_kurma": 65,
+   "top_tutma": 76,
+   "kurtaris": 76,
+   "refleks_kurtaris": 77,
+   "cizgi_kurtarisi": 77,
+   "duran_top_kurtarma": 72,
+   "penalti_kurtarma": 62,
+   "yumruklama": 63,
+   "ortalar_hakimiyeti": 76
+  },
+  "fiziksel": {
+   "hiz": 42,
+   "hizlanma": 44,
+   "patlayici_guc": 72,
+   "dayaniklilik": 65,
+   "guc": 63,
+   "ziplama": 68,
+   "ceviklik": 66,
+   "denge": 68,
+   "reaksiyon": 73,
+   "esneklik": 73,
+   "koordinasyon": 74,
+   "hava_topu_gucu": 72,
+   "toparlanma": 69,
+   "sprint_dayanikliligi": 70,
+   "mucadele_gucu": 64,
+   "hava_mucadelesi": 72,
+   "vucut_kontrolu": 68
+  },
+  "mental": {
+   "pozisyon_alma": 71,
+   "oyun_gorusu": 61,
+   "karar_alma": 62,
+   "konsantrasyon": 69,
+   "sogukkanlilik": 69,
+   "agresiflik": 56,
+   "liderlik": 55,
+   "calisma_azmi": 70,
+   "cesaret": 62,
+   "tutarlilik": 73,
+   "saha_okuma": 72,
+   "kararlilik": 65,
+   "baski_yonetimi": 69,
+   "caliskanlik": 64,
+   "onsezi": 69,
+   "defans_orgutleme": 66,
+   "cikis_zamanlamasi": 73
+  },
+  "meta": {
+   "anchor_ovr": 70,
+   "derived_ovr": 70.1,
+   "drift": 0.1,
+   "role_profile": "GK100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 71,
+ "potential_detail": {
+  "age": 28,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 3,
+  "fm_pa_calibrated": 78.7,
+  "age_factor": 0.05,
+  "growth": 0.8,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (3★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 1,
+   "weak_foot": 2,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Çizgi Kalecisi",
+   "fm_role": "Shot Stopper",
+   "uyum": 75,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Refleksi ve çizgi üstü kurtarışlarıyla ayırt edilir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hava Hakimi Kaleci",
+   "fm_role": "Aerial Keeper",
+   "uyum": 74,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ortalarda hava topu hakimiyetiyle güven verir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Ayaklı Kaleci",
+   "fm_role": "Ball Playing Keeper",
+   "uyum": 70,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Kaleyi pas oyununun başlangıç noktası yapar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 52,
+  "uyum": 63,
+  "baski_direnci": 65,
+  "sadakat": 62,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

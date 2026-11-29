@@ -1,0 +1,279 @@
+{
+ "id": 810100,
+ "transfermarkt_id": 810100,
+ "name": "Taylan Bulut",
+ "name_in_home_country": null,
+ "slug": "taylan-bulut",
+ "profile_url": "https://www.transfermarkt.com.tr/taylan-bulut/profil/spieler/810100",
+ "jersey_number": 22,
+ "position": "Bek",
+ "position_detail": "Sağ Bek",
+ "position_full": "Defans - Sağ Bek",
+ "birth_date": "19.01.2006",
+ "birth_date_iso": "2006-01-19",
+ "age": 20,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 188,
+ "birthplace": "Eschweiler, Almanya",
+ "birthplace_city": "Eschweiler",
+ "birthplace_country": "Almanya",
+ "nationality": "Almanya",
+ "nationalities": [
+  "Almanya"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Beşiktaş JK",
+ "joined": "16.08.2025",
+ "joined_from": "Schalke 04",
+ "transfer_fee": "6.00 mil. €",
+ "contract_until": "30.06.2030",
+ "market_value_eur": 5000000,
+ "agent": "PN",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/810100-1770375467.png?lm=4711",
+ "photo_file": "players/810100-taylan-bulut/photo.png",
+ "photo_path": "teams/114-besiktas/players/810100-taylan-bulut/photo.png",
+ "positions_playable": {
+  "primary": "Sağ Bek",
+  "primary_code": "RB",
+  "primary_category": "Bek",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Sağ Bek",
+    "code": "RB",
+    "category": "Bek",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sağ Orta Saha",
+    "code": "RM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RB"
+   ],
+   "positions_raw": [
+    "DR"
+   ],
+   "ca": 115,
+   "pa": 138,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "RB",
+   "alt_positions": [
+    "RM"
+   ],
+   "ovr": 67,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CB",
+    "RB",
+    "CDM"
+   ],
+   "positions_raw": "D(RC),DM(R)",
+   "rating": 80,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 68,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 67,
+   "fm": 67.9,
+   "sm": 66.1
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 69,
+   "uzun_pas": 61,
+   "ara_pas": 59,
+   "sut": 44,
+   "bitiricilik": 43,
+   "kafa_vurusu": 63,
+   "vole": 51,
+   "dripling": 53,
+   "top_kontrolu": 67,
+   "ilk_dokunus": 67,
+   "calim": 46,
+   "top_kapma": 76,
+   "markaj": 76,
+   "ortalar": 71,
+   "duran_top": 59,
+   "korner": 40,
+   "penalti": 37
+  },
+  "fiziksel": {
+   "hiz": 76,
+   "hizlanma": 74,
+   "patlayici_guc": 70,
+   "dayaniklilik": 77,
+   "guc": 66,
+   "ziplama": 66,
+   "ceviklik": 68,
+   "denge": 74,
+   "reaksiyon": 69,
+   "esneklik": 62,
+   "koordinasyon": 71,
+   "hava_topu_gucu": 67,
+   "toparlanma": 66,
+   "sprint_dayanikliligi": 81,
+   "mucadele_gucu": 66,
+   "hava_mucadelesi": 61,
+   "vucut_kontrolu": 72
+  },
+  "mental": {
+   "pozisyon_alma": 73,
+   "oyun_gorusu": 59,
+   "karar_alma": 60,
+   "konsantrasyon": 68,
+   "sogukkanlilik": 63,
+   "agresiflik": 53,
+   "liderlik": 52,
+   "calisma_azmi": 73,
+   "cesaret": 65,
+   "takim_oyunu": 69,
+   "tutarlilik": 64,
+   "saha_okuma": 68,
+   "kararlilik": 76,
+   "bos_alan_bulma": 67,
+   "baski_yonetimi": 63,
+   "caliskanlik": 76,
+   "onsezi": 66
+  },
+  "meta": {
+   "anchor_ovr": 67,
+   "derived_ovr": 67,
+   "drift": 0,
+   "role_profile": "FB72+CB18+WM7+DM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 75,
+ "potential_detail": {
+  "age": 20,
+  "method": "fm_pa",
+  "fm_pa": 138,
+  "fm_pa_calibrated": 76.9,
+  "age_factor": 0.85,
+  "growth": 8.4,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Kat Eden Bek",
+   "fm_role": "Wing-Back",
+   "uyum": 74,
+   "pozisyonlar": [
+    "RB"
+   ],
+   "aciklama": "Kanattan sürekli bindirme yapar, ortalar çalar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Savunmacı Bek",
+   "fm_role": "Defensive Full-Back",
+   "uyum": 74,
+   "pozisyonlar": [
+    "RB"
+   ],
+   "aciklama": "Önce savunma: kanatını kapatır, az risk alır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Çapa",
+   "fm_role": "Anchor Man",
+   "uyum": 74,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Savunma önünde sabit durur, dengeyi korur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 57,
+  "uyum": 62,
+  "baski_direnci": 56,
+  "sadakat": 64,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

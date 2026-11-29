@@ -1,0 +1,296 @@
+{
+ "id": 230921,
+ "transfermarkt_id": 230921,
+ "name": "Mortadha Ben Ouanes",
+ "name_in_home_country": "مرتضى بن وناس",
+ "slug": "mortadha-ben-ouanes",
+ "profile_url": "https://www.transfermarkt.com.tr/mortadha-ben-ouanes/profil/spieler/230921",
+ "jersey_number": 12,
+ "position": "Kanat",
+ "position_detail": "Sol Kanat",
+ "position_full": "Forvet - Sol Kanat",
+ "birth_date": "02.07.1994",
+ "birth_date_iso": "1994-07-02",
+ "age": 32,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 188,
+ "birthplace": "Sousse, Tunus",
+ "birthplace_city": "Sousse",
+ "birthplace_country": "Tunus",
+ "nationality": "Tunus",
+ "nationalities": [
+  "Tunus"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Kasımpaşa",
+ "joined": "05.07.2021",
+ "joined_from": "Etoile Sportive du Sahel",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 1500000,
+ "agent": "4YOURDREAM",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/230921-1759931275.jpg?lm=4711",
+ "photo_file": "players/230921-mortadha-ben-ouanes/photo.png",
+ "photo_path": "teams/10484-kasimpasa/players/230921-mortadha-ben-ouanes/photo.png",
+ "positions_playable": {
+  "primary": "Sol Kanat",
+  "primary_code": "LW",
+  "primary_category": "Kanat",
+  "confidence": "orta",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "LW",
+    "position": "Sol Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "LM",
+    "position": "Sol Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "LB",
+    "position": "Sol Bek",
+    "category": "Bek",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 5,
+    "code": "RW",
+    "position": "Sağ Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "6 pozisyon → 5: TM 'Sol Kanat' + SM AM(RL) gereği LW birincil yapıldı ve listeye eklendi; kanat oyuncusuna anlamsız CDM ve RM çıkarıldı."
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "LB",
+    "LWB",
+    "RW",
+    "LW"
+   ],
+   "positions_raw": [
+    "DL",
+    "WBL",
+    "AMR",
+    "AML"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 3,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "LM",
+   "alt_positions": [
+    "CM",
+    "RM",
+    "LB"
+   ],
+   "ovr": 68,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "LB",
+    "CDM",
+    "LM",
+    "RW",
+    "LW"
+   ],
+   "positions_raw": "D,DM,M(L),AM(RL)",
+   "rating": 83,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 69,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 68,
+   "sm": 69.7
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 67,
+   "uzun_pas": 58,
+   "ara_pas": 66,
+   "sut": 66,
+   "bitiricilik": 67,
+   "kafa_vurusu": 52,
+   "vole": 65,
+   "dripling": 75,
+   "top_kontrolu": 67,
+   "ilk_dokunus": 72,
+   "calim": 78,
+   "top_kapma": 52,
+   "markaj": 59,
+   "ortalar": 73,
+   "duran_top": 61,
+   "korner": 60,
+   "penalti": 63
+  },
+  "fiziksel": {
+   "hiz": 71,
+   "hizlanma": 69,
+   "patlayici_guc": 72,
+   "dayaniklilik": 66,
+   "guc": 60,
+   "ziplama": 59,
+   "ceviklik": 72,
+   "denge": 76,
+   "reaksiyon": 73,
+   "esneklik": 69,
+   "koordinasyon": 73,
+   "hava_topu_gucu": 54,
+   "toparlanma": 63,
+   "sprint_dayanikliligi": 72,
+   "mucadele_gucu": 64,
+   "hava_mucadelesi": 54,
+   "vucut_kontrolu": 78
+  },
+  "mental": {
+   "pozisyon_alma": 60,
+   "oyun_gorusu": 69,
+   "karar_alma": 71,
+   "konsantrasyon": 69,
+   "sogukkanlilik": 68,
+   "agresiflik": 56,
+   "liderlik": 53,
+   "calisma_azmi": 59,
+   "cesaret": 65,
+   "takim_oyunu": 67,
+   "tutarlilik": 64,
+   "saha_okuma": 66,
+   "kararlilik": 59,
+   "bos_alan_bulma": 71,
+   "baski_yonetimi": 68,
+   "caliskanlik": 64,
+   "onsezi": 70
+  },
+  "meta": {
+   "anchor_ovr": 68,
+   "derived_ovr": 68,
+   "drift": 0,
+   "role_profile": "W72+WM18+FB7+CM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 68,
+ "potential_detail": {
+  "age": 32,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 3,
+  "fm_pa_calibrated": 78.7,
+  "age_factor": 0.05,
+  "growth": 0.2,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (3★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Left",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Klasik Kanat",
+   "fm_role": "Traditional Winger",
+   "uyum": 72,
+   "pozisyonlar": [
+    "LW",
+    "LM"
+   ],
+   "aciklama": "Ta çizgide kalır, ortaya ve geriye ortalar çıkarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "İçe Kat Eden Kanat",
+   "fm_role": "Inverted Winger",
+   "uyum": 72,
+   "pozisyonlar": [
+    "LW",
+    "RW"
+   ],
+   "aciklama": "Rakip ceza sahasına içeri kat eder, şutla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "İçe Kat Eden Bek",
+   "fm_role": "Inverted Wing-Back",
+   "uyum": 70,
+   "pozisyonlar": [
+    "LB"
+   ],
+   "aciklama": "Orta sahaya kat edip pas trafiğine girer",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 58,
+  "uyum": 55,
+  "baski_direnci": 57,
+  "sadakat": 73,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

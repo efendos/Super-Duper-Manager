@@ -1,0 +1,271 @@
+{
+ "id": 192565,
+ "transfermarkt_id": 192565,
+ "name": "Leroy Sané",
+ "name_in_home_country": "Leroy Aziz Sané",
+ "slug": "leroy-san",
+ "profile_url": "https://www.transfermarkt.com.tr/leroy-sane/profil/spieler/192565",
+ "jersey_number": 10,
+ "position": "Kanat",
+ "position_detail": "Sağ Kanat",
+ "position_full": "Forvet - Sağ Kanat",
+ "birth_date": "11.01.1996",
+ "birth_date_iso": "1996-01-11",
+ "age": 30,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 183,
+ "birthplace": "Essen, Almanya",
+ "birthplace_city": "Essen",
+ "birthplace_country": "Almanya",
+ "nationality": "Almanya",
+ "nationalities": [
+  "Almanya"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Galatasaray SK",
+ "joined": "01.07.2025",
+ "joined_from": "FC Bayern Münih",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2028",
+ "market_value_eur": 20000000,
+ "agent": "Gol International",
+ "outfitter": "Nike",
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/192565-1694587968.jpg?lm=4711",
+ "photo_file": "players/192565-leroy-san/photo.png",
+ "photo_path": "teams/141-galatasaray/players/192565-leroy-san/photo.png",
+ "positions_playable": {
+  "primary": "Sağ Kanat",
+  "primary_code": "RW",
+  "primary_category": "Kanat",
+  "confidence": "orta",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Sağ Kanat",
+    "code": "RW",
+    "category": "Kanat",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sağ Orta Saha",
+    "code": "RM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Ofansif Orta Saha",
+    "code": "CAM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 5,
+    "position": "Sol Orta Saha",
+    "code": "LM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RW",
+    "LW"
+   ],
+   "positions_raw": [
+    "AMR",
+    "AML"
+   ],
+   "ca": 155,
+   "pa": 172,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "RM",
+   "alt_positions": [
+    "LM",
+    "RW",
+    "LW"
+   ],
+   "ovr": 80,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CAM",
+    "RW",
+    "LW"
+   ],
+   "positions_raw": "AM(RLC),F(RL)",
+   "rating": 91,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 80,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 80,
+   "fm": 84.8,
+   "sm": 82.1
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99",
+  "dengeleme": {
+   "once": 82,
+   "hedef_fc": 80,
+   "sonra": 80,
+   "olcek": 0.9756,
+   "yontem": "oyun-içi OVR (ovrl.js stat ağırlıklı hesabı) FC ratingine çekildi; karakter statları (agresiflik/liderlik/cesaret) korunmuştur",
+   "date": "2026-11-19 (v3.1)"
+  }
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 76,
+   "uzun_pas": 61,
+   "ara_pas": 86,
+   "sut": 81,
+   "bitiricilik": 84,
+   "kafa_vurusu": 59,
+   "vole": 76,
+   "dripling": 90,
+   "top_kontrolu": 84,
+   "ilk_dokunus": 85,
+   "calim": 90,
+   "top_kapma": 58,
+   "markaj": 64,
+   "ortalar": 84,
+   "duran_top": 75,
+   "korner": 83,
+   "penalti": 76
+  },
+  "fiziksel": {
+   "hiz": 82,
+   "hizlanma": 80,
+   "patlayici_guc": 87,
+   "dayaniklilik": 68,
+   "guc": 62,
+   "ziplama": 54,
+   "ceviklik": 82,
+   "denge": 82,
+   "reaksiyon": 87,
+   "esneklik": 83,
+   "koordinasyon": 88,
+   "hava_topu_gucu": 56,
+   "toparlanma": 79,
+   "sprint_dayanikliligi": 73,
+   "mucadele_gucu": 65,
+   "hava_mucadelesi": 53,
+   "vucut_kontrolu": 84
+  },
+  "mental": {
+   "pozisyon_alma": 69,
+   "oyun_gorusu": 82,
+   "karar_alma": 77,
+   "konsantrasyon": 77,
+   "sogukkanlilik": 82,
+   "agresiflik": 48,
+   "liderlik": 68,
+   "calisma_azmi": 74,
+   "cesaret": 60,
+   "takim_oyunu": 74,
+   "tutarlilik": 76,
+   "saha_okuma": 76,
+   "kararlilik": 71,
+   "bos_alan_bulma": 83,
+   "baski_yonetimi": 80,
+   "caliskanlik": 74,
+   "onsezi": 75
+  },
+  "meta": {
+   "anchor_ovr": 80,
+   "derived_ovr": 81.9,
+   "drift": 0,
+   "role_profile": "W90+WM7+AM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 83,
+ "potential_detail": {
+  "age": 30,
+  "method": "fm_pa",
+  "fm_pa": 172,
+  "fm_pa_calibrated": 93.8,
+  "age_factor": 0.05,
+  "growth": 0.6,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 4,
+   "weak_foot": 2,
+   "foot": "Left",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [],
+ "gizli_statlar": {
+  "profesyonellik": 65,
+  "uyum": 60,
+  "baski_direnci": 54,
+  "sadakat": 52,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

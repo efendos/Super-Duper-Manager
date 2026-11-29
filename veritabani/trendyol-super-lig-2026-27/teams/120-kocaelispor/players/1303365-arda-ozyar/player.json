@@ -1,0 +1,221 @@
+{
+ "id": 1303365,
+ "transfermarkt_id": 1303365,
+ "name": "Arda Özyar",
+ "name_in_home_country": null,
+ "slug": "arda-ozyar",
+ "profile_url": "https://www.transfermarkt.com.tr/arda-ozyar/profil/spieler/1303365",
+ "jersey_number": 17,
+ "position": "Forvet",
+ "position_detail": "Santrafor",
+ "position_full": "Forvet - Santrafor",
+ "birth_date": "16.04.2007",
+ "birth_date_iso": "2007-04-16",
+ "age": 19,
+ "age_reference_date": "2026-08-28",
+ "height_cm": null,
+ "birthplace": "Kocaeli, Türkiye",
+ "birthplace_city": "Kocaeli",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Kocaelispor",
+ "joined": "03.03.2026",
+ "joined_from": "Kocaelispor U19",
+ "transfer_fee": null,
+ "contract_until": "30.06.2031",
+ "market_value_eur": 50000,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/1303365-1773854941.jpeg?lm=4711",
+ "photo_file": "players/1303365-arda-ozyar/photo.png",
+ "photo_path": "teams/120-kocaelispor/players/1303365-arda-ozyar/photo.png",
+ "positions_playable": {
+  "primary": "Santrafor",
+  "primary_code": "ST",
+  "primary_category": "Forvet",
+  "confidence": "yüksek",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fc": {
+   "position": "ST",
+   "alt_positions": [],
+   "ovr": 60,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": "F(C)",
+   "rating": 65,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 59,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 60,
+   "sm": 56.1
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 58,
+   "uzun_pas": 44,
+   "ara_pas": 49,
+   "sut": 68,
+   "bitiricilik": 66,
+   "kafa_vurusu": 67,
+   "vole": 65,
+   "dripling": 56,
+   "top_kontrolu": 62,
+   "ilk_dokunus": 63,
+   "calim": 49,
+   "top_kapma": 48,
+   "markaj": 39,
+   "ortalar": 54,
+   "duran_top": 64,
+   "korner": 50,
+   "penalti": 69
+  },
+  "fiziksel": {
+   "hiz": 73,
+   "hizlanma": 67,
+   "patlayici_guc": 67,
+   "dayaniklilik": 55,
+   "guc": 64,
+   "ziplama": 56,
+   "ceviklik": 65,
+   "denge": 63,
+   "reaksiyon": 64,
+   "esneklik": 59,
+   "koordinasyon": 65,
+   "hava_topu_gucu": 63,
+   "toparlanma": 60,
+   "sprint_dayanikliligi": 60,
+   "mucadele_gucu": 65,
+   "hava_mucadelesi": 67,
+   "vucut_kontrolu": 69
+  },
+  "mental": {
+   "pozisyon_alma": 46,
+   "oyun_gorusu": 45,
+   "karar_alma": 50,
+   "konsantrasyon": 57,
+   "sogukkanlilik": 58,
+   "agresiflik": 61,
+   "liderlik": 51,
+   "calisma_azmi": 49,
+   "cesaret": 52,
+   "takim_oyunu": 49,
+   "tutarlilik": 33,
+   "saha_okuma": 41,
+   "kararlilik": 55,
+   "bos_alan_bulma": 51,
+   "baski_yonetimi": 50,
+   "caliskanlik": 56,
+   "onsezi": 46
+  },
+  "meta": {
+   "anchor_ovr": 59,
+   "derived_ovr": 59,
+   "drift": 0,
+   "role_profile": "ST100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 66,
+ "potential_detail": {
+  "age": 19,
+  "method": "tahmini",
+  "growth": 6.7,
+  "mv_percentile": 0.15,
+  "kaynak": "yaş eğrisi + piyasa değeri yüzdeliği (FM/FC/SM PA kaynağı yok)"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward",
+   "uyum": 64,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Sürekli gol pozisyonu arayan, hatırlı bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hedef Adam",
+   "fm_role": "Target Forward",
+   "uyum": 63,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Uzun toplarda göğüsleyip topu tutar, ekibe katılır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 47,
+  "uyum": 50,
+  "baski_direnci": 59,
+  "sadakat": 57,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

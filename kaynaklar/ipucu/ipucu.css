@@ -1,0 +1,45 @@
+/* ============================================================
+   İPUCU MODÜLÜ STİLLERİ — kaynaklar/ipucu/ipucu.css  (v1, Task 41)
+   data-ipucu balonu: koyu cam panel, yeşil başlık, gövde satırları.
+   Kısa görünme/kaybolma animasyonu — sert geçiş yok.
+   ============================================================ */
+
+.ipucu {
+  position: fixed;
+  z-index: 10001;
+  max-width: 264px;
+  padding: 8px 11px 9px;
+  background: rgba(7, 13, 20, 0.97);
+  border: 1px solid rgba(88, 214, 141, 0.38);
+  border-radius: 10px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  font-family: "Outfit", sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.ipucu.on {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ipucu-title {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #7ee2a8;
+  margin-bottom: 3px;
+}
+
+.ipucu-line {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #e2ece7;
+}

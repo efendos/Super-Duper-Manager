@@ -1,0 +1,307 @@
+{
+ "id": 485582,
+ "transfermarkt_id": 485582,
+ "name": "Sontje Hansen",
+ "name_in_home_country": "Misjonne Juniffer Naigelino Hansen",
+ "slug": "sontje-hansen",
+ "profile_url": "https://www.transfermarkt.com.tr/sontje-hansen/profil/spieler/485582",
+ "jersey_number": 22,
+ "position": "Kanat",
+ "position_detail": "Sağ Kanat",
+ "position_full": "Forvet - Sağ Kanat",
+ "birth_date": "18.05.2002",
+ "birth_date_iso": "2002-05-18",
+ "age": 24,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 176,
+ "birthplace": "Hoorn, Hollanda",
+ "birthplace_city": "Hoorn",
+ "birthplace_country": "Hollanda",
+ "nationality": "Curacao",
+ "nationalities": [
+  "Curacao"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Gaziantep FK",
+ "joined": "20.08.2026",
+ "joined_from": "Middlesbrough",
+ "transfer_fee": "?",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 3500000,
+ "agent": "THE·TEAM",
+ "outfitter": "Puma",
+ "loan": {
+  "is_loaned": true,
+  "parent_club": "Middlesbrough",
+  "loan_end": "2027-06-30",
+  "buy_option": true,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Satın alma opsiyonu",
+  "parent_club_contract_until": "2029-06-30",
+  "loan_fee_note": "Kiralık",
+  "source": "transfermarkt_profil+transfer_kaydi"
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/485582-1723036386.jpg?lm=4711",
+ "photo_file": "players/485582-sontje-hansen/photo.png",
+ "photo_path": "teams/2832-gaziantep-fk/players/485582-sontje-hansen/photo.png",
+ "positions_playable": {
+  "primary": "Sol Kanat",
+  "primary_code": "LW",
+  "primary_category": "Kanat",
+  "confidence": "orta",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "LW",
+    "position": "Sol Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "RW",
+    "position": "Sağ Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "LM",
+    "position": "Sol Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 5,
+    "code": "ST",
+    "position": "Santrafor",
+    "category": "Forvet",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RW",
+    "LW",
+    "CAM",
+    "ST"
+   ],
+   "positions_raw": [
+    "AMR",
+    "AML",
+    "AMC",
+    "ST"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 3,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "LM",
+   "alt_positions": [
+    "RM",
+    "CAM",
+    "LW"
+   ],
+   "ovr": 69,
+   "kaynak": "eski kulüp EA sayfası (Middlesbrough) — EA FC 27"
+  },
+  "sm": {
+   "positions": [
+    "RW",
+    "LW",
+    "ST"
+   ],
+   "positions_raw": "AM(RL),F(RLC)",
+   "rating": 83,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 70,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 69,
+   "sm": 69.7
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 70,
+   "uzun_pas": 55,
+   "ara_pas": 76,
+   "sut": 70,
+   "bitiricilik": 72,
+   "kafa_vurusu": 52,
+   "vole": 70,
+   "dripling": 81,
+   "top_kontrolu": 75,
+   "ilk_dokunus": 76,
+   "calim": 74,
+   "top_kapma": 51,
+   "markaj": 55,
+   "ortalar": 71,
+   "duran_top": 63,
+   "korner": 59,
+   "penalti": 70
+  },
+  "fiziksel": {
+   "hiz": 78,
+   "hizlanma": 75,
+   "patlayici_guc": 74,
+   "dayaniklilik": 60,
+   "guc": 59,
+   "ziplama": 56,
+   "ceviklik": 75,
+   "denge": 74,
+   "reaksiyon": 63,
+   "esneklik": 77,
+   "koordinasyon": 75,
+   "hava_topu_gucu": 46,
+   "toparlanma": 66,
+   "sprint_dayanikliligi": 67,
+   "mucadele_gucu": 53,
+   "hava_mucadelesi": 47,
+   "vucut_kontrolu": 79
+  },
+  "mental": {
+   "pozisyon_alma": 56,
+   "oyun_gorusu": 64,
+   "karar_alma": 64,
+   "konsantrasyon": 62,
+   "sogukkanlilik": 71,
+   "agresiflik": 41,
+   "liderlik": 59,
+   "calisma_azmi": 58,
+   "cesaret": 47,
+   "takim_oyunu": 59,
+   "tutarlilik": 73,
+   "saha_okuma": 62,
+   "kararlilik": 57,
+   "bos_alan_bulma": 65,
+   "baski_yonetimi": 67,
+   "caliskanlik": 58,
+   "onsezi": 62
+  },
+  "meta": {
+   "anchor_ovr": 69,
+   "derived_ovr": 69,
+   "drift": 0,
+   "role_profile": "W90+AM7+WM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 72,
+ "potential_detail": {
+  "age": 24,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 3,
+  "fm_pa_calibrated": 78.7,
+  "age_factor": 0.5,
+  "growth": 3.2,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (3★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Yetenek Hareketleri 4★",
+    "ea_playstyle": "Skill Moves",
+    "aciklama": "EA FC 27 yetenek hareketi yıldızı",
+    "kaynak": "eski kulüp EA sayfası (Middlesbrough)"
+   },
+   {
+    "ad": "Zayıf Ayak 4★",
+    "ea_playstyle": "Weak Foot",
+    "aciklama": "EA FC 27 zayıf ayak yıldızı",
+    "kaynak": "eski kulüp EA sayfası (Middlesbrough)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 4,
+   "weak_foot": 4,
+   "foot": "Right",
+   "kaynak": "eski kulüp EA sayfası (Middlesbrough)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Serbest Rol",
+   "fm_role": "Trequartista",
+   "uyum": 75,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Serbest gezerek yaratıcılığını konuşturur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "İçe Kat Eden Kanat",
+   "fm_role": "Inverted Winger",
+   "uyum": 74,
+   "pozisyonlar": [
+    "LW",
+    "RW"
+   ],
+   "aciklama": "Rakip ceza sahasına içeri kat eder, şutla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Klasik Kanat",
+   "fm_role": "Traditional Winger",
+   "uyum": 72,
+   "pozisyonlar": [
+    "LW",
+    "RW"
+   ],
+   "aciklama": "Ta çizgide kalır, ortaya ve geriye ortalar çıkarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 59,
+  "uyum": 50,
+  "baski_direnci": 58,
+  "sadakat": 62,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

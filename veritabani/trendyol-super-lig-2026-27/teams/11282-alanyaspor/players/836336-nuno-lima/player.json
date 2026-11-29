@@ -1,0 +1,248 @@
+{
+ "id": 836336,
+ "transfermarkt_id": 836336,
+ "name": "Nuno Lima",
+ "name_in_home_country": "Nuno Miguel Reis Lima",
+ "slug": "nuno-lima",
+ "profile_url": "https://www.transfermarkt.com.tr/nuno-lima/profil/spieler/836336",
+ "jersey_number": 3,
+ "position": "Stoper",
+ "position_detail": "Stoper",
+ "position_full": "Defans - Stoper",
+ "birth_date": "16.03.2001",
+ "birth_date_iso": "2001-03-16",
+ "age": 25,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 185,
+ "birthplace": "Porto, Portekiz",
+ "birthplace_city": "Porto",
+ "birthplace_country": "Portekiz",
+ "nationality": "Portekiz",
+ "nationalities": [
+  "Portekiz"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Alanyaspor",
+ "joined": "14.09.2023",
+ "joined_from": "FC Paços de Ferreira",
+ "transfer_fee": "300 bin €",
+ "contract_until": "30.06.2029",
+ "market_value_eur": 2000000,
+ "agent": "CAA Base Ltd",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/836336-1761654218.jpg?lm=4711",
+ "photo_file": "players/836336-nuno-lima/photo.png",
+ "photo_path": "teams/11282-alanyaspor/players/836336-nuno-lima/photo.png",
+ "positions_playable": {
+  "primary": "Stoper",
+  "primary_code": "CB",
+  "primary_category": "Stoper",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CB"
+   ],
+   "positions_raw": [
+    "DC"
+   ],
+   "ca": 115,
+   "pa": 126,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CB",
+   "alt_positions": [],
+   "ovr": 68,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CB"
+   ],
+   "positions_raw": "D(C)",
+   "rating": 82,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 72,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 68,
+   "fm": 67.9,
+   "sm": 68.5
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 59,
+   "uzun_pas": 79,
+   "ara_pas": 57,
+   "sut": 44,
+   "bitiricilik": 39,
+   "kafa_vurusu": 79,
+   "vole": 48,
+   "dripling": 51,
+   "top_kontrolu": 73,
+   "ilk_dokunus": 72,
+   "calim": 42,
+   "top_kapma": 76,
+   "markaj": 85,
+   "ortalar": 51,
+   "duran_top": 67,
+   "korner": 55,
+   "penalti": 62
+  },
+  "fiziksel": {
+   "hiz": 64,
+   "hizlanma": 65,
+   "patlayici_guc": 70,
+   "dayaniklilik": 72,
+   "guc": 78,
+   "ziplama": 73,
+   "ceviklik": 61,
+   "denge": 70,
+   "reaksiyon": 71,
+   "esneklik": 61,
+   "koordinasyon": 69,
+   "hava_topu_gucu": 74,
+   "toparlanma": 66,
+   "sprint_dayanikliligi": 66,
+   "mucadele_gucu": 69,
+   "hava_mucadelesi": 83,
+   "vucut_kontrolu": 64
+  },
+  "mental": {
+   "pozisyon_alma": 77,
+   "oyun_gorusu": 60,
+   "karar_alma": 68,
+   "konsantrasyon": 65,
+   "sogukkanlilik": 64,
+   "agresiflik": 45,
+   "liderlik": 63,
+   "calisma_azmi": 61,
+   "cesaret": 62,
+   "takim_oyunu": 68,
+   "tutarlilik": 57,
+   "saha_okuma": 81,
+   "kararlilik": 66,
+   "bos_alan_bulma": 46,
+   "baski_yonetimi": 65,
+   "caliskanlik": 65,
+   "onsezi": 77
+  },
+  "meta": {
+   "anchor_ovr": 68,
+   "derived_ovr": 67.9,
+   "drift": -0.1,
+   "role_profile": "CB100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 70,
+ "potential_detail": {
+  "age": 25,
+  "method": "fm_pa",
+  "fm_pa": 126,
+  "fm_pa_calibrated": 72,
+  "age_factor": 0.5,
+  "growth": 2,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 2,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Konumcu Stoper",
+   "fm_role": "Positional Defender",
+   "uyum": 75,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Yer tutuşu ve saha okumayla pozisyonları kapatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense Centre-Back",
+   "uyum": 74,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Düello ve hava toplarında fiziksel üstünlük",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Top Süren Stoper",
+   "fm_role": "Ball Playing Defender",
+   "uyum": 70,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Savunmadan oyun kurar, uzun toplarla hücumu başlatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 60,
+  "uyum": 61,
+  "baski_direnci": 60,
+  "sadakat": 52,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

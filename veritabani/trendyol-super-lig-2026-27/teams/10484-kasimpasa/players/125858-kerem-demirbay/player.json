@@ -1,0 +1,288 @@
+{
+ "id": 125858,
+ "transfermarkt_id": 125858,
+ "name": "Kerem Demirbay",
+ "name_in_home_country": null,
+ "slug": "kerem-demirbay",
+ "profile_url": "https://www.transfermarkt.com.tr/kerem-demirbay/profil/spieler/125858",
+ "jersey_number": 26,
+ "position": "Orta Saha",
+ "position_detail": "Merkez Orta Saha",
+ "position_full": "Orta saha - Merkez Orta Saha",
+ "birth_date": "03.07.1993",
+ "birth_date_iso": "1993-07-03",
+ "age": 33,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 183,
+ "birthplace": "Herten, Almanya",
+ "birthplace_city": "Herten",
+ "birthplace_country": "Almanya",
+ "nationality": "Almanya",
+ "nationalities": [
+  "Almanya"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Kasımpaşa",
+ "joined": "15.01.2026",
+ "joined_from": "Eyüpspor",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2029",
+ "market_value_eur": 1000000,
+ "agent": "EMG Mundial",
+ "outfitter": "Puma",
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/125858-1761574006.jpg?lm=4711",
+ "photo_file": "players/125858-kerem-demirbay/photo.png",
+ "photo_path": "teams/10484-kasimpasa/players/125858-kerem-demirbay/photo.png",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Merkez Orta Saha",
+    "code": "CM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Ofansif Orta Saha",
+    "code": "CAM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CDM",
+    "CM"
+   ],
+   "positions_raw": [
+    "DM",
+    "MC"
+   ],
+   "ca": 115,
+   "pa": 150,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CDM",
+   "alt_positions": [
+    "CM"
+   ],
+   "ovr": 73,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CDM",
+    "CM",
+    "CAM"
+   ],
+   "positions_raw": "DM,M,AM(C)",
+   "rating": 83,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 70,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 73,
+   "fm": 67.9,
+   "sm": 69.7
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 77,
+   "uzun_pas": 75,
+   "ara_pas": 64,
+   "sut": 58,
+   "bitiricilik": 50,
+   "kafa_vurusu": 72,
+   "vole": 61,
+   "dripling": 71,
+   "top_kontrolu": 78,
+   "ilk_dokunus": 75,
+   "calim": 46,
+   "top_kapma": 74,
+   "markaj": 79,
+   "ortalar": 57,
+   "duran_top": 64,
+   "korner": 57,
+   "penalti": 53
+  },
+  "fiziksel": {
+   "hiz": 64,
+   "hizlanma": 62,
+   "patlayici_guc": 68,
+   "dayaniklilik": 79,
+   "guc": 66,
+   "ziplama": 65,
+   "ceviklik": 69,
+   "denge": 73,
+   "reaksiyon": 69,
+   "esneklik": 65,
+   "koordinasyon": 73,
+   "hava_topu_gucu": 70,
+   "toparlanma": 70,
+   "sprint_dayanikliligi": 79,
+   "mucadele_gucu": 70,
+   "hava_mucadelesi": 71,
+   "vucut_kontrolu": 74
+  },
+  "mental": {
+   "pozisyon_alma": 77,
+   "oyun_gorusu": 74,
+   "karar_alma": 75,
+   "konsantrasyon": 71,
+   "sogukkanlilik": 65,
+   "agresiflik": 63,
+   "liderlik": 55,
+   "calisma_azmi": 67,
+   "cesaret": 53,
+   "takim_oyunu": 73,
+   "tutarlilik": 67,
+   "saha_okuma": 73,
+   "kararlilik": 76,
+   "bos_alan_bulma": 61,
+   "baski_yonetimi": 75,
+   "caliskanlik": 74,
+   "onsezi": 74
+  },
+  "meta": {
+   "anchor_ovr": 70,
+   "derived_ovr": 70.1,
+   "drift": 0.1,
+   "role_profile": "DM74+CM19+AM7",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 70,
+ "potential_detail": {
+  "age": 33,
+  "method": "fm_pa",
+  "fm_pa": 150,
+  "fm_pa_calibrated": 82.4,
+  "age_factor": 0.05,
+  "growth": 0.6,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Yetenek Hareketleri 4★",
+    "ea_playstyle": "Skill Moves",
+    "aciklama": "EA FC 27 yetenek hareketi yıldızı",
+    "kaynak": "takım sayfası (EA FC 27)"
+   },
+   {
+    "ad": "Zayıf Ayak 4★",
+    "ea_playstyle": "Weak Foot",
+    "aciklama": "EA FC 27 zayıf ayak yıldızı",
+    "kaynak": "takım sayfası (EA FC 27)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 4,
+   "weak_foot": 4,
+   "foot": "Left",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Çapa",
+   "fm_role": "Anchor Man",
+   "uyum": 76,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Savunma önünde sabit durur, dengeyi korur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Serbest Rol",
+   "fm_role": "Trequartista",
+   "uyum": 74,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Serbest gezerek yaratıcılığını konuşturur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Derin Oyun Kurucu",
+   "fm_role": "Deep-Lying Playmaker",
+   "uyum": 73,
+   "pozisyonlar": [
+    "CDM",
+    "CM"
+   ],
+   "aciklama": "Savunma önünden tempoyu ve yönü belirler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 60,
+  "uyum": 68,
+  "baski_direnci": 69,
+  "sadakat": 51,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "id": 938757,
+ "fotmob_id": 938757,
+ "name": "Furkan Bekleviç",
+ "name_in_home_country": null,
+ "slug": "furkan-beklevic",
+ "profile_url": "https://www.fotmob.com/players/938757/furkan-beklevic",
+ "jersey_number": 99,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "31.01.1999",
+ "birth_date_iso": "1999-01-31",
+ "age": 27,
+ "height_cm": 192,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Bandırmaspor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2028",
+ "market_value_eur": 185476,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/938757.png",
+ "photo_file": "players/938757-furkan-beklevic/photo.webp",
+ "photo_path": "teams/162975-bandirmaspor/players/938757-furkan-beklevic/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "orta",
+  "sources_count": 1,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "GK",
+    "position": "Kaleci",
+    "category": "Kaleci",
+    "sources": [
+     "FotMob"
+    ]
+   }
+  ],
+  "note": "Sınırlı süre: birincil mevki FotMob verisinden, alternatifler türetme"
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "GK"
+   ],
+   "positions_raw": [
+    "Keeper"
+   ],
+   "minutes_played": 90,
+   "matches_played": 1,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 59,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 185476,
+   "dakika": 90,
+   "yas": 27
+  },
+  "anchor": 59,
+  "derived": 65.8,
+  "drift": 6.8,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "count": 50,
+  "meta": {
+   "anchor_ovr": 59,
+   "derived_ovr": 65.8,
+   "drift": 6.8,
+   "role_profile": "GK59",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 54,
+   "uzun_degaj": 65,
+   "degaj_isabeti": 67,
+   "oyun_kurma": 54,
+   "top_tutma": 62,
+   "kurtaris": 68,
+   "refleks_kurtaris": 65,
+   "cizgi_kurtarisi": 68,
+   "duran_top_kurtarma": 61,
+   "penalti_kurtarma": 60,
+   "top_kapma": 58,
+   "markaj": 57,
+   "yumruklama": 63,
+   "ortalar_hakimiyeti": 66,
+   "ilk_dokunus": 57,
+   "top_kontrolu": 57
+  },
+  "fiziksel": {
+   "hiz": 47,
+   "hizlanma": 55,
+   "patlayici_guc": 57,
+   "dayaniklilik": 61,
+   "guc": 64,
+   "ziplama": 59,
+   "ceviklik": 48,
+   "denge": 51,
+   "reaksiyon": 68,
+   "esneklik": 58,
+   "koordinasyon": 55,
+   "hava_topu_gucu": 58,
+   "toparlanma": 57,
+   "sprint_dayanikliligi": 55,
+   "mucadele_gucu": 58,
+   "hava_mucadelesi": 65,
+   "vucut_kontrolu": 61
+  },
+  "mental": {
+   "pozisyon_alma": 70,
+   "oyun_gorusu": 50,
+   "karar_alma": 54,
+   "konsantrasyon": 60,
+   "sogukkanlilik": 60,
+   "agresiflik": 63,
+   "liderlik": 60,
+   "calisma_azmi": 60,
+   "caliskanlik": 56,
+   "cesaret": 61,
+   "defans_orgutleme": 66,
+   "tutarlilik": 61,
+   "saha_okuma": 61,
+   "kararlilik": 59,
+   "cikis_zamanlamasi": 62,
+   "baski_yonetimi": 62,
+   "onsezi": 56
+  }
+ },
+ "potential": 64,
+ "potential_detail": {
+  "age": 27,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 5,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Çizgi Kalecisi",
+   "fm_role": "Shot Stopper (GK)",
+   "uyum": 66,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Çizgide refleksle kurtarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hava Hakimi Kaleci",
+   "fm_role": "Aerial Keeper (GK)",
+   "uyum": 62,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Toplu havada hakim",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Ayaklı Kaleci",
+   "fm_role": "Ball Playing Keeper (GK)",
+   "uyum": 60,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ayaktopuyla oyun kurar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 53,
+  "uyum": 46,
+  "baski_direnci": 60,
+  "sadakat": 58,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

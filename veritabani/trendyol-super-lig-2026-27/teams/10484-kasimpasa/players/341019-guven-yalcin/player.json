@@ -1,0 +1,290 @@
+{
+ "id": 341019,
+ "transfermarkt_id": 341019,
+ "name": "Güven Yalçın",
+ "name_in_home_country": "Güven Yalçın",
+ "slug": "guven-yalcin",
+ "profile_url": "https://www.transfermarkt.com.tr/guven-yalcin/profil/spieler/341019",
+ "jersey_number": 50,
+ "position": "Forvet",
+ "position_detail": "Santrafor",
+ "position_full": "Forvet - Santrafor",
+ "birth_date": "18.01.1999",
+ "birth_date_iso": "1999-01-18",
+ "age": 27,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 184,
+ "birthplace": "Düsseldorf, Almanya",
+ "birthplace_city": "Düsseldorf",
+ "birthplace_country": "Almanya",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Kasımpaşa",
+ "joined": "29.07.2026",
+ "joined_from": "Alanyaspor",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2028",
+ "market_value_eur": 1000000,
+ "agent": "DWMA",
+ "outfitter": "Nike",
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Çift taraflı 1 yıl",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/341019-1785322972.jpeg?lm=4711",
+ "photo_file": "players/341019-guven-yalcin/photo.png",
+ "photo_path": "teams/10484-kasimpasa/players/341019-guven-yalcin/photo.png",
+ "positions_playable": {
+  "primary": "Santrafor",
+  "primary_code": "ST",
+  "primary_category": "Forvet",
+  "confidence": "orta",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "ST",
+    "position": "Santrafor",
+    "category": "Forvet",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "LM",
+    "position": "Sol Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "RM",
+    "position": "Sağ Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 5,
+    "code": "LW",
+    "position": "Sol Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "Öneri 6 pozisyonlu (>5 limiti); yalnız SM F(RLC) yan grubundan gelen RW çıkarıldı (ST birincil FC+TM ile doğru)."
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "LW",
+    "ST"
+   ],
+   "positions_raw": [
+    "AML",
+    "ST"
+   ],
+   "ca": 115,
+   "pa": 131,
+   "ca_stars": null,
+   "kaynak": "eski kulüp kadrosu (FM26: Alanyaspor (eski kulüp))"
+  },
+  "fc": {
+   "position": "ST",
+   "alt_positions": [
+    "LM",
+    "RM",
+    "CAM"
+   ],
+   "ovr": 68,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "RW",
+    "LW",
+    "ST"
+   ],
+   "positions_raw": "AM(RL),F(RLC)",
+   "rating": 82,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 68,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 68,
+   "fm": 67.9,
+   "sm": 68.5
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 68,
+   "uzun_pas": 54,
+   "ara_pas": 65,
+   "sut": 71,
+   "bitiricilik": 75,
+   "kafa_vurusu": 71,
+   "vole": 72,
+   "dripling": 63,
+   "top_kontrolu": 73,
+   "ilk_dokunus": 74,
+   "calim": 59,
+   "top_kapma": 57,
+   "markaj": 55,
+   "ortalar": 62,
+   "duran_top": 55,
+   "korner": 51,
+   "penalti": 72
+  },
+  "fiziksel": {
+   "hiz": 75,
+   "hizlanma": 77,
+   "patlayici_guc": 75,
+   "dayaniklilik": 64,
+   "guc": 64,
+   "ziplama": 63,
+   "ceviklik": 70,
+   "denge": 70,
+   "reaksiyon": 70,
+   "esneklik": 65,
+   "koordinasyon": 68,
+   "hava_topu_gucu": 70,
+   "toparlanma": 70,
+   "sprint_dayanikliligi": 68,
+   "mucadele_gucu": 71,
+   "hava_mucadelesi": 69,
+   "vucut_kontrolu": 70
+  },
+  "mental": {
+   "pozisyon_alma": 64,
+   "oyun_gorusu": 58,
+   "karar_alma": 64,
+   "konsantrasyon": 68,
+   "sogukkanlilik": 70,
+   "agresiflik": 56,
+   "liderlik": 54,
+   "calisma_azmi": 64,
+   "cesaret": 60,
+   "takim_oyunu": 62,
+   "tutarlilik": 62,
+   "saha_okuma": 63,
+   "kararlilik": 62,
+   "bos_alan_bulma": 66,
+   "baski_yonetimi": 70,
+   "caliskanlik": 61,
+   "onsezi": 62
+  },
+  "meta": {
+   "anchor_ovr": 68,
+   "derived_ovr": 68,
+   "drift": 0,
+   "role_profile": "ST72+WM25+AM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 70,
+ "potential_detail": {
+  "age": 27,
+  "method": "fm_pa",
+  "fm_pa": 131,
+  "fm_pa_calibrated": 74,
+  "age_factor": 0.3,
+  "growth": 1.8,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Gölge Forvet",
+   "fm_role": "Shadow Striker",
+   "uyum": 72,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Forvetin arkasından gizli koşularla gol arar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward",
+   "uyum": 72,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Sürekli gol pozisyonu arayan, hatırlı bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Akan Forvet",
+   "fm_role": "Poacher",
+   "uyum": 70,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Altıpas içinde pozisyon kokar, tek dokunuşla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 58,
+  "uyum": 61,
+  "baski_direnci": 64,
+  "sadakat": 46,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

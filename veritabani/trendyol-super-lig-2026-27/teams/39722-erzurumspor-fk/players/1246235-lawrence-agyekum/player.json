@@ -1,0 +1,264 @@
+{
+ "id": 1246235,
+ "fotmob_id": 1246235,
+ "transfermarkt_id": null,
+ "name": "Lawrence Agyekum",
+ "name_in_home_country": null,
+ "slug": "lawrence-agyekum",
+ "profile_url": "https://www.fotmob.com/players/1246235/lawrence-agyekum",
+ "jersey_number": 77,
+ "position": "Orta Saha",
+ "position_detail": "Ön Libero",
+ "position_full": "Orta Saha - Ön Libero",
+ "birth_date": "23.11.2003",
+ "birth_date_iso": "2003-11-23",
+ "age": 22,
+ "height_cm": 174,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Gana",
+ "nationalities": [
+  "Gana"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Erzurumspor FK",
+ "joined": "04.09.2026",
+ "joined_from": "Cercle Brugge",
+ "transfer_fee": null,
+ "contract_until": "30.06.2029",
+ "market_value_eur": 1546313,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": true,
+  "parent_club": "Cercle Brugge",
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Kiralık (FotMob transfer kaydı)",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": "FotMob transfer kaydı"
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/1246235.png",
+ "photo_file": "players/1246235-lawrence-agyekum/photo.webp",
+ "photo_path": "teams/39722-erzurumspor-fk/players/1246235-lawrence-agyekum/photo.webp",
+ "transfer_update": "19.11.2026 güncellemesi: Cercle Brugge kulübünden transfer edildi — kaynak: FotMob; bio/piyasa değeri FotMob, stat motoru paket motoru",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "DM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 6,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ön Libero",
+    "code": "DM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Orta Saha Sağ",
+    "code": "RM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Merkez Orta Saha",
+    "code": "CM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Sağ Kanat",
+    "code": "RW",
+    "category": "Kanat",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 5,
+    "position": "On Numara",
+    "code": "AM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 6,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "FM"
+    ]
+   }
+  ],
+  "note": "Yeni transfer — mevki kaynağı yalnızca FotMob"
+ },
+ "source_positions": {
+  "raw": [
+   "DM",
+   "RM",
+   "CM",
+   "RW",
+   "AM",
+   "LW"
+  ],
+  "mapped": [
+   "DM",
+   "RM",
+   "CM",
+   "RW",
+   "AM",
+   "LW"
+  ]
+ },
+ "ovr": 69,
+ "ovr_detail": {
+  "method": "piyasa değeri → OVR (SL paketi iç kalibrasyonu — fc/fm/sm konsensüsü yeni transferlerde uygulanamadı)",
+  "components": {
+   "piyasa_degeri": 1546313,
+   "kaynak": "FotMob marketValues"
+  },
+  "scale": "40-99",
+  "kaynak": "SL paketi iç kalibrasyon eğrisi (564 oyuncunun MV→OVR medyanları)"
+ },
+ "stats": {
+  "template": "outfield",
+  "meta": {
+   "anchor_ovr": 69,
+   "derived_ovr": 75.2,
+   "drift": 6.2,
+   "role_profile": "DM69",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması (paket motoru)"
+  },
+  "count": 51,
+  "teknik": {
+   "pas": 73,
+   "uzun_pas": 77,
+   "ara_pas": 64,
+   "sut": 59,
+   "bitiricilik": 50,
+   "kafa_vurusu": 63,
+   "vole": 65,
+   "dripling": 71,
+   "top_kontrolu": 60,
+   "ilk_dokunus": 69,
+   "calim": 62,
+   "top_kapma": 75,
+   "markaj": 75,
+   "ortalar": 74,
+   "duran_top": 65,
+   "korner": 57,
+   "penalti": 60
+  },
+  "fiziksel": {
+   "hiz": 78,
+   "hizlanma": 67,
+   "patlayici_guc": 65,
+   "dayaniklilik": 75,
+   "guc": 58,
+   "ziplama": 63,
+   "ceviklik": 77,
+   "denge": 68,
+   "reaksiyon": 68,
+   "esneklik": 66,
+   "koordinasyon": 69,
+   "hava_topu_gucu": 61,
+   "toparlanma": 71,
+   "sprint_dayanikliligi": 70,
+   "mucadele_gucu": 73,
+   "hava_mucadelesi": 62,
+   "vucut_kontrolu": 67
+  },
+  "mental": {
+   "pozisyon_alma": 81,
+   "oyun_gorusu": 71,
+   "karar_alma": 78,
+   "konsantrasyon": 80,
+   "sogukkanlilik": 76,
+   "agresiflik": 67,
+   "liderlik": 61,
+   "calisma_azmi": 65,
+   "caliskanlik": 75,
+   "cesaret": 63,
+   "takim_oyunu": 59,
+   "tutarlilik": 60,
+   "saha_okuma": 71,
+   "kararlilik": 69,
+   "bos_alan_bulma": 69,
+   "baski_yonetimi": 61,
+   "onsezi": 67
+  }
+ },
+ "potential": 75,
+ "potential_detail": {
+  "age": 22,
+  "method": "yaş eğrisi + süre sinyali (deterministik) — paket motoru",
+  "growth": 6
+ },
+ "gizli_statlar": {
+  "profesyonellik": 63,
+  "uyum": 52,
+  "baski_direnci": 46,
+  "sadakat": 56,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "playstyles": {
+  "rozetler": [
+   "Hız Ustası",
+   "Pres Makinesi"
+  ],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi yeni transferlerde mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box (CM)",
+   "uyum": 73,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "İki kutu arasında kesintisiz çalışır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 68,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Pas çeşitliliği ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "age_reference_date": "2026-08-28"
+}

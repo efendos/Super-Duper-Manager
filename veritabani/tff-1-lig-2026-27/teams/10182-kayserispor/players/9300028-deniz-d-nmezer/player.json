@@ -1,0 +1,154 @@
+{
+  "id": 9300028,
+  "fotmob_id": 9300028,
+  "name": "Deniz Dönmezer",
+  "name_in_home_country": null,
+  "slug": "deniz-d-nmezer",
+  "profile_url": null,
+  "jersey_number": null,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": 32,
+  "height_cm": null,
+  "birthplace": null,
+  "birthplace_city": null,
+  "birthplace_country": null,
+  "nationality": "Türkiye",
+  "nationalities": [
+    "Türkiye"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Kayserispor",
+  "joined": null,
+  "joined_from": null,
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "contract_options_raw": null,
+    "parent_club_contract_until": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "ovr": 64,
+  "ovr_detail": {
+    "method": "FM ortalama kalibrasyonuyla tutarlı kadro tamamlama (Kasım 2026)",
+    "components": {
+      "kaynak": "Transfermarkt kadro sayfası (eksik raporu)"
+    },
+    "anchor": 66,
+    "derived": 66,
+    "drift": 0,
+    "scale": "40-99",
+    "kaynak": "Transfermarkt kadro tamamlaması"
+  },
+  "potential": 67,
+  "potential_detail": {
+    "age": 32,
+    "method": "yaş eğrisi (kadro tamamlama)",
+    "growth": 4,
+    "kaynak": "hesaplanmış"
+  },
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "orta",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "code": "GK",
+        "position": "Kaleci",
+        "category": "Kaleci",
+        "sources": [
+          "Transfermarkt"
+        ]
+      }
+    ]
+  },
+  "source_positions": {
+    "fotmob": null
+  },
+  "stats": {
+    "template": "gk",
+    "count": 37,
+    "meta": null,
+    "teknik": {
+      "pas": 89,
+      "uzun_pas": 80,
+      "ara_pas": 80,
+      "sut": 56,
+      "bitiricilik": 56,
+      "kafa_vurusu": 72,
+      "vole": 56,
+      "dripling": 66,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 73,
+      "calim": 56,
+      "top_kapma": 83,
+      "markaj": 71,
+      "ortalar": 70,
+      "dogru_pas": 81,
+      "refleks": 99,
+      "yonlenme": 99,
+      "el_cekim": 96,
+      "havaya_cikma": 99,
+      "one_cikma": 99,
+      "kurtaris": 99
+    },
+    "fiziksel": {
+      "hizlanma": 93,
+      "dayaniklilik": 89,
+      "guc": 88,
+      "denge": 98,
+      "ziplama": 99,
+      "ceviklik": 91,
+      "atiklik": 96
+    },
+    "mental": {
+      "sinirlilik": 91,
+      "adamlari_yonlendirme": 98,
+      "cesaret": 99,
+      "odak": 99,
+      "konsantrasyon": 99,
+      "karar": 99,
+      "koken_baskisi": 88,
+      "vizyon": 90,
+      "is_birligi": 96
+    }
+  },
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 57,
+    "baski_direnci": 63,
+    "sadakat": 58,
+    "aciklama": "TM kadro tamamlaması — deterministik üretilmiş karakter özellikleri",
+    "yontem": "deterministik (tohum = isim+kulüp)"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "kaynak": "çıkarım yok (TM tamamlama)",
+    "fc_abilities": null,
+    "fc_abilities_note": null
+  },
+  "specialist_roles": [],
+  "returned_from_loan": null,
+  "photo_path": null,
+  "photo_file": null,
+  "photo_url": null,
+  "age_reference_date": "2026-07-01",
+  "_ovrK": "b",
+  "_ovrM": 64
+}

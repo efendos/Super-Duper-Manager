@@ -1,0 +1,283 @@
+{
+ "id": 364244,
+ "transfermarkt_id": 364244,
+ "name": "Godfried Frimpong",
+ "name_in_home_country": "Godfried Ayesu Owusu Frimpong",
+ "slug": "godfried-frimpong",
+ "profile_url": "https://www.transfermarkt.com.tr/godfried-frimpong/profil/spieler/364244",
+ "jersey_number": null,
+ "position": "Bek",
+ "position_detail": "Sol Bek",
+ "position_full": "Defans - Sol Bek",
+ "birth_date": "21.04.1999",
+ "birth_date_iso": "1999-04-21",
+ "age": 27,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 180,
+ "birthplace": "Den Haag, Hollanda",
+ "birthplace_city": "Den Haag",
+ "birthplace_country": "Hollanda",
+ "nationality": "Hollanda",
+ "nationalities": [
+  "Hollanda"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Kasımpaşa",
+ "joined": "07.08.2025",
+ "joined_from": "Moreirense FC",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 2000000,
+ "agent": "HCM Sports ...",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "1 yıl uzatma",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/364244-1759929921.jpg?lm=4711",
+ "photo_file": "players/364244-godfried-frimpong/photo.png",
+ "photo_path": "teams/10484-kasimpasa/players/364244-godfried-frimpong/photo.png",
+ "positions_playable": {
+  "primary": "Sol Bek",
+  "primary_code": "LB",
+  "primary_category": "Bek",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Sol Bek",
+    "code": "LB",
+    "category": "Bek",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sol Orta Saha",
+    "code": "LM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sol Kanat Beki",
+    "code": "LWB",
+    "category": "Bek",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 4,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "LB",
+    "LWB"
+   ],
+   "positions_raw": [
+    "DL",
+    "WBL"
+   ],
+   "ca": 115,
+   "pa": 122,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "LB",
+   "alt_positions": [
+    "LM"
+   ],
+   "ovr": 68,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "LB",
+    "CDM",
+    "LM"
+   ],
+   "positions_raw": "D,DM,M(L)",
+   "rating": 83,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 68,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 68,
+   "fm": 67.9,
+   "sm": 69.7
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 74,
+   "uzun_pas": 60,
+   "ara_pas": 68,
+   "sut": 51,
+   "bitiricilik": 54,
+   "kafa_vurusu": 63,
+   "vole": 58,
+   "dripling": 65,
+   "top_kontrolu": 72,
+   "ilk_dokunus": 71,
+   "calim": 60,
+   "top_kapma": 70,
+   "markaj": 73,
+   "ortalar": 76,
+   "duran_top": 52,
+   "korner": 52,
+   "penalti": 53
+  },
+  "fiziksel": {
+   "hiz": 74,
+   "hizlanma": 74,
+   "patlayici_guc": 69,
+   "dayaniklilik": 75,
+   "guc": 66,
+   "ziplama": 63,
+   "ceviklik": 68,
+   "denge": 69,
+   "reaksiyon": 69,
+   "esneklik": 66,
+   "koordinasyon": 68,
+   "hava_topu_gucu": 65,
+   "toparlanma": 69,
+   "sprint_dayanikliligi": 72,
+   "mucadele_gucu": 64,
+   "hava_mucadelesi": 63,
+   "vucut_kontrolu": 70
+  },
+  "mental": {
+   "pozisyon_alma": 68,
+   "oyun_gorusu": 67,
+   "karar_alma": 65,
+   "konsantrasyon": 68,
+   "sogukkanlilik": 69,
+   "agresiflik": 47,
+   "liderlik": 46,
+   "calisma_azmi": 74,
+   "cesaret": 49,
+   "takim_oyunu": 70,
+   "tutarlilik": 58,
+   "saha_okuma": 73,
+   "kararlilik": 71,
+   "bos_alan_bulma": 66,
+   "baski_yonetimi": 66,
+   "caliskanlik": 73,
+   "onsezi": 68
+  },
+  "meta": {
+   "anchor_ovr": 68,
+   "derived_ovr": 68,
+   "drift": 0,
+   "role_profile": "FB72+WM18+WB7+DM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 69,
+ "potential_detail": {
+  "age": 27,
+  "method": "fm_pa",
+  "fm_pa": 122,
+  "fm_pa_calibrated": 70.4,
+  "age_factor": 0.3,
+  "growth": 0.7,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 2,
+   "foot": "Left",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Kat Eden Bek",
+   "fm_role": "Wing-Back",
+   "uyum": 75,
+   "pozisyonlar": [
+    "LB",
+    "LWB"
+   ],
+   "aciklama": "Kanattan sürekli bindirme yapar, ortalar çalar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box Midfielder",
+   "uyum": 72,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "İki yönde de sahayı baştan sona koşar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Klasik Kanat",
+   "fm_role": "Traditional Winger",
+   "uyum": 71,
+   "pozisyonlar": [
+    "LM"
+   ],
+   "aciklama": "Ta çizgide kalır, ortaya ve geriye ortalar çıkarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 64,
+  "uyum": 54,
+  "baski_direnci": 53,
+  "sadakat": 59,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

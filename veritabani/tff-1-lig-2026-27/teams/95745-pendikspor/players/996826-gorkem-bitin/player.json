@@ -1,0 +1,236 @@
+{
+ "id": 996826,
+ "fotmob_id": 996826,
+ "name": "Görkem Bitin",
+ "name_in_home_country": null,
+ "slug": "gorkem-bitin",
+ "profile_url": "https://www.fotmob.com/players/996826/gorkem-bitin",
+ "jersey_number": 9,
+ "position": "Forvet",
+ "position_detail": "Santrafor",
+ "position_full": "Forvet - Santrafor",
+ "birth_date": "22.06.1998",
+ "birth_date_iso": "1998-06-22",
+ "age": 28,
+ "height_cm": 190,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Pendikspor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 104459,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/996826.png",
+ "photo_file": "players/996826-gorkem-bitin/photo.webp",
+ "photo_path": "teams/95745-pendikspor/players/996826-gorkem-bitin/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Santrafor",
+  "primary_code": "ST",
+  "primary_category": "Forvet",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "ST",
+    "position": "Santrafor",
+    "category": "Forvet",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": "Sınırlı süre: birincil mevki FotMob verisinden, alternatifler türetme"
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": [
+    "Striker"
+   ],
+   "minutes_played": 171,
+   "matches_played": 4,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 55,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 104459,
+   "dakika": 171,
+   "yas": 28
+  },
+  "anchor": 55,
+  "derived": 63.2,
+  "drift": 8.2,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 55,
+   "derived_ovr": 63.2,
+   "drift": 8.2,
+   "role_profile": "ST55",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 49,
+   "uzun_pas": 49,
+   "ara_pas": 57,
+   "sut": 68,
+   "bitiricilik": 66,
+   "kafa_vurusu": 57,
+   "vole": 59,
+   "dripling": 48,
+   "top_kontrolu": 49,
+   "ilk_dokunus": 47,
+   "calim": 54,
+   "top_kapma": 51,
+   "markaj": 44,
+   "ortalar": 46,
+   "duran_top": 44,
+   "korner": 55,
+   "penalti": 41
+  },
+  "fiziksel": {
+   "hiz": 56,
+   "hizlanma": 47,
+   "patlayici_guc": 60,
+   "dayaniklilik": 54,
+   "guc": 54,
+   "ziplama": 63,
+   "ceviklik": 42,
+   "denge": 47,
+   "reaksiyon": 54,
+   "esneklik": 47,
+   "koordinasyon": 52,
+   "hava_topu_gucu": 64,
+   "toparlanma": 55,
+   "sprint_dayanikliligi": 49,
+   "mucadele_gucu": 50,
+   "hava_mucadelesi": 62,
+   "vucut_kontrolu": 55
+  },
+  "mental": {
+   "pozisyon_alma": 52,
+   "oyun_gorusu": 47,
+   "karar_alma": 52,
+   "konsantrasyon": 53,
+   "sogukkanlilik": 64,
+   "agresiflik": 61,
+   "liderlik": 47,
+   "calisma_azmi": 54,
+   "caliskanlik": 45,
+   "cesaret": 52,
+   "takim_oyunu": 56,
+   "tutarlilik": 49,
+   "saha_okuma": 51,
+   "kararlilik": 45,
+   "bos_alan_bulma": 66,
+   "baski_yonetimi": 59,
+   "onsezi": 61
+  }
+ },
+ "potential": 55,
+ "potential_detail": {
+  "age": 28,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 0,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Akan Forvet",
+   "fm_role": "Poacher (ST)",
+   "uyum": 65,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Derinlikte boş alan arayan bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward (ST)",
+   "uyum": 63,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Kutular arasında bitiriciliğiyle etkili",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hedef Adam",
+   "fm_role": "Target Forward (ST)",
+   "uyum": 58,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Uzun top ve hava topuyla hücumun çıkış noktası",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 55,
+  "uyum": 51,
+  "baski_direnci": 51,
+  "sadakat": 51,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

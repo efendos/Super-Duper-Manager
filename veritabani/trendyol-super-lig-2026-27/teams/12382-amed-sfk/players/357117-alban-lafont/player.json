@@ -1,0 +1,242 @@
+{
+ "id": 357117,
+ "transfermarkt_id": 357117,
+ "name": "Alban Lafont",
+ "name_in_home_country": "Alban-Marc Lafont",
+ "slug": "alban-lafont",
+ "profile_url": "https://www.transfermarkt.com.tr/alban-lafont/profil/spieler/357117",
+ "jersey_number": 40,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "23.01.1999",
+ "birth_date_iso": "1999-01-23",
+ "age": 27,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 196,
+ "birthplace": "Ouagadougou, Burkina Faso",
+ "birthplace_city": "Ouagadougou",
+ "birthplace_country": "Burkina Faso",
+ "nationality": "Fildişi Sahili",
+ "nationalities": [
+  "Fildişi Sahili"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Amed SK",
+ "joined": "21.07.2026",
+ "joined_from": "FC Nantes",
+ "transfer_fee": "1.00 mil. €",
+ "contract_until": "30.06.2029",
+ "market_value_eur": 3000000,
+ "agent": "Sport Cover",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/357117-1756042679.png?lm=4711",
+ "photo_file": "players/357117-alban-lafont/photo.png",
+ "photo_path": "teams/12382-amed-sfk/players/357117-alban-lafont/photo.png",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Kaleci",
+    "code": "GK",
+    "category": "Kaleci",
+    "sources": [
+     "FC",
+     "FM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "GK"
+   ],
+   "positions_raw": [
+    "GK"
+   ],
+   "ca": 120,
+   "pa": 140,
+   "ca_stars": null,
+   "kaynak": "oyuncu sayfası (FM26, eski kulüp: FC Nantes)"
+  },
+  "fc": {
+   "position": "GK",
+   "alt_positions": [],
+   "ovr": 74,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [],
+   "positions_raw": null,
+   "rating": null,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 73,
+ "ovr_detail": {
+  "method": "FC+FM konsensüs",
+  "components": {
+   "fc": 74,
+   "fm": 69.7
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "count": 45,
+  "teknik": {
+   "pas": 75,
+   "top_kontrolu": 70,
+   "ilk_dokunus": 61,
+   "top_kapma": 76,
+   "markaj": 76,
+   "uzun_degaj": 73,
+   "degaj_isabeti": 73,
+   "oyun_kurma": 68,
+   "top_tutma": 83,
+   "kurtaris": 83,
+   "refleks_kurtaris": 80,
+   "cizgi_kurtarisi": 72,
+   "duran_top_kurtarma": 75,
+   "penalti_kurtarma": 70,
+   "yumruklama": 68,
+   "ortalar_hakimiyeti": 79
+  },
+  "fiziksel": {
+   "hiz": 45,
+   "hizlanma": 38,
+   "patlayici_guc": 70,
+   "dayaniklilik": 70,
+   "guc": 65,
+   "ziplama": 76,
+   "ceviklik": 68,
+   "denge": 66,
+   "reaksiyon": 69,
+   "esneklik": 64,
+   "koordinasyon": 67,
+   "hava_topu_gucu": 72,
+   "toparlanma": 72,
+   "sprint_dayanikliligi": 67,
+   "mucadele_gucu": 61,
+   "hava_mucadelesi": 74,
+   "vucut_kontrolu": 65
+  },
+  "mental": {
+   "pozisyon_alma": 75,
+   "oyun_gorusu": 68,
+   "karar_alma": 72,
+   "konsantrasyon": 72,
+   "sogukkanlilik": 71,
+   "agresiflik": 57,
+   "liderlik": 55,
+   "calisma_azmi": 64,
+   "cesaret": 58,
+   "tutarlilik": 75,
+   "saha_okuma": 72,
+   "kararlilik": 74,
+   "baski_yonetimi": 67,
+   "caliskanlik": 66,
+   "onsezi": 74,
+   "defans_orgutleme": 78,
+   "cikis_zamanlamasi": 73
+  },
+  "meta": {
+   "anchor_ovr": 72,
+   "derived_ovr": 72,
+   "drift": 0,
+   "role_profile": "GK100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 72,
+ "potential_detail": {
+  "age": 27,
+  "method": "fm_pa",
+  "fm_pa": 140,
+  "fm_pa_calibrated": 77.8,
+  "age_factor": 0.05,
+  "growth": 0.3,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 1,
+   "weak_foot": 2,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Çizgi Kalecisi",
+   "fm_role": "Shot Stopper",
+   "uyum": 78,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Refleksi ve çizgi üstü kurtarışlarıyla ayırt edilir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hava Hakimi Kaleci",
+   "fm_role": "Aerial Keeper",
+   "uyum": 78,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ortalarda hava topu hakimiyetiyle güven verir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Ayaklı Kaleci",
+   "fm_role": "Ball Playing Keeper",
+   "uyum": 72,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Kaleyi pas oyununun başlangıç noktası yapar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 57,
+  "uyum": 54,
+  "baski_direnci": 62,
+  "sadakat": 52,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

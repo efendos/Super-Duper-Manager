@@ -1,0 +1,340 @@
+{
+ "league": "Trendyol Süper Lig",
+ "country": "Türkiye",
+ "season": "2026-27",
+ "data_source": "Transfermarkt (transfermarkt.com.tr)",
+ "data_retrieved_at": "2026-08-31",
+ "age_reference_date": "2026-08-31",
+ "teams_count": 18,
+ "players_count": 548,
+ "player_stats": {
+  "total": 45,
+  "categories": [
+   "teknik",
+   "fiziksel",
+   "mental"
+  ],
+  "per_category": 15,
+  "templates": [
+   "outfield",
+   "goalkeeper"
+  ],
+  "values": "dolduruldu — 1-99 tam sayı (25.380 değer, null yok)",
+  "schema_file": "stats_schema.json",
+  "generation": {
+   "method": "FM arketip modeli: her oyuncunun FC/FM/SM konsensüs OVR'si (FM ölçeğinde seviye = OVR/5) çapa alınır; rol profilleri (GK, CB, FB, WB, DM, CM, AM, WM, W, CF, ST) stat başına ağırlık ve seviye sapması tanımlar; ikincil mevkiler %72/18/7/3 ile harmanlanır",
+   "individualization": "gerçek Transfermarkt sinyalleri: yaş eğrisi (hız düşer, mental deneyim artar; kalecilerde +4 yıl kayma), boy (zıplama/güç vs çeviklik/denge), FM26 potansiyeli (genç yeteneklerde teknik prim), deterministik oyuncu-kimliği gürültüsü (md5 tohumlu)",
+   "fm_scale_rule": "FM özellikleri 1-20 ölçeğindedir → 100'lük ölçeğe ×5 ile çevrilir (1 FM puanı = 5 puan); değerler FM ölçeğinde üretilip ×5 ile 1-99 aralığına yuvarlanır",
+   "ovr_reconciliation": "ağırlıklı ortalama OVR, araştırılan OVR çapasına ağırlık-orantılı düzeltmeyle oturtulur (OVR'yi taşıyan anahtar statlar düzeltmeyi alır, zayıf statlar korumalı); ardından üst uç sıkıştırması uygulanır (teknik/fiziksel soft 90 → hard 92, mental soft 87 → hard 90)",
+   "realism_calibration": "3 turlu gerçeklik kalibrasyonu: (1) karakter statları (agresiflik/liderlik/cesaret) OVR'den bağımsız mutlak tabanda üretilir — gerçek futbolda bu statlar oyuncu kalitesiyle ölçeklenmez; (2) mental ve ikincil fiziksel statlar OVR eğimiyle düşürülür — zayıf oyuncuların mentalı belirgin biçimde OVR altındadır; (3) yıldız faktörü — üst segmentte zayıf-stat farkı derinleşir (86 OVR'lik forvetin pası ~70, 65 OVR'likin ~56; gerçek FC dağılımı böyle); karakter statları OVR ağırlık ortalamasına dahil edilmez (FC'de de OVR'ye katkıları yoktur)",
+   "star_tuning": "13 marquee oyuncu (Osimhen, Salah, Lukaku, Kanté, Ederson, Leão, Kerem A., Torreira, Škriniar, Uğurcan, B. Alper, Gündoğan, Onana) bilinen gerçek FC 26/FM 26 değerleriyle tekil kalibre edildi — arketip motoru bireysel farklılığı yakalayamaz; bu oyuncularda gerçek dağılım OVR ağırlık formülünden sapabilir (doğrulayıcı toleransı 3.5)",
+   "deterministic": "aynı oyuncu için her çalıştırmada birebir aynı değerler (tohum = TM ID)"
+  },
+  "hidden_attributes": {
+   "key": "gizli_statlar",
+   "count": 4,
+   "stats": [
+    "profesyonellik",
+    "uyum",
+    "baski_direnci",
+    "sadakat"
+   ],
+   "scale": "1-99 (FM 1-20 × 5)",
+   "method": "OVR'den bağımsız; deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı) — bu pakette sezon dakikası ve kariyer kulüp sayısı sinyali yok",
+   "definitions": {
+    "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+    "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+    "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+    "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+   }
+  }
+ },
+ "positions_and_ovr": {
+  "method": "FM (FMInside FM26) + FC (EA FC 27) + SM (SoccerWiki) üçlü konsensüsü",
+  "positions": "Her oyuncu için sıralı oynanabilir mevki listesi (positions_playable.ranked)",
+  "ovr": "Kaynakların ağırlıklı ortalamasıyla hesaplandı (FC 0.45 / FM 0.40 / SM 0.15)",
+  "ovr_scale": "40-99",
+  "fm_conversion": "FM CA (1-200) → FC ölçeğine 2. derece kalibrasyon: OVR ≈ 0.00185·CA² − 0.076·CA + 52.17 (R²=0.86, n=375; FM özellikleri 1-20 ölçeğinde olup ×5 ile 100 ölçeğine gelir)",
+  "sm_conversion": "SM rating → FC ölçeğine 2. derece kalibrasyon: OVR ≈ 0.0304·R² − 3.743·R + 171.15 (R²=0.87, n=418); doğrusal uyum üst segmentde sistemli düşük kalibre ediyordu, eğri uyum bunu düzeltti",
+  "coverage": "FM %95 (538/564), SM %97 (545/564), FC %85 (480/564); kaynaksız oyuncu yok — en az bir kaynakla pozisyon belirledi (10 altyapı genç yalnızca TM mevkisiyle)",
+  "gap_fill_methods": [
+   "kulüp kadro sayfaları (18 takım × 3 kaynak)",
+   "çapraz-kulüp eşleştirmesi (lig içi transferler — eski kulüp listeleri)",
+   "eski kulüp EA FC 27 takım sayfaları (yurt dışı gelenler)",
+   "SoccerWiki oyuncu araması",
+   "isim-düzeltme geçişi (tek kelimelik / kısaltılmış isimler)",
+   "sortitoutsi.net FM26 oyuncu sayfaları (doğum tarihi doğrulamalı; yıldız-CA tahmini yalnızca başka OVR kaynağı olmayanlarda kullanılır)"
+  ],
+  "sources": {
+   "FM": "Football Manager 26 — FMInside + sortitoutsi (pozisyonlar + CA/PA)",
+   "FC": "EA SPORTS FC 27 — ea.com resmi reytingleri (pozisyon + alternatif + OVR)",
+   "SM": "Soccer Manager — SoccerWiki (pozisyonlar + rating)"
+  },
+  "review": "564/564 oyuncu futbol analisti incelemesinden geçti",
+  "retrieved_at": "2026-08-31"
+ },
+ "transfer_update_2026_08_31": {
+  "method": "31 Ağustos 2026 tarihinde 18 kadro sayfası Transfermarkt'tan yenilenip 28 Ağustos sürümüyle karşılaştırıldı; gelen oyunculara tam veri hattı (profil + foto + FM/FC/SM kaynak araştırması + konsensüs pozisyon/OVR + 45 stat + potansiyel + playstyle) uygulandı, giden oyuncular paketten çıkarıldı",
+  "arrivals_count": 11,
+  "departures_count": 11,
+  "arrivals": [
+   "Rafael Leão (Galatasaray, AC Milan) — OVR 83",
+   "Fabio Miretti (Beşiktaş, Juventus) — OVR 75",
+   "Kojo Peprah Oppong (Fenerbahçe, OGC Nice) — OVR 74",
+   "Jean-Luc Dompé (Konyaspor, Hamburger SV) — OVR 74",
+   "Ermin Mahmic (Çorum FK, Slovan Liberec) — OVR 74 (tahmini)",
+   "Florian Ayé (Kocaelispor, Servette FC) — OVR 70",
+   "Göktan Gürpüz (Çorum FK, Trabzonspor — lig içi) — OVR 67",
+   "Prince Martor Jr. (Gençlerbirliği, U19) — OVR 56",
+   "Erk Aslan (Gençlerbirliği, U19) — OVR 56",
+   "Muhammed Damar (Amed SFK, U19) — OVR 59 (tahmini)",
+   "Cengiz Ünder (Çorum FK, Fenerbahçe — lig içi) — OVR 73"
+  ],
+  "departures": [
+   "Sofyan Amrabat (Fenerbahçe)",
+   "Cengiz Ünder → Çorum FK (lig içi)",
+   "Moatasem Al-Musrati (Beşiktaş)",
+   "Amir Hadziahmetovic (Beşiktaş)",
+   "Richie Omorowa (Samsunspor)",
+   "Göktan Gürpüz → Çorum FK (lig içi)",
+   "Mohamed Hassan Fofana (İstanbul Başakşehir)",
+   "Berkay Kumlu (Eyüpspor)",
+   "Emrullah Ertuş (Amed SFK)",
+   "Semih Akyıldız (Çorum FK)",
+   "Mert Önal (Erzurumspor FK)"
+  ],
+  "field_changes": "17 oyuncuda forma no / piyasa değeri / sözleşme / katılım tarihi alanları güncellendi (Transfermarkt güncel verisi)",
+  "internal_moves_note": "Lig içi transferlerde (Ünder, Gürpüz) kaynak verileri eski kulüp kayıtlarından yeni kulübe taşındı; SM listeleri zaten güncel kulüpleri gösteriyordu"
+ },
+ "potential": {
+  "method": "FM PA (1-200) → FC ölçeğine 2. derece kalibrasyon + yaş çürümesi; FM PA kaynağı olmayanlarda yaş + piyasa değeri tahmini",
+  "formula": "potential = OVR + (kalibre_PA − OVR) × yaş_faktörü; yaş_faktörü: ≤21 %85, 22-23 %70, 24-25 %50, 26-27 %30, 28-29 %15, 30+ %5 (kalecilerde pencere +4 yıl)",
+  "fm_conversion": "FM PA, CA ile aynı eğriyle kalibre edilir: OVR ≈ 0.00185·PA² − 0.076·PA + 52.17",
+  "constraints": "potential ≥ OVR; büyüme ≤ +14; potential ≤ 94; 33+ yaşta (kalecide 37+) potential = OVR",
+  "coverage": "FM PA: 413 oyuncu (sayısal), 125 oyuncu (yıldız-PA, sortitoutsi), 26 oyuncu (tahmini)",
+  "detail": "Her oyuncunun potential_detail alanında yöntem, FM PA ham değeri, yaş faktörü ve büyüme yer alır"
+ },
+ "playstyles_and_roles": {
+  "playstyles": "EA FC PlayStyles esinli rozetler — stat eşikleriyle üretilir (kaynak: çıkarım); EA FC 27 verisi olan 473 oyuncuda gerçek yetenek yıldızları (skill moves / weak foot) rozet olarak da eklenir",
+  "playstyles_note": "EA takım sayfalarında PlayStyles alanı boş yayınlanır, bireysel oyuncu sayfaları erişilemezdir — bu yüzden rozetler üç kaynaklı OVR çapasına bağlı statlardan türetilmiştir",
+  "specialist_roles": "FM rol taksonomisi (Advanced Forward, Ball Playing Defender, Inverted Winger vb.) — her rol için tanımlı stat setinin oyuncu statlarıyla ağırlıklı ortalaması uyum yüzdesi verir; en uygun 2-3 rol listelenir (uyum ≥ 60)",
+  "fc_abilities_coverage": "473/564 oyuncuda EA FC 27 yetenek verisi (skill moves + weak foot yıldızları)"
+ },
+ "teams": [
+  {
+   "id": 141,
+   "name": "Galatasaray",
+   "slug": "galatasaray",
+   "folder": "teams/141-galatasaray",
+   "squad_size": 32,
+   "ovr_average": 72.0,
+   "potential_average": 75.2,
+   "logo": "teams/141-galatasaray/logo.png"
+  },
+  {
+   "id": 11282,
+   "name": "Alanyaspor",
+   "slug": "alanyaspor",
+   "folder": "teams/11282-alanyaspor",
+   "squad_size": 32,
+   "ovr_average": 63.8,
+   "potential_average": 68.2,
+   "logo": "teams/11282-alanyaspor/logo.png"
+  },
+  {
+   "id": 12382,
+   "name": "Amed SFK",
+   "slug": "amed-sfk",
+   "folder": "teams/12382-amed-sfk",
+   "squad_size": 27,
+   "ovr_average": 64.3,
+   "potential_average": 66.9,
+   "logo": "teams/12382-amed-sfk/logo.png"
+  },
+  {
+   "id": 114,
+   "name": "Beşiktaş",
+   "slug": "besiktas",
+   "folder": "teams/114-besiktas",
+   "squad_size": 36,
+   "ovr_average": 69.4,
+   "potential_average": 73.1,
+   "logo": "teams/114-besiktas/logo.png"
+  },
+  {
+   "id": 126,
+   "name": "Çaykur Rizespor",
+   "slug": "caykur-rizespor",
+   "folder": "teams/126-caykur-rizespor",
+   "squad_size": 30,
+   "ovr_average": 64.5,
+   "potential_average": 68.0,
+   "logo": "teams/126-caykur-rizespor/logo.png"
+  },
+  {
+   "id": 37951,
+   "name": "Çorum FK",
+   "slug": "corum-fk",
+   "folder": "teams/37951-corum-fk",
+   "squad_size": 30,
+   "ovr_average": 65.9,
+   "potential_average": 68.5,
+   "logo": "teams/37951-corum-fk/logo.png"
+  },
+  {
+   "id": 39722,
+   "name": "Erzurumspor FK",
+   "slug": "erzurumspor-fk",
+   "folder": "teams/39722-erzurumspor-fk",
+   "squad_size": 31,
+   "ovr_average": 63.6,
+   "potential_average": 66.0,
+   "logo": "teams/39722-erzurumspor-fk/logo.png"
+  },
+  {
+   "id": 7160,
+   "name": "Eyüpspor",
+   "slug": "eyupspor",
+   "folder": "teams/7160-eyupspor",
+   "squad_size": 30,
+   "ovr_average": 62.1,
+   "potential_average": 64.9,
+   "logo": "teams/7160-eyupspor/logo.png"
+  },
+  {
+   "id": 36,
+   "name": "Fenerbahçe",
+   "slug": "fenerbahce",
+   "folder": "teams/36-fenerbahce",
+   "squad_size": 33,
+   "ovr_average": 73.9,
+   "potential_average": 76.2,
+   "logo": "teams/36-fenerbahce/logo.png"
+  },
+  {
+   "id": 2832,
+   "name": "Gaziantep FK",
+   "slug": "gaziantep-fk",
+   "folder": "teams/2832-gaziantep-fk",
+   "squad_size": 31,
+   "ovr_average": 63.8,
+   "potential_average": 66.7,
+   "logo": "teams/2832-gaziantep-fk/logo.png"
+  },
+  {
+   "id": 820,
+   "name": "Gençlerbirliği",
+   "slug": "genclerbirligi",
+   "folder": "teams/820-genclerbirligi",
+   "squad_size": 33,
+   "ovr_average": 62.8,
+   "potential_average": 66.2,
+   "logo": "teams/820-genclerbirligi/logo.png"
+  },
+  {
+   "id": 1467,
+   "name": "Göztepe",
+   "slug": "goztepe",
+   "folder": "teams/1467-goztepe",
+   "squad_size": 26,
+   "ovr_average": 66.0,
+   "potential_average": 68.5,
+   "logo": "teams/1467-goztepe/logo.png"
+  },
+  {
+   "id": 6890,
+   "name": "İstanbul Başakşehir",
+   "slug": "istanbul-basaksehir",
+   "folder": "teams/6890-istanbul-basaksehir",
+   "squad_size": 31,
+   "ovr_average": 68.4,
+   "potential_average": 71.4,
+   "logo": "teams/6890-istanbul-basaksehir/logo.png"
+  },
+  {
+   "id": 10484,
+   "name": "Kasımpaşa",
+   "slug": "kasimpasa",
+   "folder": "teams/10484-kasimpasa",
+   "squad_size": 33,
+   "ovr_average": 63.5,
+   "potential_average": 67.4,
+   "logo": "teams/10484-kasimpasa/logo.png"
+  },
+  {
+   "id": 120,
+   "name": "Kocaelispor",
+   "slug": "kocaelispor",
+   "folder": "teams/120-kocaelispor",
+   "squad_size": 31,
+   "ovr_average": 63.8,
+   "potential_average": 67.0,
+   "logo": "teams/120-kocaelispor/logo.png"
+  },
+  {
+   "id": 2293,
+   "name": "Konyaspor",
+   "slug": "konyaspor",
+   "folder": "teams/2293-konyaspor",
+   "squad_size": 32,
+   "ovr_average": 64.6,
+   "potential_average": 68.2,
+   "logo": "teams/2293-konyaspor/logo.png"
+  },
+  {
+   "id": 152,
+   "name": "Samsunspor",
+   "slug": "samsunspor",
+   "folder": "teams/152-samsunspor",
+   "squad_size": 35,
+   "ovr_average": 63.9,
+   "potential_average": 68.0,
+   "logo": "teams/152-samsunspor/logo.png"
+  },
+  {
+   "id": 449,
+   "name": "Trabzonspor",
+   "slug": "trabzonspor",
+   "folder": "teams/449-trabzonspor",
+   "squad_size": 31,
+   "ovr_average": 71.0,
+   "potential_average": 73.4,
+   "logo": "teams/449-trabzonspor/logo.png"
+  }
+ ],
+ "transfer_update_2026_11_19": {
+  "date": "2026-11-19",
+  "kaynak": "FotMob güncel kadroları + transfer kayıtları (18 takım, 31.08.2026 sonrası hareketler)",
+  "ic_transfer": [
+   "Çağlar Söyüncü: Fenerbahçe → Çorum FK (04.09.2026)",
+   "Ümit Akdağ: Alanyaspor → Beşiktaş (04.09.2026)",
+   "Dilhan Demir: Gençlerbirliği → Amed SFK (06.02.2026, kaçmış olan)"
+  ],
+  "tff_1_lige_giden": 12,
+  "serbest_oyuncular": 3,
+  "lig_disi": 29,
+  "yeni_transfer": 28,
+  "not_belirsiz": "71 oyuncu FotMob güncel kadro listelerinde görünmüyor ancak transfer kaydı yok — kulüplerinde bırakıldı (genç oyuncu/liste dışı durumu olabilir)",
+  "id_notu": "Yeni transferlerin id alanı FotMob kimliğidir (transfermarkt_id null); paketin geri kalanı Transfermarkt kimliği kullanır",
+  "ovr_notu": "Yeni transferlerin OVR'ı paket içi MV→OVR medyan eğrisiyle hesaplandı (fc/fm/sm konsensüs verisi bulunamadı)",
+  "serbest_duzeltmesi": {
+   "date": "2026-11-19",
+   "note": "İlk geçişte 'serbest' işaretlenen 10 oyuncudan 7'si web doğrulamasında kulüplü çıktı ve yerlerine taşındı: Talisca → Al Jazira, Nelsson → FC Nordsjælland, Lundstram → Leicester City, Çalık → Fatsa Belediyespor (lig-dışı); Drăguș → Gaziantep FK (Trabzonspor'dan kiralık), Ștefan → Gaziantep FK (sözleşme yenileme, 30.06.2027), H. Yıldırım → Amed SFK (Özçamdibispor'a kiralık, kendi kulübü). Gerçekten kulüpsüz kalanlar: Keïta, Kyabou, Pazar."
+  },
+  "ovr_dengeleme": {
+   "date": "2026-11-19 (v3.1)",
+   "yontem": "oyun-içi OVR ovrl.js stat ağırlıklı hesabıyla hesaplandı; FC ratinginden >= 2 puan yüksek çıkan 7 oyuncunun statları oransal ölçeklendi, ovr alanları yeni değere eşitlendi (oyun ovr alanını değil statları hesaplar)",
+   "duzeltilen": [
+    "Davinson Sánchez 84→80 (FC 80)",
+    "Nathan Aké 84→80 (FC 80)",
+    "Milan Škriniar 85→81 (FC 81)",
+    "Jayden Oosterwolde 80→76 (FC 76)",
+    "Emmanuel Agbadou 80→77 (FC 77)",
+    "Leroy Sané 82→80 (FC 80)",
+    "Abdülkerim Bardakcı 81→79 (FC 79)"
+   ],
+   "dokunulmayanlar": "Salah/Vlahović/Fabinho (SM-konsensüs, FC verisi yok), Franculino (MV-tabanlı, FC verisi yok), fark ≤1 olanlar (yuvarlama payı)",
+   "not": "oyunda görünen OVR statlardan hesaplanır (player.ovr yalnız yedek); bu yüzden dengeleme statlara uygulandı"
+  }
+ }
+}

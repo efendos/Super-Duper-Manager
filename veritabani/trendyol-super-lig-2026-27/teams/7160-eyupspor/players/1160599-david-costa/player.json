@@ -1,0 +1,289 @@
+{
+ "id": 1160599,
+ "transfermarkt_id": 1160599,
+ "name": "David Costa",
+ "name_in_home_country": "David José Soares Oliveira Furtado Costa",
+ "slug": "david-costa",
+ "profile_url": "https://www.transfermarkt.com.tr/david-costa/profil/spieler/1160599",
+ "jersey_number": 8,
+ "position": "Orta Saha",
+ "position_detail": "On Numara",
+ "position_full": "Orta saha - On Numara",
+ "birth_date": "12.01.2004",
+ "birth_date_iso": "2004-01-12",
+ "age": 22,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 170,
+ "birthplace": "Lisboa, Portekiz",
+ "birthplace_city": "Lisboa",
+ "birthplace_country": "Portekiz",
+ "nationality": "Yeşil Burun Adaları",
+ "nationalities": [
+  "Yeşil Burun Adaları"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Eyüpspor",
+ "joined": "07.07.2026",
+ "joined_from": "SC União Torreense",
+ "transfer_fee": "300 bin €",
+ "contract_until": null,
+ "market_value_eur": 500000,
+ "agent": "Team of Future",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/1160599-1783424055.png?lm=4711",
+ "photo_file": "players/1160599-david-costa/photo.png",
+ "photo_path": "teams/7160-eyupspor/players/1160599-david-costa/photo.png",
+ "positions_playable": {
+  "primary": "Ofansif Orta Saha",
+  "primary_code": "CAM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "LM",
+    "position": "Sol Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "RM",
+    "position": "Sağ Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 5,
+    "code": "LW",
+    "position": "Sol Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "6 pozisyon >5 limiti; yalnız SM'in genel AM(RLC) etiketinden gelen kanatlardan RW çıkarıldı (FC kanat alt mevki vermiyor)."
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RW",
+    "CAM"
+   ],
+   "positions_raw": [
+    "AMR",
+    "AMC"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 2,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "CAM",
+   "alt_positions": [
+    "LM",
+    "RM",
+    "CM"
+   ],
+   "ovr": 60,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CAM",
+    "RW",
+    "LW"
+   ],
+   "positions_raw": "AM(RLC)",
+   "rating": 77,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 61,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 60,
+   "sm": 63
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 61,
+   "uzun_pas": 59,
+   "ara_pas": 70,
+   "sut": 63,
+   "bitiricilik": 62,
+   "kafa_vurusu": 54,
+   "vole": 58,
+   "dripling": 68,
+   "top_kontrolu": 65,
+   "ilk_dokunus": 64,
+   "calim": 54,
+   "top_kapma": 55,
+   "markaj": 56,
+   "ortalar": 58,
+   "duran_top": 73,
+   "korner": 54,
+   "penalti": 67
+  },
+  "fiziksel": {
+   "hiz": 61,
+   "hizlanma": 66,
+   "patlayici_guc": 63,
+   "dayaniklilik": 64,
+   "guc": 46,
+   "ziplama": 48,
+   "ceviklik": 68,
+   "denge": 62,
+   "reaksiyon": 65,
+   "esneklik": 63,
+   "koordinasyon": 65,
+   "hava_topu_gucu": 48,
+   "toparlanma": 59,
+   "sprint_dayanikliligi": 62,
+   "mucadele_gucu": 53,
+   "hava_mucadelesi": 42,
+   "vucut_kontrolu": 69
+  },
+  "mental": {
+   "pozisyon_alma": 59,
+   "oyun_gorusu": 68,
+   "karar_alma": 55,
+   "konsantrasyon": 57,
+   "sogukkanlilik": 57,
+   "agresiflik": 60,
+   "liderlik": 42,
+   "calisma_azmi": 51,
+   "cesaret": 66,
+   "takim_oyunu": 57,
+   "tutarlilik": 58,
+   "saha_okuma": 58,
+   "kararlilik": 56,
+   "bos_alan_bulma": 64,
+   "baski_yonetimi": 59,
+   "caliskanlik": 55,
+   "onsezi": 61
+  },
+  "meta": {
+   "anchor_ovr": 61,
+   "derived_ovr": 61,
+   "drift": 0,
+   "role_profile": "AM72+WM25+CM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 64,
+ "potential_detail": {
+  "age": 22,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 2,
+  "fm_pa_calibrated": 64,
+  "age_factor": 0.7,
+  "growth": 3.1,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (2★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 66,
+   "pozisyonlar": [
+    "CAM",
+    "CM"
+   ],
+   "aciklama": "Pas variety ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hücumcu Orta Saha",
+   "fm_role": "Attacking Midfielder",
+   "uyum": 66,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Son üçüncü bölgede gol pası ve şut arar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Serbest Rol",
+   "fm_role": "Trequartista",
+   "uyum": 66,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Serbest gezerek yaratıcılığını konuşturur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 56,
+  "uyum": 51,
+  "baski_direnci": 51,
+  "sadakat": 59,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

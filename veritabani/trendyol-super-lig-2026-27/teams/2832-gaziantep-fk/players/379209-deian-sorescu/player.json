@@ -1,0 +1,296 @@
+{
+ "id": 379209,
+ "transfermarkt_id": 379209,
+ "name": "Deian Sorescu",
+ "name_in_home_country": "Deian Cristian Sorescu",
+ "slug": "deian-sorescu",
+ "profile_url": "https://www.transfermarkt.com.tr/deian-sorescu/profil/spieler/379209",
+ "jersey_number": 18,
+ "position": "Bek",
+ "position_detail": "Sağ Bek",
+ "position_full": "Defans - Sağ Bek",
+ "birth_date": "29.08.1997",
+ "birth_date_iso": "1997-08-29",
+ "age": 28,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 175,
+ "birthplace": "Moldova Nouă, Romanya",
+ "birthplace_city": "Moldova Nouă",
+ "birthplace_country": "Romanya",
+ "nationality": "Romanya",
+ "nationalities": [
+  "Romanya"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Gaziantep FK",
+ "joined": "10.08.2024",
+ "joined_from": "Raków Częstochowa",
+ "transfer_fee": "700 bin €",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 1500000,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/379209-1725479961.jpg?lm=4711",
+ "photo_file": "players/379209-deian-sorescu/photo.png",
+ "photo_path": "teams/2832-gaziantep-fk/players/379209-deian-sorescu/photo.png",
+ "positions_playable": {
+  "primary": "Sağ Orta Saha",
+  "primary_code": "RM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "RM",
+    "position": "Sağ Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "RW",
+    "position": "Sağ Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "RB",
+    "position": "Sağ Bek",
+    "category": "Bek",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "RWB",
+    "position": "Sağ Kanat Beki",
+    "category": "Bek",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 5,
+    "code": "CDM",
+    "position": "Ön Libero",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "6→5 pozisyon; kanat/bek oyuncusuna uymayan CAM çıkarıldı (yalnızca SM AM(RLC) merkez okumasından geliyor)."
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RWB",
+    "RM",
+    "RW"
+   ],
+   "positions_raw": [
+    "WBR",
+    "MR",
+    "AMR"
+   ],
+   "ca": 115,
+   "pa": 116,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "RM",
+   "alt_positions": [
+    "RB",
+    "RW"
+   ],
+   "ovr": 69,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "RB",
+    "CDM",
+    "RM",
+    "CAM",
+    "RW",
+    "LW"
+   ],
+   "positions_raw": "D,DM,M(R),AM(RLC)",
+   "rating": 83,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 69,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 69,
+   "fm": 67.9,
+   "sm": 69.7
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 69,
+   "uzun_pas": 62,
+   "ara_pas": 67,
+   "sut": 65,
+   "bitiricilik": 68,
+   "kafa_vurusu": 61,
+   "vole": 55,
+   "dripling": 74,
+   "top_kontrolu": 72,
+   "ilk_dokunus": 74,
+   "calim": 59,
+   "top_kapma": 74,
+   "markaj": 71,
+   "ortalar": 77,
+   "duran_top": 58,
+   "korner": 60,
+   "penalti": 55
+  },
+  "fiziksel": {
+   "hiz": 74,
+   "hizlanma": 76,
+   "patlayici_guc": 69,
+   "dayaniklilik": 73,
+   "guc": 66,
+   "ziplama": 62,
+   "ceviklik": 77,
+   "denge": 75,
+   "reaksiyon": 70,
+   "esneklik": 62,
+   "koordinasyon": 65,
+   "hava_topu_gucu": 63,
+   "toparlanma": 69,
+   "sprint_dayanikliligi": 72,
+   "mucadele_gucu": 68,
+   "hava_mucadelesi": 62,
+   "vucut_kontrolu": 71
+  },
+  "mental": {
+   "pozisyon_alma": 66,
+   "oyun_gorusu": 69,
+   "karar_alma": 69,
+   "konsantrasyon": 70,
+   "sogukkanlilik": 67,
+   "agresiflik": 59,
+   "liderlik": 64,
+   "calisma_azmi": 71,
+   "cesaret": 65,
+   "takim_oyunu": 69,
+   "tutarlilik": 71,
+   "saha_okuma": 65,
+   "kararlilik": 68,
+   "bos_alan_bulma": 75,
+   "baski_yonetimi": 64,
+   "caliskanlik": 73,
+   "onsezi": 69
+  },
+  "meta": {
+   "anchor_ovr": 69,
+   "derived_ovr": 69,
+   "drift": 0,
+   "role_profile": "WM72+W18+FB7+WB3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 69,
+ "potential_detail": {
+  "age": 28,
+  "method": "fm_pa",
+  "fm_pa": 116,
+  "fm_pa_calibrated": 68.2,
+  "age_factor": 0.15,
+  "growth": -0.1,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Kat Eden Bek",
+   "fm_role": "Wing-Back",
+   "uyum": 74,
+   "pozisyonlar": [
+    "RB",
+    "RWB"
+   ],
+   "aciklama": "Kanattan sürekli bindirme yapar, ortalar çalar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "İçe Kat Eden Bek",
+   "fm_role": "Inverted Wing-Back",
+   "uyum": 71,
+   "pozisyonlar": [
+    "RB",
+    "RWB"
+   ],
+   "aciklama": "Orta sahaya kat edip pas trafiğine girer",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box Midfielder",
+   "uyum": 71,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "İki yönde de sahayı baştan sona koşar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 59,
+  "uyum": 65,
+  "baski_direnci": 51,
+  "sadakat": 63,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

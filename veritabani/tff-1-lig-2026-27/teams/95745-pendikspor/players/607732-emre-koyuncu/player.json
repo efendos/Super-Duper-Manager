@@ -1,0 +1,226 @@
+{
+ "id": 607732,
+ "fotmob_id": 607732,
+ "name": "Emre Koyuncu",
+ "name_in_home_country": null,
+ "slug": "emre-koyuncu",
+ "profile_url": "https://www.fotmob.com/players/607732/emre-koyuncu",
+ "jersey_number": 30,
+ "position": "Kaleci",
+ "position_detail": "Kaleci",
+ "position_full": "Kaleci",
+ "birth_date": "04.02.1996",
+ "birth_date_iso": "1996-02-04",
+ "age": 30,
+ "height_cm": 187,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Pendikspor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2027",
+ "market_value_eur": 72132,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/607732.png",
+ "photo_file": "players/607732-emre-koyuncu/photo.webp",
+ "photo_path": "teams/95745-pendikspor/players/607732-emre-koyuncu/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Kaleci",
+  "primary_code": "GK",
+  "primary_category": "Kaleci",
+  "confidence": "orta",
+  "sources_count": 1,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "GK",
+    "position": "Kaleci",
+    "category": "Kaleci",
+    "sources": [
+     "FotMob"
+    ]
+   }
+  ],
+  "note": "Sınırlı süre: birincil mevki FotMob verisinden, alternatifler türetme"
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "GK"
+   ],
+   "positions_raw": [
+    "Keeper"
+   ],
+   "minutes_played": 180,
+   "matches_played": 2,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 54,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 72132,
+   "dakika": 180,
+   "yas": 30
+  },
+  "anchor": 54,
+  "derived": 63.6,
+  "drift": 9.6,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "goalkeeper",
+  "count": 50,
+  "meta": {
+   "anchor_ovr": 54,
+   "derived_ovr": 63.6,
+   "drift": 9.6,
+   "role_profile": "GK54",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 47,
+   "uzun_degaj": 61,
+   "degaj_isabeti": 63,
+   "oyun_kurma": 55,
+   "top_tutma": 69,
+   "kurtaris": 63,
+   "refleks_kurtaris": 57,
+   "cizgi_kurtarisi": 63,
+   "duran_top_kurtarma": 53,
+   "penalti_kurtarma": 56,
+   "top_kapma": 54,
+   "markaj": 53,
+   "yumruklama": 61,
+   "ortalar_hakimiyeti": 59,
+   "ilk_dokunus": 53,
+   "top_kontrolu": 46
+  },
+  "fiziksel": {
+   "hiz": 46,
+   "hizlanma": 48,
+   "patlayici_guc": 51,
+   "dayaniklilik": 48,
+   "guc": 56,
+   "ziplama": 56,
+   "ceviklik": 52,
+   "denge": 47,
+   "reaksiyon": 62,
+   "esneklik": 61,
+   "koordinasyon": 48,
+   "hava_topu_gucu": 53,
+   "toparlanma": 56,
+   "sprint_dayanikliligi": 49,
+   "mucadele_gucu": 51,
+   "hava_mucadelesi": 57,
+   "vucut_kontrolu": 47
+  },
+  "mental": {
+   "pozisyon_alma": 66,
+   "oyun_gorusu": 48,
+   "karar_alma": 53,
+   "konsantrasyon": 58,
+   "sogukkanlilik": 61,
+   "agresiflik": 53,
+   "liderlik": 60,
+   "calisma_azmi": 51,
+   "caliskanlik": 50,
+   "cesaret": 65,
+   "defans_orgutleme": 56,
+   "tutarlilik": 55,
+   "saha_okuma": 48,
+   "kararlilik": 55,
+   "cikis_zamanlamasi": 66,
+   "baski_yonetimi": 53,
+   "onsezi": 51
+  }
+ },
+ "potential": 54,
+ "potential_detail": {
+  "age": 30,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 0,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Çizgi Kalecisi",
+   "fm_role": "Shot Stopper (GK)",
+   "uyum": 63,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Çizgide refleksle kurtarır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hava Hakimi Kaleci",
+   "fm_role": "Aerial Keeper (GK)",
+   "uyum": 61,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Toplu havada hakim",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Ayaklı Kaleci",
+   "fm_role": "Ball Playing Keeper (GK)",
+   "uyum": 57,
+   "pozisyonlar": [
+    "GK"
+   ],
+   "aciklama": "Ayaktopuyla oyun kurar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 65,
+  "uyum": 61,
+  "baski_direnci": 57,
+  "sadakat": 60,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

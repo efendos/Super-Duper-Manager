@@ -1,0 +1,270 @@
+{
+ "id": 542469,
+ "transfermarkt_id": 542469,
+ "name": "Lumbardh Dellova",
+ "name_in_home_country": null,
+ "slug": "lumbardh-dellova",
+ "profile_url": "https://www.transfermarkt.com.tr/lumbardh-dellova/profil/spieler/542469",
+ "jersey_number": 5,
+ "position": "Stoper",
+ "position_detail": "Stoper",
+ "position_full": "Defans - Stoper",
+ "birth_date": "01.01.1999",
+ "birth_date_iso": "1999-01-01",
+ "age": 27,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 187,
+ "birthplace": "Krushë e Madhe, Rahovec, Jugoslavia (Republik)",
+ "birthplace_city": "Krushë e Madhe, Rahovec",
+ "birthplace_country": "Jugoslavia (Republik)",
+ "nationality": "Kosova",
+ "nationalities": [
+  "Kosova"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Amed SK",
+ "joined": "10.07.2026",
+ "joined_from": "CSKA Sofia",
+ "transfer_fee": "950 bin €",
+ "contract_until": "30.06.2029",
+ "market_value_eur": 1500000,
+ "agent": "Prospects",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/542469-1783934330.png?lm=4711",
+ "photo_file": "players/542469-lumbardh-dellova/photo.png",
+ "photo_path": "teams/12382-amed-sfk/players/542469-lumbardh-dellova/photo.png",
+ "positions_playable": {
+  "primary": "Stoper",
+  "primary_code": "CB",
+  "primary_category": "Stoper",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sağ Bek",
+    "code": "RB",
+    "category": "Bek",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RB",
+    "CB",
+    "CDM"
+   ],
+   "positions_raw": [
+    "DR",
+    "DC",
+    "DM"
+   ],
+   "ca": 116,
+   "pa": 126,
+   "ca_stars": null,
+   "kaynak": "oyuncu sayfası (FM26, eski kulüp: CSKA Sofia)"
+  },
+  "fc": {
+   "position": "CB",
+   "alt_positions": [],
+   "ovr": 69,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CB"
+   ],
+   "positions_raw": "D(C)",
+   "rating": 82,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 73,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 69,
+   "fm": 68.3,
+   "sm": 68.5
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 65,
+   "uzun_pas": 68,
+   "ara_pas": 56,
+   "sut": 41,
+   "bitiricilik": 43,
+   "kafa_vurusu": 81,
+   "vole": 51,
+   "dripling": 51,
+   "top_kontrolu": 71,
+   "ilk_dokunus": 70,
+   "calim": 54,
+   "top_kapma": 77,
+   "markaj": 83,
+   "ortalar": 57,
+   "duran_top": 60,
+   "korner": 56,
+   "penalti": 50
+  },
+  "fiziksel": {
+   "hiz": 68,
+   "hizlanma": 64,
+   "patlayici_guc": 74,
+   "dayaniklilik": 78,
+   "guc": 72,
+   "ziplama": 79,
+   "ceviklik": 69,
+   "denge": 66,
+   "reaksiyon": 66,
+   "esneklik": 64,
+   "koordinasyon": 66,
+   "hava_topu_gucu": 76,
+   "toparlanma": 73,
+   "sprint_dayanikliligi": 73,
+   "mucadele_gucu": 73,
+   "hava_mucadelesi": 88,
+   "vucut_kontrolu": 68
+  },
+  "mental": {
+   "pozisyon_alma": 77,
+   "oyun_gorusu": 62,
+   "karar_alma": 71,
+   "konsantrasyon": 74,
+   "sogukkanlilik": 65,
+   "agresiflik": 51,
+   "liderlik": 62,
+   "calisma_azmi": 73,
+   "cesaret": 62,
+   "takim_oyunu": 68,
+   "tutarlilik": 57,
+   "saha_okuma": 74,
+   "kararlilik": 73,
+   "bos_alan_bulma": 54,
+   "baski_yonetimi": 67,
+   "caliskanlik": 72,
+   "onsezi": 77
+  },
+  "meta": {
+   "anchor_ovr": 69,
+   "derived_ovr": 68.8,
+   "drift": -0.2,
+   "role_profile": "CB74+FB19+DM7",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 70,
+ "potential_detail": {
+  "age": 27,
+  "method": "fm_pa",
+  "fm_pa": 126,
+  "fm_pa_calibrated": 72,
+  "age_factor": 0.3,
+  "growth": 0.9,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense Centre-Back",
+   "uyum": 76,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Düello ve hava toplarında fiziksel üstünlük",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Konumcu Stoper",
+   "fm_role": "Positional Defender",
+   "uyum": 75,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Yer tutuşu ve saha okumayla pozisyonları kapatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Savunmacı Bek",
+   "fm_role": "Defensive Full-Back",
+   "uyum": 75,
+   "pozisyonlar": [
+    "RB"
+   ],
+   "aciklama": "Önce savunma: kanatını kapatır, az risk alır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 61,
+  "uyum": 54,
+  "baski_direnci": 60,
+  "sadakat": 51,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

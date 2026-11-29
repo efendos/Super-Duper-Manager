@@ -1,0 +1,200 @@
+{
+ "id": 1327848,
+ "fotmob_id": 1327848,
+ "transfermarkt_id": null,
+ "name": "Feyttullah Gürlük",
+ "name_in_home_country": null,
+ "slug": "feyttullah-gurluk",
+ "profile_url": "https://www.fotmob.com/players/1327848/feyttullah-gurluk",
+ "jersey_number": 17,
+ "position": "Orta Saha",
+ "position_detail": "Orta Saha Sol",
+ "position_full": "Orta Saha - Orta Saha Sol",
+ "birth_date": "15.10.2003",
+ "birth_date_iso": "2003-10-15",
+ "age": 22,
+ "height_cm": 180,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Çorum FK",
+ "joined": "08.07.2026",
+ "joined_from": "Free agent",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2028",
+ "market_value_eur": 1166648,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/1327848.png",
+ "photo_file": "players/1327848-feyttullah-gurluk/photo.webp",
+ "photo_path": "teams/37951-corum-fk/players/1327848-feyttullah-gurluk/photo.webp",
+ "transfer_update": "19.11.2026 güncellemesi: Free agent kulübünden transfer edildi — kaynak: FotMob; bio/piyasa değeri FotMob, stat motoru paket motoru",
+ "positions_playable": {
+  "primary": "Orta Saha Sol",
+  "primary_code": "LM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Orta Saha Sol",
+    "code": "LM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "FM"
+    ]
+   }
+  ],
+  "note": "Yeni transfer — mevki kaynağı yalnızca FotMob"
+ },
+ "source_positions": {
+  "raw": [
+   "LM",
+   "LW"
+  ],
+  "mapped": [
+   "LM",
+   "LW"
+  ]
+ },
+ "ovr": 68,
+ "ovr_detail": {
+  "method": "piyasa değeri → OVR (SL paketi iç kalibrasyonu — fc/fm/sm konsensüsü yeni transferlerde uygulanamadı)",
+  "components": {
+   "piyasa_degeri": 1166648,
+   "kaynak": "FotMob marketValues"
+  },
+  "scale": "40-99",
+  "kaynak": "SL paketi iç kalibrasyon eğrisi (564 oyuncunun MV→OVR medyanları)"
+ },
+ "stats": {
+  "template": "outfield",
+  "meta": {
+   "anchor_ovr": 68,
+   "derived_ovr": 76.4,
+   "drift": 8.4,
+   "role_profile": "LM68",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması (paket motoru)"
+  },
+  "count": 51,
+  "teknik": {
+   "pas": 71,
+   "uzun_pas": 70,
+   "ara_pas": 61,
+   "sut": 59,
+   "bitiricilik": 61,
+   "kafa_vurusu": 70,
+   "vole": 72,
+   "dripling": 70,
+   "top_kontrolu": 72,
+   "ilk_dokunus": 72,
+   "calim": 80,
+   "top_kapma": 62,
+   "markaj": 64,
+   "ortalar": 84,
+   "duran_top": 56,
+   "korner": 54,
+   "penalti": 73
+  },
+  "fiziksel": {
+   "hiz": 77,
+   "hizlanma": 75,
+   "patlayici_guc": 73,
+   "dayaniklilik": 73,
+   "guc": 65,
+   "ziplama": 63,
+   "ceviklik": 71,
+   "denge": 65,
+   "reaksiyon": 62,
+   "esneklik": 73,
+   "koordinasyon": 59,
+   "hava_topu_gucu": 64,
+   "toparlanma": 66,
+   "sprint_dayanikliligi": 66,
+   "mucadele_gucu": 66,
+   "hava_mucadelesi": 57,
+   "vucut_kontrolu": 60
+  },
+  "mental": {
+   "pozisyon_alma": 62,
+   "oyun_gorusu": 67,
+   "karar_alma": 69,
+   "konsantrasyon": 65,
+   "sogukkanlilik": 57,
+   "agresiflik": 52,
+   "liderlik": 61,
+   "calisma_azmi": 68,
+   "caliskanlik": 75,
+   "cesaret": 52,
+   "takim_oyunu": 64,
+   "tutarlilik": 59,
+   "saha_okuma": 62,
+   "kararlilik": 59,
+   "bos_alan_bulma": 60,
+   "baski_yonetimi": 74,
+   "onsezi": 65
+  }
+ },
+ "potential": 73,
+ "potential_detail": {
+  "age": 22,
+  "method": "yaş eğrisi + süre sinyali (deterministik) — paket motoru",
+  "growth": 5
+ },
+ "gizli_statlar": {
+  "profesyonellik": 50,
+  "uyum": 62,
+  "baski_direnci": 50,
+  "sadakat": 56,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "playstyles": {
+  "rozetler": [
+   "Hız Ustası",
+   "Teknik Çalım",
+   "Kırbaç Ortası"
+  ],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi yeni transferlerde mevcut değil"
+ },
+ "specialist_roles": [],
+ "age_reference_date": "2026-08-28"
+}

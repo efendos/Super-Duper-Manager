@@ -1,0 +1,234 @@
+{
+ "id": 1507603,
+ "fotmob_id": 1507603,
+ "name": "Muhamed Buljubašić",
+ "name_in_home_country": null,
+ "slug": "muhamed-buljubasic",
+ "profile_url": "https://www.fotmob.com/players/1507603/muhamed-buljubasic",
+ "jersey_number": 20,
+ "position": "Orta Saha",
+ "position_detail": "Ön Libero",
+ "position_full": "Orta Saha - Ön Libero",
+ "birth_date": "04.07.2004",
+ "birth_date_iso": "2004-07-04",
+ "age": 22,
+ "height_cm": 180,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Bosna-Hersek",
+ "nationalities": [
+  "Bosna-Hersek"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Esenler Erokspor",
+ "joined": "05.08.2026",
+ "joined_from": "Rizespor",
+ "transfer_fee": null,
+ "contract_until": "30.06.2028",
+ "market_value_eur": 1020569,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/1507603.png",
+ "photo_file": "players/1507603-muhamed-buljubasic/photo.webp",
+ "photo_path": "teams/863838-esenler-erokspor/players/1507603-muhamed-buljubasic/photo.webp",
+ "age_reference_date": "2026-08-31",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CDM",
+    "position": "Ön Libero",
+    "category": "Orta Saha",
+    "sources": [
+     "FotMob"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "türetme (mevki akrabalığı)"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fotmob": {
+   "positions": [
+    "DM",
+    "RM",
+    "LM",
+    "AM",
+    "RW"
+   ],
+   "positions_raw": [
+    "Defensive Midfielder",
+    "Right Midfielder",
+    "Left Midfielder",
+    "Attacking Midfielder",
+    "Right Winger"
+   ],
+   "minutes_played": 316,
+   "matches_played": 7,
+   "rating": null,
+   "kaynak": "FotMob (takım istatistikleri + oyuncu profili)"
+  }
+ },
+ "ovr": 67,
+ "ovr_detail": {
+  "method": "piyasa değeri (FotMob/scisports) + yaş düzeltmesi",
+  "components": {
+   "piyasa_degeri": 1020569,
+   "dakika": 316,
+   "yas": 22
+  },
+  "anchor": 67,
+  "derived": 73.4,
+  "drift": 6.4,
+  "scale": "40-99",
+  "kaynak": "FotMob piyasa değeri (scisports) tabanlı kalibrasyon; FM ölçek disiplini (L = OVR/5)"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 51,
+  "meta": {
+   "anchor_ovr": 67,
+   "derived_ovr": 73.4,
+   "drift": 6.4,
+   "role_profile": "DM67+WM80",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü (tohum = fotmob ID); OVR çapasına uzlaştırıldı; üst uç sıkıştırması; karakter statları (agresiflik/liderlik/cesaret) mutlak tabanda",
+   "calibration": "1. Lig kalibrasyonu v2 (yükseltilmiş): piyasa değeri → OVR parça-bölümlü log dönüşümü (50k→51.5, 100k→55, 200k→58.5, 500k→63, 1M→66.5, 3M→72); Süper Lig ortalamasının ~5 puan altında"
+  },
+  "teknik": {
+   "pas": 73,
+   "uzun_pas": 74,
+   "ara_pas": 60,
+   "sut": 53,
+   "bitiricilik": 48,
+   "kafa_vurusu": 63,
+   "vole": 61,
+   "dripling": 63,
+   "top_kontrolu": 58,
+   "ilk_dokunus": 69,
+   "calim": 66,
+   "top_kapma": 71,
+   "markaj": 70,
+   "ortalar": 74,
+   "duran_top": 69,
+   "korner": 65,
+   "penalti": 53
+  },
+  "fiziksel": {
+   "hiz": 73,
+   "hizlanma": 62,
+   "patlayici_guc": 67,
+   "dayaniklilik": 64,
+   "guc": 66,
+   "ziplama": 63,
+   "ceviklik": 64,
+   "denge": 65,
+   "reaksiyon": 65,
+   "esneklik": 71,
+   "koordinasyon": 64,
+   "hava_topu_gucu": 67,
+   "toparlanma": 69,
+   "sprint_dayanikliligi": 64,
+   "mucadele_gucu": 74,
+   "hava_mucadelesi": 68,
+   "vucut_kontrolu": 63
+  },
+  "mental": {
+   "pozisyon_alma": 81,
+   "oyun_gorusu": 65,
+   "karar_alma": 66,
+   "konsantrasyon": 72,
+   "sogukkanlilik": 74,
+   "agresiflik": 68,
+   "liderlik": 49,
+   "calisma_azmi": 72,
+   "caliskanlik": 70,
+   "cesaret": 60,
+   "takim_oyunu": 60,
+   "tutarlilik": 59,
+   "saha_okuma": 69,
+   "kararlilik": 62,
+   "bos_alan_bulma": 59,
+   "baski_yonetimi": 57,
+   "onsezi": 69
+  }
+ },
+ "potential": 73,
+ "potential_detail": {
+  "age": 22,
+  "method": "yaş eğrisi + süre sinyali (deterministik)",
+  "growth": 6,
+  "kaynak": "hesaplanmış — FM PA kaynağı yok (1. Lig paketi)",
+  "age_factor_note": "≤21 yüksek büyüme, 30+ sıfır; kalecilerde +4 yıl kayma"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi bu paket için mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box (CM)",
+   "uyum": 70,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "İki kutu arasında kesintisiz çalışır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 67,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Pas çeşitliliği ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 63,
+  "uyum": 68,
+  "baski_direnci": 49,
+  "sadakat": 49,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

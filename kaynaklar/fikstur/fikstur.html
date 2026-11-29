@@ -1,0 +1,63 @@
+<!-- ============================================================
+     FİKSTÜR EKRANI (Task 45) — kaynaklar/fikstur/fikstur.html
+     main.js → fikstur-data.js → fikstur.js sırasıyla yüklenir.
+     file:// modunda fikstur.js içindeki FX_MARKUP_FALLBACK kullanılır
+     (bu dosyanın birebir kopyası — değiştirirsen JS'i de senkronla).
+     Bölümler: MAÇLARIMIZ (Kulübüm / Tüm Lig) · LİG TABLOSU
+     Kulüp ismine tıklayınca kulüp profili açılır (main.js openTeam).
+     ============================================================ -->
+<section id="fixtureScreen" class="screen setup-screen">
+  <header class="sub-header">
+    <button id="fxBack" class="back-btn" aria-label="Geri dön">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+    </button>
+    <h2 class="sub-title">FİKSTÜR</h2>
+    <span id="fxHeadDate" class="fx-head-date" data-tip="OYUN TARİHİ\nFikstür bu takvime göre akar — İLERLE'ye bastıkça maçlar yaklaşır.">-</span>
+  </header>
+
+  <div class="fx-wrap">
+    <div class="fx-country-row" id="fxCountryRow">
+      <img class="fx-country-flag" src="kaynaklar/bayraklar/tr.svg" alt="TR" draggable="false">
+      <span class="fx-country-name">TÜRKİYE</span>
+    </div>
+
+    <div class="fx-tabs" role="tablist" aria-label="Fikstür bölümleri">
+      <button type="button" id="fxTabMac" class="fx-tab on" data-tip="MAÇLARIMIZ\nKulübünün lig fikstürü — hafta hafta tarih ve saatlerle.">MAÇLARIMIZ</button>
+      <button type="button" id="fxTabTablo" class="fx-tab" data-tip="LİG TABLOSU\nPuan durumu — sezon 0 puandan başlar, henüz hiçbir maç oynanmadı.">LİG TABLOSU</button>
+      <button type="button" id="fxTabKupa" class="fx-tab" style="display:none" data-tip="HAZIRLIK KUPASI\nSezon önü turnuvası — puan durumu ve 5 maç günü. Turnuva bitince kaybolur.">HAZIRLIK KUPASI</button>
+    </div>
+
+    <div class="fx-scope-row" id="fxScopeRow">
+      <div class="fx-scope-toggle">
+        <button type="button" id="fxScopeMine" class="fx-scope-btn on" data-tip="KULÜBÜM\nSadece kendi kulübünün fikstürü — navigatörden bağımsız, daima bize kilitli.">KULÜBÜM</button>
+        <button type="button" id="fxScopeAll" class="fx-scope-btn" data-tip="TÜM LİG\nGezginde seçili ligdeki bütün kulüplerin maçları hafta hafta.">TÜM LİG</button>
+      </div>
+      <span id="fxLiveTag" class="fx-live-tag" style="display:none">CANLI VERİ</span>
+    </div>
+
+    <div id="fxScroll" class="scroll-view fx-scroll">
+      <div class="scroll-content fx-content">
+        <div id="fxMacList" class="fx-mac-list"></div>
+        <div id="fxTabloList" class="fx-tablo-list" style="display:none"></div>
+        <div id="fxKupaList" class="fx-kupa-list" style="display:none"></div>
+      </div>
+      <div class="scrollbar"><div id="fxThumb" class="scrollbar-thumb"></div></div>
+    </div>
+
+    <div class="fx-lig-nav" id="fxLigNav">
+      <button type="button" id="fxNavPrev" class="fx-nav-btn" aria-label="Yukarı lig" data-tip="YUKARI LİG\nSola bas: bir üst lige (kademede yukarı) geçer.">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+      <div class="fx-nav-center">
+        <img id="fxNavLogo" src="" alt="" draggable="false">
+        <span id="fxNavName">—</span>
+      </div>
+      <button type="button" id="fxNavNext" class="fx-nav-btn" aria-label="Aşağı lig" data-tip="AŞAĞI LİG\nSağa bas: bir alt lige (kademede aşağı) veya sonraki gruba geçer.">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+  </div>
+</section>

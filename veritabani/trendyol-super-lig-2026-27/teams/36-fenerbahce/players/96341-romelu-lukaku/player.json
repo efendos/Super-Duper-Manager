@@ -1,0 +1,277 @@
+{
+ "id": 96341,
+ "transfermarkt_id": 96341,
+ "name": "Romelu Lukaku",
+ "name_in_home_country": "Romelu Menama Lukaku Bolingoli",
+ "slug": "romelu-lukaku",
+ "profile_url": "https://www.transfermarkt.com.tr/romelu-lukaku/profil/spieler/96341",
+ "jersey_number": 9,
+ "position": "Forvet",
+ "position_detail": "Santrafor",
+ "position_full": "Forvet - Santrafor",
+ "birth_date": "13.05.1993",
+ "birth_date_iso": "1993-05-13",
+ "age": 33,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 190,
+ "birthplace": "Antwerpen, Belçika",
+ "birthplace_city": "Antwerpen",
+ "birthplace_country": "Belçika",
+ "nationality": "Belçika",
+ "nationalities": [
+  "Belçika"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Fenerbahçe SK",
+ "joined": "12.08.2026",
+ "joined_from": "SSC Napoli",
+ "transfer_fee": "6.00 mil. €",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 6000000,
+ "agent": "TEAM LUKAKU",
+ "outfitter": "Nike",
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "1 yıl uzatma",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/96341-1661780981.jpg?lm=4711",
+ "photo_file": "players/96341-romelu-lukaku/photo.png",
+ "photo_path": "teams/36-fenerbahce/players/96341-romelu-lukaku/photo.png",
+ "positions_playable": {
+  "primary": "Santrafor",
+  "primary_code": "ST",
+  "primary_category": "Forvet",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": [
+    "ST"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 3,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "ST",
+   "alt_positions": [],
+   "ovr": 82,
+   "kaynak": "eski kulüp EA sayfası (SSC Napoli) — EA FC 27"
+  },
+  "sm": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": "F(C)",
+   "rating": 90,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 80,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 82,
+   "sm": 80.3
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 82,
+   "uzun_pas": 56,
+   "ara_pas": 68,
+   "sut": 87,
+   "bitiricilik": 92,
+   "kafa_vurusu": 90,
+   "vole": 90,
+   "dripling": 68,
+   "top_kontrolu": 88,
+   "ilk_dokunus": 91,
+   "calim": 69,
+   "top_kapma": 62,
+   "markaj": 61,
+   "ortalar": 63,
+   "duran_top": 82,
+   "korner": 55,
+   "penalti": 91
+  },
+  "fiziksel": {
+   "hiz": 76,
+   "hizlanma": 76,
+   "patlayici_guc": 87,
+   "dayaniklilik": 67,
+   "guc": 84,
+   "ziplama": 74,
+   "ceviklik": 79,
+   "denge": 87,
+   "reaksiyon": 78,
+   "esneklik": 83,
+   "koordinasyon": 90,
+   "hava_topu_gucu": 86,
+   "toparlanma": 84,
+   "sprint_dayanikliligi": 76,
+   "mucadele_gucu": 82,
+   "hava_mucadelesi": 88,
+   "vucut_kontrolu": 91
+  },
+  "mental": {
+   "pozisyon_alma": 64,
+   "oyun_gorusu": 66,
+   "karar_alma": 85,
+   "konsantrasyon": 83,
+   "sogukkanlilik": 78,
+   "agresiflik": 62,
+   "liderlik": 66,
+   "calisma_azmi": 78,
+   "cesaret": 52,
+   "takim_oyunu": 72,
+   "tutarlilik": 70,
+   "saha_okuma": 69,
+   "kararlilik": 77,
+   "bos_alan_bulma": 80,
+   "baski_yonetimi": 83,
+   "caliskanlik": 73,
+   "onsezi": 69
+  },
+  "meta": {
+   "anchor_ovr": 82,
+   "derived_ovr": 80.7,
+   "drift": -1.3,
+   "role_profile": "ST100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 82,
+ "potential_detail": {
+  "age": 33,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 4,
+  "fm_pa_calibrated": 90,
+  "age_factor": 0.05,
+  "growth": 0.2,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (4★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Zayıf Ayak 4★",
+    "ea_playstyle": "Weak Foot",
+    "aciklama": "EA FC 27 zayıf ayak yıldızı",
+    "kaynak": "eski kulüp EA sayfası (SSC Napoli)"
+   },
+   {
+    "ad": "Klinik Bitirici",
+    "ea_playstyle": "Clinical Finisher",
+    "aciklama": "Kaleye yakın pozisyonlarda soğukkanlı",
+    "kaynak": "çıkarım (stat eşiği)"
+   },
+   {
+    "ad": "Sert Şut",
+    "ea_playstyle": "Power Shot",
+    "aciklama": "Güçlü şutlar çeker",
+    "kaynak": "çıkarım (stat eşiği)"
+   },
+   {
+    "ad": "Kırıkkalem Vuruş",
+    "ea_playstyle": "Finesse Shot",
+    "aciklama": "İçiyle isabetli vuruş",
+    "kaynak": "çıkarım (stat eşiği)"
+   },
+   {
+    "ad": "Ölü Top Ustası",
+    "ea_playstyle": "Dead Ball",
+    "aciklama": "Duran toplarda tehlikeli",
+    "kaynak": "çıkarım (stat eşiği)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 4,
+   "foot": null,
+   "kaynak": "eski kulüp EA sayfası (SSC Napoli)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward",
+   "uyum": 86,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Sürekli gol pozisyonu arayan, hatırlı bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hedef Adam",
+   "fm_role": "Target Forward",
+   "uyum": 85,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Uzun toplarda göğüsleyip topu tutar, ekibe katılır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Akan Forvet",
+   "fm_role": "Poacher",
+   "uyum": 82,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Altıpas içinde pozisyon kokar, tek dokunuşla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 65,
+  "uyum": 66,
+  "baski_direnci": 55,
+  "sadakat": 59,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

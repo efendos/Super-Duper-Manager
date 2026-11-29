@@ -1,0 +1,255 @@
+{
+ "id": 1015829,
+ "transfermarkt_id": 1015829,
+ "name": "Tuğra Turhan",
+ "name_in_home_country": "Emir Tuğra Turhan",
+ "slug": "tugra-turhan",
+ "profile_url": "https://www.transfermarkt.com.tr/tugra-turhan/profil/spieler/1015829",
+ "jersey_number": 83,
+ "position": "Forvet",
+ "position_detail": "Santrafor",
+ "position_full": "Forvet - Santrafor",
+ "birth_date": "09.08.2007",
+ "birth_date_iso": "2007-08-09",
+ "age": 19,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 175,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "İstanbul Başakşehir FK",
+ "joined": "01.07.2026",
+ "joined_from": "Başakşehir FK U19",
+ "transfer_fee": null,
+ "contract_until": "30.06.2028",
+ "market_value_eur": 500000,
+ "agent": "THE·TEAM",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/1015829-1738761994.jpg?lm=4711",
+ "photo_file": "players/1015829-tugra-turhan/photo.png",
+ "photo_path": "teams/6890-istanbul-basaksehir/players/1015829-tugra-turhan/photo.png",
+ "positions_playable": {
+  "primary": "Santrafor",
+  "primary_code": "ST",
+  "primary_category": "Forvet",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sağ Kanat",
+    "code": "RW",
+    "category": "Kanat",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": [
+    "ST"
+   ],
+   "ca": 100,
+   "pa": 138,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "sm": {
+   "positions": [
+    "RW",
+    "LW",
+    "ST"
+   ],
+   "positions_raw": "AM(RL),F(RLC)",
+   "rating": 73,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 61,
+ "ovr_detail": {
+  "method": "FM+SM konsensüs",
+  "components": {
+   "fm": 63.1,
+   "sm": 59.7
+  },
+  "weights": {
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 59,
+   "uzun_pas": 47,
+   "ara_pas": 62,
+   "sut": 73,
+   "bitiricilik": 72,
+   "kafa_vurusu": 67,
+   "vole": 67,
+   "dripling": 64,
+   "top_kontrolu": 70,
+   "ilk_dokunus": 72,
+   "calim": 61,
+   "top_kapma": 47,
+   "markaj": 37,
+   "ortalar": 59,
+   "duran_top": 69,
+   "korner": 46,
+   "penalti": 65
+  },
+  "fiziksel": {
+   "hiz": 73,
+   "hizlanma": 66,
+   "patlayici_guc": 73,
+   "dayaniklilik": 60,
+   "guc": 58,
+   "ziplama": 58,
+   "ceviklik": 62,
+   "denge": 61,
+   "reaksiyon": 67,
+   "esneklik": 55,
+   "koordinasyon": 65,
+   "hava_topu_gucu": 60,
+   "toparlanma": 58,
+   "sprint_dayanikliligi": 60,
+   "mucadele_gucu": 66,
+   "hava_mucadelesi": 66,
+   "vucut_kontrolu": 67
+  },
+  "mental": {
+   "pozisyon_alma": 49,
+   "oyun_gorusu": 52,
+   "karar_alma": 56,
+   "konsantrasyon": 55,
+   "sogukkanlilik": 61,
+   "agresiflik": 53,
+   "liderlik": 36,
+   "calisma_azmi": 56,
+   "cesaret": 55,
+   "takim_oyunu": 60,
+   "tutarlilik": 41,
+   "saha_okuma": 44,
+   "kararlilik": 54,
+   "bos_alan_bulma": 58,
+   "baski_yonetimi": 55,
+   "caliskanlik": 58,
+   "onsezi": 52
+  },
+  "meta": {
+   "anchor_ovr": 62,
+   "derived_ovr": 62,
+   "drift": 0,
+   "role_profile": "ST74+W26",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 75,
+ "potential_detail": {
+  "age": 19,
+  "method": "fm_pa",
+  "fm_pa": 138,
+  "fm_pa_calibrated": 76.9,
+  "age_factor": 0.85,
+  "growth": 12.7,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward",
+   "uyum": 69,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Sürekli gol pozisyonu arayan, hatırlı bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "İçe Kat Eden Kanat",
+   "fm_role": "Inverted Winger",
+   "uyum": 67,
+   "pozisyonlar": [
+    "RW",
+    "LW"
+   ],
+   "aciklama": "Rakip ceza sahasına içeri kat eder, şutla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Akan Forvet",
+   "fm_role": "Poacher",
+   "uyum": 64,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Altıpas içinde pozisyon kokar, tek dokunuşla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 46,
+  "uyum": 60,
+  "baski_direnci": 54,
+  "sadakat": 62,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "id": 353922,
+ "transfermarkt_id": 353922,
+ "name": "Mert Müldür",
+ "name_in_home_country": null,
+ "slug": "mert-muldur",
+ "profile_url": "https://www.transfermarkt.com.tr/mert-muldur/profil/spieler/353922",
+ "jersey_number": 18,
+ "position": "Bek",
+ "position_detail": "Sağ Bek",
+ "position_full": "Defans - Sağ Bek",
+ "birth_date": "03.04.1999",
+ "birth_date_iso": "1999-04-03",
+ "age": 27,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 184,
+ "birthplace": "Wien, Avusturya",
+ "birthplace_city": "Wien",
+ "birthplace_country": "Avusturya",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Fenerbahçe SK",
+ "joined": "02.08.2023",
+ "joined_from": "US Sassuolo",
+ "transfer_fee": "3.00 mil. €",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 7000000,
+ "agent": "Unique Sports Group",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/353922-1765459365.jpg?lm=4711",
+ "photo_file": "players/353922-mert-muldur/photo.png",
+ "photo_path": "teams/36-fenerbahce/players/353922-mert-muldur/photo.png",
+ "positions_playable": {
+  "primary": "Sağ Bek",
+  "primary_code": "RB",
+  "primary_category": "Bek",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "RB",
+    "position": "Sağ Bek",
+    "category": "Bek",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CB",
+    "position": "Stoper",
+    "category": "Stoper",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "LB",
+    "position": "Sol Bek",
+    "category": "Bek",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "CDM",
+    "position": "Ön Libero",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 5,
+    "code": "RM",
+    "position": "Sağ Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "6 pozisyon >5; sağ ayaklı sağ bek için en zayıf destekli LM çıkarıldı (SM M(RL) bileşeninden RM korundu)."
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RB"
+   ],
+   "positions_raw": [
+    "DR"
+   ],
+   "ca": 125,
+   "pa": 126,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "RB",
+   "alt_positions": [
+    "LB",
+    "CB",
+    "CDM"
+   ],
+   "ovr": 73,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CB",
+    "RB",
+    "LB",
+    "CDM",
+    "RM",
+    "LM"
+   ],
+   "positions_raw": "D(RLC),DM,M(RL)",
+   "rating": 86,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 73,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 73,
+   "fm": 71.6,
+   "sm": 73.9
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 80,
+   "uzun_pas": 63,
+   "ara_pas": 69,
+   "sut": 44,
+   "bitiricilik": 47,
+   "kafa_vurusu": 73,
+   "vole": 53,
+   "dripling": 61,
+   "top_kontrolu": 75,
+   "ilk_dokunus": 76,
+   "calim": 45,
+   "top_kapma": 80,
+   "markaj": 80,
+   "ortalar": 85,
+   "duran_top": 63,
+   "korner": 56,
+   "penalti": 45
+  },
+  "fiziksel": {
+   "hiz": 80,
+   "hizlanma": 82,
+   "patlayici_guc": 76,
+   "dayaniklilik": 84,
+   "guc": 71,
+   "ziplama": 70,
+   "ceviklik": 75,
+   "denge": 79,
+   "reaksiyon": 79,
+   "esneklik": 66,
+   "koordinasyon": 71,
+   "hava_topu_gucu": 72,
+   "toparlanma": 76,
+   "sprint_dayanikliligi": 82,
+   "mucadele_gucu": 72,
+   "hava_mucadelesi": 71,
+   "vucut_kontrolu": 73
+  },
+  "mental": {
+   "pozisyon_alma": 75,
+   "oyun_gorusu": 65,
+   "karar_alma": 69,
+   "konsantrasyon": 71,
+   "sogukkanlilik": 69,
+   "agresiflik": 66,
+   "liderlik": 51,
+   "calisma_azmi": 76,
+   "cesaret": 55,
+   "takim_oyunu": 74,
+   "tutarlilik": 71,
+   "saha_okuma": 75,
+   "kararlilik": 78,
+   "bos_alan_bulma": 62,
+   "baski_yonetimi": 73,
+   "caliskanlik": 76,
+   "onsezi": 74
+  },
+  "meta": {
+   "anchor_ovr": 73,
+   "derived_ovr": 72.9,
+   "drift": -0.1,
+   "role_profile": "FB79+CB18+DM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 73,
+ "potential_detail": {
+  "age": 27,
+  "method": "fm_pa",
+  "fm_pa": 126,
+  "fm_pa_calibrated": 72,
+  "age_factor": 0.3,
+  "growth": -0.3,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Zayıf Ayak 4★",
+    "ea_playstyle": "Weak Foot",
+    "aciklama": "EA FC 27 zayıf ayak yıldızı",
+    "kaynak": "takım sayfası (EA FC 27)"
+   },
+   {
+    "ad": "Kırbaç Ortası",
+    "ea_playstyle": "Whipped Pass",
+    "aciklama": "Dönerek isabetli ortalar",
+    "kaynak": "çıkarım (stat eşiği)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 4,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Kat Eden Bek",
+   "fm_role": "Wing-Back",
+   "uyum": 83,
+   "pozisyonlar": [
+    "RB",
+    "LB"
+   ],
+   "aciklama": "Kanattan sürekli bindirme yapar, ortalar çalar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Kutu-Kutuya Orta Saha",
+   "fm_role": "Box-to-Box Midfielder",
+   "uyum": 78,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "İki yönde de sahayı baştan sona koşar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense Centre-Back",
+   "uyum": 75,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Düello ve hava toplarında fiziksel üstünlük",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 50,
+  "uyum": 57,
+  "baski_direnci": 60,
+  "sadakat": 59,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

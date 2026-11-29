@@ -1,0 +1,268 @@
+{
+ "id": 985825,
+ "transfermarkt_id": 985825,
+ "name": "Chibuike Nwaiwu",
+ "name_in_home_country": "Chibuike Godfrey Nwaiwu",
+ "slug": "chibuike-nwaiwu",
+ "profile_url": "https://www.transfermarkt.com.tr/chibuike-nwaiwu/profil/spieler/985825",
+ "jersey_number": 27,
+ "position": "Stoper",
+ "position_detail": "Stoper",
+ "position_full": "Defans - Stoper",
+ "birth_date": "23.07.2003",
+ "birth_date_iso": "2003-07-23",
+ "age": 23,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 193,
+ "birthplace": "Port Harcourt, Nijerya",
+ "birthplace_city": "Port Harcourt",
+ "birthplace_country": "Nijerya",
+ "nationality": "Nijerya",
+ "nationalities": [
+  "Nijerya"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Trabzonspor",
+ "joined": "07.01.2026",
+ "joined_from": "Wolfsberger AC",
+ "transfer_fee": "5.50 mil. €",
+ "contract_until": "30.06.2030",
+ "market_value_eur": 10000000,
+ "agent": "CMG Sports",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/985825-1769002425.png?lm=4711",
+ "photo_file": "players/985825-chibuike-nwaiwu/photo.png",
+ "photo_path": "teams/449-trabzonspor/players/985825-chibuike-nwaiwu/photo.png",
+ "positions_playable": {
+  "primary": "Stoper",
+  "primary_code": "CB",
+  "primary_category": "Stoper",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Merkez Orta Saha",
+    "code": "CM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CB"
+   ],
+   "positions_raw": [
+    "DC"
+   ],
+   "ca": 120,
+   "pa": 145,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CB",
+   "alt_positions": [],
+   "ovr": 72,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CB",
+    "CDM",
+    "CM"
+   ],
+   "positions_raw": "D,DM,M(C)",
+   "rating": 85,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 75,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 72,
+   "fm": 69.7,
+   "sm": 72.5
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 68,
+   "uzun_pas": 80,
+   "ara_pas": 52,
+   "sut": 42,
+   "bitiricilik": 39,
+   "kafa_vurusu": 81,
+   "vole": 48,
+   "dripling": 49,
+   "top_kontrolu": 75,
+   "ilk_dokunus": 74,
+   "calim": 41,
+   "top_kapma": 79,
+   "markaj": 84,
+   "ortalar": 55,
+   "duran_top": 61,
+   "korner": 53,
+   "penalti": 58
+  },
+  "fiziksel": {
+   "hiz": 64,
+   "hizlanma": 68,
+   "patlayici_guc": 74,
+   "dayaniklilik": 74,
+   "guc": 76,
+   "ziplama": 79,
+   "ceviklik": 65,
+   "denge": 74,
+   "reaksiyon": 80,
+   "esneklik": 69,
+   "koordinasyon": 72,
+   "hava_topu_gucu": 80,
+   "toparlanma": 67,
+   "sprint_dayanikliligi": 70,
+   "mucadele_gucu": 73,
+   "hava_mucadelesi": 85,
+   "vucut_kontrolu": 67
+  },
+  "mental": {
+   "pozisyon_alma": 71,
+   "oyun_gorusu": 66,
+   "karar_alma": 72,
+   "konsantrasyon": 72,
+   "sogukkanlilik": 73,
+   "agresiflik": 56,
+   "liderlik": 58,
+   "calisma_azmi": 77,
+   "cesaret": 46,
+   "takim_oyunu": 74,
+   "tutarlilik": 73,
+   "saha_okuma": 75,
+   "kararlilik": 75,
+   "bos_alan_bulma": 54,
+   "baski_yonetimi": 71,
+   "caliskanlik": 75,
+   "onsezi": 72
+  },
+  "meta": {
+   "anchor_ovr": 71,
+   "derived_ovr": 71,
+   "drift": 0,
+   "role_profile": "CB74+DM19+CM7",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 77,
+ "potential_detail": {
+  "age": 23,
+  "method": "fm_pa",
+  "fm_pa": 145,
+  "fm_pa_calibrated": 80,
+  "age_factor": 0.7,
+  "growth": 6.3,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense Centre-Back",
+   "uyum": 76,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Düello ve hava toplarında fiziksel üstünlük",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Top Süren Stoper",
+   "fm_role": "Ball Playing Defender",
+   "uyum": 74,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Savunmadan oyun kurar, uzun toplarla hücumu başlatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Konumcu Stoper",
+   "fm_role": "Positional Defender",
+   "uyum": 73,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Yer tutuşu ve saha okumayla pozisyonları kapatır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 59,
+  "uyum": 57,
+  "baski_direnci": 55,
+  "sadakat": 51,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

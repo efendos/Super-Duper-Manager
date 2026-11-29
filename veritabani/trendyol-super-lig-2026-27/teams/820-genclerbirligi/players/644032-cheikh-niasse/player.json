@@ -1,0 +1,260 @@
+{
+ "id": 644032,
+ "transfermarkt_id": 644032,
+ "name": "Cheikh Niasse",
+ "name_in_home_country": "Cheikh Ahmet Tidiane Niasse",
+ "slug": "cheikh-niasse",
+ "profile_url": "https://www.transfermarkt.com.tr/cheikh-niasse/profil/spieler/644032",
+ "jersey_number": 19,
+ "position": "Orta Saha",
+ "position_detail": "Ön Libero",
+ "position_full": "Orta saha - Ön Libero",
+ "birth_date": "19.01.2000",
+ "birth_date_iso": "2000-01-19",
+ "age": 26,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 188,
+ "birthplace": "Gossas, Senegal",
+ "birthplace_city": "Gossas",
+ "birthplace_country": "Senegal",
+ "nationality": "Senegal",
+ "nationalities": [
+  "Senegal"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Gençlerbirliği SK",
+ "joined": "20.08.2026",
+ "joined_from": "Hellas Verona",
+ "transfer_fee": "?",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 2000000,
+ "agent": "SM-Desporto e ...",
+ "outfitter": "adidas",
+ "loan": {
+  "is_loaned": true,
+  "parent_club": "Hellas Verona",
+  "loan_end": "2027-06-30",
+  "buy_option": true,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Satın alma opsiyonu",
+  "parent_club_contract_until": "2029-06-30",
+  "loan_fee_note": "Kiralık",
+  "source": "transfermarkt_profil+transfer_kaydi"
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/644032-1595970130.jpg?lm=4711",
+ "photo_file": "players/644032-cheikh-niasse/photo.png",
+ "photo_path": "teams/820-genclerbirligi/players/644032-cheikh-niasse/photo.png",
+ "positions_playable": {
+  "primary": "Ön Libero",
+  "primary_code": "CDM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ön Libero",
+    "code": "CDM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Merkez Orta Saha",
+    "code": "CM",
+    "category": "Orta Saha",
+    "sources": [
+     "FC",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CDM"
+   ],
+   "positions_raw": [
+    "DM"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 3,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "fc": {
+   "position": "CDM",
+   "alt_positions": [
+    "CM"
+   ],
+   "ovr": 70,
+   "kaynak": "eski kulüp EA sayfası (Hellas Verona) — EA FC 27"
+  },
+  "sm": {
+   "positions": [
+    "CDM",
+    "CM"
+   ],
+   "positions_raw": "DM,M(C)",
+   "rating": 84,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 73,
+ "ovr_detail": {
+  "method": "FC+SM konsensüs",
+  "components": {
+   "fc": 70,
+   "sm": 71.1
+  },
+  "weights": {
+   "fc": 0.45,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 77,
+   "uzun_pas": 79,
+   "ara_pas": 67,
+   "sut": 54,
+   "bitiricilik": 50,
+   "kafa_vurusu": 74,
+   "vole": 57,
+   "dripling": 69,
+   "top_kontrolu": 70,
+   "ilk_dokunus": 70,
+   "calim": 50,
+   "top_kapma": 83,
+   "markaj": 85,
+   "ortalar": 56,
+   "duran_top": 57,
+   "korner": 52,
+   "penalti": 56
+  },
+  "fiziksel": {
+   "hiz": 70,
+   "hizlanma": 68,
+   "patlayici_guc": 72,
+   "dayaniklilik": 78,
+   "guc": 71,
+   "ziplama": 73,
+   "ceviklik": 73,
+   "denge": 73,
+   "reaksiyon": 75,
+   "esneklik": 66,
+   "koordinasyon": 71,
+   "hava_topu_gucu": 69,
+   "toparlanma": 71,
+   "sprint_dayanikliligi": 75,
+   "mucadele_gucu": 78,
+   "hava_mucadelesi": 74,
+   "vucut_kontrolu": 71
+  },
+  "mental": {
+   "pozisyon_alma": 75,
+   "oyun_gorusu": 68,
+   "karar_alma": 69,
+   "konsantrasyon": 69,
+   "sogukkanlilik": 70,
+   "agresiflik": 70,
+   "liderlik": 52,
+   "calisma_azmi": 72,
+   "cesaret": 62,
+   "takim_oyunu": 74,
+   "tutarlilik": 62,
+   "saha_okuma": 78,
+   "kararlilik": 74,
+   "bos_alan_bulma": 53,
+   "baski_yonetimi": 68,
+   "caliskanlik": 78,
+   "onsezi": 78
+  },
+  "meta": {
+   "anchor_ovr": 70,
+   "derived_ovr": 70,
+   "drift": 0,
+   "role_profile": "DM80+CM20",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 72,
+ "potential_detail": {
+  "age": 26,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 3,
+  "fm_pa_calibrated": 78.7,
+  "age_factor": 0.3,
+  "growth": 1.5,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (3★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "eski kulüp EA sayfası (Hellas Verona)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Yıkıcı Ön Libero",
+   "fm_role": "Ball-Winning Midfielder",
+   "uyum": 73,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Top kapma ve pres düzenlemesinde uzman",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Çapa",
+   "fm_role": "Anchor Man",
+   "uyum": 73,
+   "pozisyonlar": [
+    "CDM"
+   ],
+   "aciklama": "Savunma önünde sabit durur, dengeyi korur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Derin Oyun Kurucu",
+   "fm_role": "Deep-Lying Playmaker",
+   "uyum": 73,
+   "pozisyonlar": [
+    "CDM",
+    "CM"
+   ],
+   "aciklama": "Savunma önünden tempoyu ve yönü belirler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 66,
+  "uyum": 65,
+  "baski_direnci": 55,
+  "sadakat": 60,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "id": 1669931,
+ "fotmob_id": 1669931,
+ "transfermarkt_id": null,
+ "name": "Victor Orakpo",
+ "name_in_home_country": null,
+ "slug": "victor-orakpo",
+ "profile_url": "https://www.fotmob.com/players/1669931/victor-orakpo",
+ "jersey_number": 12,
+ "position": "Kanat",
+ "position_detail": "Sağ Kanat",
+ "position_full": "Kanat - Sağ Kanat",
+ "birth_date": "14.01.2006",
+ "birth_date_iso": "2006-01-14",
+ "age": 20,
+ "height_cm": 194,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Nijerya",
+ "nationalities": [
+  "Nijerya"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Gençlerbirliği",
+ "joined": "03.09.2026",
+ "joined_from": "Nice",
+ "transfer_fee": null,
+ "contract_until": "30.06.2028",
+ "market_value_eur": 858318,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": true,
+  "parent_club": "Nice",
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Kiralık (FotMob transfer kaydı)",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": "FotMob transfer kaydı"
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/1669931.png",
+ "photo_file": "players/1669931-victor-orakpo/photo.webp",
+ "photo_path": "teams/820-genclerbirligi/players/1669931-victor-orakpo/photo.webp",
+ "transfer_update": "19.11.2026 güncellemesi: Nice kulübünden transfer edildi — kaynak: FotMob; bio/piyasa değeri FotMob, stat motoru paket motoru",
+ "positions_playable": {
+  "primary": "Sağ Kanat",
+  "primary_code": "RW",
+  "primary_category": "Kanat",
+  "confidence": "orta",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Sağ Kanat",
+    "code": "RW",
+    "category": "Kanat",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Sol Kanat",
+    "code": "LW",
+    "category": "Kanat",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 3,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FM"
+    ]
+   }
+  ],
+  "note": "Yeni transfer — mevki kaynağı yalnızca FotMob"
+ },
+ "source_positions": {
+  "raw": [
+   "RW",
+   "LW",
+   "ST"
+  ],
+  "mapped": [
+   "RW",
+   "LW",
+   "ST"
+  ]
+ },
+ "ovr": 67,
+ "ovr_detail": {
+  "method": "piyasa değeri → OVR (SL paketi iç kalibrasyonu — fc/fm/sm konsensüsü yeni transferlerde uygulanamadı)",
+  "components": {
+   "piyasa_degeri": 858318,
+   "kaynak": "FotMob marketValues"
+  },
+  "scale": "40-99",
+  "kaynak": "SL paketi iç kalibrasyon eğrisi (564 oyuncunun MV→OVR medyanları)"
+ },
+ "stats": {
+  "template": "outfield",
+  "meta": {
+   "anchor_ovr": 67,
+   "derived_ovr": 77.2,
+   "drift": 10.2,
+   "role_profile": "RW67",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması (paket motoru)"
+  },
+  "count": 51,
+  "teknik": {
+   "pas": 67,
+   "uzun_pas": 66,
+   "ara_pas": 59,
+   "sut": 63,
+   "bitiricilik": 64,
+   "kafa_vurusu": 64,
+   "vole": 68,
+   "dripling": 83,
+   "top_kontrolu": 72,
+   "ilk_dokunus": 76,
+   "calim": 82,
+   "top_kapma": 61,
+   "markaj": 58,
+   "ortalar": 69,
+   "duran_top": 56,
+   "korner": 52,
+   "penalti": 62
+  },
+  "fiziksel": {
+   "hiz": 84,
+   "hizlanma": 82,
+   "patlayici_guc": 80,
+   "dayaniklilik": 62,
+   "guc": 73,
+   "ziplama": 74,
+   "ceviklik": 64,
+   "denge": 62,
+   "reaksiyon": 64,
+   "esneklik": 66,
+   "koordinasyon": 58,
+   "hava_topu_gucu": 74,
+   "toparlanma": 59,
+   "sprint_dayanikliligi": 68,
+   "mucadele_gucu": 55,
+   "hava_mucadelesi": 62,
+   "vucut_kontrolu": 68
+  },
+  "mental": {
+   "pozisyon_alma": 46,
+   "oyun_gorusu": 58,
+   "karar_alma": 51,
+   "konsantrasyon": 49,
+   "sogukkanlilik": 52,
+   "agresiflik": 56,
+   "liderlik": 48,
+   "calisma_azmi": 53,
+   "caliskanlik": 63,
+   "cesaret": 49,
+   "takim_oyunu": 58,
+   "tutarlilik": 62,
+   "saha_okuma": 49,
+   "kararlilik": 59,
+   "bos_alan_bulma": 57,
+   "baski_yonetimi": 53,
+   "onsezi": 57
+  }
+ },
+ "potential": 79,
+ "potential_detail": {
+  "age": 20,
+  "method": "yaş eğrisi + süre sinyali (deterministik) — paket motoru",
+  "growth": 12
+ },
+ "gizli_statlar": {
+  "profesyonellik": 48,
+  "uyum": 66,
+  "baski_direnci": 54,
+  "sadakat": 51,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "playstyles": {
+  "rozetler": [
+   "Hız Ustası",
+   "Teknik Çalım"
+  ],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi yeni transferlerde mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward (ST)",
+   "uyum": 67,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Kutular arasında bitiriciliğiyle etkili",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hedef Adam",
+   "fm_role": "Target Forward (ST)",
+   "uyum": 67,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Uzun top ve hava topuyla hücumun çıkış noktası",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Basınç Forveti",
+   "fm_role": "Pressing Forward (ST)",
+   "uyum": 64,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Top kazandırmak için defansı baskılar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "age_reference_date": "2026-08-28"
+}

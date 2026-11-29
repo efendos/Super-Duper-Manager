@@ -1,0 +1,6 @@
+Ses kaynakları (tümü ücretsiz lisanslı, OpenGameArt.org üzerinden indirildi):
+- Hakem düdüğü: Wikimedia Commons "218318 splicesound referee-whistle-blow-gymnasium" (CC0) -> duduk-kisa/cift/uzun.mp3 (Kasım 2026 v3 — kullanıcı talebiyle internetten indirildi, sentez kaldırıldı)
+- Gregor Quendel - Free Crowd Cheering Sounds (CC-BY 4.0) -> gol-crowd.mp3, gol-yakin.mp3
+- "Punch, slap, n' kick" (CC-BY 3.0) -> vurus.mp3, mudahale.mp3, kurtaris.mp3, top-taci.mp3
+- UI Sound Effects Library (CC-BY 3.0) -> click-ui.mp3
+Önceden var olan: taraftar-ambiyans.mp3, gol-sevinci.mp3 (oyun içi mevcut kaynaklar)

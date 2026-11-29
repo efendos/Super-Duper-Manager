@@ -1,0 +1,233 @@
+{
+ "id": 951697,
+ "transfermarkt_id": 951697,
+ "name": "Emirhan Yılmaz",
+ "name_in_home_country": null,
+ "slug": "emirhan-yilmaz",
+ "profile_url": "https://www.transfermarkt.com.tr/emirhan-yilmaz/profil/spieler/951697",
+ "jersey_number": 47,
+ "position": "Orta Saha",
+ "position_detail": "Merkez Orta Saha",
+ "position_full": "Orta saha - Merkez Orta Saha",
+ "birth_date": "22.04.2004",
+ "birth_date_iso": "2004-04-22",
+ "age": 22,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 179,
+ "birthplace": "Artvin, Türkiye",
+ "birthplace_city": "Artvin",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Çaykur Rizespor",
+ "joined": "01.07.2026",
+ "joined_from": "Beykoz İshaklı Spor",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2028",
+ "market_value_eur": null,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/951697-1693418776.png?lm=4711",
+ "photo_file": "players/951697-emirhan-yilmaz/photo.png",
+ "photo_path": "teams/126-caykur-rizespor/players/951697-emirhan-yilmaz/photo.png",
+ "positions_playable": {
+  "primary": "Ofansif Orta Saha",
+  "primary_code": "CAM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Ofansif Orta Saha",
+    "code": "CAM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM",
+     "SM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Merkez Orta Saha",
+    "code": "CM",
+    "category": "Orta Saha",
+    "sources": [
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CAM"
+   ],
+   "positions_raw": [
+    "AMC"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 1,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "sm": {
+   "positions": [
+    "CM",
+    "CAM"
+   ],
+   "positions_raw": "M,AM(C)",
+   "rating": 65,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 56,
+ "ovr_detail": {
+  "method": "SM konsensüs",
+  "components": {
+   "sm": 56.1
+  },
+  "weights": {
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 61,
+   "uzun_pas": 49,
+   "ara_pas": 64,
+   "sut": 57,
+   "bitiricilik": 58,
+   "kafa_vurusu": 48,
+   "vole": 56,
+   "dripling": 62,
+   "top_kontrolu": 63,
+   "ilk_dokunus": 59,
+   "calim": 60,
+   "top_kapma": 60,
+   "markaj": 55,
+   "ortalar": 50,
+   "duran_top": 50,
+   "korner": 45,
+   "penalti": 51
+  },
+  "fiziksel": {
+   "hiz": 65,
+   "hizlanma": 57,
+   "patlayici_guc": 62,
+   "dayaniklilik": 54,
+   "guc": 55,
+   "ziplama": 60,
+   "ceviklik": 62,
+   "denge": 61,
+   "reaksiyon": 65,
+   "esneklik": 58,
+   "koordinasyon": 57,
+   "hava_topu_gucu": 53,
+   "toparlanma": 57,
+   "sprint_dayanikliligi": 55,
+   "mucadele_gucu": 59,
+   "hava_mucadelesi": 54,
+   "vucut_kontrolu": 63
+  },
+  "mental": {
+   "pozisyon_alma": 48,
+   "oyun_gorusu": 54,
+   "karar_alma": 54,
+   "konsantrasyon": 49,
+   "sogukkanlilik": 56,
+   "agresiflik": 57,
+   "liderlik": 54,
+   "calisma_azmi": 53,
+   "cesaret": 51,
+   "takim_oyunu": 53,
+   "tutarlilik": 35,
+   "saha_okuma": 54,
+   "kararlilik": 56,
+   "bos_alan_bulma": 57,
+   "baski_yonetimi": 51,
+   "caliskanlik": 58,
+   "onsezi": 53
+  },
+  "meta": {
+   "anchor_ovr": 56,
+   "derived_ovr": 56,
+   "drift": 0,
+   "role_profile": "AM80+CM20",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 61,
+ "potential_detail": {
+  "age": 22,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 2,
+  "fm_pa_calibrated": 64,
+  "age_factor": 0.7,
+  "growth": 4.5,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (2★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 61,
+   "pozisyonlar": [
+    "CAM",
+    "CM"
+   ],
+   "aciklama": "Pas variety ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Serbest Rol",
+   "fm_role": "Trequartista",
+   "uyum": 60,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Serbest gezerek yaratıcılığını konuşturur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 53,
+  "uyum": 48,
+  "baski_direnci": 57,
+  "sadakat": 61,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

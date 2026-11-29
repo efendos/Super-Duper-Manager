@@ -1,0 +1,228 @@
+{
+ "id": 1076671,
+ "transfermarkt_id": 1076671,
+ "name": "Ege Yıldırım",
+ "name_in_home_country": null,
+ "slug": "ege-yildirim",
+ "profile_url": "https://www.transfermarkt.com.tr/ege-yildirim/profil/spieler/1076671",
+ "jersey_number": 13,
+ "position": "Stoper",
+ "position_detail": "Stoper",
+ "position_full": "Defans - Stoper",
+ "birth_date": "18.04.2007",
+ "birth_date_iso": "2007-04-18",
+ "age": 19,
+ "age_reference_date": "2026-08-28",
+ "height_cm": null,
+ "birthplace": "İzmir, Türkiye",
+ "birthplace_city": "İzmir",
+ "birthplace_country": "Türkiye",
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Göztepe",
+ "joined": "01.07.2023",
+ "joined_from": "Göztepe Altyapı",
+ "transfer_fee": null,
+ "contract_until": "30.06.2029",
+ "market_value_eur": 50000,
+ "agent": "Hamle Menajerlik",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/1076671-1787134292.png?lm=4711",
+ "photo_file": "players/1076671-ege-yildirim/photo.png",
+ "photo_path": "teams/1467-goztepe/players/1076671-ege-yildirim/photo.png",
+ "positions_playable": {
+  "primary": "Stoper",
+  "primary_code": "CB",
+  "primary_category": "Stoper",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Stoper",
+    "code": "CB",
+    "category": "Stoper",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CB"
+   ],
+   "positions_raw": [
+    "DC"
+   ],
+   "ca": 75,
+   "pa": 118,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CB",
+   "alt_positions": [],
+   "ovr": 56,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CB"
+   ],
+   "positions_raw": "D(C)",
+   "rating": 65,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 59,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 56,
+   "fm": 56.9,
+   "sm": 56.1
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 50,
+   "uzun_pas": 62,
+   "ara_pas": 47,
+   "sut": 36,
+   "bitiricilik": 38,
+   "kafa_vurusu": 69,
+   "vole": 40,
+   "dripling": 41,
+   "top_kontrolu": 55,
+   "ilk_dokunus": 60,
+   "calim": 29,
+   "top_kapma": 64,
+   "markaj": 65,
+   "ortalar": 45,
+   "duran_top": 61,
+   "korner": 44,
+   "penalti": 43
+  },
+  "fiziksel": {
+   "hiz": 57,
+   "hizlanma": 59,
+   "patlayici_guc": 57,
+   "dayaniklilik": 63,
+   "guc": 63,
+   "ziplama": 66,
+   "ceviklik": 55,
+   "denge": 53,
+   "reaksiyon": 59,
+   "esneklik": 42,
+   "koordinasyon": 56,
+   "hava_topu_gucu": 59,
+   "toparlanma": 56,
+   "sprint_dayanikliligi": 58,
+   "mucadele_gucu": 62,
+   "hava_mucadelesi": 71,
+   "vucut_kontrolu": 53
+  },
+  "mental": {
+   "pozisyon_alma": 56,
+   "oyun_gorusu": 46,
+   "karar_alma": 48,
+   "konsantrasyon": 50,
+   "sogukkanlilik": 54,
+   "agresiflik": 66,
+   "liderlik": 56,
+   "calisma_azmi": 53,
+   "cesaret": 51,
+   "takim_oyunu": 63,
+   "tutarlilik": 49,
+   "saha_okuma": 57,
+   "kararlilik": 59,
+   "bos_alan_bulma": 41,
+   "baski_yonetimi": 51,
+   "caliskanlik": 55,
+   "onsezi": 56
+  },
+  "meta": {
+   "anchor_ovr": 56,
+   "derived_ovr": 56.1,
+   "drift": 0.1,
+   "role_profile": "CB100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 67,
+ "potential_detail": {
+  "age": 19,
+  "method": "fm_pa",
+  "fm_pa": 118,
+  "fm_pa_calibrated": 69,
+  "age_factor": 0.85,
+  "growth": 11,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": {
+   "skill_moves": 2,
+   "weak_foot": 2,
+   "foot": "Left",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Fiziksel Stoper",
+   "fm_role": "No-Nonsense Centre-Back",
+   "uyum": 65,
+   "pozisyonlar": [
+    "CB"
+   ],
+   "aciklama": "Düello ve hava toplarında fiziksel üstünlük",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 60,
+  "uyum": 47,
+  "baski_direnci": 45,
+  "sadakat": 70,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

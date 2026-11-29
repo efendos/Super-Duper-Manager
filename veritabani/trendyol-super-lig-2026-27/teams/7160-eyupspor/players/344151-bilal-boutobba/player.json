@@ -1,0 +1,266 @@
+{
+ "id": 344151,
+ "transfermarkt_id": 344151,
+ "name": "Bilal Boutobba",
+ "name_in_home_country": null,
+ "slug": "bilal-boutobba",
+ "profile_url": "https://www.transfermarkt.com.tr/bilal-boutobba/profil/spieler/344151",
+ "jersey_number": 98,
+ "position": "Kanat",
+ "position_detail": "Sağ Kanat",
+ "position_full": "Forvet - Sağ Kanat",
+ "birth_date": "29.08.1998",
+ "birth_date_iso": "1998-08-29",
+ "age": 27,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 172,
+ "birthplace": "Marseille, Fransa",
+ "birthplace_city": "Marseille",
+ "birthplace_country": "Fransa",
+ "nationality": "Fransa",
+ "nationalities": [
+  "Fransa"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Eyüpspor",
+ "joined": "05.08.2026",
+ "joined_from": "Al-Najma SC",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2027",
+ "market_value_eur": 1200000,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Kulüp taraflı 1 yıl",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/344151-1742222790.jpeg?lm=4711",
+ "photo_file": "players/344151-bilal-boutobba/photo.png",
+ "photo_path": "teams/7160-eyupspor/players/344151-bilal-boutobba/photo.png",
+ "positions_playable": {
+  "primary": "Sağ Kanat",
+  "primary_code": "RW",
+  "primary_category": "Kanat",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "RW",
+    "position": "Sağ Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "LW",
+    "position": "Sol Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "ST",
+    "position": "Santrafor",
+    "category": "Forvet",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "SM'nin grupsuz 'AM' girişi CAM birincil yapmış; TM 'Sağ Kanat' ve kariyeri kanat oyuncusu → RW birincil yapıldı."
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "RW",
+    "LW",
+    "CAM"
+   ],
+   "positions_raw": [
+    "AMR",
+    "AML",
+    "AMC"
+   ],
+   "ca": null,
+   "pa": null,
+   "ca_stars": 2,
+   "kaynak": "oyuncu sayfası (sortitoutsi FM26)"
+  },
+  "sm": {
+   "positions": [
+    "CAM",
+    "RW",
+    "LW",
+    "ST"
+   ],
+   "positions_raw": "AM,F(RLC)",
+   "rating": 83,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 70,
+ "ovr_detail": {
+  "method": "SM konsensüs",
+  "components": {
+   "sm": 69.7
+  },
+  "weights": {
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 69,
+   "uzun_pas": 59,
+   "ara_pas": 78,
+   "sut": 72,
+   "bitiricilik": 79,
+   "kafa_vurusu": 57,
+   "vole": 69,
+   "dripling": 76,
+   "top_kontrolu": 80,
+   "ilk_dokunus": 80,
+   "calim": 71,
+   "top_kapma": 55,
+   "markaj": 60,
+   "ortalar": 68,
+   "duran_top": 61,
+   "korner": 71,
+   "penalti": 72
+  },
+  "fiziksel": {
+   "hiz": 77,
+   "hizlanma": 70,
+   "patlayici_guc": 74,
+   "dayaniklilik": 67,
+   "guc": 59,
+   "ziplama": 51,
+   "ceviklik": 74,
+   "denge": 79,
+   "reaksiyon": 73,
+   "esneklik": 66,
+   "koordinasyon": 75,
+   "hava_topu_gucu": 46,
+   "toparlanma": 64,
+   "sprint_dayanikliligi": 70,
+   "mucadele_gucu": 55,
+   "hava_mucadelesi": 45,
+   "vucut_kontrolu": 80
+  },
+  "mental": {
+   "pozisyon_alma": 62,
+   "oyun_gorusu": 64,
+   "karar_alma": 66,
+   "konsantrasyon": 64,
+   "sogukkanlilik": 65,
+   "agresiflik": 47,
+   "liderlik": 60,
+   "calisma_azmi": 63,
+   "cesaret": 54,
+   "takim_oyunu": 68,
+   "tutarlilik": 64,
+   "saha_okuma": 70,
+   "kararlilik": 62,
+   "bos_alan_bulma": 67,
+   "baski_yonetimi": 66,
+   "caliskanlik": 64,
+   "onsezi": 68
+  },
+  "meta": {
+   "anchor_ovr": 70,
+   "derived_ovr": 69.8,
+   "drift": -0.2,
+   "role_profile": "W79+AM18+ST3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 71,
+ "potential_detail": {
+  "age": 27,
+  "method": "fm_pa_yildiz",
+  "pa_stars": 3,
+  "fm_pa_calibrated": 78.7,
+  "age_factor": 0.3,
+  "growth": 1.3,
+  "kaynak": "sortitoutsi FM26 yıldız-PA (3★) + yaş tahmini harmanı"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [
+  {
+   "role": "Serbest Rol",
+   "fm_role": "Trequartista",
+   "uyum": 75,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Serbest gezerek yaratıcılığını konuşturur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "İçe Kat Eden Kanat",
+   "fm_role": "Inverted Winger",
+   "uyum": 74,
+   "pozisyonlar": [
+    "RW",
+    "LW"
+   ],
+   "aciklama": "Rakip ceza sahasına içeri kat eder, şutla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward",
+   "uyum": 74,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Sürekli gol pozisyonu arayan, hatırlı bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 59,
+  "uyum": 67,
+  "baski_direnci": 63,
+  "sadakat": 54,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

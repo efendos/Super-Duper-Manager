@@ -1,0 +1,310 @@
+{
+ "id": 583917,
+ "transfermarkt_id": 583917,
+ "name": "Ernest Muci",
+ "name_in_home_country": "Ernest Muçi",
+ "slug": "ernest-muci",
+ "profile_url": "https://www.transfermarkt.com.tr/ernest-muci/profil/spieler/583917",
+ "jersey_number": 7,
+ "position": "Orta Saha",
+ "position_detail": "On Numara",
+ "position_full": "Orta saha - On Numara",
+ "birth_date": "19.03.2001",
+ "birth_date_iso": "2001-03-19",
+ "age": 25,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 180,
+ "birthplace": "Tiranë, Arnavutluk",
+ "birthplace_city": "Tiranë",
+ "birthplace_country": "Arnavutluk",
+ "nationality": "Arnavutluk",
+ "nationalities": [
+  "Arnavutluk"
+ ],
+ "foot": "Çift ayak",
+ "current_club": "Trabzonspor",
+ "joined": "01.07.2026",
+ "joined_from": "Beşiktaş JK",
+ "transfer_fee": "8.50 mil. €",
+ "contract_until": "30.06.2029",
+ "market_value_eur": 11000000,
+ "agent": "Select Sports ...",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "Kulüp taraflı 1 yıl",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/583917-1769002338.png?lm=4711",
+ "photo_file": "players/583917-ernest-muci/photo.png",
+ "photo_path": "teams/449-trabzonspor/players/583917-ernest-muci/photo.png",
+ "positions_playable": {
+  "primary": "Ofansif Orta Saha",
+  "primary_code": "CAM",
+  "primary_category": "Orta Saha",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "LW",
+    "position": "Sol Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "LM",
+    "position": "Sol Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "RM",
+    "position": "Sağ Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 5,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "6 pozisyon 5'e indirildi; sol ayaklı, sol taraflı oyuncu için anlamsız RW çıkarıldı (yalnız SM 'AM(RLC)'-R yan harfinden geliyor). CAM birincil korundu (FM AMC + FC ana + TM 'On Numara')."
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CAM"
+   ],
+   "positions_raw": [
+    "AMC"
+   ],
+   "ca": 130,
+   "pa": 148,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "CAM",
+   "alt_positions": [
+    "LM",
+    "RM",
+    "LW"
+   ],
+   "ovr": 75,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "CM",
+    "CAM",
+    "RW",
+    "LW"
+   ],
+   "positions_raw": "M(C),AM(RLC)",
+   "rating": 87,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 74,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 75,
+   "fm": 73.6,
+   "sm": 75.4
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 76,
+   "uzun_pas": 61,
+   "ara_pas": 85,
+   "sut": 75,
+   "bitiricilik": 75,
+   "kafa_vurusu": 56,
+   "vole": 71,
+   "dripling": 78,
+   "top_kontrolu": 79,
+   "ilk_dokunus": 77,
+   "calim": 78,
+   "top_kapma": 62,
+   "markaj": 72,
+   "ortalar": 71,
+   "duran_top": 72,
+   "korner": 67,
+   "penalti": 70
+  },
+  "fiziksel": {
+   "hiz": 76,
+   "hizlanma": 71,
+   "patlayici_guc": 78,
+   "dayaniklilik": 67,
+   "guc": 58,
+   "ziplama": 61,
+   "ceviklik": 81,
+   "denge": 76,
+   "reaksiyon": 76,
+   "esneklik": 72,
+   "koordinasyon": 74,
+   "hava_topu_gucu": 57,
+   "toparlanma": 69,
+   "sprint_dayanikliligi": 65,
+   "mucadele_gucu": 62,
+   "hava_mucadelesi": 52,
+   "vucut_kontrolu": 81
+  },
+  "mental": {
+   "pozisyon_alma": 69,
+   "oyun_gorusu": 80,
+   "karar_alma": 76,
+   "konsantrasyon": 71,
+   "sogukkanlilik": 76,
+   "agresiflik": 61,
+   "liderlik": 54,
+   "calisma_azmi": 71,
+   "cesaret": 62,
+   "takim_oyunu": 70,
+   "tutarlilik": 63,
+   "saha_okuma": 79,
+   "kararlilik": 74,
+   "bos_alan_bulma": 83,
+   "baski_yonetimi": 76,
+   "caliskanlik": 67,
+   "onsezi": 80
+  },
+  "meta": {
+   "anchor_ovr": 74,
+   "derived_ovr": 73.9,
+   "drift": -0.1,
+   "role_profile": "AM72+W18+WM10",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 78,
+ "potential_detail": {
+  "age": 25,
+  "method": "fm_pa",
+  "fm_pa": 148,
+  "fm_pa_calibrated": 81.4,
+  "age_factor": 0.5,
+  "growth": 3.7,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Yetenek Hareketleri 4★",
+    "ea_playstyle": "Skill Moves",
+    "aciklama": "EA FC 27 yetenek hareketi yıldızı",
+    "kaynak": "takım sayfası (EA FC 27)"
+   },
+   {
+    "ad": "Zayıf Ayak 4★",
+    "ea_playstyle": "Weak Foot",
+    "aciklama": "EA FC 27 zayıf ayak yıldızı",
+    "kaynak": "takım sayfası (EA FC 27)"
+   },
+   {
+    "ad": "Keskin Pas",
+    "ea_playstyle": "Incisive Pass",
+    "aciklama": "Ara paslarla hattı yarar",
+    "kaynak": "çıkarım (stat eşiği)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 4,
+   "weak_foot": 4,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 80,
+   "pozisyonlar": [
+    "CAM",
+    "CM"
+   ],
+   "aciklama": "Pas variety ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hücumcu Orta Saha",
+   "fm_role": "Attacking Midfielder",
+   "uyum": 80,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Son üçüncü bölgede gol pası ve şut arar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Oyun Kuran Kanat",
+   "fm_role": "Wide Playmaker",
+   "uyum": 80,
+   "pozisyonlar": [
+    "LW",
+    "LM"
+   ],
+   "aciklama": "Kanattan pas oyununu yönetir, yavaşlar tempo kurar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 58,
+  "uyum": 50,
+  "baski_direnci": 63,
+  "sadakat": 53,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

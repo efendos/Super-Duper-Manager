@@ -1,0 +1,261 @@
+{
+ "id": 272855,
+ "transfermarkt_id": 272855,
+ "name": "Paul Onuachu",
+ "name_in_home_country": "Paul Ebere Onuachu",
+ "slug": "paul-onuachu",
+ "profile_url": "https://www.transfermarkt.com.tr/paul-onuachu/profil/spieler/272855",
+ "jersey_number": 30,
+ "position": "Forvet",
+ "position_detail": "Santrafor",
+ "position_full": "Forvet - Santrafor",
+ "birth_date": "28.05.1994",
+ "birth_date_iso": "1994-05-28",
+ "age": 32,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 201,
+ "birthplace": "Lagos, Nijerya",
+ "birthplace_city": "Lagos",
+ "birthplace_country": "Nijerya",
+ "nationality": "Nijerya",
+ "nationalities": [
+  "Nijerya"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Trabzonspor",
+ "joined": "01.07.2025",
+ "joined_from": "Southampton FC",
+ "transfer_fee": "5.67 mil. €",
+ "contract_until": "30.06.2028",
+ "market_value_eur": 6000000,
+ "agent": "CMG Sports",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": "1 yıl uzatma",
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/272855-1756305316.png?lm=4711",
+ "photo_file": "players/272855-paul-onuachu/photo.png",
+ "photo_path": "teams/449-trabzonspor/players/272855-paul-onuachu/photo.png",
+ "positions_playable": {
+  "primary": "Santrafor",
+  "primary_code": "ST",
+  "primary_category": "Forvet",
+  "confidence": "yüksek",
+  "sources_count": 3,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FC",
+     "FM",
+     "SM"
+    ]
+   }
+  ],
+  "note": null
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": [
+    "ST"
+   ],
+   "ca": 130,
+   "pa": 136,
+   "ca_stars": null,
+   "kaynak": "kulüp kadrosu (FM26)"
+  },
+  "fc": {
+   "position": "ST",
+   "alt_positions": [],
+   "ovr": 77,
+   "kaynak": "takım sayfası (EA FC 27)"
+  },
+  "sm": {
+   "positions": [
+    "ST"
+   ],
+   "positions_raw": "F(C)",
+   "rating": 88,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 75,
+ "ovr_detail": {
+  "method": "fm+fc+sm konsensüs",
+  "components": {
+   "fc": 77,
+   "fm": 73.6,
+   "sm": 77
+  },
+  "weights": {
+   "fc": 0.45,
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 72,
+   "uzun_pas": 57,
+   "ara_pas": 64,
+   "sut": 88,
+   "bitiricilik": 88,
+   "kafa_vurusu": 89,
+   "vole": 86,
+   "dripling": 63,
+   "top_kontrolu": 87,
+   "ilk_dokunus": 83,
+   "calim": 71,
+   "top_kapma": 58,
+   "markaj": 62,
+   "ortalar": 60,
+   "duran_top": 72,
+   "korner": 43,
+   "penalti": 82
+  },
+  "fiziksel": {
+   "hiz": 75,
+   "hizlanma": 74,
+   "patlayici_guc": 77,
+   "dayaniklilik": 68,
+   "guc": 74,
+   "ziplama": 77,
+   "ceviklik": 71,
+   "denge": 72,
+   "reaksiyon": 77,
+   "esneklik": 67,
+   "koordinasyon": 80,
+   "hava_topu_gucu": 84,
+   "toparlanma": 69,
+   "sprint_dayanikliligi": 69,
+   "mucadele_gucu": 73,
+   "hava_mucadelesi": 84,
+   "vucut_kontrolu": 77
+  },
+  "mental": {
+   "pozisyon_alma": 63,
+   "oyun_gorusu": 66,
+   "karar_alma": 77,
+   "konsantrasyon": 78,
+   "sogukkanlilik": 75,
+   "agresiflik": 51,
+   "liderlik": 54,
+   "calisma_azmi": 72,
+   "cesaret": 62,
+   "takim_oyunu": 61,
+   "tutarlilik": 80,
+   "saha_okuma": 69,
+   "kararlilik": 70,
+   "bos_alan_bulma": 74,
+   "baski_yonetimi": 76,
+   "caliskanlik": 70,
+   "onsezi": 70
+  },
+  "meta": {
+   "anchor_ovr": 76,
+   "derived_ovr": 76,
+   "drift": 0,
+   "role_profile": "ST100",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 76,
+ "potential_detail": {
+  "age": 32,
+  "method": "fm_pa",
+  "fm_pa": 136,
+  "fm_pa_calibrated": 76.1,
+  "age_factor": 0.05,
+  "growth": 0,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [
+   {
+    "ad": "Klinik Bitirici",
+    "ea_playstyle": "Clinical Finisher",
+    "aciklama": "Kaleye yakın pozisyonlarda soğukkanlı",
+    "kaynak": "çıkarım (stat eşiği)"
+   },
+   {
+    "ad": "Kırıkkalem Vuruş",
+    "ea_playstyle": "Finesse Shot",
+    "aciklama": "İçiyle isabetli vuruş",
+    "kaynak": "çıkarım (stat eşiği)"
+   }
+  ],
+  "fc_abilities": {
+   "skill_moves": 3,
+   "weak_foot": 3,
+   "foot": "Right",
+   "kaynak": "takım sayfası (EA FC 27)"
+  }
+ },
+ "specialist_roles": [
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward",
+   "uyum": 83,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Sürekli gol pozisyonu arayan, hatırlı bitirici",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hedef Adam",
+   "fm_role": "Target Forward",
+   "uyum": 82,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Uzun toplarda göğüsleyip topu tutar, ekibe katılır",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Akan Forvet",
+   "fm_role": "Poacher",
+   "uyum": 78,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Altıpas içinde pozisyon kokar, tek dokunuşla bitirir",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 64,
+  "uyum": 56,
+  "baski_direnci": 66,
+  "sadakat": 65,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

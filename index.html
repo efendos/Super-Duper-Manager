@@ -1,0 +1,2351 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="theme-color" content="#0d1117">
+  <title>Super Duper Manager</title>
+  <!-- İLK BOYA: ui-scale.js yüklenmeden önce de tuval pencereye sığsın.
+       Aksi halde 1366px tuval bir anlık kırpılıp "her şey bozuk" görünür. -->
+  <script>
+    (function () {
+      var w = window.innerWidth || 1366, h = window.innerHeight || 768;
+      var bs = (w < 1000 || h < 840) ? [1366, 768]
+             : (h < 1000) ? [1536, 864]
+             : (h < 1300) ? [1920, 1080]
+             : (h < 2000) ? [2560, 1440]
+             : [3840, 2160];
+      var k = Math.min(w / bs[0], h / bs[1]);
+      k = Math.max(0.1, Math.min(4, k));
+      var cw = Math.min(bs[0] * 1.35, Math.max(bs[0], w / k));
+      var ch = Math.min(bs[1] * 2, Math.max(bs[1], h / k));
+      document.documentElement.style.setProperty("--k", k.toFixed(5));
+      document.documentElement.style.setProperty("--canvas-w", cw.toFixed(2) + "px");
+      document.documentElement.style.setProperty("--canvas-h", ch.toFixed(2) + "px");
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwZDExMTciLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmVlMDdmIiBzdHJva2Utd2lkdGg9IjMiLz48cG9seWdvbiBwb2ludHM9IjMyLDE5IDM4LjUsMjQgMzYuNSwzMyAyNy41LDMzIDI1LjUsMjQiIGZpbGw9IiMyZWUwN2YiLz48ZyBzdHJva2U9IiMyZWUwN2YiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxsaW5lIHgxPSIzMiIgeTE9IjE5IiB4Mj0iMzIiIHkyPSI4Ii8+PGxpbmUgeDE9IjM4LjUiIHkxPSIyNCIgeDI9IjQ4IiB5Mj0iMjAiLz48bGluZSB4MT0iMzYuNSIgeTE9IjMzIiB4Mj0iNDIiIHkyPSI0MiIvPjxsaW5lIHgxPSIyNy41IiB5MT0iMzMiIHgyPSIyMiIgeTI9IjQyIi8+PGxpbmUgeDE9IjI1LjUiIHkxPSIyNCIgeDI9IjE2IiB5Mj0iMjAiLz48L2c+PC9zdmc+">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=173">
+  <link rel="stylesheet" href="css/setup.css?v=5">
+  <link rel="stylesheet" href="kaynaklar/taktik-tahtasi/taktik-tahtasi.css?v=27">
+  <link rel="stylesheet" href="kaynaklar/fikstur/fikstur.css?v=13">
+  <link rel="stylesheet" href="css/sezon-sonu.css?v=9">
+  <link rel="stylesheet" href="kaynaklar/ipucu/ipucu.css?v=1">
+</head>
+<body>
+  <div id="game" class="game">
+
+    <!-- YÜKLENME EKRANI -->
+    <section id="loadingScreen" class="screen loading-screen active">
+      <div class="loading-content">
+        <div class="logo-badge">
+          <div class="logo-badge-inner">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9.5"></circle>
+              <polygon points="12,7.8 14.9,10 13.9,13.5 10.1,13.5 9.1,10" fill="currentColor" stroke="none"></polygon>
+              <line x1="12" y1="7.8" x2="12" y2="2.8"></line>
+              <line x1="14.9" y1="10" x2="19.4" y2="8.5"></line>
+              <line x1="13.9" y1="13.5" x2="16.5" y2="17.5"></line>
+              <line x1="10.1" y1="13.5" x2="7.5" y2="17.5"></line>
+              <line x1="9.1" y1="10" x2="4.6" y2="8.5"></line>
+            </svg>
+          </div>
+        </div>
+        <h1 class="game-title">SUPER DUPER<br><span>MANAGER</span></h1>
+        <p class="loading-sub">FUTBOL MENAJERLİĞİ OYUNU</p>
+        <div class="loading-track">
+          <div id="loadingBarFill" class="loading-bar-fill"></div>
+        </div>
+        <p id="loadingText" class="loading-text">%0</p>
+      </div>
+    </section>
+
+    <!-- AÇILIŞ EKRANI -->
+    <section id="openingScreen" class="screen opening-screen">
+      <div class="opening-content">
+        <div class="opening-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9.5"></circle>
+            <polygon points="12,7.8 14.9,10 13.9,13.5 10.1,13.5 9.1,10" fill="currentColor" stroke="none"></polygon>
+            <line x1="12" y1="7.8" x2="12" y2="2.8"></line>
+            <line x1="14.9" y1="10" x2="19.4" y2="8.5"></line>
+            <line x1="13.9" y1="13.5" x2="16.5" y2="17.5"></line>
+            <line x1="10.1" y1="13.5" x2="7.5" y2="17.5"></line>
+            <line x1="9.1" y1="10" x2="4.6" y2="8.5"></line>
+          </svg>
+        </div>
+        <h1 class="game-title big">SUPER DUPER<br><span>MANAGER</span></h1>
+      </div>
+    </section>
+
+    <!-- ANA MENÜ -->
+    <section id="menuScreen" class="screen menu-screen">
+      <header class="menu-header">
+        <h1 class="menu-title">SUPER DUPER <span>MANAGER</span></h1>
+      </header>
+
+      <div class="menu-body">
+        <button id="playButton" class="play-button">
+          <span class="play-label">Oyna</span>
+        </button>
+
+        <div class="menu-side">
+          <button class="menu-btn" data-action="saves">
+            <span class="btn-text">Kayıtlı Oyunlar</span>
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </button>
+          <button class="menu-btn" data-action="settings">
+            <span class="btn-text">Ayarlar</span>
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </button>
+          <button class="menu-btn" data-action="about">
+            <span class="btn-text">Hakkında</span>
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENAJER KURULUMU -->
+    <section id="setupScreen" class="screen setup-screen">
+      <header class="sub-header">
+        <button id="setupBack" class="back-btn" aria-label="Geri dön">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </button>
+        <h2 class="sub-title">YENİ OYUN</h2>
+        <span class="sub-spacer"></span>
+      </header>
+
+      <div class="setup-body">
+        <div class="setup-left">
+          <p class="setup-label">Menajeri Düzenle</p>
+          <button id="managerPreview" class="manager-card" data-tip="MENAJERİNİ DÜZENLE\nGörünüm, isim, lisans ve yetenek puanlarını buradan ayarla.">
+            <div class="mc-header-top">
+              <div class="manager-avatar">
+                <div class="avatar-inner">
+                  <img id="previewAvatarImg" alt="Menajer görünümü">
+                </div>
+              </div>
+              <div class="mc-header-text">
+                <p id="managerNamePreview" class="manager-name">Menajer</p>
+                <p class="manager-subtitle">Teknik Direktör</p>
+              </div>
+            </div>
+            <p class="license-label license-label-centered">Lisans Seviyesi</p>
+            <p id="licenseText" class="license-text license-text-centered">Ulusal 1</p>
+            <div id="licenseBar" class="license-bar license-bar-full"></div>
+            <div class="attrs-frame attrs-frame-clean">
+              <div id="previewAttrs" class="horizontal-attrs horizontal-attrs-new"></div>
+            </div>
+            <span class="card-edit-hint card-edit-hint-new">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"></path>
+              </svg>
+              Düzenle
+            </span>
+          </button>
+        </div>
+
+        <div class="setup-right">
+          <p class="setup-label">Oyun</p>
+          <button id="leagueButton" class="league-button" data-tip="LİG VE TAKIM SEÇ\nTrendyol Süper Lig'den kulübünü seç — bütçe ve kadro güçlüğüne göre karar ver.">
+            <span class="league-button-text">Lig ve Takım Seç</span>
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENAJER DÜZENLEME EKRANI -->
+    <section id="managerEditScreen" class="screen setup-screen">
+      <header class="sub-header">
+        <button id="managerEditBack" class="back-btn" aria-label="Geri dön">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </button>
+        <h2 class="sub-title">MENAJERİ DÜZENLE</h2>
+        <span class="sub-spacer"></span>
+      </header>
+
+      <div id="managerEditScroll" class="scroll-view">
+        <div class="scroll-content edit-content">
+          <div class="edit-hero">
+            <div class="edit-avatar">
+              <div class="avatar-inner">
+                <img id="editAvatarImg" alt="Menajer görünümü">
+              </div>
+            </div>
+            <p id="editAvatarName" class="edit-avatar-name">Menajer</p>
+            <span class="edit-hero-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+              Teknik Direktör
+            </span>
+          </div>
+
+          <label class="edit-label" for="managerNameInput">Menajer İsmi</label>
+          <div class="name-field">
+            <span class="nf-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </span>
+            <input id="managerNameInput" class="name-input" type="text" value="Menajer" placeholder="Menajer ismi girin" maxlength="20" spellcheck="false" autocomplete="off">
+          </div>
+
+          <button id="appearanceButton" class="edit-row">
+            <span class="er-left">
+              <span class="er-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="13.5" cy="6.5" r=".8"></circle>
+                  <circle cx="17.5" cy="10.5" r=".8"></circle>
+                  <circle cx="8.5" cy="7.5" r=".8"></circle>
+                  <circle cx="6.5" cy="12.5" r=".8"></circle>
+                  <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path>
+                </svg>
+              </span>
+              <span class="er-text">
+                <span class="er-title">Görünüm</span>
+                <span class="er-sub">Ten, saç, sakal, göz ve kıyafet seç</span>
+              </span>
+            </span>
+            <span class="er-chevron">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </button>
+
+          <p class="edit-label">Tanınırlık Seviyesi</p>
+          <div class="level-groups">
+            <div class="level-group">
+              <span class="level-name">Ulusal</span>
+              <div class="level-tiers">
+                <button class="tier-btn" data-cat="Ulusal" data-tier="1">1</button>
+                <button class="tier-btn" data-cat="Ulusal" data-tier="2">2</button>
+                <button class="tier-btn" data-cat="Ulusal" data-tier="3">3</button>
+              </div>
+            </div>
+            <div class="level-group">
+              <span class="level-name">Kıtasal</span>
+              <div class="level-tiers">
+                <button class="tier-btn" data-cat="Kıtasal" data-tier="1">1</button>
+                <button class="tier-btn" data-cat="Kıtasal" data-tier="2">2</button>
+                <button class="tier-btn" data-cat="Kıtasal" data-tier="3">3</button>
+              </div>
+            </div>
+            <div class="level-group">
+              <span class="level-name">Dünya Çapında</span>
+              <div class="level-tiers">
+                <button class="tier-btn" data-cat="Dünya Çapında" data-tier="1">1</button>
+                <button class="tier-btn" data-cat="Dünya Çapında" data-tier="2">2</button>
+                <button class="tier-btn" data-cat="Dünya Çapında" data-tier="3">3</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="edit-label">Menajer Özellikleri</p>
+          <div class="point-status">
+            <span class="ps-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </span>
+            <div class="ps-main">
+              <div class="ps-top">
+                <span class="ps-label">Kalan Puan</span>
+                <span id="pointsLeft" class="ps-val">0</span>
+              </div>
+              <div class="ps-bar"><div id="pointsFill" class="ps-fill"></div></div>
+            </div>
+          </div>
+          <div class="attr-list">
+            <div class="attr-row">
+              <span class="attr-ic" data-ic="tactics"></span>
+              <div class="attr-main">
+                <span class="attr-name">Taktik</span>
+                <div class="attr-mini"><div id="attrfill-tactics" class="attr-mini-fill"></div></div>
+              </div>
+              <div class="attr-control">
+                <button class="attr-btn" data-attr="tactics" data-dir="-1" aria-label="Azalt">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+                <span id="attr-tactics" class="attr-value">8</span>
+                <button class="attr-btn" data-attr="tactics" data-dir="1" aria-label="Arttır">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+            </div>
+            <div class="attr-row">
+              <span class="attr-ic" data-ic="training"></span>
+              <div class="attr-main">
+                <span class="attr-name">Antrenman</span>
+                <div class="attr-mini"><div id="attrfill-training" class="attr-mini-fill"></div></div>
+              </div>
+              <div class="attr-control">
+                <button class="attr-btn" data-attr="training" data-dir="-1" aria-label="Azalt">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+                <span id="attr-training" class="attr-value">8</span>
+                <button class="attr-btn" data-attr="training" data-dir="1" aria-label="Arttır">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+            </div>
+            <div class="attr-row">
+              <span class="attr-ic" data-ic="transfer"></span>
+              <div class="attr-main">
+                <span class="attr-name">Transfer</span>
+                <div class="attr-mini"><div id="attrfill-transfer" class="attr-mini-fill"></div></div>
+              </div>
+              <div class="attr-control">
+                <button class="attr-btn" data-attr="transfer" data-dir="-1" aria-label="Azalt">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+                <span id="attr-transfer" class="attr-value">8</span>
+                <button class="attr-btn" data-attr="transfer" data-dir="1" aria-label="Arttır">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+            </div>
+            <div class="attr-row">
+              <span class="attr-ic" data-ic="motivation"></span>
+              <div class="attr-main">
+                <span class="attr-name">Motivasyon</span>
+                <div class="attr-mini"><div id="attrfill-motivation" class="attr-mini-fill"></div></div>
+              </div>
+              <div class="attr-control">
+                <button class="attr-btn" data-attr="motivation" data-dir="-1" aria-label="Azalt">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+                <span id="attr-motivation" class="attr-value">8</span>
+                <button class="attr-btn" data-attr="motivation" data-dir="1" aria-label="Arttır">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+            </div>
+            <div class="attr-row">
+              <span class="attr-ic" data-ic="youth"></span>
+              <div class="attr-main">
+                <span class="attr-name">Gençlik</span>
+                <div class="attr-mini"><div id="attrfill-youth" class="attr-mini-fill"></div></div>
+              </div>
+              <div class="attr-control">
+                <button class="attr-btn" data-attr="youth" data-dir="-1" aria-label="Azalt">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+                <span id="attr-youth" class="attr-value">8</span>
+                <button class="attr-btn" data-attr="youth" data-dir="1" aria-label="Arttır">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="scrollbar"><div id="managerEditThumb" class="scrollbar-thumb"></div></div>
+      </div>
+    </section>
+
+    <!-- GÖRÜNÜM SEÇİM EKRANI -->
+    <section id="appearanceScreen" class="screen setup-screen">
+      <header class="sub-header">
+        <button id="appearanceBack" class="back-btn" aria-label="Geri dön">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </button>
+        <h2 class="sub-title">GÖRÜNÜM SEÇ</h2>
+        <span class="sub-spacer"></span>
+      </header>
+
+      <div id="appearanceScroll" class="scroll-view">
+        <div class="scroll-content ap-content">
+          <div class="appearance-hero">
+            <div class="edit-avatar">
+              <div class="avatar-inner">
+                <img id="appearancePreviewImg" alt="Önizleme">
+              </div>
+            </div>
+            <div class="ap-hero-info">
+              <span class="ap-hero-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                Canlı Önizleme
+              </span>
+              <p id="appearancePanelTitle" class="ap-hero-cat">Ten Rengi</p>
+              <p class="ap-hero-hint">Seçtiğin an yüzüne işlenir</p>
+            </div>
+          </div>
+
+          <div class="appearance-tabs">
+            <button class="appearance-tab active" data-tab="skin">Ten Rengi</button>
+            <button class="appearance-tab" data-tab="eyes">Göz Şekli</button>
+            <button class="appearance-tab" data-tab="head">Ağız Şekli</button>
+            <button class="appearance-tab" data-tab="hairColor">Saç Rengi</button>
+            <button class="appearance-tab" data-tab="hair">Saç Şekli</button>
+            <button class="appearance-tab" data-tab="brow">Kaş Şekli</button>
+            <button class="appearance-tab" data-tab="facialHair">Sakal</button>
+            <button class="appearance-tab" data-tab="accessories">Gözlük</button>
+            <button class="appearance-tab" data-tab="clothesColor">Kıyafet Rengi</button>
+            <button class="appearance-tab" data-tab="clothes">Kıyafet Şekli</button>
+          </div>
+
+          <div class="appearance-panel">
+            <div id="skinGrid" class="appearance-grid skin-grid"></div>
+            <div id="eyesGrid" class="appearance-grid" style="display:none"></div>
+            <div id="headGrid" class="appearance-grid" style="display:none"></div>
+            <div id="hairColorGrid" class="appearance-grid skin-grid" style="display:none"></div>
+            <div id="hairGrid" class="appearance-grid" style="display:none"></div>
+            <div id="browGrid" class="appearance-grid" style="display:none"></div>
+            <div id="facialHairGrid" class="appearance-grid" style="display:none"></div>
+            <div id="accessoriesGrid" class="appearance-grid" style="display:none"></div>
+            <div id="clothesColorGrid" class="appearance-grid skin-grid" style="display:none"></div>
+            <div id="clothesGrid" class="appearance-grid" style="display:none"></div>
+          </div>
+        </div>
+        <div class="scrollbar"><div id="appearanceThumb" class="scrollbar-thumb"></div></div>
+      </div>
+    </section>
+
+  <!-- LİG VE TAKIM SEÇ EKRANI -->
+  <section id="leagueScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="leagueBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 class="sub-title">LİG VE TAKIM SEÇ</h2>
+      <span class="sub-spacer"></span>
+    </header>
+    <div id="leagueScreenScroll" class="scroll-view">
+      <div class="scroll-content">
+        <button id="noTeamButton" class="no-team-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="5"></circle>
+            <path d="M20 21a8 8 0 0 0-16 0"></path>
+            <line x1="12" y1="13" x2="12" y2="13"></line>
+          </svg>
+          Takımsız Başla
+        </button>
+        <div id="leagueScreenContent"></div>
+      </div>
+      <div class="scrollbar"><div id="leagueScreenThumb" class="scrollbar-thumb"></div></div>
+    </div>
+  </section>
+
+  <!-- HAKKINDA PENCERESİ -->
+  <div id="aboutOverlay" class="about-overlay">
+    <div class="about-panel">
+      <div class="about-header">
+        <h2 class="about-title">HAKKINDA</h2>
+        <button id="aboutClose" class="about-close" aria-label="Kapat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="about-body">
+        <div class="about-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9.5"></circle>
+            <polygon points="12,7.8 14.9,10 13.9,13.5 10.1,13.5 9.1,10" fill="currentColor" stroke="none"></polygon>
+            <line x1="12" y1="7.8" x2="12" y2="2.8"></line>
+            <line x1="14.9" y1="10" x2="19.4" y2="8.5"></line>
+            <line x1="13.9" y1="13.5" x2="16.5" y2="17.5"></line>
+            <line x1="10.1" y1="13.5" x2="7.5" y2="17.5"></line>
+            <line x1="9.1" y1="10" x2="4.6" y2="8.5"></line>
+          </svg>
+        </div>
+        <h3 class="about-name">SUPER DUPER MANAGER</h3>
+        <p class="about-version">Sürüm 0.2</p>
+        <div class="about-divider"></div>
+        <p class="about-label">Yapımcılar</p>
+        <ul class="about-creds">
+          <li><span class="cred-dot"></span>EfendoS</li>
+          <li><span class="cred-dot"></span>opencode (DeepSeek V4 Flash Free)</li>
+          <li><span class="cred-dot"></span>Model: MiMo V2.5 Free</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAKIM DETAY EKRANI -->
+  <section id="teamScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="teamBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 class="sub-title">TAKIM KADROSU</h2>
+      <button id="teamManageBtn" class="team-manage-btn">
+        <span class="team-manage-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+        </span>
+        Başla
+      </button>
+    </header>
+
+    <div id="teamScroll" class="scroll-view">
+      <div class="scroll-content">
+        <div class="team-header">
+          <img id="teamHeaderLogo" alt="">
+          <div>
+            <h3 id="teamHeaderName"></h3>
+            <p id="teamHeaderInfo"></p>
+          </div>
+        </div>
+        <div id="playerList" class="player-list"></div>
+      </div>
+      <div class="scrollbar"><div id="teamThumb" class="scrollbar-thumb"></div></div>
+    </div>
+  </section>
+
+  <!-- OYUNCU PROFİL EKRANI -->
+  <section id="playerScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="playerBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 id="playerScreenTitle" class="sub-title">OYUNCU PROFİLİ</h2>
+      <span class="sub-spacer"></span>
+    </header>
+
+    <!-- EYLEMLER ÇEKMECESİ (sağdan kayar) -->
+    <div id="actionsDrawer" class="actions-drawer" aria-hidden="true">
+      <div class="actions-backdrop"></div>
+      <aside class="actions-panel">
+        <header class="actions-head">
+          <span class="actions-title">EYLEMLER</span>
+          <button class="actions-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </header>
+        <div class="actions-body">
+          <button id="promoteFirstTeamBtn" class="action-item">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19V5"></path>
+                <polyline points="5 12 12 5 19 12"></polyline>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name">A Takıma Terfi Et</span>
+              <span class="action-desc">Oyuncuyu profesyonel kadroya yükseltir</span>
+            </span>
+          </button>
+          <p class="actions-hint" id="promoteHint">Terfi eden oyuncu akademiden ayrılır ve A takım kadrosuna katılır. Bu işlem geri alınamaz.</p>
+          <button id="sendToYouthBtn" class="action-item" style="display:none">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14"></path>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name">Altyapıya Gönder</span>
+              <span class="action-desc" id="sendYouthDescLbl">U19 oyuncuyu akademi kadrosuna kat — gelişim akademide hızlanır</span>
+            </span>
+          </button>
+          <p class="actions-hint" id="sendYouthHint" style="display:none">Oyuncu A takımdan akademiye geçer; sözleşmesi ve maaşı aynen sürer, gelişimi altyapı temposunda devam eder. Bu işlem geri alınamaz.</p>
+          <button id="contractRenewBtn" class="action-item">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="8" y1="13" x2="16" y2="13"></line>
+                <line x1="8" y1="17" x2="13" y2="17"></line>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name">Sözleşme Yenile</span>
+              <span class="action-desc">Maaş, süre ve rol pazarlığı yap</span>
+            </span>
+          </button>
+          <p class="actions-hint" id="contractLockHint" style="display:none"></p>
+          <button id="transferListBtn" class="action-item" style="display:none">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name" id="transferListNameLbl">Transfer Listesine Koy</span>
+              <span class="action-desc" id="transferListDescLbl">Kulüplerin oyuncuya ilgi göstermesi ve teklif göndermesi kolaylaşır</span>
+            </span>
+          </button>
+          <button id="loanListBtn" class="action-item" style="display:none">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"></path>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name" id="loanListNameLbl">Kiralık Listesine Koy</span>
+              <span class="action-desc" id="loanListDescLbl">Kulüplerin oyuncuyu kiralamak için teklif göndermesi kolaylaşır</span>
+            </span>
+          </button>
+          <button id="loanBuyBtn" class="action-item" style="display:none">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1.6"></circle><circle cx="19" cy="21" r="1.6"></circle>
+                <path d="M2 3h3l2.6 12.5a2 2 0 0 0 2 1.5h8.9a2 2 0 0 0 2-1.6L22 7H6"></path>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name" id="loanBuyNameLbl">Satın Al</span>
+              <span class="action-desc" id="loanBuyDescLbl">Kiralık oyuncuyu kadroma kat</span>
+            </span>
+          </button>
+          <button id="loanExtendBtn" class="action-item" style="display:none">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15.5 14"></polyline>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name">Kiralığı Uzat</span>
+              <span class="action-desc" id="loanExtendDescLbl">6 ay – 2 yıl arası süreyi uzat</span>
+            </span>
+          </button>
+          <button id="recallLoanBtn" class="action-item" style="display:none">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 14 4 9 9 4"></polyline>
+                <path d="M20 20v-7a4 4 0 0 0-4-4H4"></path>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name">Kiradan Geri Çağır</span>
+              <span class="action-desc" id="recallLoanDescLbl">Oyuncuyu kiralık süresi bitmeden kadromuza kat</span>
+            </span>
+          </button>
+          <button id="transferOfferBtn" class="action-item" style="display:none">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 3l4 4-4 4"></path>
+                <path d="M21 7H8"></path>
+                <path d="M7 21l-4-4 4-4"></path>
+                <path d="M3 17h13"></path>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name">Teklif Yap</span>
+              <span class="action-desc">Bonservis ve maddelerde pazarlık et</span>
+            </span>
+          </button>
+          <p class="actions-hint" id="transferOfferHint" style="display:none"></p>
+          <button id="releasePlayerBtn" class="action-item action-danger">
+            <span class="action-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path>
+                <line x1="12" y1="9" x2="12" y2="13"></line>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+              </svg>
+            </span>
+            <span class="action-txt">
+              <span class="action-name" id="releaseNameLbl">Serbest Bırak</span>
+              <span class="action-desc" id="releaseDescLbl">Sözleşmeyi feshet — tazminat öde</span>
+            </span>
+          </button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- SÖZLEŞME GÖRÜŞMESİ MODALI (ortadan yükselen özel panel) -->
+    <div id="contractModal" class="contract-modal" aria-hidden="true">
+      <div class="contract-backdrop"></div>
+      <div class="contract-panel">
+        <header class="contract-head">
+          <button class="contract-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </button>
+          <div class="contract-head-txt">
+            <span class="contract-title">SÖZLEŞME GÖRÜŞMESİ</span>
+            <span class="contract-sub">Teklifini kur · oyuncunun talebini izle · sabrını tüketme</span>
+          </div>
+          <button id="ctOfferBtn" class="ct-offer-btn">TEKLİF YAP</button>
+        </header>
+        <div id="ctScroll" class="scroll-view ct-scroll">
+          <div class="scroll-content ct-content">
+            <div class="ct-grid">
+              <!-- ÜST ŞERİT: oyuncu kartı + canlı TALEP + sabır — tüm genişlik -->
+              <div class="ct-hero">
+                <div id="ctSummary" class="ct-summary"></div>
+              </div>
+
+              <!-- SOL KOLON: sözleşme maddeleri -->
+              <div class="ct-col ct-col-player">
+                <div class="ct-block ct-block-fill">
+                  <div class="ct-label">SÖZLEŞME MADDELERİ</div>
+                  <div id="ctClauses"></div>
+                </div>
+              </div>
+
+              <!-- SAĞ KOLON: teklif kurucu -->
+              <div class="ct-col ct-col-offer">
+                <div class="ct-duo">
+                  <div class="ct-block">
+                    <div class="ct-label">FORMA SÜRESİ</div>
+                    <div id="ctRoles" class="ct-pills"></div>
+                  </div>
+                  <div class="ct-block">
+                    <div class="ct-label">UZATMA</div>
+                    <div id="ctYears" class="ct-pills"></div>
+                  </div>
+                </div>
+                <div class="ct-block ct-block-salary">
+                  <div class="ct-label">MAAŞ TEKLİFİ<em>YILLIK</em>
+                    <button id="ctSalLock" class="madde-lock" type="button" title="Maaşı kilitle — oyuncu karşı paket kuramaz, yalnız kabul ya da red der">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+                    </button>
+                  </div>
+                  <div class="ct-salary">
+                    <button id="ctSalaryMinus" class="ct-step-btn" aria-label="Azalt">−</button>
+                    <span id="ctSalaryVal" class="ct-salary-val">-</span>
+                    <button id="ctSalaryPlus" class="ct-step-btn" aria-label="Arttır">+</button>
+                  </div>
+                  <button id="ctMarketBtn" class="ct-market">Piyasa değerine eşitle</button>
+                </div>
+                <div class="ct-block ct-log-block">
+                  <div class="ct-label">GÖRÜŞME GÜNLÜĞÜ</div>
+                  <div id="ctLog" class="ct-log">
+                    <div class="ct-log-view scroll-view">
+                      <div class="scroll-content ct-log-content"></div>
+                      <div class="scrollbar"><div class="scrollbar-thumb ct-log-thumb"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ALT ŞERİT: oyuncunun cevabı + karşı paket -->
+              <div class="ct-bottom">
+                <div id="ctFeedback" class="ct-feedback"></div>
+                <div id="ctCounterBox" class="ct-counter" style="display:none">
+                  <div class="ct-counter-head">OYUNCUNUN PAKETİ</div>
+                  <div id="ctCounterTxt"></div>
+                  <button id="ctCounterAccept" class="ct-counter-btn">PAKETİ KABUL ET</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="scrollbar"><div id="ctThumb" class="scrollbar-thumb"></div></div>
+        </div>
+        <!-- SABİT ALT BİLGİ ŞERİDİ: tek satır maliyet özeti -->
+        <div class="ct-infobar">
+          <span id="ctActionOffer" class="ct-action-offer">-</span>
+          <span class="ct-info-sep"></span>
+          <span id="ctActionRole" class="ct-action-role">-</span>
+          <span id="ctKasa" class="neg-kasa" data-tip="KULLANILABİLİR KASA">
+            <span class="nk-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2.5"></rect><circle cx="12" cy="12" r="2.6"></circle><path d="M6 12h.01M18 12h.01"></path></svg>
+            </span>
+            <span id="ctKasaVal" class="nk-val">—</span>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TRANSFER GÖRÜŞMESİ (yabancı oyuncu: 5 madde bonservis pazarlığı → maaş ekranı) -->
+
+    <div id="playerScroll" class="scroll-view">
+      <div class="scroll-content">
+        <div id="playerProfileContent"></div>
+      </div>
+      <div class="scrollbar"><div id="playerThumb" class="scrollbar-thumb"></div></div>
+    </div>
+  </section>
+
+  <!-- TAKIM MENÜSÜ (KULÜP + ÇALIŞANLAR + KADRO) -->
+  <section id="teamMenuScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="teamMenuBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 class="sub-title">TAKIM MENÜSÜ</h2>
+      <span class="sub-spacer"></span>
+    </header>
+
+    <div id="teamMenuScroll" class="scroll-view">
+      <div class="scroll-content tm-content">
+        <!-- Üstte: kulüp logosu, ismi ve teknik direktör -->
+        <div class="tm-club-card">
+          <div class="tm-club-top">
+            <img id="tmClubLogo" class="tm-club-logo" alt="Kulüp Logosu">
+            <div class="tm-club-info">
+              <h3 id="tmClubName" class="tm-club-name"></h3>
+              <p id="tmClubMeta" class="tm-club-meta"></p>
+            </div>
+            <button id="tmLicenseBtn" class="tm-license-btn" type="button" data-tip="TURNUVA LİSANSI
+Lig kadrosu için oyuncu lisanslarını yönet.">TURNUVA LİSANSI</button>
+          </div>
+          <div class="tm-coach-row">
+            <img id="tmCoachAvatar" class="tm-coach-avatar" alt="Teknik Direktör">
+            <div class="tm-coach-info">
+              <p id="tmCoachName" class="tm-coach-name"></p>
+              <p class="tm-coach-role">Teknik Direktör</p>
+              <p id="tmCoachMeta" class="tm-coach-meta"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Çalışanlar (şimdilik sadece kartlar) -->
+        <div class="tm-section">
+          <p class="tm-section-title">ÇALIŞANLAR</p>
+          <div id="tmStaffGrid" class="tm-staff-grid"></div>
+        </div>
+
+        <!-- Tüm oyuncular -->
+        <div class="tm-section">
+          <p class="tm-section-title">OYUNCULAR <span id="tmPlayerCount" class="tm-count"></span></p>
+          <div id="tmPlayerList" class="player-list"></div>
+        </div>
+      </div>
+      <div class="scrollbar"><div id="teamMenuThumb" class="scrollbar-thumb"></div></div>
+    </div>
+  </section>
+
+  <!-- MESAJLAR (liste + mesaj detayı) -->
+  <section id="messagesScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="messagesBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 class="sub-title">MESAJLAR</h2>
+      <span class="sub-spacer"></span>
+    </header>
+
+    <div id="messagesScroll" class="scroll-view">
+      <div class="scroll-content msg-content">
+        <div id="messagesList" class="msg-list"></div>
+      </div>
+      <div class="scrollbar"><div id="messagesThumb" class="scrollbar-thumb"></div></div>
+    </div>
+
+    <!-- Mesaj detay paneli (listeye tıklayınca açılır) -->
+    <div id="messageDetail" class="msg-detail">
+      <header class="sub-header">
+        <button id="messageDetailBack" class="back-btn" aria-label="Mesajlara dön">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </button>
+        <h2 class="sub-title">MESAJ</h2>
+        <span class="sub-spacer"></span>
+      </header>
+      <div id="messageDetailBody" class="msg-detail-body"></div>
+    </div>
+  </section>
+
+  <!-- HABERLER (liste + haber makalesi) -->
+  <section id="newsScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="newsBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 class="sub-title">HABERLER</h2>
+      <span class="sub-spacer"></span>
+    </header>
+
+    <div class="news-tabs" id="newsTabs">
+      <button type="button" class="news-tab active" data-news-tab="news">HABERLER</button>
+      <button type="button" class="news-tab" data-news-tab="records">REKORLAR</button>
+    </div>
+
+    <div id="newsScroll" class="scroll-view">
+      <div class="scroll-content news-content">
+        <div id="newsList" class="news-list"></div>
+        <div id="newsRecords" class="news-records" style="display:none"></div>
+      </div>
+      <div class="scrollbar"><div id="newsThumb" class="scrollbar-thumb"></div></div>
+    </div>
+
+    <!-- Haber makale paneli (başlığa tıklayınca açılır) -->
+    <div id="newsDetail" class="news-detail">
+      <header class="sub-header">
+        <button id="newsDetailBack" class="back-btn" aria-label="Haberlere dön">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </button>
+        <h2 class="sub-title">HABER</h2>
+        <span class="sub-spacer"></span>
+      </header>
+      <div id="newsDetailBody" class="news-detail-body scroll-view">
+        <div id="newsDetailContent" class="scroll-content"></div>
+        <div class="scrollbar"><div id="newsDetailThumb" class="scrollbar-thumb"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFİLİNİZ (menajer profili + stat puan dağıtımı) -->
+  <section id="profileScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="profileBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 class="sub-title">PROFİLİNİZ</h2>
+      <span class="sub-spacer"></span>
+    </header>
+
+    <div id="profileScroll" class="scroll-view">
+      <div class="scroll-content profile-content">
+        <div class="profile-hero">
+          <img id="profileAvatarImg" class="profile-avatar" src="" alt="Menajer">
+          <div class="profile-hero-info">
+            <span id="profileName" class="profile-name">-</span>
+            <div class="profile-team-row">
+              <img id="profileTeamLogo" class="profile-team-logo" src="" alt="">
+              <span id="profileTeamName" class="profile-team-name">-</span>
+            </div>
+            <div class="profile-license">
+              <span id="profileLicenseText" class="profile-license-text">Ulusal 1</span>
+              <div id="profileLicenseBar" class="license-bar"></div>
+            </div>
+          </div>
+          <div class="profile-rating">
+            <span id="profileRatingNum" class="profile-rating-num">80</span>
+            <span class="profile-rating-lbl">Genel</span>
+          </div>
+        </div>
+
+        <div class="pp-card">
+          <div class="pp-top">
+            <div class="pp-brand">
+              <span class="pp-ic"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></span>
+              <div class="pp-brand-txt">
+                <span class="pp-title">Kalan Puan</span>
+                <span class="pp-sub">Stat başına 1-20 puan</span>
+              </div>
+            </div>
+            <div class="pp-big">
+              <span id="profilePointsLeft" class="pp-num">0</span>
+              <span id="ppTotalLbl" class="pp-total">/ 40</span>
+            </div>
+          </div>
+          <div id="ppMeter" class="pp-meter"></div>
+          <div class="pp-legend">
+            <span class="pp-chip g"><i></i><span id="ppChipDist">40 puan dağıtılabilir</span></span>
+            <span class="pp-chip o"><i></i><span id="ppChipFuture">60 puan ileride kazanılabilir</span></span>
+          </div>
+        </div>
+
+        <div id="profileAttrList" class="attr-list"></div>
+        <p class="profile-hint">Puanları statlarına dağıt: bir statdan düşürüp diğerine bas (toplam 40 puan, stat başına en fazla 20). Görevlerden kazandığın güçlendirme puanları bu bütçeye eklenir.</p>
+
+        <div class="profile-sec">
+          <div class="profile-sec-title">Sezon Özeti • 2026-27</div>
+          <div class="season-grid">
+            <div class="season-cell"><span id="seasonMatches" class="season-num">0</span><span class="season-lbl">Maç</span></div>
+            <div class="season-cell"><span id="seasonWins" class="season-num">0</span><span class="season-lbl">G</span></div>
+            <div class="season-cell"><span id="seasonDraws" class="season-num">0</span><span class="season-lbl">B</span></div>
+            <div class="season-cell"><span id="seasonLosses" class="season-num">0</span><span class="season-lbl">M</span></div>
+          </div>
+        </div>
+
+        <div class="profile-sec">
+          <div class="profile-sec-title">Teknik Direktör Formu</div>
+          <div class="profile-sec-body">
+            <div class="prow"><span class="prow-label">Taktik Puanı</span><span id="pfManagerScore" class="prow-val">-</span></div>
+            <div class="prow"><span class="prow-label">Form (Son 5)</span><span id="pfManagerForm" class="prow-val mgr-form-line">-</span></div>
+            <div class="prow"><span class="prow-label">Oyuncu Bonusu</span><span id="pfManagerBonus" class="prow-val">-</span></div>
+          </div>
+        </div>
+
+        <div class="profile-sec">
+          <div class="profile-sec-title">Menajer Bilgileri</div>
+          <div class="profile-sec-body">
+            <div class="prow"><span class="prow-label">Göreve Başlama</span><span id="pfHireDate" class="prow-val">-</span></div>
+            <div class="prow"><span class="prow-label">Görev Süresi</span><span id="pfTenure" class="prow-val">-</span></div>
+            <div class="prow"><span class="prow-label">Menajerlik Seviyesi</span><span id="pfLevel" class="prow-val">-</span></div>
+            <div class="prow"><span class="prow-label">Kupalar</span><span id="pfTrophies" class="prow-val">0</span></div>
+          </div>
+        </div>
+
+        <div class="profile-sec">
+          <div class="profile-sec-title">Takım</div>
+          <div class="profile-sec-body">
+            <div class="prow"><span class="prow-label"><img id="pfTeamLogo2" class="prow-logo" src="" alt="">Kulüp</span><span id="pfTeamName2" class="prow-val">-</span></div>
+            <div class="prow"><span class="prow-label">Kasa</span><span id="pfBudget" class="prow-val">-</span></div>
+            <div class="prow"><span class="prow-label">Kadro</span><span id="pfSquad" class="prow-val">-</span></div>
+            <div class="prow"><span class="prow-label">Ort. OVR</span><span id="pfAvgOvr" class="prow-val">-</span></div>
+            <div class="prow"><span class="prow-label">Ort. POT</span><span id="pfAvgPot" class="prow-val">-</span></div>
+          </div>
+        </div>
+
+        <div class="profile-sec">
+          <button id="tasksOpenBtn" class="tasks-open" type="button">
+            <span class="to-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+            </span>
+            <span class="to-main">
+              <span class="to-title">Görevler</span>
+              <span id="tasksOpenSub" class="to-sub">Sözleşme 0/5 · Gün 0/10 — ödülleri topla</span>
+            </span>
+            <span id="tasksOpenBadge" class="to-badge">0/5 · 0/10</span>
+          </button>
+        </div>
+      </div>
+      <div class="scrollbar"><div id="profileThumb" class="scrollbar-thumb"></div></div>
+    </div>
+
+    <!-- GÖREVLER AÇILIR PENCERESİ (profilden açılır) -->
+    <div id="tasksModal" class="tasks-modal" aria-hidden="true">
+      <div class="tasks-backdrop"></div>
+      <div class="tasks-panel">
+        <header class="tasks-head">
+          <span class="tasks-title">GÖREVLER</span>
+          <button id="tasksClose" class="tasks-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </header>
+        <div class="tasks-body">
+          <p class="tasks-sub">Görevleri tamamla, menajer güçlendirme puanı kazan. Ödüller Kalan Puan'a eklenir ve profil ekranında statlarına dağıtılabilir.</p>
+          <div id="tasksList" class="task-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANTRENMAN MERKEZİ EKRANI -->
+  <section id="trainingScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="trainingBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 class="sub-title">ANTRENMAN MERKEZİ</h2>
+      <button id="trainingUpgradeBtn" class="tr-up-btn">
+        <span class="tr-up-ic">
+          <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        </span>
+        <span class="tr-up-txt">
+          <span id="trUpLbl" class="tr-up-lbl">Seviye 2</span>
+          <span id="trUpCost" class="tr-up-cost">250K €</span>
+        </span>
+      </button>
+    </header>
+
+    <div id="trainingScroll" class="scroll-view">
+      <div class="scroll-content training-content">
+        <div class="tr-level-card">
+          <div class="tr-level-l">
+            <span id="trLevelNum" class="tr-level-num">1</span>
+            <div class="tr-level-info">
+              <span class="tr-level-lbl">Antrenman Seviyesi</span>
+              <span id="trLevelMult" class="tr-level-mult">Çarpan ×1,00</span>
+            </div>
+          </div>
+          <div class="tr-next">
+            <span class="tr-next-lbl">Sonraki Seviye</span>
+            <span id="trNextMult" class="tr-next-val">×1,25</span>
+          </div>
+        </div>
+
+        <div class="tr-table">
+          <div class="tr-thead">
+            <span class="tr-h-photo"></span>
+            <span class="tr-h-name">Oyuncu</span>
+            <!-- Task 48: OVR sütunu geri geldi — POT'un solunda, aynı boyut ve renk şemasıyla -->
+            <span class="tr-h-ovr">OVR</span>
+            <span class="tr-h-pot">POT</span>
+            <span class="tr-h-speed">Gelişim/gün</span>
+          </div>
+          <div id="trTableBody"></div>
+        </div>
+
+        <p class="profile-hint">Gelişim hızı = (POT − OVR) × çarpan ÷ 1250 × yaş katsayısı × hız bonusu. Seviye çarpanı her kademe +0,05, menajerinin Antrenman puanı her puan +0,025 ekler. Yaş katsayısı: genç (21 ve altı) ×1,25 · normal (22-29) ×1,08 · 30+ gelişmez. Hız bonusu: gençler +%15 · normal oyuncular +%10. GENÇLİK PUANI: U21 oyuncuların gelişimini her puan +%2,5 hızlandırır ve gizli potansiyel tavanlarını (gizli rating) her puan +%0,5 yükseltir. OVR artışı gün ilerledikçe uygulanır, ekranda tabana yuvarlanır.</p>
+      </div>
+      <div class="scrollbar"><div id="trainingThumb" class="scrollbar-thumb"></div></div>
+    </div>
+  </section>
+
+  <!-- ALTYAPI AKADEMİSİ EKRANI (U19 — antrenman gibi ama %50 hızlı gelişim) -->
+  <section id="youthScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="youthBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 class="sub-title">ALTYAPI AKADEMİSİ</h2>
+      <button id="youthUpgradeBtn" class="tr-up-btn">
+        <span class="tr-up-ic">
+          <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        </span>
+        <span class="tr-up-txt">
+          <span id="ytUpLbl" class="tr-up-lbl">Seviye 2</span>
+          <span id="ytUpCost" class="tr-up-cost">250K €</span>
+        </span>
+      </button>
+    </header>
+
+    <div id="youthScroll" class="scroll-view">
+      <div class="scroll-content training-content">
+        <div class="tr-level-card yt-level-card">
+          <div class="tr-level-l">
+            <span id="ytLevelNum" class="tr-level-num">1</span>
+            <div class="tr-level-info">
+              <span class="tr-level-lbl">Altyapı Seviyesi</span>
+              <span id="ytLevelMult" class="tr-level-mult">Çarpan ×1,00</span>
+            </div>
+          </div>
+          <div class="tr-next">
+            <span class="tr-next-lbl">Sonraki Seviye</span>
+            <span id="ytNextMult" class="tr-next-val">×1,25</span>
+          </div>
+        </div>
+
+        <div class="tr-table">
+          <div class="tr-thead">
+            <span class="tr-h-photo"></span>
+            <span class="tr-h-name">Oyuncu</span>
+            <span class="tr-h-ovr">OVR</span>
+            <span class="tr-h-pot">POT</span>
+            <span class="tr-h-speed">Gelişim/gün</span>
+          </div>
+          <div id="ytTableBody"></div>
+        </div>
+
+        <p class="profile-hint">Altyapı gelişimi antrenman merkezine benzer ama %35 daha hızlıdır: (POT − OVR) × çarpan ÷ 1250 × yaş katsayısı × 1,35. Seviye çarpanı her kademe +0,05, menajerin Gençlik puanı her puan +0,025 ekler ve her Gençlik puanı gizli ratingi (potansiyel tavanını) +%0,5 yükseltir. Akademide yalnızca U19 oyuncular bulunur; normal oyuncular şimdilik akademiye gönderilemez. Geliştirme maliyetleri antrenman merkeziyle aynıdır ve her geliştirmede akademiye yeni bir genç oyuncu katılır.</p>
+      </div>
+      <div class="scrollbar"><div id="youthThumb" class="scrollbar-thumb"></div></div>
+    </div>
+  </section>
+
+  <!-- TRANSFER MERKEZİ — ARAMA EKRANI -->
+  <section id="transferScreen" class="screen setup-screen">
+    <header class="sub-header">
+      <button id="transferBack" class="back-btn" aria-label="Geri dön">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h2 class="sub-title tf-title">TRANSFER MERKEZİ</h2>
+      <button id="tfKasa" class="dash-money tf-kasa" type="button" aria-label="Kulüp Kasası" data-tip="KULÜP KASASI\nTransfer ve maaş ödemeleri için harcayabileceğin toplam bütçe.">
+        <span class="dm-ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2.5"></rect><circle cx="12" cy="12" r="2.6"></circle><path d="M6 12h.01M18 12h.01"></path></svg>
+        </span>
+        <span id="tfKasaVal" class="dm-val">—</span>
+      </button>
+      <button id="tfSearchBtn" class="tf-ara-btn" type="button" aria-label="Ara">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <span>ARA</span>
+      </button>
+    </header>
+
+    <!-- ARAMA GÖRÜNÜMÜ -->
+    <div id="tfSearchView" class="tf-view">
+    <div id="transferScroll" class="scroll-view">
+      <div class="scroll-content tf-content">
+
+        <!-- ARAMA PANELİ -->
+        <div class="tf-search-card">
+          <!-- 1) AD — otomatik algılamalı arama -->
+          <div class="tf-name-row">
+            <div class="tf-name-box">
+              <svg class="tfn-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <input id="tfNameInput" class="tf-name-input" type="text" placeholder="Oyuncu adı yaz…" autocomplete="off" spellcheck="false">
+              <button id="tfNameClear" class="tfn-clear" aria-label="Temizle" style="display:none">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              </button>
+            </div>
+            <!-- Muhtemel oyuncular (2 harf toleranslı otomatik algılama) -->
+            <div id="tfNameSuggest" class="tf-suggest" style="display:none"></div>
+          </div>
+
+          <!-- 2) FİLTRE SATIRLARI -->
+          <div class="tf-filters">
+            <button id="tfPosBtn" class="tf-filter" type="button">
+              <span class="tff-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span>
+              <span class="tff-txt"><span class="tff-label">MEVKİ</span><span class="tff-val" id="tfPosVal">Tümü</span></span>
+              <span class="tff-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+
+            <button id="tfAgeBtn" class="tf-filter" type="button">
+              <span class="tff-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></span>
+              <span class="tff-txt"><span class="tff-label">YAŞ</span><span class="tff-val" id="tfAgeVal">Tümü</span></span>
+              <span class="tff-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+
+            <button id="tfValueBtn" class="tf-filter" type="button">
+              <span class="tff-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg></span>
+              <span class="tff-txt"><span class="tff-label">PİYASA DEĞERİ</span><span class="tff-val" id="tfValueVal">Tümü</span></span>
+              <span class="tff-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+
+            <button id="tfCountryBtn" class="tf-filter" type="button">
+              <span class="tff-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></span>
+              <span class="tff-txt"><span class="tff-label">LİGİN ÜLKESİ</span><span class="tff-val" id="tfCountryVal">Seçilmedi</span></span>
+              <span class="tff-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+
+            <button id="tfLeagueBtn" class="tf-filter" type="button" disabled>
+              <span class="tff-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"></path><path d="M12 17v4"></path><path d="M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M7 5H4v2a4 4 0 0 0 4 4"></path><path d="M17 5h3v2a4 4 0 0 1-4 4"></path></svg></span>
+              <span class="tff-txt"><span class="tff-label">LİG</span><span class="tff-val" id="tfLeagueVal">Önce ülke seç</span></span>
+              <span class="tff-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+
+            <button id="tfTeamBtn" class="tf-filter" type="button" disabled>
+              <span class="tff-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span>
+              <span class="tff-txt"><span class="tff-label">TAKIM</span><span class="tff-val" id="tfTeamVal">Önce lig seç</span></span>
+              <span class="tff-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+
+            <button id="tfNationBtn" class="tf-filter" type="button">
+              <span class="tff-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>
+              <span class="tff-txt"><span class="tff-label">UYRUK</span><span class="tff-val" id="tfNationVal">Tümü</span></span>
+              <span class="tff-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+          </div>
+
+          <!-- 3) ŞALTERLER: Transfer Listesi + Kiralık Listesi AKTİF — İlgileniyor şimdilik kilitli -->
+          <div class="tf-switches">
+            <div class="tf-switch" id="tfTransferListSwitch">
+              <span class="tfs-txt"><span class="tfs-name">Transfer Listesi</span><span class="tfs-note">Yalnızca listedeki oyuncular gösterilir</span></span>
+              <span class="tfs-track"><span class="tfs-knob"></span></span>
+            </div>
+            <div class="tf-switch" id="tfLoanListSwitch">
+              <span class="tfs-txt"><span class="tfs-name">Kiralık Listesi</span><span class="tfs-note">Yalnızca kiraya açılmış oyuncular gösterilir</span></span>
+              <span class="tfs-track"><span class="tfs-knob"></span></span>
+            </div>
+            <div class="tf-switch" id="tfFreeSwitch">
+              <span class="tfs-txt"><span class="tfs-name">Serbest Oyuncular</span><span class="tfs-note">Yalnızca kulüpsüz oyuncular gösterilir</span></span>
+              <span class="tfs-track"><span class="tfs-knob"></span></span>
+            </div>
+            <div class="tf-switch" id="tfInterestedSwitch">
+              <span class="tfs-txt"><span class="tfs-name">İlgileniyor</span><span class="tfs-note">Kulübümüze gelmeye sıcak bakan oyuncular</span></span>
+              <span class="tfs-track"><span class="tfs-knob"></span></span>
+            </div>
+          </div>
+
+          <!-- SIFIRLA -->
+          <button id="tfResetBtn" class="tf-reset" type="button">TÜM FİLTRELERİ SIFIRLA</button>
+        </div>
+
+      </div>
+      <div class="scrollbar"><div id="transferThumb" class="scrollbar-thumb"></div></div>
+    </div>
+    </div>
+
+    <!-- SONUÇ GÖRÜNÜMÜ: ARA'ya basınca açılır — geri dönüş üstteki header okuyla -->
+    <div id="tfResultsView" class="tf-view" style="display:none">
+      <header class="tf-res-head">
+        <span class="tf-res-title">SONUÇLAR</span>
+        <span id="tfResultCount" class="tfr-count">0 oyuncu</span>
+      </header>
+      <div id="tfResultsScroll" class="scroll-view tf-res-scroll">
+        <div class="scroll-content tf-res-content">
+          <div id="tfResults" class="tf-results"></div>
+        </div>
+        <div class="scrollbar"><div id="tfResultsThumb" class="scrollbar-thumb"></div></div>
+      </div>
+    </div>
+
+    <!-- MEVKİ POP-UP: saha içinde, en alttan en üste mevkiler -->
+    <div id="tfPitchPop" class="tf-pop" aria-hidden="true">
+      <div class="tf-pop-backdrop"></div>
+      <div class="tf-pop-panel tf-pop-pitch">
+        <header class="tf-pop-head">
+          <span class="tf-pop-title">MEVKİ SEÇ</span>
+          <span id="tfPosCount" class="tf-pop-count"></span>
+          <button class="tf-pop-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </header>
+        <div class="tf-pitch">
+          <div class="tf-pitch-lines">
+            <span class="tpl-outer"></span>
+            <span class="tpl-mid"></span>
+            <span class="tpl-circle"></span>
+            <span class="tpl-box-top"></span>
+            <span class="tpl-box-bottom"></span>
+            <span class="tpl-goal-top"></span>
+            <span class="tpl-goal-bottom"></span>
+          </div>
+          <!-- Sıra üstten alta: SNT (en üst) → KL (en alt) — kullanıcının "en alttan en üste" dizilimi -->
+          <div class="tf-pitch-row tf-row-snt"><button class="tf-pos" data-pos="SNT">SNT</button></div>
+          <div class="tf-pitch-row tf-row-gf"><button class="tf-pos" data-pos="GF">GF</button></div>
+          <div class="tf-pitch-row tf-row-oos">
+            <button class="tf-pos" data-pos="SLK">SLK</button>
+            <button class="tf-pos" data-pos="OOS">OOS</button>
+            <button class="tf-pos" data-pos="SĞK">SĞK</button>
+          </div>
+          <div class="tf-pitch-row tf-row-mid">
+            <button class="tf-pos" data-pos="SOS">SOS</button>
+            <button class="tf-pos" data-pos="MOS">MOS</button>
+            <button class="tf-pos" data-pos="SAOS">SAOS</button>
+          </div>
+          <div class="tf-pitch-row tf-row-dos"><button class="tf-pos" data-pos="DOS">DOS</button></div>
+          <div class="tf-pitch-row tf-row-def">
+            <button class="tf-pos" data-pos="SLKB">SLKB</button>
+            <button class="tf-pos" data-pos="SLB">SLB</button>
+            <button class="tf-pos" data-pos="STP">STP</button>
+            <button class="tf-pos" data-pos="SĞB">SĞB</button>
+            <button class="tf-pos" data-pos="SĞKB">SĞKB</button>
+          </div>
+          <div class="tf-pitch-row tf-row-kl"><button class="tf-pos" data-pos="KL">KL</button></div>
+        </div>
+        <button id="tfPosClear" class="tf-pop-clear" type="button">SEÇİMİ TEMİZLE</button>
+        <button id="tfPosDone" class="tf-pop-done" type="button">TAMAM</button>
+      </div>
+    </div>
+
+    <!-- YAŞ POP-UP: min/max − + steppers -->
+    <div id="tfAgePop" class="tf-pop" aria-hidden="true">
+      <div class="tf-pop-backdrop"></div>
+      <div class="tf-pop-panel tf-pop-stepper">
+        <header class="tf-pop-head">
+          <span class="tf-pop-title">YAŞ ARALIĞI</span>
+          <button class="tf-pop-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </header>
+        <div class="tfs-grid">
+          <div class="tfs-col">
+            <span class="tfs-cap">MİN YAŞ</span>
+            <div class="tfs-stepper">
+              <button id="tfAgeMinMinus" class="tfs-btn" type="button" aria-label="Azalt">−</button>
+              <span id="tfAgeMinVal" class="tfs-val">15</span>
+              <button id="tfAgeMinPlus" class="tfs-btn" type="button" aria-label="Arttır">+</button>
+            </div>
+          </div>
+          <div class="tfs-sep"></div>
+          <div class="tfs-col">
+            <span class="tfs-cap">MAKS YAŞ</span>
+            <div class="tfs-stepper">
+              <button id="tfAgeMaxMinus" class="tfs-btn" type="button" aria-label="Azalt">−</button>
+              <span id="tfAgeMaxVal" class="tfs-val">40</span>
+              <button id="tfAgeMaxPlus" class="tfs-btn" type="button" aria-label="Arttır">+</button>
+            </div>
+          </div>
+        </div>
+        <button id="tfAgeClear" class="tf-pop-clear" type="button">SEÇİMİ TEMİZLE</button>
+      </div>
+    </div>
+
+    <!-- PİYASA DEĞERİ POP-UP -->
+    <div id="tfValuePop" class="tf-pop" aria-hidden="true">
+      <div class="tf-pop-backdrop"></div>
+      <div class="tf-pop-panel tf-pop-stepper">
+        <header class="tf-pop-head">
+          <span class="tf-pop-title">PİYASA DEĞERİ</span>
+          <button class="tf-pop-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </header>
+        <div class="tfs-grid">
+          <div class="tfs-col">
+            <span class="tfs-cap">MİN DEĞER</span>
+            <div class="tfs-stepper">
+              <button id="tfValMinMinus" class="tfs-btn" type="button" aria-label="Azalt">−</button>
+              <span id="tfValMinVal" class="tfs-val">0 €</span>
+              <button id="tfValMinPlus" class="tfs-btn" type="button" aria-label="Arttır">+</button>
+            </div>
+          </div>
+          <div class="tfs-sep"></div>
+          <div class="tfs-col">
+            <span class="tfs-cap">MAKS DEĞER</span>
+            <div class="tfs-stepper">
+              <button id="tfValMaxMinus" class="tfs-btn" type="button" aria-label="Azalt">−</button>
+              <span id="tfValMaxVal" class="tfs-val">500M €</span>
+              <button id="tfValMaxPlus" class="tfs-btn" type="button" aria-label="Arttır">+</button>
+            </div>
+          </div>
+        </div>
+        <button id="tfValClear" class="tf-pop-clear" type="button">SEÇİMİ TEMİZLE</button>
+      </div>
+    </div>
+
+    <!-- ÜLKE POP-UP -->
+    <div id="tfCountryPop" class="tf-pop" aria-hidden="true">
+      <div class="tf-pop-backdrop"></div>
+      <div class="tf-pop-panel tf-pop-list">
+        <header class="tf-pop-head">
+          <span class="tf-pop-title">LİGİN ÜLKESİ</span>
+          <button class="tf-pop-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </header>
+        <div id="tfCountryScroll" class="tf-pop-body scroll-view">
+          <div id="tfCountryList" class="scroll-content"></div>
+          <div class="scrollbar"><div class="scrollbar-thumb"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LİG POP-UP (kısa geniş) -->
+    <div id="tfLeaguePop" class="tf-pop" aria-hidden="true">
+      <div class="tf-pop-backdrop"></div>
+      <div class="tf-pop-panel tf-pop-wide">
+        <header class="tf-pop-head">
+          <span class="tf-pop-title">LİG SEÇ</span>
+          <button class="tf-pop-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </header>
+        <div id="tfLeagueScroll" class="tf-pop-body scroll-view">
+          <div id="tfLeagueList" class="scroll-content"></div>
+          <div class="scrollbar"><div class="scrollbar-thumb"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAKIM POP-UP -->
+    <div id="tfTeamPop" class="tf-pop" aria-hidden="true">
+      <div class="tf-pop-backdrop"></div>
+      <div class="tf-pop-panel tf-pop-list">
+        <header class="tf-pop-head">
+          <span class="tf-pop-title">TAKIM SEÇ</span>
+          <button class="tf-pop-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </header>
+        <div id="tfTeamScroll" class="tf-pop-body scroll-view">
+          <div id="tfTeamList" class="scroll-content"></div>
+          <div class="scrollbar"><div class="scrollbar-thumb"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- UYRUK POP-UP -->
+    <div id="tfNationPop" class="tf-pop" aria-hidden="true">
+      <div class="tf-pop-backdrop"></div>
+      <div class="tf-pop-panel tf-pop-list">
+        <header class="tf-pop-head">
+          <span class="tf-pop-title">UYRUK SEÇ</span>
+          <span id="tfNationCount" class="tf-pop-count"></span>
+          <button class="tf-pop-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </header>
+        <div class="tf-nation-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input id="tfNationSearch" type="text" placeholder="Ülke ara…" autocomplete="off" spellcheck="false">
+        </div>
+        <div id="tfNationScroll" class="tf-pop-body scroll-view">
+          <div id="tfNationList" class="scroll-content"></div>
+          <div class="scrollbar"><div class="scrollbar-thumb"></div></div>
+        </div>
+        <button id="tfNationDone" class="tf-pop-done" type="button">TAMAM</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANA DASHBOARD EKRANI -->
+  <section id="dashboardScreen" class="screen dashboard-screen">
+    <header class="dash-header">
+      <div class="dash-header-left">
+        <img class="dash-team-logo" src="veritabani/trendyol-super-lig-2026-27/logo.webp?v=2027" alt="Takım Logosu">
+        <span class="dash-team-name">Takım</span>
+      </div>
+      <span class="dash-game-title">SUPER DUPER <span>MANAGER</span></span>
+      <button id="dashMoneyBtn" class="dash-money" aria-label="Kulüp Kasası" data-tip="KULÜP KASASI\nTransfer ve maaş ödemeleri için harcayabileceğin toplam bütçe.">
+        <span class="dm-ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2.5"></rect><circle cx="12" cy="12" r="2.6"></circle><path d="M6 12h.01M18 12h.01"></path></svg>
+        </span>
+        <span id="dashMoneyVal" class="dm-val">-</span>
+      </button>
+      <div class="dash-advance-wrap">
+        <button id="dashAdvanceBtn" class="dash-advance-btn" aria-label="Gün ilerlet" aria-expanded="false" data-tip="GÜN İLERLET\nÖnemli olaya kadar, 1 gün veya 1 hafta ilerlet.">
+          <span id="dashAdvanceLabel" class="da-label">İlerle</span>
+          <span class="da-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 19 22 12 13 5 13 19" fill="currentColor" stroke="none"></polygon><polygon points="2 19 11 12 2 5 2 19" fill="currentColor" stroke="none"></polygon></svg>
+          </span>
+        </button>
+        <button id="dashAdvanceArrow" class="dash-advance-more" aria-label="Gün atlama seçenekleri" aria-expanded="false" data-tip="GÜN ATLAMA SEÇENEKLERİ\nÖnemli olaya kadar, 1 gün veya 1 hafta.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div id="advanceMenu" class="adv-menu" aria-hidden="true">
+          <div class="adv-menu-panel">
+            <div class="adv-menu-opts">
+              <button class="adv-opt" data-adv-days="match"><span class="adv-opt-ic">▶</span><span class="adv-opt-txt"><b>Önemli olaya kadar</b><small>Maç, teklif, basın veya hafta başı</small></span></button>
+              <button class="adv-opt" data-adv-days="1"><span class="adv-opt-ic">1</span><span class="adv-opt-txt"><b>1 Gün</b><small>Tek günlük kulüp işleri</small></span></button>
+              <button class="adv-opt" data-adv-days="7"><span class="adv-opt-ic">7</span><span class="adv-opt-txt"><b>1 Hafta</b><small>Yedi günlük hazırlık</small></span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="dash-body">
+      <div class="dash-content">
+        <div class="dash-grid">
+          <!-- Col 1: FİKSTÜR (2 satır) + Profiliniz + Yönetim Merkezi
+               Task 45: Takvim kartı AÇILABİLİR Fikstür kartına dönüştü —
+               SOL ÜSTTE yıl+gün, altında ÖNÜMÜZDEKİ 5 MAÇ; karta tıklayınca
+               fixtureScreen açılır (MAÇLARIMIZ + LİG TABLOSU; kaynaklar/fikstur).
+               Tarih alanları renderDashCalendar (main.js) tarafından doldurulur. -->
+          <div class="dash-card dash-calendar dash-card-openable" id="dashFixtureCard">
+            <div class="dash-card-head" data-tip="FİKSTÜR\nGerçek Süper Lig fikstürü — sol üstte yıl ve gün, altında önümüzdeki 5 maç. Karta tıkla: MAÇLARIMIZ + LİG TABLOSU açılır.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              <span>Fikstür</span>
+              <svg class="dto-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+            <div class="dash-card-body dash-cal-body">
+              <div class="cal-date-row">
+                <span id="dashCalDay" class="cal-day-big">1</span>
+                <span class="cal-month-year">
+                  <span id="dashCalMonthYear" class="cal-my">Haziran 2026</span>
+                  <span id="dashCalWeekday" class="cal-weekday">Pazartesi</span>
+                </span>
+              </div>
+              <div class="cal-season-row">
+                <span id="dashCalSeason" class="cal-season">Sezon 2026-27</span>
+                <span id="dashCalGameDay" class="cal-gameday">Gün 1</span>
+              </div>
+              <div id="dashFxPreview" class="fx-dash-preview">
+                <p class="dash-placeholder">Fikstür yükleniyor…</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-card dash-news" id="dashNewsCard">
+            <div class="dash-card-head" data-tip="HABERLER\nBasın manşetleri; bazıları basın toplantısı ister — kartı aç, soruları cevapla.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1m2 13a2 2 0 0 1-2-2V7m2 13a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"></path></svg>
+              <span>Haberler</span>
+            </div>
+            <div class="dash-card-body dash-news-body">
+              <div id="dashNewsPreview" class="dash-news-preview">
+                <p class="dash-placeholder">Yeni haber yok</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-card dash-training dash-card-openable" id="dashTrainingCard">
+            <div class="dash-card-head" data-tip="ANTRENMAN MERKEZİ\nSeviye yükselttikçe kadro gelişim çarpanı büyür — oyuncular hızlı gelişir.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+              <span>Antrenman Merkezi</span>
+              <span id="dashTrainingLevel" class="dt-level-pill">Seviye 1</span>
+            </div>
+            <div class="dash-card-body dash-training-body">
+              <div id="dashTrainingList" class="dt-list">
+                <p class="dash-placeholder">Kadro yükleniyor...</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-card dash-profile dash-card-openable" id="dashProfileCard">
+            <div class="dash-card-head" data-tip="PROFİLİNİZ\nMenajer kartın; yetenek puanlarını menajer düzenleme ekranından yükselt.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              <span>Profiliniz</span>
+            </div>
+            <div class="dash-card-body dash-profile-body">
+              <img id="dashProfileAvatar" class="dp-avatar" src="" alt="Menajer">
+              <div class="dp-info">
+                <span id="dashProfileName" class="dp-name">Menajer</span>
+                <span id="dashProfileTeam" class="dp-team">Takım</span>
+                <span id="dashProfileManagerMeta" class="dp-manager-meta"></span>
+              </div>
+              <span class="dp-chevron">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="dash-card dash-management">
+            <div class="dash-card-head" data-tip="YÖNETİM MERKEZİ\nKulüp yönetiminin tek bakışta özeti: kasa, kadro genişliği, güç ve yaş ortalaması.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              <span>Yönetim Merkezi</span>
+            </div>
+            <div class="dash-card-body dash-mgmt-body">
+              <div class="mgmt-tiles">
+                <div class="mgmt-tile"><span id="dashMgmtBudget" class="mgmt-v accent">-</span><span class="mgmt-l">Kasa</span></div>
+                <div class="mgmt-tile"><span id="dashMgmtSquad" class="mgmt-v">-</span><span class="mgmt-l">Kadro</span></div>
+                <div class="mgmt-tile"><span id="dashMgmtOvr" class="mgmt-v">-</span><span class="mgmt-l">Ort. OVR</span></div>
+                <div class="mgmt-tile"><span id="dashMgmtAge" class="mgmt-v">-</span><span class="mgmt-l">Ort. Yaş</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 2: Taktik (2 satır) + Transfer (1 blok) + Yetenek Avcıları (1 blok) -->
+          <div class="dash-card dash-tactics dash-card-openable" id="dashTacticsCard">
+            <div class="dash-card-head" data-tip="TAKTİK TAHTASI\nDiziliş, şablon ve top durumuna göre ilk 11'i buradan kur — tıklayıp aç.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+              <span>Taktik Tahtası</span>
+              <svg class="dto-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+            <div class="dash-card-body dash-tactics-body">
+              <!-- Task 40 önizleme: iki top durumu (bizde/rakipte) + ORT OVR çipleri + İKİ durumun ayarları yan yana -->
+              <div class="dash-tac-grid">
+                <div class="dash-tac-cell form">
+                  <p class="dash-sub-label">Top Bizdeyken</p>
+                  <div class="dash-tac-val" id="tacDashFormBizde">4-3-3</div>
+                  <div class="dash-tac-tpl" id="tacDashTplBizde">Tiki Taka</div>
+                  <div class="dash-tac-ovr" id="tacDashOvrBizde">ORT OVR —</div>
+                </div>
+                <div class="dash-tac-cell tpl">
+                  <p class="dash-sub-label">Top Rakipteyken</p>
+                  <div class="dash-tac-val" id="tacDashFormRakip">4-3-3</div>
+                  <div class="dash-tac-tpl" id="tacDashTplRakip">Kontra Atak</div>
+                  <div class="dash-tac-ovr" id="tacDashOvrRakip">ORT OVR —</div>
+                </div>
+              </div>
+              <div class="dash-tac-settings">
+                <div class="dash-tac-cols">
+                  <div class="dash-tac-col bizde">
+                    <div class="dash-tac-col-head">Hücum Ayarları</div>
+                    <div class="dash-tac-set-grid" id="tacDashSetBizde"></div>
+                  </div>
+                  <div class="dash-tac-col rakip">
+                    <div class="dash-tac-col-head">Savunma Talimatları</div>
+                    <div class="dash-tac-set-grid" id="tacDashSetRakip"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-card dash-transfer dash-card-openable" id="dashTransferCard">
+            <div class="dash-card-head" data-tip="TRANSFER MERKEZİ\nPazardan oyuncu ara, teklif yap; kendi oyuncunu da sat ya da kirala.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"></path><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><path d="M7 23l-4-4 4-4"></path><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
+              <span>Transfer Merkezi</span>
+            </div>
+            <div class="dash-card-body dash-transfer-body">
+              <div class="dash-transfer-open">
+                <span class="dto-ic">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </span>
+                <span class="dto-txt">
+                  <span class="dto-title">Oyuncu Ara</span>
+                  <span class="dto-sub">Mevki · yaş · değer · kulüp filtrele</span>
+                </span>
+                <svg class="dto-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 2 (devam): Yetenek Avcıları — tıklanınca izci ekranı açılır;
+               önizlemede sahip olduğumuz izcinin profili görünür -->
+          <div class="dash-card dash-scouts dash-card-openable" id="dashScoutsCard">
+            <div class="dash-card-head" data-tip="YETENEK AVCILARI\nİzci anlaştıkça gizli oyuncu bilgileri perdeyi kaldırır — tıkla, izci anlaş.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <span>Yetenek Avcıları</span>
+              <svg class="dto-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+            <div class="dash-card-body">
+              <div id="dashScoutsPreview" class="dash-scouts-preview">
+                <p class="dash-placeholder">İzci yok — ekranı aç, izci anlaş</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 3: Mesajlar (2 satır) — kartta son gelen mesaj önizlemesi -->
+          <div class="dash-card dash-messages" id="dashMessagesCard">
+            <div class="dash-card-head" data-tip="MESAJLAR\nKulüpten ve rakip kulüplerden gelen yazışmalar; transfer/kiralık tekliflerini burada pazarlıkla yanıtla.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+              <span>Mesajlar</span>
+              <span id="msgUnreadBadge" class="msg-unread-badge" style="display:none">0</span>
+            </div>
+            <div class="dash-card-body dash-msg-body">
+              <div id="dashMsgPreview" class="dash-msg-preview">
+                <p class="dash-placeholder">Mesaj bulunmuyor</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 3 (devam): Altyapı 2 blok — en yüksek potansiyelli 5 U21 oyuncu önizlemesi -->
+          <div class="dash-card dash-youth dash-card-openable">
+            <div class="dash-card-head" data-tip="ALTYAPI\nEn parlak gençler (U19); terfi ve gelişimlerini buradan izle.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><path d="M20 8a4 4 0 0 1-4 4"></path><path d="M20 21v-2a4 4 0 0 0-3-3.87"></path></svg>
+              <span>Altyapı</span>
+              <span class="dy-pill">U19</span>
+            </div>
+            <div class="dash-card-body dash-youth-body">
+              <div id="dashYouthList" class="dy-list">
+                <p class="dash-placeholder">Kadro yükleniyor...</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 4: Takım (2 satır boyunca) — kart üstünde en iyi 6 oyuncu önizlemesi -->
+          <div class="dash-card dash-team dash-card-openable">
+            <div class="dash-card-head" data-tip="TAKIM\nKadronun en yüksek OVR'lı 6 oyuncusu — isme tıkla, profile git.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              <span>Takım</span>
+            </div>
+            <div class="dash-card-body dash-team-body">
+              <div id="dashTeamPreview" class="dash-team-preview">
+                <p class="dash-placeholder">Kadro bilgisi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+
+  <!-- MENÜYE DÖNÜŞ ONAYI: klüp logosuna tıklayınca açılır -->
+  <div id="exitMenuOverlay" class="confirm-overlay" aria-hidden="true">
+    <div class="confirm-panel">
+      <div class="confirm-ic">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+      </div>
+      <h3 class="confirm-title">Menüye Dön</h3>
+      <p class="confirm-txt">Menüye dönmek istiyor musunuz?</p>
+      <div class="confirm-actions">
+        <button id="exitMenuNo" class="confirm-btn no">Vazgeç</button>
+        <button id="exitMenuYes" class="confirm-btn yes">Evet, Dön</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GÜN İLERLETME KAPLAMASI: kompakt, sakin ilerleme kartı -->
+  <div id="advanceOverlay" class="advance-overlay" aria-hidden="true">
+    <div class="adv-card">
+      <span class="adv-title">GÜN İLERLİYOR</span>
+      <span id="advanceDayLabel" class="adv-day">1 Haziran 2026</span>
+      <div class="adv-track"><i id="advanceBarFill" class="adv-bar-fill"></i></div>
+      <span id="advancePct" class="adv-pct">%0</span>
+      <span id="advTip" class="adv-tip">Kulüp işleri yürütülüyor…</span>
+    </div>
+  </div>
+
+
+  <!-- TRANSFER/SATIŞ GÖRÜŞMESİ MODALI — body seviyesinde (her ekrandan açılabilir) -->
+    <div id="transferModal" class="contract-modal" aria-hidden="true">
+      <div class="contract-backdrop"></div>
+      <div class="contract-panel">
+        <header class="contract-head">
+          <button class="contract-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </button>
+          <div class="contract-head-txt">
+            <span class="contract-title" id="toTitle">TRANSFER GÖRÜŞMESİ</span>
+            <span class="contract-sub" id="toSub">Bonserviste anlaş · maddeleri ayarla · sabrını tüketme</span>
+          </div>
+          <span id="toKasa" class="neg-kasa" data-tip="KULLANILABİLİR KASA">
+            <span class="nk-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2.5"></rect><circle cx="12" cy="12" r="2.6"></circle><path d="M6 12h.01M18 12h.01"></path></svg>
+            </span>
+            <span id="toKasaVal" class="nk-val">—</span>
+          </span>
+          <button id="toOfferBtn" class="ct-offer-btn">TEKLİF YAP</button>
+        </header>
+        <!-- İKİ SEKME: SATIN ALMA / KİRALIK ALMA — satış modunda gizlenir -->
+        <div class="to-tabs" id="toTabs" style="display:none">
+          <button type="button" class="to-tab on" id="toTabBuy">SATIN ALMA</button>
+          <button type="button" class="to-tab" id="toTabLoan">KİRALIK ALMA</button>
+        </div>
+        <div id="toScroll" class="scroll-view ct-scroll">
+          <div class="scroll-content ct-content">
+            <div class="ct-grid">
+              <!-- KİRALIK OPSİYON BANDI: kiralık oyuncuda opsiyon bilgisi burada verilir -->
+              <div id="toLoanInfo" class="to-loan-info" style="display:none"></div>
+              <!-- ÜST ŞERİT: oyuncu kartı + canlı TALEP + sabır -->
+              <div class="ct-hero">
+                <div id="toSummary" class="ct-summary"></div>
+              </div>
+
+              <!-- SOL KOLON: aşama 1'de transfer maddeleri, aşama 2'de anlaşılan transfer özeti -->
+              <div class="ct-col ct-col-player">
+                <div class="ct-block ct-block-fill">
+                  <div class="ct-label" id="toLeftLabel">TRANSFER MADDELERİ</div>
+                  <div id="toClauses"></div>
+                  <div id="toAgreedBox" style="display:none"></div>
+                  <div class="ct-label to-prims-label" id="toPrimsLabel" style="display:none">PRİMLER</div>
+                  <div id="toPrims" style="display:none"></div>
+                </div>
+              </div>
+
+              <!-- SAĞ KOLON: bonservis/maaş teklifi + günlük -->
+              <div class="ct-col ct-col-offer">
+                <div class="ct-duo" id="toDuo" style="display:none">
+                  <div class="ct-block">
+                    <div class="ct-label">FORMA SÜRESİ</div>
+                    <div id="toRoles" class="ct-pills"></div>
+                  </div>
+                  <div class="ct-block">
+                    <div class="ct-label">SÖZLEŞME</div>
+                    <div id="toYears" class="ct-pills"></div>
+                  </div>
+                </div>
+                <div class="ct-block ct-block-salary" id="toMoneyBlock">
+                  <div class="ct-label" id="toMoneyLabel">BONSERVİS TEKLİFİ<em>TEK SEFER</em>
+                    <button id="toMoneyLock" class="madde-lock" type="button" title="Maddeyi kilitle — karşı taraf bu rakama dokunamaz, yalnız kabul ya da red der">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+                    </button>
+                  </div>
+                  <div class="ct-salary">
+                    <button id="toMoneyMinus" class="ct-step-btn" aria-label="Azalt">−</button>
+                    <span id="toMoneyVal" class="ct-salary-val">-</span>
+                    <button id="toMoneyPlus" class="ct-step-btn" aria-label="Arttır">+</button>
+                  </div>
+                  <button id="toMarketBtn" class="ct-market">Piyasa değerine eşitle</button>
+                </div>
+                <div class="ct-block ct-log-block">
+                  <div class="ct-label">GÖRÜŞME GÜNLÜĞÜ</div>
+                  <div id="toLog" class="ct-log">
+                    <div class="ct-log-view scroll-view">
+                      <div class="scroll-content ct-log-content"></div>
+                      <div class="scrollbar"><div class="scrollbar-thumb ct-log-thumb"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ALT ŞERİT: kulübün/oyuncunun cevabı + karşı paket -->
+              <div class="ct-bottom">
+                <div id="toFeedback" class="ct-feedback"></div>
+                <div id="toCounterBox" class="ct-counter" style="display:none">
+                  <div class="ct-counter-head" id="toCounterHead">KULÜBÜN PAKETİ</div>
+                  <div id="toCounterTxt"></div>
+                  <button id="toCounterAccept" class="ct-counter-btn">PAKETİ KABUL ET</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="scrollbar"><div id="toThumb" class="scrollbar-thumb"></div></div>
+        </div>
+        <!-- SABİT ALT BİLGİ ŞERİDİ: tek satır maliyet özeti -->
+        <div class="ct-infobar">
+          <span id="toActionOffer" class="ct-action-offer">-</span>
+          <span class="ct-info-sep"></span>
+          <span id="toActionRole" class="ct-action-role">-</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- KİRALIK SATMA PAZARLIĞI (Task 44 — kullanıcı: "kiralık pazarlığında kiralık
+         satma ekranı çıksın kiralık alma ekranına benzer"): gelen kiralamama teklifinde
+         PAZARLIK YAP → KİRALIK ALMA sekmesiyle aynı dilden tam ekran masa (mesaj
+         içindeki mini tablo kaldırıldı). SOL: süre + şartlar · SAĞ: kulübün teklifi +
+         günlük · TEKLİFİ SUN: maaş desteğini yukarı çekmeye çalış. -->
+    <div id="loanOutModal" class="contract-modal" aria-hidden="true">
+      <div class="contract-backdrop"></div>
+      <div class="contract-panel">
+        <header class="contract-head">
+          <button class="contract-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </button>
+          <div class="contract-head-txt">
+            <span class="contract-title" id="loTitle">KİRALIK SATMA GÖRÜŞMESİ</span>
+            <span class="contract-sub" id="loSub">Oyuncuyu kiraya ver · maaş desteğini yukarı çek · şartları masaya koy</span>
+          </div>
+          <span id="loKasa" class="neg-kasa" data-tip="KULLANILABİLİR KASA">
+            <span class="nk-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2.5"></rect><circle cx="12" cy="12" r="2.6"></circle><path d="M6 12h.01M18 12h.01"></path></svg>
+            </span>
+            <span id="loKasaVal" class="nk-val">—</span>
+          </span>
+          <button id="loOfferBtn" class="ct-offer-btn">TEKLİFİ SUN</button>
+        </header>
+        <div id="loScroll" class="scroll-view ct-scroll">
+          <div class="scroll-content ct-content">
+            <div class="ct-grid">
+              <!-- ÜST ŞERİT: oyuncu + teklif eden kulüp -->
+              <div class="ct-hero">
+                <div id="loSummary" class="ct-summary"></div>
+              </div>
+
+              <!-- SOL KOLON: kiralık şartları — destek oranı ana pazarlık kalemi -->
+              <div class="ct-col ct-col-player">
+                <div class="ct-block ct-block-fill">
+                  <div class="ct-label" id="loLeftLabel">KİRALIK ŞARTLARI</div>
+                  <div id="loClauses"></div>
+                </div>
+              </div>
+
+              <!-- SAĞ KOLON: kulübün teklifi + günlük -->
+              <div class="ct-col ct-col-offer">
+                <div class="ct-block ct-block-salary">
+                  <div class="ct-label">KULÜBÜN TEKLİFİ<em>RESMİ KİRALAMA</em></div>
+                  <div id="loCounterTxt" class="lo-counter"></div>
+                </div>
+                <div class="ct-block ct-log-block">
+                  <div class="ct-label">GÖRÜŞME GÜNLÜĞÜ</div>
+                  <div id="loLog" class="lo-log"></div>
+                </div>
+              </div>
+
+              <!-- ALT ŞERİT: tek satır geri bildirim -->
+              <div class="ct-bottom">
+                <div id="loFeedback" class="ct-feedback"></div>
+              </div>
+            </div>
+          </div>
+          <div class="scrollbar"><div id="loThumb" class="scrollbar-thumb"></div></div>
+        </div>
+        <!-- SABİT ALT BİLGİ ŞERİDİ -->
+        <div class="ct-infobar">
+          <span id="loActionOffer" class="ct-action-offer">-</span>
+          <span class="ct-info-sep"></span>
+          <span id="loActionRole" class="ct-action-role">-</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERBEST BIRAKMA ONAYI (tazminat uyarısı + 3 sn bekleyen Evet) -->
+    <div id="releaseModal" class="release-modal" aria-hidden="true">
+      <div class="release-backdrop"></div>
+      <div class="release-panel">
+        <div class="release-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path>
+            <line x1="12" y1="9" x2="12" y2="13"></line>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+        </div>
+        <h3 class="release-title" id="releaseTitle">SERBEST BIRAKMA</h3>
+        <div id="releasePlayerName" class="release-name"></div>
+        <div class="release-facts">
+          <div class="release-fact"><span id="releaseFact1Label">Ödenecek tazminat</span><b id="releaseCost">-</b></div>
+          <div class="release-fact"><span id="releaseFact2Label">Oyuncunun durumu</span><b id="releaseFact2Val">Serbest kalacak</b></div>
+        </div>
+        <div id="releaseBudgetNote" class="release-budget-note" aria-live="polite"></div>
+        <div class="release-btns">
+          <button id="releaseCancelBtn" class="release-cancel">VAZGEÇ</button>
+          <button id="releaseYesBtn" class="release-yes" disabled>
+            <svg class="release-yes-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span id="releaseYesTxt">Evet, Serbest Bırak (3)</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAÇ GÜNÜ ÖNİZLEMESİ (Task 51) — maç gününde İLERLE yerine açılır:
+         sol üst ev sahibi · sağ üst deplasman logosu, ortada EV vs DEP,
+         logo altlarında her iki takımın İLK 11 + YEDEKLERİ, ortada hava +
+         rüzgar (Türkiye → karasal iklim), altta diğer maç bilgileri.
+         Deplasman logosunun sağ üstünde MAÇA GİT — şimdilik simülasyon yok:
+         "şimdilik yok" der ve önizlemede kalır (ana menüye ATM AZ — Task 52).
+         Ekran KAYDIRMAZ: kadro listeleri kendi içinde kayar, orta bilgi sabit.
+         Kendi kadro bloğuna tıklayınca taktik tahtası açılır. -->
+    <section id="matchPreviewScreen" class="screen setup-screen mp-screen">
+      <header class="sub-header">
+        <button id="mpBack" class="back-btn" aria-label="Geri dön">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </button>
+        <h2 class="sub-title">MAÇ GÜNÜ</h2>
+        <div class="mp-head-actions">
+          <button id="mpSimBtn" class="mp-sim-btn" data-tip="SİMÜLE ET\nMaçı motorsuz beklemeden oynat — sonucu hemen göster.">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16l14-8z" fill="currentColor" stroke="none"></path></svg>
+            <span>SİMÜLE ET</span>
+          </button>
+          <button id="mpGoBtn" class="mp-go-btn mp-go-btn-head" data-tip="MAÇA GİT\nMaç ekranını aç — taktik, simülasyon ve canlı istatistikler.">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" fill="currentColor" stroke="none"></polygon></svg>
+            <span>MAÇA GİT</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="mp-wrap">
+        <!-- ÜST BAR: ev logosu (sol) · EV vs DEP (orta) · deplasman logosu (sağ) -->
+        <div class="mp-topbar">
+          <div class="mp-corner mp-corner-home">
+            <img id="mpHomeLogo" class="mp-logo" alt="Ev sahibi logosu">
+          </div>
+          <div class="mp-center-head">
+            <span id="mpHomeName" class="mp-tname">Ev Takım</span>
+            <span class="mp-vs">VS</span>
+            <span id="mpAwayName" class="mp-tname">Deplasman Takım</span>
+          </div>
+          <div class="mp-corner mp-corner-away">
+            <img id="mpAwayLogo" class="mp-logo" alt="Deplasman logosu">
+          </div>
+        </div>
+
+        <!-- ORTA: sol ilk 11/yedek · hava + rüzgar · sağ ilk 11/yedek -->
+        <div class="mp-columns">
+          <div class="mp-squad mp-squad-home" id="mpSquadHome">
+            <div class="mp-squad-head">
+              <span id="mpHomeForm" class="mp-form-pill">4-3-3</span>
+              <span class="mp-squad-title">İLK 11</span>
+              <span id="mpHomeHint" class="mp-squad-hint">Taktik Tahtası ›</span>
+            </div>
+            <div class="mp-squad-scroll">
+              <div id="mpHomeXI" class="mp-list"></div>
+              <div class="mp-squad-title mp-bench-head"><span>YEDEKLER</span></div>
+              <div id="mpHomeBench" class="mp-list mp-bench"></div>
+            </div>
+          </div>
+
+          <div class="mp-mid">
+            <div class="mp-kickoff-box" id="mpKickoffBox"></div>
+            <div class="mp-weather-box" id="mpWeatherBox"></div>
+            <!-- DİĞER MAÇ BİLGİLERİ — ALTTA DEĞİL, ORTA KOLONUN BOŞLUĞUNDA -->
+            <div class="mp-info mp-info-mid" id="mpInfo"></div>
+          </div>
+
+          <div class="mp-squad mp-squad-away" id="mpSquadAway">
+            <div class="mp-squad-head">
+              <span id="mpAwayForm" class="mp-form-pill">4-3-3</span>
+              <span class="mp-squad-title">İLK 11</span>
+              <span id="mpAwayHint" class="mp-squad-hint">Taktik Tahtası ›</span>
+            </div>
+            <div class="mp-squad-scroll">
+              <div id="mpAwayXI" class="mp-list"></div>
+              <div class="mp-squad-title mp-bench-head"><span>YEDEKLER</span></div>
+              <div id="mpAwayBench" class="mp-list mp-bench"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- YETENEK AVCILARI EKRANI — sahip olduğumuz izci + piyasada 10 izci (1-10 yıldız) -->
+    <section id="scoutsScreen" class="screen setup-screen">
+      <header class="sub-header">
+        <button id="scoutsBack" class="back-btn" aria-label="Geri dön">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </button>
+        <h2 class="sub-title">YETENEK AVCILARI</h2>
+        <span class="sub-spacer"></span>
+      </header>
+
+      <div id="scoutsScroll" class="scroll-view">
+        <div class="scroll-content sc-content">
+          <div class="tm-section">
+            <p class="tm-section-title">İZCİLERİMİZ <span class="tm-count">2 yuva · 2. yuva menajer OVR 50+ ile açılır</span></p>
+            <div id="scoutCurrentWrap" class="scout-current-wrap"></div>
+          </div>
+          <div class="tm-section">
+            <p class="tm-section-title">PİYASADAKİ İZCİLER <span class="tm-count">10 izci · 1-10 yıldız</span></p>
+            <p class="scout-market-sub">Yıldız seviyesi yükseldikçe oyuncu raporlarında daha fazla özellik, daha dar aralıklarla görünür. İzci yoksa raporlar zayıflar; raporlar EN İYİ izcine göre açılır.</p>
+            <div id="scoutMarketList" class="scout-market"></div>
+          </div>
+        </div>
+        <div class="scrollbar"><div id="scoutsThumb" class="scrollbar-thumb"></div></div>
+      </div>
+    </section>
+
+    <!-- İZCİ SÖZLEŞME MODALI — oyuncu sözleşmesi gibi maaş + süre pazarlığı -->
+    <div id="scoutDealModal" class="release-modal" aria-hidden="true">
+      <div class="release-backdrop"></div>
+      <div class="release-panel scout-deal-panel">
+        <div class="release-badge scout-deal-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </div>
+        <h3 class="release-title" id="scoutDealTitle">İZCİ ANLAŞMASI</h3>
+        <img id="scoutDealPhoto" class="scout-deal-photo" alt="" aria-hidden="true">
+        <div class="release-name" id="scoutDealName">-</div>
+        <div class="release-facts">
+          <div class="release-fact"><span>Yıldız seviyesi</span><b id="scoutDealStars">-</b></div>
+          <div class="release-fact"><span>Maaş talebi</span><b id="scoutDealDemand">-</b></div>
+        </div>
+        <div class="scout-deal-body">
+          <div class="scout-deal-row">
+            <span class="sd-lbl">YILLIK MAAŞ</span>
+            <div class="sd-stepper">
+              <button id="scoutSalMinus" class="sd-step" aria-label="Azalt">−</button>
+              <span id="scoutSalVal" class="sd-val">-</span>
+              <button id="scoutSalPlus" class="sd-step" aria-label="Arttır">+</button>
+            </div>
+            <button id="sdSalLock" class="madde-lock" type="button" title="Maaşı kilitle — izci karşı paket kuramaz, yalnız kabul ya da red der">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+            </button>
+          </div>
+          <div class="scout-deal-row">
+            <span class="sd-lbl">SÖZLEŞME SÜRESİ</span>
+            <div id="scoutYearPills" class="sd-year-pills"></div>
+            <button id="sdDurLock" class="madde-lock" type="button" title="Süreyi kilitle — yıl seçimini dondurur">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+            </button>
+          </div>
+        </div>
+        <p class="scout-deal-feedback" id="scoutDealFeedback"></p>
+        <div class="release-btns">
+          <button id="scoutDealCancelBtn" class="release-cancel">VAZGEÇ</button>
+          <button id="scoutDealBtn" class="release-yes armed scout-deal-go">
+            <span id="scoutDealBtnTxt">TEKLİF VER</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEZON SONU — son lig maçından sonra zorunlu değerlendirme -->
+    <section id="seasonReviewScreen" class="screen setup-screen sr-screen">
+      <header class="sub-header sr-head">
+        <span class="sub-spacer"></span>
+        <h2 class="sub-title">SEZON BİTTİ</h2>
+        <span class="sr-season-chip" id="srSeasonChip">—</span>
+      </header>
+      <div id="seasonReviewScroll" class="scroll-view sr-scroll">
+        <div class="scroll-content" id="seasonReviewScrollContent">
+          <div id="seasonReviewContent" class="sr-content"></div>
+        </div>
+        <div class="scrollbar"><div class="scrollbar-thumb" id="seasonReviewThumb"></div></div>
+      </div>
+      <footer class="sr-foot">
+        <button id="seasonReviewContinue" class="sr-continue">DEVAM ET</button>
+      </footer>
+    </section>
+
+    <!-- BASIN TOPLANTISI — 3 soru × 5 cevap; cevaplanmadan gün ilerleyemez.
+         Gazetecilerin popülerliği/profili GİZLİ: yalnız yüz + isim görünür -->
+    <div id="basinModal" class="release-modal basin-modal" aria-hidden="true">
+      <div class="release-backdrop"></div>
+      <div class="basin-stage">
+        <header class="basin-top">
+          <div class="basin-top-main">
+            <span class="basin-kicker">BASIN TOPLANTISI</span>
+            <h3 id="basinTitle" class="basin-title">BASIN TOPLANTISI</h3>
+            <div class="basin-sub" id="basinSub">Kulüp Gündemi</div>
+          </div>
+          <div class="basin-progress">
+            <span id="basinStepLbl">SORU 1 / 3</span>
+            <div class="basin-progress-track"><i id="basinProgressFill"></i></div>
+          </div>
+        </header>
+        <div class="basin-body">
+          <aside class="basin-jour-card">
+            <img id="basinJourImg" class="basin-jour-img" alt="Gazeteci">
+            <span class="basin-jour-meta">
+              <span class="basin-jour-name" id="basinJourName">-</span>
+              <span class="basin-jour-role">Gazeteci</span>
+            </span>
+          </aside>
+          <main class="basin-main">
+            <p class="basin-q" id="basinQ">-</p>
+            <div class="basin-answers" id="basinAnswers"></div>
+            <div class="basin-reply" id="basinReply"></div>
+          </main>
+        </div>
+        <footer class="basin-foot">
+          <button id="basinNextBtn" class="basin-next" disabled>SONRAKİ SORU</button>
+        </footer>
+      </div>
+    </div>
+
+    <!-- İZCİ PROFİLİ — fotoğraflı + biyografili; piyasa izcisinde ANLAŞMA,
+         bizim izcimizde Serbest Bırak eylemi -->
+    <div id="scoutProfileModal" class="release-modal" aria-hidden="true">
+      <div class="release-backdrop"></div>
+      <div class="release-panel">
+        <div class="release-badge scout-deal-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </div>
+        <h3 class="release-title">İZCİ PROFİLİ</h3>
+        <img id="scoutProfPhoto" class="scout-prof-photo" alt="İzci fotoğrafı">
+        <div class="release-name" id="scoutProfName">-</div>
+        <div class="scout-prof-starline" id="scoutProfStars">-</div>
+        <div class="release-facts">
+          <div class="release-fact"><span>Yaş</span><b id="scoutProfAge">-</b></div>
+          <div class="release-fact"><span>Deneyim</span><b id="scoutProfExp">-</b></div>
+          <div class="release-fact" id="scoutProfSalaryFact"><span>Yıllık maaş</span><b id="scoutProfSalary">-</b></div>
+          <div class="release-fact" id="scoutProfUntilFact"><span>Sözleşme bitişi</span><b id="scoutProfUntil">-</b></div>
+        </div>
+        <p class="scout-prof-bio" id="scoutProfBio"></p>
+        <p class="tl-warn-text" id="scoutProfText"></p>
+        <div class="release-btns scout-prof-btns">
+          <button id="scoutProfCloseBtn" class="release-cancel">KAPAT</button>
+          <button id="scoutProfDealBtn" class="release-yes armed scout-deal-go" style="display:none">ANLAŞMA</button>
+          <button id="scoutProfReleaseBtn" class="release-yes armed scout-prof-release">
+            <span id="scoutProfReleaseTxt">Serbest Bırak</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TRANSFER LİSTESİ UYARISI (oyuncu gitmek istemiyorsa sorun çıkarabilir) -->
+    <div id="tlWarnModal" class="release-modal" aria-hidden="true">
+      <div class="release-backdrop"></div>
+      <div class="release-panel">
+        <div class="release-badge tl-warn-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+        </div>
+        <h3 class="release-title">TRANSFER LİSTESİ</h3>
+        <div class="release-name" id="tlWarnName"></div>
+        <div class="release-facts">
+          <div class="release-fact"><span>Oyuncunun kadro durumu</span><b id="tlWarnBand">-</b></div>
+        </div>
+        <p class="tl-warn-text" id="tlWarnText"></p>
+        <div class="release-btns">
+          <button id="tlWarnCancelBtn" class="release-cancel">VAZGEÇ</button>
+          <button id="tlWarnYesBtn" class="release-yes armed">
+            <span>Evet, Listeye Koy</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- KARİYER KURULUYOR — yalnızca KARİYER BAŞLANGICINDA (takım seçip
+         Başla'ya basınca) açılan perdesi (kullanıcı: "başlangıçta başla derkende bir
+         takımın başında 300 ms 'kariyer kuruluyor' ekranı çıksın — teklif yapma
+         ekranında değil — işlemler sırasıyla yapılsın ve fotoğraflar sırayla
+         oluşturulsun") -->
+    <div id="careerBuildOverlay" aria-hidden="true">
+      <div class="mb-pill">
+        <div class="mb-ring"></div>
+        <div class="mb-txt">
+          <span class="mb-title">KARİYER KURULUYOR…</span>
+          <span class="mb-sub">Kulüp hazırlanıyor</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TURNUVA LİSANSI — takım menüsündeki butondan açılır. Lisanssız oyuncu
+       lig maçlarına çıkamaz; hazırlık maçlarında oynayabilir. -->
+  <div id="licenseOverlay" class="license-overlay" aria-hidden="true">
+    <div class="license-panel" role="dialog" aria-modal="true" aria-labelledby="licenseTitle">
+      <header class="license-head">
+        <div class="license-head-left">
+          <label>TURNUVA</label>
+          <div id="licenseDrawer" class="license-drawer">
+            <button type="button" id="licenseDrawerBtn" class="license-drawer-btn" aria-haspopup="listbox" aria-expanded="false">
+              <span id="licenseDrawerLabel">TURNUVA</span>
+              <i aria-hidden="true">▾</i>
+            </button>
+            <div id="licenseDrawerMenu" class="license-drawer-menu" role="listbox"></div>
+          </div>
+        </div>
+        <div class="license-head-mid">
+          <h2 id="licenseTitle">TURNUVA LİSANSI</h2>
+          <p id="licenseSub">Lig kadrosu lisans kaydı</p>
+        </div>
+        <div class="license-head-right">
+          <b id="licenseDays">--</b>
+          <span id="licenseDaysLabel">GÜN KALDI</span>
+        </div>
+      </header>
+      <div class="license-body">
+        <aside class="license-rules">
+          <div class="license-rules-head">
+            <h3>LİSANS KURALLARI</h3>
+            <span id="licenseRuleSummary" class="license-rule-summary"></span>
+          </div>
+          <div id="licenseRulesScroll" class="license-rules-scroll">
+            <div id="licenseRulesList" class="license-rules-list"></div>
+          </div>
+          <div class="license-rule-note">Lisans penceresi liglerin transfer dönemleriyle aynıdır. Hazırlık turnuvaları bu kuralın dışındadır.</div>
+        </aside>
+        <section class="license-players">
+          <div class="license-list-top">
+            <div id="licenseCounts" class="license-counts"></div>
+            <div class="license-bulk">
+              <button id="licenseAllBtn" type="button">TÜMÜNÜ LİSANSA AL</button>
+              <button id="licenseNoneBtn" type="button">TÜMÜNÜ ÇIKAR</button>
+            </div>
+          </div>
+          <div id="licensePlayerScroll" class="scroll-view license-player-scroll">
+            <div id="licensePlayerList" class="scroll-content license-player-list"></div>
+            <div class="scrollbar"><div id="licensePlayerThumb" class="scrollbar-thumb"></div></div>
+          </div>
+        </section>
+      </div>
+      <footer class="license-foot">
+        <span id="licenseFootMsg" class="license-foot-msg"></span>
+        <button id="licenseCloseBtn" class="license-btn ghost" type="button">KAPAT</button>
+        <button id="licenseSaveBtn" class="license-btn save" type="button">LİSANSLARI KAYDET</button>
+      </footer>
+    </div>
+  </div>
+
+
+  <script src="js/ovrl.js?v=32"></script>
+  <script src="js/value.js?v=12"></script>
+  <script src="js/scroll.js?v=15"></script>
+  <script src="kaynaklar/ulkeler.js?v=1"></script>
+  <script src="js/database.js?v=20"></script>
+  <script src="js/database-1lig.js?v=2"></script>
+  <script src="js/fikstur-data.js?v=4"></script>
+  <script src="js/basin-data.js?v=1"></script>
+  <script src="js/basin-data-v2.js?v=11"></script>
+  <script src="js/basin-data-v3.js?v=2"></script>
+  <script src="js/basin-data-v4.js?v=1"></script>
+  <script src="js/basin-data-v5.js?v=1"></script>
+  <script src="js/baskan-degerlendirme.js?v=3"></script>
+  <script src="js/vendor/dicebear.min.js?v=10"></script>
+  <script src="js/ui-scale.js?v=20"></script>
+  <script src="js/haber-sistemi.js?v=2"></script>
+  <script src="js/ui-ses.js?v=1"></script>
+  <script src="js/serbest-oyuncular.js?v=1"></script>
+  <script src="js/main.js?v=213"></script>
+  <script src="kaynaklar/ipucu/ipucu.js?v=4"></script>
+  <script src="kaynaklar/taktik-tahtasi/taktik-tahtasi.js?v=52"></script>
+  <script src="kaynaklar/fikstur/fikstur.js?v=28"></script>
+  <script src="js/sezon-onu-kupa.js?v=15"></script>
+  <!-- MAÇ MOTORU — motor paketi + maç ekranı modülü + maç içi taktik tahtası (ayrı klasör) -->
+  <script src="js/mac-motoru/mac-motoru.engine.js?v=79"></script>
+  <script src="kaynaklar/mac-motoru/mac-motoru.js?v=78"></script>
+  <script src="kaynaklar/mac-taktik/mac-taktik.js?v=9"></script>
+</body>
+</html>

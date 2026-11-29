@@ -1,0 +1,232 @@
+{
+ "id": 1691776,
+ "fotmob_id": 1691776,
+ "transfermarkt_id": null,
+ "name": "Ali Habeşoğlu",
+ "name_in_home_country": null,
+ "slug": "ali-habesoglu",
+ "profile_url": "https://www.fotmob.com/players/1691776/ali-habesoglu",
+ "jersey_number": 99,
+ "position": "Orta Saha",
+ "position_detail": "On Numara",
+ "position_full": "Orta Saha - On Numara",
+ "birth_date": "29.07.2004",
+ "birth_date_iso": "2004-07-29",
+ "age": 22,
+ "height_cm": 190,
+ "birthplace": null,
+ "birthplace_city": null,
+ "birthplace_country": null,
+ "nationality": "Türkiye",
+ "nationalities": [
+  "Türkiye"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Trabzonspor",
+ "joined": null,
+ "joined_from": null,
+ "transfer_fee": null,
+ "contract_until": "30.06.2029",
+ "market_value_eur": 1945975,
+ "agent": null,
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://images.fotmob.com/image_resources/playerimages/1691776.png",
+ "photo_file": "players/1691776-ali-habesoglu/photo.webp",
+ "photo_path": "teams/449-trabzonspor/players/1691776-ali-habesoglu/photo.webp",
+ "transfer_update": "19.11.2026 güncellemesi: kadroya dahil edildi (transfer kaydı yok) — kaynak: FotMob; bio/piyasa değeri FotMob, stat motoru paket motoru",
+ "positions_playable": {
+  "primary": "On Numara",
+  "primary_code": "AM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "position": "On Numara",
+    "code": "AM",
+    "category": "Orta Saha",
+    "sources": [
+     "FM"
+    ]
+   },
+   {
+    "rank": 2,
+    "position": "Santrafor",
+    "code": "ST",
+    "category": "Forvet",
+    "sources": [
+     "FM"
+    ]
+   }
+  ],
+  "note": "Yeni transfer — mevki kaynağı yalnızca FotMob"
+ },
+ "source_positions": {
+  "raw": [
+   "AM",
+   "ST"
+  ],
+  "mapped": [
+   "AM",
+   "ST"
+  ]
+ },
+ "ovr": 70,
+ "ovr_detail": {
+  "method": "piyasa değeri → OVR (SL paketi iç kalibrasyonu — fc/fm/sm konsensüsü yeni transferlerde uygulanamadı)",
+  "components": {
+   "piyasa_degeri": 1945975,
+   "kaynak": "FotMob marketValues"
+  },
+  "scale": "40-99",
+  "kaynak": "SL paketi iç kalibrasyon eğrisi (564 oyuncunun MV→OVR medyanları)"
+ },
+ "stats": {
+  "template": "outfield",
+  "meta": {
+   "anchor_ovr": 70,
+   "derived_ovr": 77.6,
+   "drift": 7.6,
+   "role_profile": "AM70",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması (paket motoru)"
+  },
+  "count": 51,
+  "teknik": {
+   "pas": 79,
+   "uzun_pas": 70,
+   "ara_pas": 79,
+   "sut": 75,
+   "bitiricilik": 72,
+   "kafa_vurusu": 66,
+   "vole": 76,
+   "dripling": 79,
+   "top_kontrolu": 83,
+   "ilk_dokunus": 77,
+   "calim": 81,
+   "top_kapma": 68,
+   "markaj": 62,
+   "ortalar": 71,
+   "duran_top": 85,
+   "korner": 60,
+   "penalti": 68
+  },
+  "fiziksel": {
+   "hiz": 76,
+   "hizlanma": 66,
+   "patlayici_guc": 71,
+   "dayaniklilik": 71,
+   "guc": 72,
+   "ziplama": 75,
+   "ceviklik": 59,
+   "denge": 68,
+   "reaksiyon": 61,
+   "esneklik": 58,
+   "koordinasyon": 63,
+   "hava_topu_gucu": 80,
+   "toparlanma": 65,
+   "sprint_dayanikliligi": 64,
+   "mucadele_gucu": 70,
+   "hava_mucadelesi": 73,
+   "vucut_kontrolu": 69
+  },
+  "mental": {
+   "pozisyon_alma": 67,
+   "oyun_gorusu": 76,
+   "karar_alma": 70,
+   "konsantrasyon": 71,
+   "sogukkanlilik": 64,
+   "agresiflik": 63,
+   "liderlik": 56,
+   "calisma_azmi": 63,
+   "caliskanlik": 68,
+   "cesaret": 65,
+   "takim_oyunu": 63,
+   "tutarlilik": 67,
+   "saha_okuma": 71,
+   "kararlilik": 62,
+   "bos_alan_bulma": 73,
+   "baski_yonetimi": 58,
+   "onsezi": 75
+  }
+ },
+ "potential": 75,
+ "potential_detail": {
+  "age": 22,
+  "method": "yaş eğrisi + süre sinyali (deterministik) — paket motoru",
+  "growth": 5
+ },
+ "gizli_statlar": {
+  "profesyonellik": 47,
+  "uyum": 54,
+  "baski_direnci": 62,
+  "sadakat": 54,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ },
+ "playstyles": {
+  "rozetler": [
+   "Hız Ustası",
+   "Teknik Çalım",
+   "Ölü Top Ustası",
+   "Keskin Pas"
+  ],
+  "kaynak": "çıkarım (stat eşiği)",
+  "fc_abilities": null,
+  "fc_abilities_note": "EA FC verisi yeni transferlerde mevcut değil"
+ },
+ "specialist_roles": [
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 79,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Pas çeşitliliği ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Derin Forvet",
+   "fm_role": "Deep-Lying Forward (ST)",
+   "uyum": 74,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Orta sahaya inip oyun kurabilen forvet",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Bitirici Santrafor",
+   "fm_role": "Advanced Forward (ST)",
+   "uyum": 72,
+   "pozisyonlar": [
+    "ST"
+   ],
+   "aciklama": "Kutular arasında bitiriciliğiyle etkili",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "age_reference_date": "2026-08-28"
+}

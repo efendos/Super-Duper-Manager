@@ -1,0 +1,217 @@
+{
+ "id": 1577095,
+ "transfermarkt_id": 1577095,
+ "name": "Arouna Soro",
+ "name_in_home_country": "Arouna Kigbafory Soro",
+ "slug": "arouna-soro",
+ "profile_url": "https://www.transfermarkt.com.tr/arouna-soro/profil/spieler/1577095",
+ "jersey_number": 32,
+ "position": "Orta Saha",
+ "position_detail": "On Numara",
+ "position_full": "Orta saha - On Numara",
+ "birth_date": "12.07.2007",
+ "birth_date_iso": "2007-07-12",
+ "age": 19,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 174,
+ "birthplace": "Abobo, Fildişi Sahili",
+ "birthplace_city": "Abobo",
+ "birthplace_country": "Fildişi Sahili",
+ "nationality": "Fildişi Sahili",
+ "nationalities": [
+  "Fildişi Sahili"
+ ],
+ "foot": "Sağ ayak",
+ "current_club": "Alanyaspor",
+ "joined": "07.07.2026",
+ "joined_from": "USC Bassam",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2031",
+ "market_value_eur": null,
+ "agent": "ELITE CONSULTING ...",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/1577095-1785847155.jpeg?lm=4711",
+ "photo_file": "players/1577095-arouna-soro/photo.png",
+ "photo_path": "teams/11282-alanyaspor/players/1577095-arouna-soro/photo.png",
+ "positions_playable": {
+  "primary": "Ofansif Orta Saha",
+  "primary_code": "CAM",
+  "primary_category": "Orta Saha",
+  "confidence": "düşük",
+  "sources_count": 0,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "Hiç kaynak verisi yok (tahmini); TM detayı 'On Numara' iken öneride yalnız CM vardı — CAM birincil yapıldı, CM alternatif bırakıldı."
+ },
+ "source_positions": null,
+ "ovr": 59,
+ "ovr_detail": {
+  "method": "tahmini (piyasa değeri + yaş)",
+  "components": {
+   "market_value_eur": null,
+   "age": 19
+  },
+  "scale": "40-99",
+  "note": "FM/FC/SM kaynaklarında veri bulunamadı"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 67,
+   "uzun_pas": 55,
+   "ara_pas": 66,
+   "sut": 67,
+   "bitiricilik": 60,
+   "kafa_vurusu": 54,
+   "vole": 59,
+   "dripling": 66,
+   "top_kontrolu": 71,
+   "ilk_dokunus": 67,
+   "calim": 54,
+   "top_kapma": 52,
+   "markaj": 48,
+   "ortalar": 57,
+   "duran_top": 60,
+   "korner": 59,
+   "penalti": 50
+  },
+  "fiziksel": {
+   "hiz": 62,
+   "hizlanma": 60,
+   "patlayici_guc": 62,
+   "dayaniklilik": 57,
+   "guc": 50,
+   "ziplama": 47,
+   "ceviklik": 61,
+   "denge": 68,
+   "reaksiyon": 57,
+   "esneklik": 55,
+   "koordinasyon": 53,
+   "hava_topu_gucu": 44,
+   "toparlanma": 57,
+   "sprint_dayanikliligi": 56,
+   "mucadele_gucu": 58,
+   "hava_mucadelesi": 42,
+   "vucut_kontrolu": 68
+  },
+  "mental": {
+   "pozisyon_alma": 52,
+   "oyun_gorusu": 65,
+   "karar_alma": 56,
+   "konsantrasyon": 54,
+   "sogukkanlilik": 60,
+   "agresiflik": 61,
+   "liderlik": 48,
+   "calisma_azmi": 57,
+   "cesaret": 52,
+   "takim_oyunu": 58,
+   "tutarlilik": 48,
+   "saha_okuma": 52,
+   "kararlilik": 56,
+   "bos_alan_bulma": 60,
+   "baski_yonetimi": 52,
+   "caliskanlik": 58,
+   "onsezi": 60
+  },
+  "meta": {
+   "anchor_ovr": 59,
+   "derived_ovr": 58.9,
+   "drift": -0.1,
+   "role_profile": "AM80+CM20",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 68,
+ "potential_detail": {
+  "age": 19,
+  "method": "tahmini",
+  "growth": 8.5,
+  "mv_percentile": 0.5,
+  "kaynak": "yaş eğrisi + piyasa değeri yüzdeliği (FM/FC/SM PA kaynağı yok)"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 67,
+   "pozisyonlar": [
+    "CAM",
+    "CM"
+   ],
+   "aciklama": "Pas variety ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Serbest Rol",
+   "fm_role": "Trequartista",
+   "uyum": 67,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Serbest gezerek yaratıcılığını konuşturur",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Derin Oyun Kurucu",
+   "fm_role": "Deep-Lying Playmaker",
+   "uyum": 63,
+   "pozisyonlar": [
+    "CM"
+   ],
+   "aciklama": "Savunma önünden tempoyu ve yönü belirler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 53,
+  "uyum": 54,
+  "baski_direnci": 57,
+  "sadakat": 47,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}

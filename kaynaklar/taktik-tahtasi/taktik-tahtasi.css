@@ -1,0 +1,1357 @@
+/* ============================================================
+   TAKTİK TAHTASI STİLLERİ — kaynaklar/taktik-tahtasi/taktik-tahtasi.css
+   (Task 37: style.css'ten buraya taşındı; ileride bağımsız kullanım için)
+   style.css'ten SONRA yüklenmeli — .tpl-* saha çizgileri hâlâ style.css'te
+   (transfer mevki pop-up'ıyla paylaşımlı), değişkenler :root'ta.
+
+   v5 (Task 41): .tac-botrow + .tac-syn — numaranın sağındaki TAKTİK
+   SİNERJİSİ dairesi (SVG halka; uyum arttıkça dolar: yeşil→limon→amber→
+   kırmızı). OVR rozetinde + dairede data-ipucu açılır (ipucu modülü).
+   ============================================================ */
+
+/* ---------- BAŞLIK: "TAKTİK TAHTASI" yazisi PİLDEN BAĞIMSIZ sabit ortada.
+   (kullanıcı: "diziliş değiştirince ortadaki taktik tahtası yazısı oynuyor") ---------- */
+#tacticsScreen .sub-header {
+  position: relative;
+}
+
+#tacticsScreen .sub-title {
+  position: absolute;
+  left: 50%;
+  top: 19px;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* ---------- YERLEŞİM: yan boşluklar doldurulur
+   (kullanıcı: "yanlarda boşluk var bunları doldur") ---------- */
+.tac-wrap {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: none;
+  display: flex;
+  gap: 14px;
+  align-items: stretch;
+}
+
+.tac-left {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+
+.tac-right {
+  flex: 0 0 340px;
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+}
+
+/* ---------- SAHA ---------- */
+.tac-pitch {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  border-radius: 16px;
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.028) 0 8%, transparent 8% 16%),
+    linear-gradient(180deg, #0d3b1e 0%, #0a2f18 100%);
+  border: 1px solid rgba(46, 224, 127, 0.3);
+  overflow: hidden;
+  touch-action: none;
+}
+
+.tac-pitch-lines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.tac-pitch.editing {
+  border-color: rgba(46, 230, 255, 0.55);
+  box-shadow: inset 0 0 46px rgba(46, 230, 255, 0.08);
+}
+
+/* düzenleme modunda mevki ipuçları tamamen gizlenir */
+.tac-pitch.editing .tac-slot-hint {
+  display: none;
+}
+
+/* ---------- TOKEN'lar: KALICI DOM — konum geçişiyle yumuşak kayar
+   (kullanıcı: "dizilişler arası yumuşak geçişler ekle, çok sert geçiyor") ---------- */
+.tac-token {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: 92px;
+  cursor: grab;
+  z-index: 3;
+  transition:
+    left 0.5s cubic-bezier(0.25, 0.8, 0.3, 1),
+    top 0.5s cubic-bezier(0.25, 0.8, 0.3, 1),
+    filter 0.15s ease;
+}
+
+.tac-token:active {
+  cursor: grabbing;
+}
+
+.tac-token.pulse {
+  animation: tacPulse 0.32s ease;
+}
+
+@keyframes tacPulse {
+  0% { transform: translate(-50%, -50%) scale(0.8); }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+.tac-token .tac-photo {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  background: #101821;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45);
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* CANLI MAÇ — oyuna giren oyuncu: amber halka + kilit rozeti */
+.tac-token.tac-locked .tac-photo {
+  border-color: #f4b24a;
+  box-shadow: 0 0 0 3px rgba(244, 178, 74, 0.85), 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.tac-token .tac-lock {
+  position: absolute;
+  top: -7px;
+  right: 9px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #f4b24a;
+  color: #241a05;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  z-index: 5;
+  pointer-events: auto;
+}
+
+.tac-token .tac-lock svg {
+  width: 11px;
+  height: 11px;
+}
+
+.tac-token .tac-nmrow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 92px;
+  background: rgba(6, 24, 14, 0.85);
+  border: 1px solid rgba(46, 224, 127, 0.4);
+  border-radius: 8px;
+  padding: 1px 5px;
+}
+
+.tac-token .tac-name {
+  font-family: var(--font-head);
+  font-size: 10px;
+  font-weight: 700;
+  color: #eafff2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 62px;
+  pointer-events: none;
+}
+
+.tac-token .tac-ovr {
+  font-family: var(--font-head);
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 0 4px;
+  border-radius: 5px;
+  color: #fff;
+  pointer-events: none;
+}
+
+.tac-token .tac-ovr.ovr-elite { background: #1e9e5a; }
+.tac-token .tac-ovr.ovr-high { background: #2ea86e; }
+.tac-token .tac-ovr.ovr-mid { background: #b08e2e; }
+.tac-token .tac-ovr.ovr-low { background: #8a5b2e; }
+.tac-token .tac-ovr.ovr-vlow { background: #6b7280; }
+.tac-token .tac-ovr.ovr-unknown { background: #334155; color: #8a93a8; }
+
+.tac-token .tac-num {
+  font-family: var(--font-head);
+  font-size: 9px;
+  font-weight: 800;
+  color: #bfe9d2;
+  background: rgba(4, 18, 10, 0.85);
+  border-radius: 6px;
+  padding: 0 5px;
+  line-height: 14px;
+  pointer-events: none;
+}
+
+/* ---------- Task 41 — SİNERJİ DAİRESİ: numaranın SAĞINDA ---------- */
+.tac-token .tac-botrow {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.tac-token .tac-syn {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 auto;
+  position: relative;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.45));
+  cursor: help;
+}
+
+.tac-token .tac-syn svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transform: rotate(-90deg);   /* doluluk saat 12'den başlar */
+}
+
+.tac-token .tac-syn .syn-bg {
+  fill: rgba(4, 18, 10, 0.78);
+  stroke: rgba(255, 255, 255, 0.22);
+  stroke-width: 3;
+}
+
+.tac-token .tac-syn .syn-fg {
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.45s cubic-bezier(0.25, 0.8, 0.3, 1), stroke 0.3s ease;
+}
+
+.tac-token .tac-syn.syn-g .syn-fg { stroke: #2ee07f; }
+.tac-token .tac-syn.syn-l .syn-fg { stroke: #b7e05a; }
+.tac-token .tac-syn.syn-a .syn-fg { stroke: #ffb84d; }
+.tac-token .tac-syn.syn-r .syn-fg { stroke: #ff6257; }
+
+/* ipucu hedeflerinin hover'ı yakalayabilmesi için (drag bubbling kesilmez:
+   pointerdown çocuklardan token'a köpürür) */
+.tac-token .tac-ovr { pointer-events: auto; }
+.tac-token .tac-syn { pointer-events: auto; }
+.tac-token.avg .tac-syn { cursor: help; }
+
+/* Sürükleme durumları */
+.tac-token.dragging, .tac-bench-row.dragging {
+  opacity: 0.25;
+}
+
+/* Task 40 — HER İKİSİNDE (ortalama) görünümü: tokenlar iki durumun
+   ortalamasında durur; amber çerçeveyle "görüntüleme modu" olduğu belli olur */
+.tac-token.avg {
+  cursor: default;
+}
+
+.tac-token.avg .tac-photo {
+  border-color: rgba(255, 193, 74, 0.75);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45), 0 0 12px rgba(255, 193, 74, 0.28);
+}
+
+.tac-token.avg .tac-nmrow {
+  border-color: rgba(255, 193, 74, 0.5);
+}
+
+.tac-ghost {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(1.08);
+  filter: drop-shadow(0 10px 16px rgba(0, 0, 0, 0.55));
+  transition: none !important; /* hayalet pointer'ı gecikmesiz izler */
+}
+
+/* ---------- YUVA İPUÇLARI: oyuncu BINİNCE bölme kaybolur
+   (kullanıcı: "oyuncuyu koyunca arkasındaki örn forvet bölmesi kalmasın") ---------- */
+.tac-slot-hint {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  border: 2px dashed rgba(255, 255, 255, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  font-size: 9px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 1px;
+  pointer-events: none;
+  z-index: 1;
+  transition:
+    left 0.5s cubic-bezier(0.25, 0.8, 0.3, 1),
+    top 0.5s cubic-bezier(0.25, 0.8, 0.3, 1),
+    opacity 0.25s ease;
+}
+
+.tac-slot-hint.off {
+  opacity: 0;
+}
+
+/* ---------- DÜZENLEME IZGARASI: çark modunda serbest konum hücreleri
+   (Task 38 — kullanıcı: "pozisyon kutucukları çok kötü duruyor aralık olarak"):
+   boyut JS'te ızgara aralığına göre verilir; burada yalnız GÖRÜNÜM var.
+   Hücreler artık gerçek bırakma yuvaları: oyuncu fotoğrafına yakın ölçü,
+   yumuşak kenar, üzerine gelince/üstüne sürüklenince net şekilde yanar. ---------- */
+.tac-cell {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 1.5px dashed rgba(46, 230, 255, 0.3);
+  border-radius: 14px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(46, 230, 255, 0.1) 0 3px, transparent 4px),
+    rgba(46, 230, 255, 0.04);
+  z-index: 2;
+  transition: background 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.tac-cell:hover {
+  border-color: rgba(46, 230, 255, 0.55);
+  background:
+    radial-gradient(circle at 50% 50%, rgba(46, 230, 255, 0.18) 0 3px, transparent 4px),
+    rgba(46, 230, 255, 0.08);
+}
+
+.tac-cell.drop-target {
+  border-color: rgba(46, 230, 255, 0.95);
+  border-style: solid;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(46, 230, 255, 0.3) 0 4px, transparent 5px),
+    rgba(46, 230, 255, 0.18);
+  box-shadow: 0 0 16px rgba(46, 230, 255, 0.4), inset 0 0 12px rgba(46, 230, 255, 0.12);
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+.tac-drop-ok {
+  outline: 2px solid rgba(46, 230, 255, 0.9);
+  outline-offset: 2px;
+  border-radius: 16px;
+}
+
+.tac-token.drop-target {
+  outline: 2px solid rgba(46, 230, 255, 0.95);
+  outline-offset: 3px;
+  border-radius: 16px;
+}
+
+.tac-bench-row.drop-target {
+  outline: 2px solid rgba(46, 230, 255, 0.95);
+  outline-offset: 1px;
+}
+
+/* ---------- ALT BAR: çark · diziliş < > · şablon · (düzenle: ipucu + kaydet) ---------- */
+.tac-bar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #131a24;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 9px 12px;
+}
+
+.tac-gear {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  border: 1px solid rgba(46, 230, 255, 0.3);
+  background: rgba(46, 230, 255, 0.08);
+  color: #7ee7ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tac-gear svg {
+  width: 21px;
+  height: 21px;
+}
+
+.tac-gear:active {
+  background: rgba(46, 230, 255, 0.18);
+}
+
+.tac-gear.on {
+  border-color: rgba(46, 224, 127, 0.6);
+  background: rgba(46, 224, 127, 0.14);
+  color: #7ef2b6;
+  box-shadow: 0 0 10px rgba(46, 224, 127, 0.25);
+}
+
+.tac-form-changer {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 auto;
+}
+
+.tac-arrow {
+  width: 38px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #1a2230;
+  color: #dfe9f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.tac-arrow svg {
+  width: 17px;
+  height: 17px;
+}
+
+.tac-arrow:active {
+  background: #232d3d;
+}
+
+.tac-form-btn {
+  min-width: 108px;
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(46, 224, 127, 0.4);
+  background: linear-gradient(145deg, rgba(46, 224, 127, 0.18), rgba(46, 224, 127, 0.06));
+  color: #eafff2;
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.tac-edit-hint {
+  margin: 0 auto;
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #7ee7ff;
+  background: rgba(46, 230, 255, 0.07);
+  border: 1px dashed rgba(46, 230, 255, 0.35);
+  border-radius: 11px;
+  padding: 0 14px;
+  line-height: 40px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  animation: tacHintGlow 1.8s ease-in-out infinite;
+}
+
+@keyframes tacHintGlow {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+.tac-edit-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.tac-edit-btn {
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 12px;
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  cursor: pointer;
+}
+
+.tac-edit-btn.save {
+  border: 1px solid rgba(46, 224, 127, 0.55);
+  background: linear-gradient(145deg, rgba(46, 224, 127, 0.3), rgba(46, 224, 127, 0.1));
+  color: #eafff2;
+}
+
+.tac-edit-btn.save:active {
+  transform: scale(0.96);
+}
+
+.tac-edit-btn.cancel {
+  border: 1px solid rgba(255, 98, 112, 0.45);
+  background: rgba(255, 98, 112, 0.08);
+  color: #ffd9dc;
+}
+
+.tac-edit-btn.cancel:active {
+  transform: scale(0.96);
+}
+
+.tac-tpl-btn {
+  height: 42px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(46, 230, 255, 0.35);
+  background: rgba(46, 230, 255, 0.1);
+  color: #dff6ff;
+  font-family: var(--font-head);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tac-tpl-btn svg {
+  width: 15px;
+  height: 15px;
+  transition: transform 0.2s ease;
+}
+
+.tac-tpl-btn.open svg {
+  transform: rotate(180deg);
+}
+
+/* ---------- ŞABLON PANELİ: açılış/kapanış YUMUŞAK (opacity+transform)
+   Task 40 (kullanıcı: "taktik şablonu kısmı daha fazla açılsın"):
+   panel artık ÇOK DAHA BÜYÜK açılır — max-height calc(var(--canvas-h) * 0.5)/430px → calc(var(--canvas-h) * 0.76)/640px;
+   geniş ekranda ayar satırları 2 kolona geçer (aşağıda). ---------- */
+.tac-tpl-panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 62px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  background: #10161f;
+  border: 1px solid rgba(46, 230, 255, 0.25);
+  border-radius: 18px;
+  box-shadow: 0 -12px 34px rgba(0, 0, 0, 0.55);
+  padding: 13px 14px;
+  max-height: min(calc(var(--canvas-h) * 0.76), 640px);
+  overflow: hidden; /* kaydırma scroll.js'te — native çubuk yok */
+  opacity: 0;
+  transform: translateY(14px);
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s;
+}
+
+.tac-tpl-panel.open {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.tac-tpl-list {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+
+/* ---------- TOP DURUMU BUTONLARI (Task 39 — kullanıcı: "şablon yerini açınca
+   şablonların yanında değilde sağ üstte her ikiside top bizdeyken ve top
+   rakipteyken butonları olsun") — Task 40: ÜÇÜNCÜ buton HER İKİSİNDE eklendi;
+   üç buton sığsın diye dolgu/yazı hafif küçüldü.
+   Yeşil = bizde (hücum), camgöbeği = rakipte (savunma), amber = her ikisinde
+   (ortalama) — dash önizlemesiyle aynı renk dili. */
+.tac-tpl-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 11px;
+  flex-wrap: wrap;
+}
+
+.tac-tpl-title {
+  font-family: var(--font-head);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: var(--muted);
+}
+
+.tac-pos-toggle {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* PAZU BANDI SEÇİMİ — sarı kaptan / mavi 2. kaptan (kullanıcı isteği) */
+.tac-armband-btn {
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1a2230;
+  color: #b9c6d8;
+  font-family: var(--font-head);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+}
+.tac-armband-btn:active { transform: scale(0.97); }
+.tac-armband-icon {
+  width: 14px;
+  height: 17px;
+  border-radius: 3px;
+  display: inline-grid;
+  place-items: center;
+  font-size: 8.5px;
+  font-weight: 900;
+  line-height: 1;
+  color: #141414;
+  flex: 0 0 auto;
+}
+.tac-armband-btn.cap .tac-armband-icon {
+  background: linear-gradient(180deg, #ffe066, #f2b705 70%, #d99a00);
+  box-shadow: 0 0 8px rgba(255, 206, 61, 0.45);
+}
+.tac-armband-btn.vice .tac-armband-icon {
+  background: linear-gradient(180deg, #7cc9ff, #2f80ed 70%, #1559b3);
+  color: #fff;
+  box-shadow: 0 0 8px rgba(66, 153, 255, 0.45);
+}
+.tac-armband-btn.cap.on {
+  border-color: rgba(255, 206, 61, 0.85);
+  background: linear-gradient(145deg, rgba(255, 206, 61, 0.22), rgba(255, 206, 61, 0.07));
+  color: #fff6d8;
+  box-shadow: 0 0 12px rgba(255, 206, 61, 0.25);
+}
+.tac-armband-btn.vice.on {
+  border-color: rgba(76, 160, 255, 0.85);
+  background: linear-gradient(145deg, rgba(76, 160, 255, 0.22), rgba(76, 160, 255, 0.07));
+  color: #e3f2ff;
+  box-shadow: 0 0 12px rgba(76, 160, 255, 0.25);
+}
+.tac-pitch.tac-armband-picking .tac-token {
+  cursor: crosshair;
+}
+.tac-armband-btn:focus,
+.tac-armband-btn:focus-visible { outline: none; }
+.tac-armband {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-width: 13px;
+  height: 13px;
+  padding: 0 2px;
+  border-radius: 3px;
+  font-family: var(--font-head);
+  font-size: 7.5px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 0;
+  vertical-align: middle;
+}
+.tac-armband.captain { background: #f5c518; color: #17130a; box-shadow: 0 0 6px rgba(245, 197, 24, 0.5); }
+.tac-armband.vice { background: #2f80ed; color: #fff; box-shadow: 0 0 6px rgba(47, 128, 237, 0.5); }
+.tac-armband.lic { background: #e5484d; color: #fff; box-shadow: 0 0 6px rgba(229, 72, 77, 0.5); }
+.tac-b-name-txt {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tac-pos-btn {
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1a2230;
+  color: #b9c6d8;
+  font-family: var(--font-head);
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+}
+
+.tac-pos-btn:active {
+  transform: scale(0.97);
+}
+
+.tac-pos-btn.bizde.on {
+  border-color: rgba(46, 224, 127, 0.75);
+  background: linear-gradient(145deg, rgba(46, 224, 127, 0.22), rgba(46, 224, 127, 0.08));
+  color: #eafff2;
+  box-shadow: 0 0 12px rgba(46, 224, 127, 0.22);
+}
+
+.tac-pos-btn.rakip.on {
+  border-color: rgba(46, 230, 255, 0.7);
+  background: linear-gradient(145deg, rgba(46, 230, 255, 0.2), rgba(46, 230, 255, 0.07));
+  color: #dff6ff;
+  box-shadow: 0 0 12px rgba(46, 230, 255, 0.2);
+}
+
+.tac-pos-btn.iki.on {
+  border-color: rgba(255, 193, 74, 0.7);
+  background: linear-gradient(145deg, rgba(255, 193, 74, 0.22), rgba(255, 193, 74, 0.07));
+  color: #fff3d6;
+  box-shadow: 0 0 12px rgba(255, 193, 74, 0.22);
+}
+
+.tac-tpl-chip {
+  padding: 8px 13px;
+  border-radius: 11px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1a2230;
+  color: #dfe9f5;
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.tac-tpl-chip.on {
+  border-color: rgba(46, 224, 127, 0.75);
+  background: linear-gradient(145deg, rgba(46, 224, 127, 0.22), rgba(46, 224, 127, 0.08));
+  color: #eafff2;
+  box-shadow: 0 0 12px rgba(46, 224, 127, 0.2);
+}
+
+.tac-tpl-desc {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+/* HER İKİSİNDE (ortalama) görünümü: üst panel YARISI hücum YARISI savunma
+   talimatı gösterir — faz başlıkları listeyi iki bölüme ayırır. */
+.tac-tpl-phase-head {
+  margin: 12px 0 6px;
+  padding: 5px 10px;
+  border-radius: 9px;
+  background: rgba(46, 224, 127, 0.12);
+  border: 1px solid rgba(46, 224, 127, 0.3);
+  font-family: var(--font-head);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #9ff5c0;
+}
+.tac-tpl-phase-head:first-child { margin-top: 0; }
+.tac-tpl-phase-head + .tac-tpl-desc { margin-top: 6px; }
+
+/* Ortalama görünümde adımlar salt okunurdur — pointer yok, opaklık aynı */
+.tac-setting-ro .tac-step { cursor: default; }
+
+/* ---------- İÇ AYARLAR: 11 satır — scroll.js CustomScroll ile kayar.
+   Task 40: panel büyüdüğünden geniş ekranda satırlar 2 KOLONA geçer —
+   11 ayarın çoğu tek bakışta görünür. ---------- */
+.tac-settings-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
+}
+
+.tac-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  transition: opacity 0.16s ease;
+}
+
+.tac-settings.swap {
+  opacity: 0; /* şablon değişiminde içerik soldurulup yenilenir */
+}
+
+.tac-setting-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #131a24;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  padding: 8px 10px;
+}
+
+.tac-setting-name {
+  flex: 0 0 128px;
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 700;
+  color: #dfe9f5;
+}
+
+.tac-setting-steps {
+  flex: 1;
+  display: flex;
+  gap: 4px;
+}
+
+.tac-step {
+  flex: 1;
+  height: 22px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #0e141c;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.tac-step.on {
+  border-color: rgba(46, 224, 127, 0.65);
+  background: linear-gradient(180deg, rgba(46, 224, 127, 0.4), rgba(46, 224, 127, 0.18));
+  box-shadow: 0 0 8px rgba(46, 224, 127, 0.25);
+}
+
+.tac-setting-lbl {
+  flex: 0 0 92px;
+  text-align: right;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #7ee7ff;
+}
+
+/* ---------- SAĞ KOLON: YEDEKLER + REZERVLER ---------- */
+.tac-bench-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #dfe9f5;
+  padding: 2px 4px;
+}
+
+.tac-bench-count {
+  color: #7ee7ff;
+  font-size: 11px;
+}
+
+.tac-bench-scroll {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  background: #131a24;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+}
+
+.tac-bench-content {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tac-bench-list, .tac-reserve-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Task 42 — TIKLA → PROFİL: yedek satırı ve saha tokenı tıklanabilirdir;
+   hover'da hafif vurgu + imleç pointer (sürüklemek için grab kalır) */
+.tac-bench-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #1a2230;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 5px 8px;
+  cursor: grab;
+  animation: tacRowIn 0.22s ease;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.tac-bench-row:hover {
+  border-color: rgba(46, 204, 113, 0.45);
+  background: #1e2838;
+}
+
+/* SABİT YEDEK YUVASI — boşalan yuva BOŞ kalır ve rezervden oyuncu kabul eder. */
+.tac-bench-row.tac-empty {
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 56px;
+  padding: 6px 10px;
+  cursor: default;
+  border-style: dashed;
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.018);
+  box-shadow: none;
+}
+.tac-bench-row.tac-empty:hover {
+  border-color: rgba(46, 204, 113, 0.55);
+  background: rgba(46, 204, 113, 0.06);
+}
+.tac-empty-label {
+  font-family: var(--font-head);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+  color: #8fa2b8;
+}
+.tac-empty-hint {
+  font-size: 8px;
+  line-height: 1.2;
+  color: #66798f;
+  text-align: right;
+}
+
+.tac-token {
+  cursor: pointer;
+}
+
+.tac-token:hover .tac-name {
+  text-decoration: underline;
+  text-decoration-color: rgba(46, 204, 113, 0.6);
+  text-underline-offset: 3px;
+}
+
+@keyframes tacRowIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tac-bench-row:active {
+  cursor: grabbing;
+}
+.tac-bench-row.tac-out {
+  cursor: not-allowed;
+  opacity: 0.55;
+  border-color: rgba(255, 107, 107, 0.35);
+  background: rgba(255, 107, 107, 0.06);
+}
+.tac-bench-row.tac-out:hover {
+  border-color: rgba(255, 107, 107, 0.6);
+  background: rgba(255, 107, 107, 0.1);
+}
+.tac-b-tag {
+  font-family: var(--font-head);
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.14);
+  border: 1px solid rgba(255, 107, 107, 0.35);
+  border-radius: 999px;
+  padding: 1px 5px;
+  flex: none;
+}
+.tac-b-tag.new {
+  color: #2ee07f;
+  background: rgba(46, 224, 127, 0.12);
+  border-color: rgba(46, 224, 127, 0.32);
+}
+
+.tac-bench-row .tac-photo-sm {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #101821;
+  border: 1.6px solid rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+}
+
+.tac-bench-row .tac-b-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.tac-bench-row .tac-b-name {
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 700;
+  color: #eaf2fb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tac-bench-row .tac-b-meta {
+  font-size: 9.5px;
+  color: var(--muted);
+}
+
+.tac-bench-row .tac-b-ovr {
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 7px;
+  color: #fff;
+}
+
+.tac-bench-row .tac-b-ovr.ovr-elite { background: #1e9e5a; }
+.tac-bench-row .tac-b-ovr.ovr-high { background: #2ea86e; }
+.tac-bench-row .tac-b-ovr.ovr-mid { background: #b08e2e; }
+.tac-bench-row .tac-b-ovr.ovr-low { background: #8a5b2e; }
+.tac-bench-row .tac-b-ovr.ovr-vlow { background: #6b7280; }
+.tac-bench-row .tac-b-ovr.ovr-unknown { background: #334155; color: #8a93a8; }
+
+.tac-bench-row .tac-b-num {
+  font-family: var(--font-head);
+  font-size: 10px;
+  font-weight: 800;
+  color: #7ee7ff;
+  background: rgba(46, 230, 255, 0.1);
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+
+.tac-res-head {
+  font-family: var(--font-head);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #9aaec7;
+  padding: 6px 4px 2px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.14);
+  margin-top: 4px;
+}
+
+.tac-res-sub {
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  font-size: 9px;
+  color: #64748b;
+  margin-left: 5px;
+}
+
+.tac-auto-xi {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #7ee7ff;
+  background: rgba(46, 230, 255, 0.1);
+  border: 1px solid rgba(46, 230, 255, 0.32);
+  border-radius: 10px;
+  padding: 0 14px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, transform .12s ease;
+}
+.tac-auto-xi:hover { background: rgba(46, 230, 255, 0.18); border-color: rgba(46, 230, 255, 0.55); }
+.tac-auto-xi:active { transform: scale(.96); }
+.tac-auto-xi[disabled] { opacity: .4; pointer-events: none; }
+
+.tac-oos-btn {
+  font-family: var(--font-head);
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: .4px;
+  color: #072c1b;
+  background: var(--green);
+  border: 0;
+  border-radius: 5px;
+  padding: 3px 6px;
+  margin-left: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.tac-oos-btn:hover { filter: brightness(1.1); }
+.tac-bench-row.tac-oos { opacity: .78; border-style: dashed; }
+
+/* ---------- BAŞLIK PİLİ ---------- */
+.tac-head-pill {
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  color: #7ee7ff;
+  background: rgba(46, 230, 255, 0.1);
+  border: 1px solid rgba(46, 230, 255, 0.3);
+  border-radius: 99px;
+  padding: 6px 13px;
+  white-space: nowrap;
+}
+
+/* ============================================================
+   DASH TAKTİK ÖNİZLEMESİ (Task 39 — kullanıcı: "önizlemeye koyabildiğin kadar
+   ayar koy, çok boş yer var"): ÜSTTE iki durum kartı — TOP BİZDEYKEN (yeşil)
+   ve TOP RAKİPTEYKEN (camgöbeği), her birinde o durumun dizilişi + şablonu;
+   ALTTA aktif durumun TÜM 11 ayarı 2 kolon ızgarada (boşluk kalmaz).
+   ============================================================ */
+.dash-tac-grid {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+  width: 100%;
+}
+
+.dash-tac-cell {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dash-tac-cell .dash-sub-label { text-align: left; margin-bottom: 0; }
+
+.dash-tac-val {
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 8px;
+}
+
+.dash-tac-cell.form .dash-tac-val {
+  color: #eafff2;
+  background: linear-gradient(145deg, rgba(46, 224, 127, 0.2), rgba(46, 224, 127, 0.07));
+  border: 1px solid rgba(46, 224, 127, 0.4);
+}
+
+.dash-tac-cell.tpl .dash-tac-val {
+  color: #dff6ff;
+  background: linear-gradient(145deg, rgba(46, 230, 255, 0.16), rgba(46, 230, 255, 0.05));
+  border: 1px solid rgba(46, 230, 255, 0.35);
+}
+
+/* durumun şablonu — değer kutusunun altında küçük etiket */
+.dash-tac-tpl {
+  margin-top: -1px;
+  text-align: center;
+  font-family: var(--font-head);
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dash-tac-settings {
+  margin-top: 7px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 10px;
+  padding: 6px 10px 6px;
+}
+
+.dash-tac-set-head {
+  text-align: center;
+  font-family: var(--font-head);
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.dash-tac-set-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 18px;
+}
+
+.dash-tac-set {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0.5px 0;
+}
+
+.dash-tac-set .dts-n {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dash-tac-set .dts-v {
+  font-family: var(--font-head);
+  font-size: 10px;
+  font-weight: 800;
+  color: #7ee7ff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ============================================================
+   Task 40 — DASH ÖNİZLEME DAHA DOLU (kullanıcı: "önizlemeyi daha
+   fazla doldur"): durum kartlarına ORT OVR çipi; alt tarafta İKİ
+   durumun ayarları YAN YANA (hücum 11 + savunma 11 = 22 satır).
+   ============================================================ */
+.dash-tac-ovr {
+  align-self: center;
+  font-family: var(--font-head);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #dfe9f5;
+  white-space: nowrap;
+}
+
+.dash-tac-cell.form .dash-tac-ovr {
+  border-color: rgba(46, 224, 127, 0.4);
+  color: #b9f2cf;
+}
+
+.dash-tac-cell.tpl .dash-tac-ovr {
+  border-color: rgba(46, 230, 255, 0.4);
+  color: #bdeeff;
+}
+
+.dash-tac-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+}
+
+.dash-tac-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-radius: 9px;
+  padding: 5px 8px 6px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.dash-tac-col.bizde { border: 1px solid rgba(46, 224, 127, 0.22); }
+.dash-tac-col.rakip { border: 1px solid rgba(46, 230, 255, 0.22); }
+
+.dash-tac-col-head {
+  font-family: var(--font-head);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: center;
+  padding-bottom: 2px;
+  margin-bottom: 1px;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.12);
+}
+
+.dash-tac-col.bizde .dash-tac-col-head { color: #7ef2b6; }
+.dash-tac-col.rakip .dash-tac-col-head { color: #7ee7ff; }
+
+.dash-tac-col .dash-tac-set-grid {
+  grid-template-columns: 1fr;
+  gap: 1px;
+}
+
+/* ---------- Dar ekran uyumu ---------- */
+/* Zoom aktifken taktik tahtası masaüstü yan yana düzenini korusun. */
+
+/* ============================================================
+   SAĞ TIK MENÜSÜ — tarayıcı menüsü yerine kendi özel menümüz.
+   İleride yeni öğelerle büyütülecek (taktik-tahtasi.js tacContextItems).
+   ============================================================ */
+.tac-ctx-menu {
+  position: fixed;
+  z-index: 99999;
+  min-width: 200px;
+  max-width: 280px;
+  background: #0d1420;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.55);
+  padding: 6px;
+  animation: tacCtxIn 0.10s ease-out;
+}
+@keyframes tacCtxIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+.tac-ctx-head {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #dfe6f2;
+  padding: 7px 9px 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tac-ctx-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  color: #eef2f8;
+  font-size: 13px;
+  font-family: inherit;
+  padding: 9px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+.tac-ctx-item:hover { background: rgba(255, 255, 255, 0.10); }
+.tac-ctx-item.off { color: #6c7688; cursor: default; }
+.tac-ctx-item.off:hover { background: transparent; }
+.tac-ctx-hint { font-size: 10px; color: #8592a6; white-space: nowrap; max-width: 130px; overflow: hidden; text-overflow: ellipsis; }

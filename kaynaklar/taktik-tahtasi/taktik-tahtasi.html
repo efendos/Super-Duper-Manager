@@ -1,0 +1,109 @@
+<!-- ============================================================
+     TAKTİK TAHTASI BİLEŞENİ — kaynaklar/taktik-tahtasi/taktik-tahtasi.html
+     Oyun bu bölümü taktik-tahtasi.js ile <body> sonuna enjekte eder.
+     (file:// modunda js içindeki TAC_MARKUP_FALLBACK kopyası kullanılır —
+     burada değişiklik yaparsan js'deki kopyayı da güncelle.)
+     ============================================================ -->
+<section id="tacticsScreen" class="screen setup-screen">
+  <header class="sub-header">
+    <button id="tacticsBack" class="back-btn" aria-label="Geri dön">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+    </button>
+    <h2 class="sub-title">TAKTİK TAHTASI</h2>
+    <span id="tacHeadPill" class="tac-head-pill" hidden></span>
+    <button id="tacAutoXI" class="tac-auto-xi" type="button" data-tip="EN İYİ KADRO
+Mevcut dizilişe göre en iyi 11'i seçer. Diziliş ve taktik ayarları DEĞİŞMEZ.">EN İYİ KADRO</button>
+  </header>
+
+  <div class="tac-wrap">
+    <!-- SOL: saha + alt kontrol çubuğu + şablon paneli -->
+    <div class="tac-left">
+      <div id="tacPitch" class="tac-pitch">
+        <div class="tac-pitch-lines">
+          <span class="tpl-outer"></span>
+          <span class="tpl-mid"></span>
+          <span class="tpl-circle"></span>
+          <span class="tpl-box-top"></span>
+          <span class="tpl-box-bottom"></span>
+          <span class="tpl-goal-top"></span>
+          <span class="tpl-goal-bottom"></span>
+        </div>
+        <!-- 11 token + yuva ipuçları JS ile kurulur (kalıcı elementler — dizilişler arası yumuşak geçiş) -->
+      </div>
+
+      <div class="tac-bar">
+        <button id="tacGearBtn" class="tac-gear" aria-label="Diziliş Düzenle" data-tip="DİZİLİŞ DÜZENLE
+Sahadaki oyuncuları 9×5 hücrelere sürükle, KAYDET ile onayla — dizilişin adı yerleşimden çıkar (örn. 2-5-3).">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+        <div id="tacFormChanger" class="tac-form-changer" data-tip="DİZİLİŞ SEÇ
+< ve > ile dizilişi değiştir — oyuncular yeni yerlerine yumuşakça kayar. Özel dizilişin de burada döner.">
+          <button id="tacFormPrev" class="tac-arrow" aria-label="Önceki diziliş">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button id="tacFormBtn" class="tac-form-btn">4-3-3</button>
+          <button id="tacFormNext" class="tac-arrow" aria-label="Sonraki diziliş">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+        <div id="tacEditHint" class="tac-edit-hint" style="display:none">Oyuncuları sürükleyip kendi dizilişini kur</div>
+        <div id="tacEditActions" class="tac-edit-actions" style="display:none">
+          <button id="tacEditSave" class="tac-edit-btn save">KAYDET</button>
+          <button id="tacEditCancel" class="tac-edit-btn cancel">İPTAL</button>
+        </div>
+        <button id="tacTemplateBtn" class="tac-tpl-btn" data-tip="TAKTİK ŞABLONU
+6 oyun stili × 11 ayar; TOP BİZDEYKEN'de hücum ayarları, TOP RAKİPTEYKEN'de savunma talimatları ayrı saklanır.">TIKI TAKA
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+      </div>
+
+      <!-- ŞABLON PANELİ: sağ üstte TOP BİZDEYKEN / TOP RAKİPTEYKEN (Task 39),
+           altında 6 şablon + seçili şablonun 11 iç ayarı (scroll.js ile kayar) -->
+      <div id="tacTplPanel" class="tac-tpl-panel">
+        <div class="tac-tpl-head">
+          <span class="tac-tpl-title">TAKTİK ŞABLONU</span>
+          <div class="tac-pos-toggle" role="group" aria-label="Top durumu">
+            <button type="button" id="tacCapBtn" class="tac-armband-btn cap" aria-label="Kaptan seç" data-tip="KAPTAN SEÇ
+Sarı pazu bandını takmak istediğin oyuncuya dokun."><span class="tac-armband-icon">K</span><span class="tac-armband-txt">KAPTAN</span></button>
+            <button type="button" id="tacViceBtn" class="tac-armband-btn vice" aria-label="2. kaptan seç" data-tip="2. KAPTAN SEÇ
+Mavi pazu bandını takmak istediğin oyuncuya dokun."><span class="tac-armband-icon">2</span><span class="tac-armband-txt">2. KAPTAN</span></button>
+            <button type="button" id="tacPosBizde" class="tac-pos-btn bizde on" data-tip="TOP BİZDEYKEN
+Hücum fazı: dizilişin, ilk 11'in ve 11 hücum ayarı AYRI saklanır.">TOP BİZDEYKEN</button>
+            <button type="button" id="tacPosRakip" class="tac-pos-btn rakip" data-tip="TOP RAKİPTEYKEN
+Savunma fazı: 11 SAVUNMA talimatı ve kendi dizilişin ayrı tutulur.">TOP RAKİPTEYKEN</button>
+            <button type="button" id="tacPosIki" class="tac-pos-btn iki" data-tip="HER İKİSİNDE
+İki durumun ortalaması gösterilir — salt görüntüleme; düzenlemek için bir durum seç.">HER İKİSİNDE</button>
+          </div>
+        </div>
+        <div id="tacTplList" class="tac-tpl-list"></div>
+        <div id="tacSettingsScroll" class="scroll-view tac-settings-scroll">
+          <div id="tacSettings" class="scroll-content tac-settings"></div>
+          <div class="scrollbar"><div id="tacSettingsThumb" class="scrollbar-thumb"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SAĞ: yedekler (10) + rezervler — özel JS sürükle bırak -->
+    <div class="tac-right">
+      <div class="tac-bench-head" data-tip="YEDEKLER
+İlk 10 yedek; gerisi REZERVLER'de — kaydırınca açılır. Tıkla: profil · Sürükle: ilk 11'e al.">
+        <span>YEDEKLER</span>
+        <span id="tacBenchCount" class="tac-bench-count"></span>
+      </div>
+      <div id="tacBenchScroll" class="scroll-view tac-bench-scroll">
+        <div class="scroll-content tac-bench-content">
+          <div id="tacBenchList" class="tac-bench-list"></div>
+          <div id="tacReserveHead" class="tac-res-head" style="display:none">REZERVLER <span class="tac-res-sub">kaydırınca açılır</span></div>
+          <div id="tacReserveList" class="tac-reserve-list"></div>
+        </div>
+        <div class="scrollbar"><div id="tacBenchThumb" class="scrollbar-thumb"></div></div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,279 @@
+{
+ "id": 954090,
+ "transfermarkt_id": 954090,
+ "name": "Rayan Lutin",
+ "name_in_home_country": null,
+ "slug": "rayan-lutin",
+ "profile_url": "https://www.transfermarkt.com.tr/rayan-lutin/profil/spieler/954090",
+ "jersey_number": 93,
+ "position": "Orta Saha",
+ "position_detail": "On Numara",
+ "position_full": "Orta saha - On Numara",
+ "birth_date": "16.01.2003",
+ "birth_date_iso": "2003-01-16",
+ "age": 23,
+ "age_reference_date": "2026-08-28",
+ "height_cm": 170,
+ "birthplace": "Villepinte, Fransa",
+ "birthplace_city": "Villepinte",
+ "birthplace_country": "Fransa",
+ "nationality": "Komorlar",
+ "nationalities": [
+  "Komorlar"
+ ],
+ "foot": "Sol ayak",
+ "current_club": "Amed SK",
+ "joined": "10.08.2026",
+ "joined_from": "Amiens SC",
+ "transfer_fee": "Bedelsiz",
+ "contract_until": "30.06.2028",
+ "market_value_eur": 800000,
+ "agent": "THE·TEAM",
+ "outfitter": null,
+ "loan": {
+  "is_loaned": false,
+  "parent_club": null,
+  "loan_end": null,
+  "buy_option": null,
+  "obligation_to_buy": null,
+  "option_conditional": null,
+  "contract_options_raw": null,
+  "parent_club_contract_until": null,
+  "loan_fee_note": null,
+  "source": null
+ },
+ "returned_from_loan": null,
+ "photo_url": "https://img.a.transfermarkt.technology/portrait/medium/954090-1741881454.jpg?lm=4711",
+ "photo_file": "players/954090-rayan-lutin/photo.png",
+ "photo_path": "teams/12382-amed-sfk/players/954090-rayan-lutin/photo.png",
+ "positions_playable": {
+  "primary": "Ofansif Orta Saha",
+  "primary_code": "CAM",
+  "primary_category": "Orta Saha",
+  "confidence": "orta",
+  "sources_count": 2,
+  "ranked": [
+   {
+    "rank": 1,
+    "code": "CAM",
+    "position": "Ofansif Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 2,
+    "code": "CM",
+    "position": "Merkez Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 3,
+    "code": "LW",
+    "position": "Sol Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 4,
+    "code": "LM",
+    "position": "Sol Orta Saha",
+    "category": "Orta Saha",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   },
+   {
+    "rank": 5,
+    "code": "RW",
+    "position": "Sağ Kanat",
+    "category": "Kanat",
+    "sources": [
+     "uzman incelemesi"
+    ]
+   }
+  ],
+  "note": "Kural 6: 6 pozisyondan 5'e indirildi; ST çıkarıldı (yalnız SM'nin genel F(RLC) listesi, Lutin forvet arkası/kanat oyuncusu). CAM birincil korundu (FM AMC + TM 'On Numara')."
+ },
+ "source_positions": {
+  "fm": {
+   "positions": [
+    "CM",
+    "LM",
+    "LW",
+    "CAM"
+   ],
+   "positions_raw": [
+    "MC",
+    "ML",
+    "AML",
+    "AMC"
+   ],
+   "ca": 110,
+   "pa": 128,
+   "ca_stars": null,
+   "kaynak": "oyuncu sayfası (FM26, eski kulüp: Amiens)"
+  },
+  "sm": {
+   "positions": [
+    "CAM",
+    "RW",
+    "LW",
+    "ST"
+   ],
+   "positions_raw": "AM,F(RLC)",
+   "rating": 78,
+   "kaynak": "kulüp kadrosu (SM)"
+  }
+ },
+ "ovr": 66,
+ "ovr_detail": {
+  "method": "FM+SM konsensüs",
+  "components": {
+   "fm": 66.2,
+   "sm": 64
+  },
+  "weights": {
+   "fm": 0.4,
+   "sm": 0.15
+  },
+  "scale": "40-99"
+ },
+ "stats": {
+  "template": "outfield",
+  "count": 45,
+  "teknik": {
+   "pas": 70,
+   "uzun_pas": 63,
+   "ara_pas": 74,
+   "sut": 67,
+   "bitiricilik": 68,
+   "kafa_vurusu": 55,
+   "vole": 66,
+   "dripling": 70,
+   "top_kontrolu": 65,
+   "ilk_dokunus": 71,
+   "calim": 60,
+   "top_kapma": 58,
+   "markaj": 57,
+   "ortalar": 65,
+   "duran_top": 76,
+   "korner": 75,
+   "penalti": 70
+  },
+  "fiziksel": {
+   "hiz": 75,
+   "hizlanma": 73,
+   "patlayici_guc": 66,
+   "dayaniklilik": 67,
+   "guc": 58,
+   "ziplama": 58,
+   "ceviklik": 67,
+   "denge": 70,
+   "reaksiyon": 65,
+   "esneklik": 66,
+   "koordinasyon": 71,
+   "hava_topu_gucu": 56,
+   "toparlanma": 63,
+   "sprint_dayanikliligi": 67,
+   "mucadele_gucu": 59,
+   "hava_mucadelesi": 49,
+   "vucut_kontrolu": 73
+  },
+  "mental": {
+   "pozisyon_alma": 53,
+   "oyun_gorusu": 66,
+   "karar_alma": 65,
+   "konsantrasyon": 60,
+   "sogukkanlilik": 64,
+   "agresiflik": 66,
+   "liderlik": 49,
+   "calisma_azmi": 56,
+   "cesaret": 49,
+   "takim_oyunu": 67,
+   "tutarlilik": 56,
+   "saha_okuma": 66,
+   "kararlilik": 64,
+   "bos_alan_bulma": 69,
+   "baski_yonetimi": 60,
+   "caliskanlik": 62,
+   "onsezi": 67
+  },
+  "meta": {
+   "anchor_ovr": 66,
+   "derived_ovr": 66.1,
+   "drift": 0.1,
+   "role_profile": "AM72+CM18+W7+WM3",
+   "scale": "FM 1-20 ölçeğinde üretilip ×5 ile 1-99 ölçeğine çevrildi",
+   "method": "arketip + yaş/boy düzeltmesi + deterministik gürültü; OVR çapasına uzlaştırıldı; üst uç sıkıştırması; TUR-2 gerçeklik kalibrasyonu: karakter statları (agresiflik/liderlik/cesaret) OVR yerine mutlak tabanda, mental/fiziksel ikincil statlar OVR eğimiyle düşürüldü"
+  }
+ },
+ "potential": 71,
+ "potential_detail": {
+  "age": 23,
+  "method": "fm_pa",
+  "fm_pa": 128,
+  "fm_pa_calibrated": 72.8,
+  "age_factor": 0.7,
+  "growth": 4.7,
+  "kaynak": "FM26 (FMInside/sortitoutsi) PA"
+ },
+ "playstyles": {
+  "rozetler": [],
+  "fc_abilities": null
+ },
+ "specialist_roles": [
+  {
+   "role": "Oyun Kurucu Orta Saha",
+   "fm_role": "Advanced Playmaker (CM)",
+   "uyum": 70,
+   "pozisyonlar": [
+    "CAM",
+    "CM"
+   ],
+   "aciklama": "Pas variety ve yaratıcılıkla hücumu besler",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Hücumcu Orta Saha",
+   "fm_role": "Attacking Midfielder",
+   "uyum": 70,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Son üçüncü bölgede gol pası ve şut arar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  },
+  {
+   "role": "Gölge Forvet",
+   "fm_role": "Shadow Striker",
+   "uyum": 69,
+   "pozisyonlar": [
+    "CAM"
+   ],
+   "aciklama": "Forvetin arkasından gizli koşularla gol arar",
+   "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+  }
+ ],
+ "gizli_statlar": {
+  "profesyonellik": 61,
+  "uyum": 59,
+  "baski_direnci": 59,
+  "sadakat": 54,
+  "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+  "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, sezon dakikası, uyruk (yurt dışı), kariyer kulüp sayısı",
+  "olcek": "FM 1-20 × 5 → 1-99",
+  "tanimlar": {
+   "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+   "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+   "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+   "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+  }
+ }
+}
