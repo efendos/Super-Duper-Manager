@@ -1,0 +1,98 @@
+{
+  "id": 660190,
+  "transfermarkt_id": 660190,
+  "name": "Mattia Tirelli",
+  "slug": "mattia-tirelli",
+  "jersey_number": 17,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "30.06.2002",
+  "birth_date_iso": "2002-06-30",
+  "age": 24,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/660190-mattia-tirelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/660190-mattia-tirelli/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 55,
+      "uzun_pas": 64,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 70,
+      "dripling": 65,
+      "calim": 57,
+      "sut": 75,
+      "bitiricilik": 65,
+      "ortalar": 61,
+      "kafa_vurusu": 64,
+      "top_kapma": 46,
+      "markaj": 47,
+      "duran_top": 56,
+      "korner": 65,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 62,
+      "dayaniklilik": 68,
+      "guc": 76,
+      "mucadele_gucu": 62,
+      "denge": 70,
+      "esneklik": 70,
+      "ceviklik": 58,
+      "ziplama": 72,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 70,
+      "oyun_gorusu": 63,
+      "karar_alma": 71,
+      "kararlilik": 67,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 63,
+      "liderlik": 53,
+      "caliskanlik": 66,
+      "agresiflik": 57,
+      "cesaret": 65,
+      "onsezi": 69,
+      "takim_oyunu": 62,
+      "baski_yonetimi": 73
+    }
+  }
+}

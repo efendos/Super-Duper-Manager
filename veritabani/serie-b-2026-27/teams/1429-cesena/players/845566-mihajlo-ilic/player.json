@@ -1,0 +1,100 @@
+{
+  "id": 845566,
+  "transfermarkt_id": 845566,
+  "name": "Mihajlo Ilić",
+  "slug": "mihajlo-ilic",
+  "jersey_number": 6,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "04.06.2003",
+  "birth_date_iso": "2003-06-04",
+  "age": 23,
+  "height_cm": 192,
+  "nationality": "Sırbistan",
+  "nationalities": [
+    "Sırbistan"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Bologna FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/845566-mihajlo-ilic/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/845566-mihajlo-ilic/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 73,
+      "uzun_pas": 67,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 68,
+      "dripling": 63,
+      "calim": 58,
+      "sut": 69,
+      "bitiricilik": 52,
+      "ortalar": 63,
+      "kafa_vurusu": 72,
+      "top_kapma": 84,
+      "markaj": 75,
+      "duran_top": 62,
+      "korner": 67,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 71,
+      "dayaniklilik": 72,
+      "guc": 77,
+      "mucadele_gucu": 79,
+      "denge": 74,
+      "esneklik": 70,
+      "ceviklik": 67,
+      "ziplama": 77,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 77,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 80,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 78,
+      "oyun_gorusu": 62,
+      "karar_alma": 74,
+      "kararlilik": 70,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 68,
+      "liderlik": 65,
+      "caliskanlik": 70,
+      "agresiflik": 74,
+      "cesaret": 67,
+      "onsezi": 75,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 77
+    }
+  }
+}

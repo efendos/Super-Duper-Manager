@@ -1,0 +1,146 @@
+{
+  "id": 191,
+  "transfermarkt_id": 191,
+  "name": "Lille",
+  "tm_full_name": "LOSC Lille",
+  "slug": "losc-lille",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/6/62/Logo_LOSC_Lille_2018.svg/60px-Logo_LOSC_Lille_2018.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 26,
+  "squad_summary": {
+    "kaleci": 2,
+    "stoper": 5,
+    "bek": 4,
+    "orta_saha": 6,
+    "kanat": 4,
+    "forvet": 5,
+    "kiralik_oyuncu": 5,
+    "yabanci_uyruklu": 17
+  },
+  "ovr_summary": {
+    "average": 74.3,
+    "top_players": [
+      {
+        "name": "Benjamin André",
+        "ovr": 81,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Berke Özer",
+        "ovr": 80,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Romain Perraud",
+        "ovr": 79,
+        "position": "Sol Bek"
+      },
+      {
+        "name": "Hákon Arnar Haraldsson",
+        "ovr": 79,
+        "position": "Ofansif Orta Saha"
+      },
+      {
+        "name": "Alexsandro",
+        "ovr": 79,
+        "position": "Stoper"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 75.8,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Maxima Goffi",
+        "ovr": 57,
+        "potential": 68,
+        "growth": 11
+      },
+      {
+        "name": "Orlando Gill",
+        "ovr": 62,
+        "potential": 72,
+        "growth": 10
+      },
+      {
+        "name": "Maurits Kjærgaard",
+        "ovr": 68,
+        "potential": 78,
+        "growth": 10
+      }
+    ]
+  },
+  "budget_million_eur": 110,
+  "loaned_out_players": [
+    {
+      "name": "Rafael Fernandes",
+      "player_id": 973418,
+      "to_club": "SC Marítimo",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Ousmane Touré",
+      "player_id": 907791,
+      "to_club": "USL Dunkerque",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Ignacio Miramón",
+      "player_id": 920880,
+      "to_club": "Gimnasia La Plata",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Félix Correia",
+      "player_id": 974035,
+      "to_club": "Séville FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Noah Edjouma",
+      "player_id": 16812992,
+      "to_club": "Stade brestois 29",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/LOSC_Lille",
+  "player_ids": [
+    16978751,
+    17391438,
+    16949887,
+    15972409,
+    15531069,
+    12613875,
+    15715215,
+    957712,
+    12415064,
+    17703370,
+    17664285,
+    7764159,
+    15769490,
+    14990097,
+    14130462,
+    16429217,
+    4198331,
+    11947772,
+    15165483,
+    3103710,
+    14130363,
+    13003110,
+    17052571,
+    15720097,
+    17323940,
+    16109171
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "191-losc-lille"
+}

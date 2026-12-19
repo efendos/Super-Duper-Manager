@@ -1,0 +1,190 @@
+{
+  "id": 13775648,
+  "transfermarkt_id": null,
+  "name": "Ismaël Boura",
+  "slug": "ismael-boura",
+  "jersey_number": 14,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "14.08.2000",
+  "birth_date_iso": "2000-08-14",
+  "age": 26,
+  "height_cm": 173,
+  "birthplace": "Komorlar",
+  "nationality": "Komorlar",
+  "nationalities": [
+    "Komorlar"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "ESTAC Troyes",
+  "joined": null,
+  "joined_from": "RC Lens",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1990000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p256788.png?padding=0.7",
+  "photo_file": "players/13775648-ismael-boura/photo.webp",
+  "photo_path": "teams/377-estac-troyes/players/13775648-ismael-boura/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ismaël_Boura",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 60,
+      "ara_pas": 62,
+      "sut": 54,
+      "bitiricilik": 50,
+      "kafa_vurusu": 60,
+      "vole": 50,
+      "dripling": 73,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 71,
+      "calim": 76,
+      "top_kapma": 71,
+      "markaj": 63,
+      "ortalar": 73,
+      "duran_top": 34,
+      "korner": 64,
+      "penalti": 40
+    },
+    "fiziksel": {
+      "hiz": 84,
+      "hizlanma": 90,
+      "patlayici_guc": 87,
+      "dayaniklilik": 83,
+      "guc": 68,
+      "ziplama": 79,
+      "ceviklik": 80,
+      "denge": 84,
+      "reaksiyon": 64,
+      "esneklik": 82,
+      "koordinasyon": 79,
+      "hava_topu_gucu": 74,
+      "toparlanma": 83,
+      "sprint_dayanikliligi": 83,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 84
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 60,
+      "karar_alma": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "agresiflik": 69,
+      "liderlik": 55,
+      "calisma_azmi": 83,
+      "cesaret": 56,
+      "takim_oyunu": 62,
+      "tutarlilik": 66,
+      "saha_okuma": 62,
+      "kararlilik": 64,
+      "bos_alan_bulma": 69,
+      "baski_yonetimi": 66,
+      "caliskanlik": 83,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 78,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 77,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 71,
+    "uyum": 72,
+    "baski_direnci": 66,
+    "sadakat": 62,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13775648-ismael-boura"
+}

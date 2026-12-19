@@ -1,0 +1,195 @@
+{
+  "id": 15283669,
+  "transfermarkt_id": null,
+  "name": "Philipp Köhn",
+  "slug": "philipp-kohn",
+  "jersey_number": 16,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "02.04.1998",
+  "birth_date_iso": "1998-04-02",
+  "age": 28,
+  "height_cm": 190,
+  "birthplace": "İsviçre",
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AS Monaco",
+  "joined": null,
+  "joined_from": "Red Bull Salzbourg",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 6710000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p239364.png?padding=0.7",
+  "photo_file": "players/15283669-philipp-kohn/photo.webp",
+  "photo_path": "teams/170-as-monaco/players/15283669-philipp-kohn/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Philipp_Köhn",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 78,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 74,
+      "uzun_degaj": 70,
+      "oyun_kurma": 70,
+      "top_tutma": 80,
+      "kurtaris": 79,
+      "yumruklama": 80,
+      "refleks_kurtaris": 79,
+      "cizgi_kurtarisi": 78,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 73,
+      "top_kapma": 78,
+      "markaj": 78,
+      "ortalar_hakimiyeti": 76,
+      "duran_top_kurtarma": 77,
+      "degaj_isabeti": 70,
+      "penalti_kurtarma": 79
+    },
+    "fiziksel": {
+      "hiz": 40,
+      "hizlanma": 41,
+      "patlayici_guc": 77,
+      "dayaniklilik": 77,
+      "guc": 75,
+      "ziplama": 78,
+      "ceviklik": 75,
+      "denge": 74,
+      "reaksiyon": 79,
+      "esneklik": 77,
+      "koordinasyon": 76,
+      "hava_topu_gucu": 75,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 74,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 75
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "oyun_gorusu": 75,
+      "karar_alma": 77,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 77,
+      "agresiflik": 51,
+      "liderlik": 66,
+      "calisma_azmi": 75,
+      "cesaret": 52,
+      "defans_orgutleme": 76,
+      "tutarlilik": 77,
+      "saha_okuma": 78,
+      "kararlilik": 75,
+      "cikis_zamanlamasi": 76,
+      "baski_yonetimi": 73,
+      "caliskanlik": 74,
+      "onsezi": 77
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 77 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 78,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Gelen Top Ustası",
+        "ea_playstyle": "Cross Claimer",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 78,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 78,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 62,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 72,
+    "baski_direnci": 65,
+    "sadakat": 52,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15283669-philipp-kohn"
+}

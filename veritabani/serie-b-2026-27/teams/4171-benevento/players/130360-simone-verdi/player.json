@@ -1,0 +1,98 @@
+{
+  "id": 130360,
+  "transfermarkt_id": 130360,
+  "name": "Simone Verdi",
+  "slug": "simone-verdi",
+  "jersey_number": 90,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "12.07.1992",
+  "birth_date_iso": "1992-07-12",
+  "age": 34,
+  "height_cm": 174,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/130360-simone-verdi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/130360-simone-verdi/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 68,
+      "uzun_pas": 62,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 58,
+      "dripling": 73,
+      "calim": 57,
+      "sut": 63,
+      "bitiricilik": 65,
+      "ortalar": 58,
+      "kafa_vurusu": 64,
+      "top_kapma": 51,
+      "markaj": 49,
+      "duran_top": 68,
+      "korner": 55,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 60,
+      "dayaniklilik": 61,
+      "guc": 68,
+      "mucadele_gucu": 57,
+      "denge": 71,
+      "esneklik": 66,
+      "ceviklik": 69,
+      "ziplama": 57,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 64,
+      "oyun_gorusu": 70,
+      "karar_alma": 58,
+      "kararlilik": 69,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 63,
+      "liderlik": 51,
+      "caliskanlik": 72,
+      "agresiflik": 64,
+      "cesaret": 68,
+      "onsezi": 56,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 60
+    }
+  }
+}

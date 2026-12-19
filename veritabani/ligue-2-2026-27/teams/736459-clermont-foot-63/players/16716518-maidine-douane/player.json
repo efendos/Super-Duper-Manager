@@ -1,0 +1,198 @@
+{
+  "id": 16716518,
+  "transfermarkt_id": null,
+  "name": "Maïdine Douane",
+  "slug": "maidine-douane",
+  "jersey_number": 11,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "23.08.2002",
+  "birth_date_iso": "2002-08-23",
+  "age": 24,
+  "height_cm": 177,
+  "birthplace": "Cezayir",
+  "nationality": "Cezayir",
+  "nationalities": [
+    "Cezayir"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Clermont Foot 63",
+  "joined": null,
+  "joined_from": "FC Metz",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 900000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p266486.png?padding=0.7",
+  "photo_file": "players/16716518-maidine-douane/photo.webp",
+  "photo_path": "teams/736459-clermont-foot-63/players/16716518-maidine-douane/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Maïdine_Douane",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 69,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 59,
+      "ara_pas": 67,
+      "sut": 61,
+      "bitiricilik": 62,
+      "kafa_vurusu": 43,
+      "vole": 51,
+      "dripling": 72,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 70,
+      "calim": 76,
+      "top_kapma": 35,
+      "markaj": 27,
+      "ortalar": 63,
+      "duran_top": 55,
+      "korner": 65,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 78,
+      "patlayici_guc": 72,
+      "dayaniklilik": 70,
+      "guc": 65,
+      "ziplama": 63,
+      "ceviklik": 79,
+      "denge": 73,
+      "reaksiyon": 64,
+      "esneklik": 76,
+      "koordinasyon": 75,
+      "hava_topu_gucu": 64,
+      "toparlanma": 70,
+      "sprint_dayanikliligi": 70,
+      "mucadele_gucu": 56,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 73
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "oyun_gorusu": 68,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 48,
+      "liderlik": 57,
+      "calisma_azmi": 70,
+      "cesaret": 61,
+      "takim_oyunu": 67,
+      "tutarlilik": 65,
+      "saha_okuma": 48,
+      "kararlilik": 64,
+      "bos_alan_bulma": 62,
+      "baski_yonetimi": 65,
+      "caliskanlik": 70,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 67 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 60,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 66,
+    "uyum": 72,
+    "baski_direnci": 69,
+    "sadakat": 44,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16716518-maidine-douane"
+}

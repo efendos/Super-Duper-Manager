@@ -1,0 +1,98 @@
+{
+  "id": 403845,
+  "transfermarkt_id": 403845,
+  "name": "Mattia Viviani",
+  "slug": "mattia-viviani",
+  "jersey_number": 23,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "04.09.2000",
+  "birth_date_iso": "2000-09-04",
+  "age": 26,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/403845-mattia-viviani/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/403845-mattia-viviani/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 65,
+      "uzun_pas": 64,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 58,
+      "dripling": 52,
+      "calim": 51,
+      "sut": 53,
+      "bitiricilik": 43,
+      "ortalar": 58,
+      "kafa_vurusu": 58,
+      "top_kapma": 71,
+      "markaj": 68,
+      "duran_top": 56,
+      "korner": 55,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 58,
+      "dayaniklilik": 59,
+      "guc": 72,
+      "mucadele_gucu": 64,
+      "denge": 71,
+      "esneklik": 61,
+      "ceviklik": 54,
+      "ziplama": 58,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 60
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 61,
+      "oyun_gorusu": 65,
+      "karar_alma": 61,
+      "kararlilik": 63,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 63,
+      "liderlik": 49,
+      "caliskanlik": 64,
+      "agresiflik": 67,
+      "cesaret": 57,
+      "onsezi": 71,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 58
+    }
+  }
+}

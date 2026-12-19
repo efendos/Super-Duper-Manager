@@ -1,0 +1,98 @@
+{
+  "id": 703240,
+  "transfermarkt_id": 703240,
+  "name": "Gennaro Iaccarino",
+  "slug": "gennaro-iaccarino",
+  "jersey_number": 78,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "01.07.2003",
+  "birth_date_iso": "2003-07-01",
+  "age": 23,
+  "height_cm": 175,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/703240-gennaro-iaccarino/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/703240-gennaro-iaccarino/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 64,
+      "uzun_pas": 69,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 75,
+      "dripling": 66,
+      "calim": 55,
+      "sut": 59,
+      "bitiricilik": 58,
+      "ortalar": 63,
+      "kafa_vurusu": 56,
+      "top_kapma": 51,
+      "markaj": 53,
+      "duran_top": 70,
+      "korner": 62,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 62,
+      "dayaniklilik": 77,
+      "guc": 70,
+      "mucadele_gucu": 68,
+      "denge": 67,
+      "esneklik": 70,
+      "ceviklik": 67,
+      "ziplama": 59,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 69,
+      "oyun_gorusu": 75,
+      "karar_alma": 62,
+      "kararlilik": 63,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 75,
+      "liderlik": 60,
+      "caliskanlik": 75,
+      "agresiflik": 61,
+      "cesaret": 60,
+      "onsezi": 65,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 71
+    }
+  }
+}

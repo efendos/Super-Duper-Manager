@@ -1,0 +1,98 @@
+{
+  "id": 354133,
+  "transfermarkt_id": 354133,
+  "name": "Kevin Varas",
+  "slug": "kevin-varas",
+  "jersey_number": 7,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "26.05.1993",
+  "birth_date_iso": "1993-05-26",
+  "age": 33,
+  "height_cm": 170,
+  "nationality": "Ekvador",
+  "nationalities": [
+    "Ekvador"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/354133-kevin-varas/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/354133-kevin-varas/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 69,
+      "uzun_pas": 65,
+      "top_kontrolu": 55,
+      "ilk_dokunus": 70,
+      "dripling": 59,
+      "calim": 61,
+      "sut": 53,
+      "bitiricilik": 44,
+      "ortalar": 59,
+      "kafa_vurusu": 60,
+      "top_kapma": 51,
+      "markaj": 55,
+      "duran_top": 64,
+      "korner": 60,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 63,
+      "dayaniklilik": 72,
+      "guc": 58,
+      "mucadele_gucu": 55,
+      "denge": 60,
+      "esneklik": 69,
+      "ceviklik": 58,
+      "ziplama": 66,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 70,
+      "oyun_gorusu": 62,
+      "karar_alma": 64,
+      "kararlilik": 65,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 71,
+      "liderlik": 63,
+      "caliskanlik": 70,
+      "agresiflik": 59,
+      "cesaret": 55,
+      "onsezi": 66,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 71
+    }
+  }
+}

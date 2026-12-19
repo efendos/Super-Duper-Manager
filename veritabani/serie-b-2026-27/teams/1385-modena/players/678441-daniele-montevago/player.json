@@ -1,0 +1,98 @@
+{
+  "id": 678441,
+  "transfermarkt_id": 678441,
+  "name": "Daniele Montevago",
+  "slug": "daniele-montevago",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "18.03.2003",
+  "birth_date_iso": "2003-03-18",
+  "age": 23,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/678441-daniele-montevago/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/678441-daniele-montevago/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 67,
+      "uzun_pas": 69,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 61,
+      "dripling": 71,
+      "calim": 55,
+      "sut": 72,
+      "bitiricilik": 76,
+      "ortalar": 61,
+      "kafa_vurusu": 74,
+      "top_kapma": 51,
+      "markaj": 56,
+      "duran_top": 59,
+      "korner": 68,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 73,
+      "dayaniklilik": 75,
+      "guc": 76,
+      "mucadele_gucu": 65,
+      "denge": 75,
+      "esneklik": 63,
+      "ceviklik": 64,
+      "ziplama": 73,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 65,
+      "oyun_gorusu": 63,
+      "karar_alma": 62,
+      "kararlilik": 73,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 68,
+      "liderlik": 55,
+      "caliskanlik": 63,
+      "agresiflik": 68,
+      "cesaret": 70,
+      "onsezi": 63,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 64
+    }
+  }
+}

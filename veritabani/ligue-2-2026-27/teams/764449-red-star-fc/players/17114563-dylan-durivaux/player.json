@@ -1,0 +1,204 @@
+{
+  "id": 17114563,
+  "transfermarkt_id": null,
+  "name": "Dylan Durivaux",
+  "slug": "dylan-durivaux",
+  "jersey_number": 20,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "18.06.2001",
+  "birth_date_iso": "2001-06-18",
+  "age": 25,
+  "height_cm": 177,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Red Star FC",
+  "joined": null,
+  "joined_from": "Chamois niortais",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1580000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p270704.png?padding=0.7",
+  "photo_file": "players/17114563-dylan-durivaux/photo.webp",
+  "photo_path": "teams/764449-red-star-fc/players/17114563-dylan-durivaux/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Dylan_Durivaux",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 72,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 72,
+      "uzun_pas": 70,
+      "ara_pas": 65,
+      "sut": 64,
+      "bitiricilik": 54,
+      "kafa_vurusu": 62,
+      "vole": 58,
+      "dripling": 67,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "calim": 70,
+      "top_kapma": 76,
+      "markaj": 71,
+      "ortalar": 66,
+      "duran_top": 45,
+      "korner": 57,
+      "penalti": 47
+    },
+    "fiziksel": {
+      "hiz": 88,
+      "hizlanma": 83,
+      "patlayici_guc": 86,
+      "dayaniklilik": 94,
+      "guc": 84,
+      "ziplama": 87,
+      "ceviklik": 72,
+      "denge": 74,
+      "reaksiyon": 55,
+      "esneklik": 73,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 86,
+      "toparlanma": 94,
+      "sprint_dayanikliligi": 94,
+      "mucadele_gucu": 75,
+      "hava_mucadelesi": 87,
+      "vucut_kontrolu": 74
+    },
+    "mental": {
+      "pozisyon_alma": 50,
+      "oyun_gorusu": 58,
+      "karar_alma": 64,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 64,
+      "agresiflik": 66,
+      "liderlik": 55,
+      "calisma_azmi": 94,
+      "cesaret": 66,
+      "takim_oyunu": 65,
+      "tutarlilik": 64,
+      "saha_okuma": 64,
+      "kararlilik": 55,
+      "bos_alan_bulma": 51,
+      "baski_yonetimi": 64,
+      "caliskanlik": 94,
+      "onsezi": 52
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 70 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 72,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 66,
+    "baski_direnci": 61,
+    "sadakat": 48,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17114563-dylan-durivaux"
+}

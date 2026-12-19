@@ -1,0 +1,100 @@
+{
+  "id": 883349,
+  "transfermarkt_id": 883349,
+  "name": "Kevin Zeroli",
+  "slug": "kevin-zeroli",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "11.01.2005",
+  "birth_date_iso": "2005-01-11",
+  "age": 21,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Milan Futuro",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/883349-kevin-zeroli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/883349-kevin-zeroli/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 77,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 77,
+      "uzun_pas": 72,
+      "top_kontrolu": 82,
+      "ilk_dokunus": 80,
+      "dripling": 75,
+      "calim": 75,
+      "sut": 71,
+      "bitiricilik": 65,
+      "ortalar": 66,
+      "kafa_vurusu": 78,
+      "top_kapma": 65,
+      "markaj": 65,
+      "duran_top": 77,
+      "korner": 66,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 77,
+      "dayaniklilik": 72,
+      "guc": 75,
+      "mucadele_gucu": 68,
+      "denge": 74,
+      "esneklik": 71,
+      "ceviklik": 80,
+      "ziplama": 71,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 79,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 82,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 73,
+      "oyun_gorusu": 87,
+      "karar_alma": 74,
+      "kararlilik": 72,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 70,
+      "liderlik": 64,
+      "caliskanlik": 85,
+      "agresiflik": 67,
+      "cesaret": 72,
+      "onsezi": 72,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 78
+    }
+  }
+}

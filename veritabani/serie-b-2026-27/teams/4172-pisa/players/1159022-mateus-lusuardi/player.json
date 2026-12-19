@@ -1,0 +1,98 @@
+{
+  "id": 1159022,
+  "transfermarkt_id": 1159022,
+  "name": "Mateus Lusuardi",
+  "slug": "mateus-lusuardi",
+  "jersey_number": 47,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "08.01.2004",
+  "birth_date_iso": "2004-01-08",
+  "age": 22,
+  "height_cm": 190,
+  "nationality": "Brezilya",
+  "nationalities": [
+    "Brezilya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1159022-mateus-lusuardi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/1159022-mateus-lusuardi/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 62,
+      "uzun_pas": 70,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 61,
+      "dripling": 58,
+      "calim": 63,
+      "sut": 65,
+      "bitiricilik": 53,
+      "ortalar": 60,
+      "kafa_vurusu": 72,
+      "top_kapma": 78,
+      "markaj": 68,
+      "duran_top": 65,
+      "korner": 60,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 64,
+      "dayaniklilik": 69,
+      "guc": 72,
+      "mucadele_gucu": 65,
+      "denge": 72,
+      "esneklik": 73,
+      "ceviklik": 71,
+      "ziplama": 65,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 74,
+      "oyun_gorusu": 65,
+      "karar_alma": 72,
+      "kararlilik": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 73,
+      "liderlik": 61,
+      "caliskanlik": 69,
+      "agresiflik": 73,
+      "cesaret": 69,
+      "onsezi": 64,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 67
+    }
+  }
+}

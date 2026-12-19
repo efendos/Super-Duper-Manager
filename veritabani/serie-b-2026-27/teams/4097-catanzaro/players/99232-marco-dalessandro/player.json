@@ -1,0 +1,98 @@
+{
+  "id": 99232,
+  "transfermarkt_id": 99232,
+  "name": "Marco D'Alessandro",
+  "slug": "marco-dalessandro",
+  "jersey_number": 77,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "17.02.1991",
+  "birth_date_iso": "1991-02-17",
+  "age": 35,
+  "height_cm": 173,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/99232-marco-dalessandro/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/99232-marco-dalessandro/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 58,
+      "ara_pas": 55,
+      "uzun_pas": 67,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 58,
+      "dripling": 62,
+      "calim": 67,
+      "sut": 64,
+      "bitiricilik": 72,
+      "ortalar": 74,
+      "kafa_vurusu": 58,
+      "top_kapma": 50,
+      "markaj": 46,
+      "duran_top": 62,
+      "korner": 62,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 70,
+      "dayaniklilik": 69,
+      "guc": 64,
+      "mucadele_gucu": 55,
+      "denge": 63,
+      "esneklik": 69,
+      "ceviklik": 73,
+      "ziplama": 65,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 59
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 64,
+      "oyun_gorusu": 67,
+      "karar_alma": 57,
+      "kararlilik": 66,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 61,
+      "liderlik": 63,
+      "caliskanlik": 68,
+      "agresiflik": 59,
+      "cesaret": 56,
+      "onsezi": 57,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 71
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 417896,
+  "transfermarkt_id": 417896,
+  "name": "Nicola Rauti",
+  "slug": "nicola-rauti",
+  "jersey_number": 7,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "17.04.2000",
+  "birth_date_iso": "2000-04-17",
+  "age": 26,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 450000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/417896-nicola-rauti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/417896-nicola-rauti/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 67,
+      "uzun_pas": 56,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 72,
+      "dripling": 72,
+      "calim": 53,
+      "sut": 73,
+      "bitiricilik": 68,
+      "ortalar": 51,
+      "kafa_vurusu": 65,
+      "top_kapma": 51,
+      "markaj": 51,
+      "duran_top": 60,
+      "korner": 56,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 59,
+      "dayaniklilik": 62,
+      "guc": 65,
+      "mucadele_gucu": 56,
+      "denge": 67,
+      "esneklik": 65,
+      "ceviklik": 61,
+      "ziplama": 59,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 61,
+      "oyun_gorusu": 72,
+      "karar_alma": 64,
+      "kararlilik": 66,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 71,
+      "liderlik": 60,
+      "caliskanlik": 70,
+      "agresiflik": 58,
+      "cesaret": 70,
+      "onsezi": 68,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 72
+    }
+  }
+}

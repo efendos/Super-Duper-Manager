@@ -1,0 +1,98 @@
+{
+  "id": 348601,
+  "transfermarkt_id": 348601,
+  "name": "Mehdi Léris",
+  "slug": "mehdi-leris",
+  "jersey_number": 7,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "23.05.1998",
+  "birth_date_iso": "1998-05-23",
+  "age": 28,
+  "height_cm": 186,
+  "nationality": "Cezayir",
+  "nationalities": [
+    "Cezayir"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/348601-mehdi-leris/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/348601-mehdi-leris/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 67,
+      "uzun_pas": 74,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 68,
+      "dripling": 58,
+      "calim": 59,
+      "sut": 59,
+      "bitiricilik": 50,
+      "ortalar": 56,
+      "kafa_vurusu": 67,
+      "top_kapma": 62,
+      "markaj": 62,
+      "duran_top": 72,
+      "korner": 69,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 66,
+      "dayaniklilik": 74,
+      "guc": 66,
+      "mucadele_gucu": 67,
+      "denge": 68,
+      "esneklik": 68,
+      "ceviklik": 72,
+      "ziplama": 71,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 77,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 80,
+      "oyun_gorusu": 68,
+      "karar_alma": 65,
+      "kararlilik": 67,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 75,
+      "liderlik": 58,
+      "caliskanlik": 72,
+      "agresiflik": 57,
+      "cesaret": 62,
+      "onsezi": 72,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 67
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "id": 16687662,
+  "transfermarkt_id": null,
+  "name": "Emmanuel Biumla",
+  "slug": "emmanuel-biumla",
+  "jersey_number": 24,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "08.05.2005",
+  "birth_date_iso": "2005-05-08",
+  "age": 21,
+  "height_cm": 185,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "Girondins de Bordeaux",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1610000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p275878.png?padding=0.7",
+  "photo_file": "players/16687662-emmanuel-biumla/photo.webp",
+  "photo_path": "teams/423-angers-sco/players/16687662-emmanuel-biumla/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Emmanuel_Biumla",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 72,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 57,
+      "ara_pas": 61,
+      "sut": 52,
+      "bitiricilik": 48,
+      "kafa_vurusu": 69,
+      "vole": 37,
+      "dripling": 58,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 56,
+      "top_kapma": 76,
+      "markaj": 70,
+      "ortalar": 41,
+      "duran_top": 35,
+      "korner": 44,
+      "penalti": 47
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 56,
+      "patlayici_guc": 63,
+      "dayaniklilik": 69,
+      "guc": 77,
+      "ziplama": 73,
+      "ceviklik": 55,
+      "denge": 59,
+      "reaksiyon": 70,
+      "esneklik": 57,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 75,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 59
+    },
+    "mental": {
+      "pozisyon_alma": 46,
+      "oyun_gorusu": 54,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 64,
+      "liderlik": 52,
+      "calisma_azmi": 69,
+      "cesaret": 63,
+      "takim_oyunu": 61,
+      "tutarlilik": 65,
+      "saha_okuma": 62,
+      "kararlilik": 70,
+      "bos_alan_bulma": 48,
+      "baski_yonetimi": 65,
+      "caliskanlik": 69,
+      "onsezi": 58
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 70 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 72,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 57,
+    "baski_direnci": 60,
+    "sadakat": 61,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16687662-emmanuel-biumla"
+}

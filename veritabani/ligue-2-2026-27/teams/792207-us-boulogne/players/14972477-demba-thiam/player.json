@@ -1,0 +1,186 @@
+{
+  "id": 14972477,
+  "transfermarkt_id": null,
+  "name": "Demba Thiam",
+  "slug": "demba-thiam",
+  "jersey_number": 18,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "02.12.1989",
+  "birth_date_iso": "1989-12-02",
+  "age": 36,
+  "height_cm": 179,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "US Boulogne",
+  "joined": null,
+  "joined_from": "USL Dunkerque",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p256730.png?padding=0.7",
+  "photo_file": "players/14972477-demba-thiam/photo.webp",
+  "photo_path": "teams/792207-us-boulogne/players/14972477-demba-thiam/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Demba_Thiam",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 54,
+      "uzun_degaj": 68,
+      "oyun_kurma": 65,
+      "top_tutma": 70,
+      "kurtaris": 71,
+      "yumruklama": 65,
+      "refleks_kurtaris": 72,
+      "cizgi_kurtarisi": 68,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 58,
+      "top_kapma": 67,
+      "markaj": 66,
+      "ortalar_hakimiyeti": 72,
+      "duran_top_kurtarma": 68,
+      "degaj_isabeti": 68,
+      "penalti_kurtarma": 62
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 85,
+      "patlayici_guc": 82,
+      "dayaniklilik": 79,
+      "guc": 69,
+      "ziplama": 80,
+      "ceviklik": 76,
+      "denge": 72,
+      "reaksiyon": 64,
+      "esneklik": 74,
+      "koordinasyon": 68,
+      "hava_topu_gucu": 74,
+      "toparlanma": 79,
+      "sprint_dayanikliligi": 79,
+      "mucadele_gucu": 66,
+      "hava_mucadelesi": 80,
+      "vucut_kontrolu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 42,
+      "oyun_gorusu": 53,
+      "karar_alma": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "agresiflik": 64,
+      "liderlik": 75,
+      "calisma_azmi": 79,
+      "cesaret": 52,
+      "defans_orgutleme": 69,
+      "tutarlilik": 66,
+      "saha_okuma": 60,
+      "kararlilik": 64,
+      "cikis_zamanlamasi": 69,
+      "baski_yonetimi": 66,
+      "caliskanlik": 79,
+      "onsezi": 53
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 63,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 63,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 60,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 63,
+    "baski_direnci": 57,
+    "sadakat": 46,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14972477-demba-thiam"
+}

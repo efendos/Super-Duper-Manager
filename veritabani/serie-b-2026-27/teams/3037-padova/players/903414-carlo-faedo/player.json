@@ -1,0 +1,98 @@
+{
+  "id": 903414,
+  "transfermarkt_id": 903414,
+  "name": "Carlo Faedo",
+  "slug": "carlo-faedo",
+  "jersey_number": 72,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "18.05.1999",
+  "birth_date_iso": "1999-05-18",
+  "age": 27,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/903414-carlo-faedo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/903414-carlo-faedo/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 65,
+      "uzun_pas": 57,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 59,
+      "dripling": 57,
+      "calim": 50,
+      "sut": 61,
+      "bitiricilik": 48,
+      "ortalar": 51,
+      "kafa_vurusu": 71,
+      "top_kapma": 76,
+      "markaj": 73,
+      "duran_top": 62,
+      "korner": 56,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 65,
+      "dayaniklilik": 62,
+      "guc": 65,
+      "mucadele_gucu": 68,
+      "denge": 64,
+      "esneklik": 58,
+      "ceviklik": 69,
+      "ziplama": 62,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 74,
+      "oyun_gorusu": 57,
+      "karar_alma": 66,
+      "kararlilik": 69,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 66,
+      "liderlik": 53,
+      "caliskanlik": 67,
+      "agresiflik": 68,
+      "cesaret": 69,
+      "onsezi": 65,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 64
+    }
+  }
+}

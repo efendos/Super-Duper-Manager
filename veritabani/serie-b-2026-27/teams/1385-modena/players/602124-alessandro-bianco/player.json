@@ -1,0 +1,98 @@
+{
+  "id": 602124,
+  "transfermarkt_id": 602124,
+  "name": "Alessandro Bianco",
+  "slug": "alessandro-bianco",
+  "jersey_number": 42,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "01.10.2002",
+  "birth_date_iso": "2002-10-01",
+  "age": 24,
+  "height_cm": 173,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 4000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/602124-alessandro-bianco/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/602124-alessandro-bianco/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 80,
+      "uzun_pas": 77,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 77,
+      "dripling": 71,
+      "calim": 63,
+      "sut": 62,
+      "bitiricilik": 61,
+      "ortalar": 57,
+      "kafa_vurusu": 69,
+      "top_kapma": 52,
+      "markaj": 63,
+      "duran_top": 65,
+      "korner": 68,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 79,
+      "dayaniklilik": 82,
+      "guc": 62,
+      "mucadele_gucu": 63,
+      "denge": 68,
+      "esneklik": 75,
+      "ceviklik": 66,
+      "ziplama": 67,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 79,
+      "patlayici_guc": 81,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 74,
+      "oyun_gorusu": 78,
+      "karar_alma": 70,
+      "kararlilik": 80,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 72,
+      "liderlik": 69,
+      "caliskanlik": 70,
+      "agresiflik": 63,
+      "cesaret": 76,
+      "onsezi": 67,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 77
+    }
+  }
+}

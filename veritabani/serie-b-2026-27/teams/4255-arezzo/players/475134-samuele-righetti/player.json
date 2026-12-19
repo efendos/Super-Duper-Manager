@@ -1,0 +1,98 @@
+{
+  "id": 475134,
+  "transfermarkt_id": 475134,
+  "name": "Samuele Righetti",
+  "slug": "samuele-righetti",
+  "jersey_number": 37,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "10.10.2001",
+  "birth_date_iso": "2001-10-10",
+  "age": 25,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/475134-samuele-righetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/475134-samuele-righetti/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 58,
+      "uzun_pas": 56,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 64,
+      "dripling": 68,
+      "calim": 62,
+      "sut": 55,
+      "bitiricilik": 53,
+      "ortalar": 73,
+      "kafa_vurusu": 61,
+      "top_kapma": 67,
+      "markaj": 73,
+      "duran_top": 58,
+      "korner": 56,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 69,
+      "dayaniklilik": 66,
+      "guc": 63,
+      "mucadele_gucu": 73,
+      "denge": 61,
+      "esneklik": 58,
+      "ceviklik": 64,
+      "ziplama": 59,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 68,
+      "oyun_gorusu": 65,
+      "karar_alma": 62,
+      "kararlilik": 68,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 68,
+      "liderlik": 65,
+      "caliskanlik": 60,
+      "agresiflik": 73,
+      "cesaret": 60,
+      "onsezi": 65,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 58
+    }
+  }
+}

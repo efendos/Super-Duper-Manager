@@ -1,0 +1,78 @@
+{
+  "id": 395421,
+  "transfermarkt_id": 395421,
+  "name": "Peter Vindahl",
+  "slug": "peter-vindahl",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "16.02.1998",
+  "birth_date_iso": "1998-02-16",
+  "age": 28,
+  "height_cm": 194,
+  "nationality": "Danimarka",
+  "nationalities": [
+    "Danimarka"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AC Sparta Prag",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/395421-peter-vindahl/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/395421-peter-vindahl/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 80,
+      "top_tutma": 86,
+      "refleks_kurtaris": 82,
+      "cizgi_kurtarisi": 76,
+      "ortalar_hakimiyeti": 82,
+      "pas": 68,
+      "top_kontrolu": 74,
+      "uzun_pas": 84
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "dayaniklilik": 79,
+      "guc": 82,
+      "mucadele_gucu": 76,
+      "esneklik": 81,
+      "ceviklik": 76,
+      "ziplama": 82,
+      "hava_topu_gucu": 87
+    },
+    "mental": {
+      "pozisyon_alma": 86,
+      "konsantrasyon": 86,
+      "karar_alma": 88,
+      "sogukkanlilik": 85,
+      "liderlik": 66,
+      "cesaret": 65
+    }
+  }
+}

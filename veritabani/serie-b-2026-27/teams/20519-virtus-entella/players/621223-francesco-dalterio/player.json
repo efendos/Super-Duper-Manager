@@ -1,0 +1,76 @@
+{
+  "id": 621223,
+  "transfermarkt_id": 621223,
+  "name": "Francesco D'Alterio",
+  "slug": "francesco-dalterio",
+  "jersey_number": 33,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "11.06.2002",
+  "birth_date_iso": "2002-06-11",
+  "age": 24,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/621223-francesco-dalterio/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/621223-francesco-dalterio/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 74,
+      "top_tutma": 78,
+      "refleks_kurtaris": 75,
+      "cizgi_kurtarisi": 73,
+      "ortalar_hakimiyeti": 78,
+      "pas": 71,
+      "top_kontrolu": 60,
+      "uzun_pas": 68
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "dayaniklilik": 70,
+      "guc": 71,
+      "mucadele_gucu": 76,
+      "esneklik": 80,
+      "ceviklik": 72,
+      "ziplama": 85,
+      "hava_topu_gucu": 75
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "konsantrasyon": 80,
+      "karar_alma": 76,
+      "sogukkanlilik": 85,
+      "liderlik": 58,
+      "cesaret": 67
+    }
+  }
+}

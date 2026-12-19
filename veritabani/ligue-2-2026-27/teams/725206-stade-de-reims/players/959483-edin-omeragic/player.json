@@ -1,0 +1,177 @@
+{
+  "id": 959483,
+  "transfermarkt_id": null,
+  "name": "Edin Omeragić",
+  "slug": "edin-omeragic",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "20.03.2002",
+  "birth_date_iso": "2002-03-20",
+  "age": 24,
+  "height_cm": null,
+  "birthplace": "İsviçre",
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade de Reims",
+  "joined": null,
+  "joined_from": "Neuchâtel Xamax",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 100000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 60,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 57,
+      "uzun_degaj": 56,
+      "oyun_kurma": 56,
+      "top_tutma": 53,
+      "kurtaris": 63,
+      "yumruklama": 53,
+      "refleks_kurtaris": 61,
+      "cizgi_kurtarisi": 65,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 56,
+      "top_kapma": 65,
+      "markaj": 60,
+      "ortalar_hakimiyeti": 59,
+      "duran_top_kurtarma": 60,
+      "degaj_isabeti": 56,
+      "penalti_kurtarma": 63
+    },
+    "fiziksel": {
+      "hiz": 37,
+      "hizlanma": 41,
+      "patlayici_guc": 59,
+      "dayaniklilik": 59,
+      "guc": 56,
+      "ziplama": 59,
+      "ceviklik": 56,
+      "denge": 56,
+      "reaksiyon": 62,
+      "esneklik": 59,
+      "koordinasyon": 58,
+      "hava_topu_gucu": 59,
+      "toparlanma": 56,
+      "sprint_dayanikliligi": 57,
+      "mucadele_gucu": 57,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 56
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "oyun_gorusu": 56,
+      "karar_alma": 60,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 59,
+      "agresiflik": 52,
+      "liderlik": 66,
+      "calisma_azmi": 55,
+      "cesaret": 58,
+      "defans_orgutleme": 59,
+      "tutarlilik": 58,
+      "saha_okuma": 60,
+      "kararlilik": 57,
+      "cikis_zamanlamasi": 59,
+      "baski_yonetimi": 56,
+      "caliskanlik": 56,
+      "onsezi": 60
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 57 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 60,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 59,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 56,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 52,
+    "uyum": 72,
+    "baski_direnci": 68,
+    "sadakat": 66,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "959483-edin-omeragic"
+}

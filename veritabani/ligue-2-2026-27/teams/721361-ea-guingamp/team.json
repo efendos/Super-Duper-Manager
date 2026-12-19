@@ -1,0 +1,102 @@
+{
+  "id": 721361,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Guingamp",
+  "tm_full_name": "EA Guingamp",
+  "slug": "ea-guingamp",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/5iihrp1590259631.png",
+  "squad_size": 28,
+  "squad_summary": {
+    "kaleci": 1,
+    "stoper": 3,
+    "bek": 1,
+    "orta_saha": 17,
+    "kanat": 2,
+    "forvet": 4,
+    "kiralik_oyuncu": 1,
+    "yabanci_uyruklu": 13
+  },
+  "ovr_summary": {
+    "average": 65.2,
+    "top_players": [
+      {
+        "name": "Donatien Gomis",
+        "ovr": 73,
+        "position": "Stoper"
+      },
+      {
+        "name": "Dylan Louiserre",
+        "ovr": 71,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Tom Ducrocq",
+        "ovr": 71,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Amine Hemia",
+        "ovr": 71,
+        "position": "Kanat"
+      },
+      {
+        "name": "Adrián Ortolá",
+        "ovr": 70,
+        "position": "Kaleci"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 65.2,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 12,
+  "loaned_out_players": [
+    {
+      "name": "Eden Gassama",
+      "player_id": 985636,
+      "to_club": "VFC La Roche",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/En_avant_de_Guingamp",
+  "player_ids": [
+    924030,
+    6459507,
+    914668,
+    947134,
+    14081389,
+    907973,
+    16378115,
+    946482,
+    14656906,
+    923489,
+    947719,
+    17638730,
+    930221,
+    10085212,
+    990744,
+    996800,
+    17036850,
+    17578520,
+    931453,
+    15379453,
+    954753,
+    16992418,
+    16522454,
+    17557668,
+    963324,
+    974241,
+    985109,
+    924583
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "721361-ea-guingamp"
+}

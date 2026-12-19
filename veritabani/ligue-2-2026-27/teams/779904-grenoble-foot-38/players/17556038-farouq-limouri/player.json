@@ -1,0 +1,192 @@
+{
+  "id": 17556038,
+  "transfermarkt_id": null,
+  "name": "Farouq Limouri",
+  "slug": "farouq-limouri",
+  "jersey_number": 3,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "15.03.2003",
+  "birth_date_iso": "2003-03-15",
+  "age": 23,
+  "height_cm": 185,
+  "birthplace": "Hollanda",
+  "nationality": "Hollanda",
+  "nationalities": [
+    "Hollanda"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "FC Eindhoven",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Farouq_Limouri",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 56,
+      "uzun_pas": 45,
+      "ara_pas": 43,
+      "sut": 37,
+      "bitiricilik": 28,
+      "kafa_vurusu": 65,
+      "vole": 27,
+      "dripling": 33,
+      "top_kontrolu": 51,
+      "ilk_dokunus": 51,
+      "calim": 39,
+      "top_kapma": 68,
+      "markaj": 65,
+      "ortalar": 33,
+      "duran_top": 26,
+      "korner": 31,
+      "penalti": 43
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 59,
+      "patlayici_guc": 61,
+      "dayaniklilik": 62,
+      "guc": 60,
+      "ziplama": 65,
+      "ceviklik": 45,
+      "denge": 50,
+      "reaksiyon": 55,
+      "esneklik": 47,
+      "koordinasyon": 43,
+      "hava_topu_gucu": 63,
+      "toparlanma": 62,
+      "sprint_dayanikliligi": 62,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 50
+    },
+    "mental": {
+      "pozisyon_alma": 28,
+      "oyun_gorusu": 29,
+      "karar_alma": 43,
+      "konsantrasyon": 43,
+      "sogukkanlilik": 43,
+      "agresiflik": 57,
+      "liderlik": 58,
+      "calisma_azmi": 62,
+      "cesaret": 65,
+      "takim_oyunu": 43,
+      "tutarlilik": 43,
+      "saha_okuma": 47,
+      "kararlilik": 55,
+      "bos_alan_bulma": 38,
+      "baski_yonetimi": 43,
+      "caliskanlik": 62,
+      "onsezi": 41
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 59 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 51,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 47,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 42,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 76,
+    "uyum": 72,
+    "baski_direnci": 50,
+    "sadakat": 46,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "17556038-farouq-limouri"
+}

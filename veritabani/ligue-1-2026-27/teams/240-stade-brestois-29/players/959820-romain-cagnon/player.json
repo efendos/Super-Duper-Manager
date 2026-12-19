@@ -1,0 +1,176 @@
+{
+  "id": 959820,
+  "transfermarkt_id": null,
+  "name": "Romain Cagnon",
+  "slug": "romain-cagnon",
+  "jersey_number": 49,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "12.05.1997",
+  "birth_date_iso": "1997-05-12",
+  "age": 29,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "Vendée Poiré Football",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p237133.png?padding=0.7",
+  "photo_file": "players/959820-romain-cagnon/photo.webp",
+  "photo_path": "teams/240-stade-brestois-29/players/959820-romain-cagnon/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 63,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 58,
+      "uzun_degaj": 57,
+      "oyun_kurma": 57,
+      "top_tutma": 62,
+      "kurtaris": 64,
+      "yumruklama": 62,
+      "refleks_kurtaris": 64,
+      "cizgi_kurtarisi": 64,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 58,
+      "top_kapma": 64,
+      "markaj": 64,
+      "ortalar_hakimiyeti": 61,
+      "duran_top_kurtarma": 63,
+      "degaj_isabeti": 57,
+      "penalti_kurtarma": 64
+    },
+    "fiziksel": {
+      "hiz": 41,
+      "hizlanma": 43,
+      "patlayici_guc": 61,
+      "dayaniklilik": 61,
+      "guc": 59,
+      "ziplama": 63,
+      "ceviklik": 60,
+      "denge": 60,
+      "reaksiyon": 63,
+      "esneklik": 63,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 60,
+      "toparlanma": 57,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 60
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 60,
+      "karar_alma": 62,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 62,
+      "agresiflik": 49,
+      "liderlik": 65,
+      "calisma_azmi": 59,
+      "cesaret": 57,
+      "defans_orgutleme": 61,
+      "tutarlilik": 61,
+      "saha_okuma": 63,
+      "kararlilik": 59,
+      "cikis_zamanlamasi": 61,
+      "baski_yonetimi": 58,
+      "caliskanlik": 59,
+      "onsezi": 63
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 60 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 63,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 60,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 60,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 55,
+    "baski_direnci": 79,
+    "sadakat": 48,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "959820-romain-cagnon"
+}

@@ -1,0 +1,130 @@
+{
+  "id": 143,
+  "transfermarkt_id": 143,
+  "name": "Lyon",
+  "tm_full_name": "Olympique Lyonnais",
+  "slug": "olympique-lyonnais",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/a/a5/Logo_Olympique_Lyonnais_-_2022.svg/60px-Logo_Olympique_Lyonnais_-_2022.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 29,
+  "squad_summary": {
+    "kaleci": 4,
+    "stoper": 5,
+    "bek": 5,
+    "orta_saha": 8,
+    "kanat": 4,
+    "forvet": 3,
+    "kiralik_oyuncu": 4,
+    "yabanci_uyruklu": 22
+  },
+  "ovr_summary": {
+    "average": 74.7,
+    "top_players": [
+      {
+        "name": "Corentin Tolisso",
+        "ovr": 83,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Dominik Greif",
+        "ovr": 82,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Moussa Niakhaté",
+        "ovr": 82,
+        "position": "Stoper"
+      },
+      {
+        "name": "Loïs Openda",
+        "ovr": 81,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Pavel Šulc",
+        "ovr": 80,
+        "position": "Ofansif Orta Saha"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 74.8,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Keito Nakamura",
+        "ovr": 73,
+        "potential": 77,
+        "growth": 4
+      }
+    ]
+  },
+  "budget_million_eur": 110,
+  "loaned_out_players": [
+    {
+      "name": "Matt Turner",
+      "player_id": 977047,
+      "to_club": "New England Revolution",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Orel Mangala",
+      "player_id": 965691,
+      "to_club": "Getafe CF",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Mahamadou Diawara",
+      "player_id": 912455,
+      "to_club": "Red Star FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Enzo Molebe",
+      "player_id": 948173,
+      "to_club": "FC Lausanne-Sport",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Olympique_lyonnais",
+  "player_ids": [
+    16985057,
+    16416776,
+    12614893,
+    917727,
+    11727512,
+    16493377,
+    13555751,
+    9794029,
+    17533569,
+    16945818,
+    9748994,
+    986121,
+    16552667,
+    16821146,
+    15186805,
+    15833252,
+    13916283,
+    7878607,
+    14033246,
+    17182132,
+    14488457,
+    16785522,
+    15532974,
+    12764259,
+    12032379,
+    15637304,
+    17386822,
+    984113,
+    16864466
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "143-olympique-lyonnais"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 815529,
+  "transfermarkt_id": 815529,
+  "name": "Nicolò Calabrese",
+  "slug": "nicolo-calabrese",
+  "jersey_number": 37,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "16.11.2004",
+  "birth_date_iso": "2004-11-16",
+  "age": 22,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/815529-nicolo-calabrese/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/815529-nicolo-calabrese/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 60,
+      "uzun_pas": 59,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 67,
+      "dripling": 61,
+      "calim": 59,
+      "sut": 62,
+      "bitiricilik": 49,
+      "ortalar": 57,
+      "kafa_vurusu": 78,
+      "top_kapma": 72,
+      "markaj": 75,
+      "duran_top": 65,
+      "korner": 63,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 67,
+      "dayaniklilik": 70,
+      "guc": 75,
+      "mucadele_gucu": 63,
+      "denge": 64,
+      "esneklik": 68,
+      "ceviklik": 67,
+      "ziplama": 67,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 66,
+      "oyun_gorusu": 69,
+      "karar_alma": 73,
+      "kararlilik": 72,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 64,
+      "liderlik": 65,
+      "caliskanlik": 65,
+      "agresiflik": 62,
+      "cesaret": 69,
+      "onsezi": 67,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 73
+    }
+  }
+}

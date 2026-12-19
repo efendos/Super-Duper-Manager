@@ -1,0 +1,212 @@
+{
+  "id": 10421708,
+  "transfermarkt_id": null,
+  "name": "Maxime Lopez",
+  "slug": "maxime-lopez",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "04.12.1997",
+  "birth_date_iso": "1997-12-04",
+  "age": 28,
+  "height_cm": 167,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris FC",
+  "joined": null,
+  "joined_from": "US Sassuolo",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4540000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p224030.png?padding=0.7",
+  "photo_file": "players/10421708-maxime-lopez/photo.webp",
+  "photo_path": "teams/7949-paris-fc/players/10421708-maxime-lopez/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Maxime_Lopez",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 81,
+      "uzun_pas": 76,
+      "ara_pas": 81,
+      "sut": 69,
+      "bitiricilik": 67,
+      "kafa_vurusu": 58,
+      "vole": 66,
+      "dripling": 78,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 79,
+      "calim": 85,
+      "top_kapma": 69,
+      "markaj": 65,
+      "ortalar": 73,
+      "duran_top": 73,
+      "korner": 77,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "hizlanma": 69,
+      "patlayici_guc": 61,
+      "dayaniklilik": 80,
+      "guc": 33,
+      "ziplama": 53,
+      "ceviklik": 92,
+      "denge": 94,
+      "reaksiyon": 74,
+      "esneklik": 93,
+      "koordinasyon": 88,
+      "hava_topu_gucu": 43,
+      "toparlanma": 80,
+      "sprint_dayanikliligi": 80,
+      "mucadele_gucu": 55,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 94
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 80,
+      "karar_alma": 76,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 76,
+      "agresiflik": 77,
+      "liderlik": 60,
+      "calisma_azmi": 80,
+      "cesaret": 55,
+      "takim_oyunu": 81,
+      "tutarlilik": 76,
+      "saha_okuma": 73,
+      "kararlilik": 74,
+      "bos_alan_bulma": 70,
+      "baski_yonetimi": 76,
+      "caliskanlik": 80,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Duran Top Ustası",
+        "ea_playstyle": "Dead Ball",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Delici Pas",
+        "ea_playstyle": "Incisive Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 55,
+    "baski_direnci": 57,
+    "sadakat": 40,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10421708-maxime-lopez"
+}

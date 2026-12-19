@@ -1,0 +1,98 @@
+{
+  "id": 860639,
+  "transfermarkt_id": 860639,
+  "name": "Matteo Baldi",
+  "slug": "matteo-baldi",
+  "jersey_number": 4,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "06.03.2002",
+  "birth_date_iso": "2002-03-06",
+  "age": 24,
+  "height_cm": 193,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/860639-matteo-baldi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/860639-matteo-baldi/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 59,
+      "uzun_pas": 64,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 61,
+      "dripling": 68,
+      "calim": 71,
+      "sut": 62,
+      "bitiricilik": 47,
+      "ortalar": 75,
+      "kafa_vurusu": 60,
+      "top_kapma": 70,
+      "markaj": 80,
+      "duran_top": 55,
+      "korner": 66,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 65,
+      "dayaniklilik": 73,
+      "guc": 56,
+      "mucadele_gucu": 77,
+      "denge": 62,
+      "esneklik": 71,
+      "ceviklik": 68,
+      "ziplama": 70,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 62,
+      "oyun_gorusu": 65,
+      "karar_alma": 59,
+      "kararlilik": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 67,
+      "liderlik": 58,
+      "caliskanlik": 73,
+      "agresiflik": 74,
+      "cesaret": 60,
+      "onsezi": 66,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 63
+    }
+  }
+}

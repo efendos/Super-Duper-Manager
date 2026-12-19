@@ -1,0 +1,192 @@
+{
+  "id": 12208928,
+  "transfermarkt_id": null,
+  "name": "Ibrahima Sissoko",
+  "slug": "ibrahima-sissoko",
+  "jersey_number": 28,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": 193,
+  "birthplace": "Mali",
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Nantes",
+  "joined": null,
+  "joined_from": "VfL Bochum",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3590000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p231089.png?padding=0.7",
+  "photo_file": "players/12208928-ibrahima-sissoko/photo.webp",
+  "photo_path": "teams/778079-fc-nantes/players/12208928-ibrahima-sissoko/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ibrahima_Sissoko",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 75,
+      "ara_pas": 73,
+      "sut": 64,
+      "bitiricilik": 55,
+      "kafa_vurusu": 71,
+      "vole": 50,
+      "dripling": 73,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 73,
+      "calim": 59,
+      "top_kapma": 74,
+      "markaj": 70,
+      "ortalar": 60,
+      "duran_top": 50,
+      "korner": 63,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 55,
+      "patlayici_guc": 55,
+      "dayaniklilik": 83,
+      "guc": 88,
+      "ziplama": 78,
+      "ceviklik": 44,
+      "denge": 39,
+      "reaksiyon": 71,
+      "esneklik": 41,
+      "koordinasyon": 52,
+      "hava_topu_gucu": 83,
+      "toparlanma": 83,
+      "sprint_dayanikliligi": 83,
+      "mucadele_gucu": 81,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 39
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 73,
+      "karar_alma": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 75,
+      "agresiflik": 75,
+      "liderlik": 57,
+      "calisma_azmi": 83,
+      "cesaret": 58,
+      "takim_oyunu": 73,
+      "tutarlilik": 75,
+      "saha_okuma": 71,
+      "kararlilik": 71,
+      "bos_alan_bulma": 71,
+      "baski_yonetimi": 75,
+      "caliskanlik": 83,
+      "onsezi": 71
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 74 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 80,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 75,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 72,
+    "baski_direnci": 64,
+    "sadakat": 52,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12208928-ibrahima-sissoko"
+}

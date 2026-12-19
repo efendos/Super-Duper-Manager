@@ -1,0 +1,98 @@
+{
+  "id": 1056043,
+  "transfermarkt_id": 1056043,
+  "name": "Matteo Donatiello",
+  "slug": "matteo-donatiello",
+  "jersey_number": 80,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "01.03.2006",
+  "birth_date_iso": "2006-03-01",
+  "age": 20,
+  "height_cm": 172,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 50000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/1056043-matteo-donatiello/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/1056043-matteo-donatiello/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 61,
+      "uzun_pas": 69,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 60,
+      "dripling": 63,
+      "calim": 61,
+      "sut": 53,
+      "bitiricilik": 56,
+      "ortalar": 49,
+      "kafa_vurusu": 53,
+      "top_kapma": 50,
+      "markaj": 46,
+      "duran_top": 58,
+      "korner": 59,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 71,
+      "dayaniklilik": 67,
+      "guc": 65,
+      "mucadele_gucu": 64,
+      "denge": 69,
+      "esneklik": 62,
+      "ceviklik": 68,
+      "ziplama": 64,
+      "hava_mucadelesi": 54,
+      "vucut_kontrolu": 58,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 62,
+      "oyun_gorusu": 62,
+      "karar_alma": 64,
+      "kararlilik": 64,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 67,
+      "liderlik": 53,
+      "caliskanlik": 66,
+      "agresiflik": 60,
+      "cesaret": 60,
+      "onsezi": 60,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 61
+    }
+  }
+}

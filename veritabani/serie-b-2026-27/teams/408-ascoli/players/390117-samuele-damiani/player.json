@@ -1,0 +1,98 @@
+{
+  "id": 390117,
+  "transfermarkt_id": 390117,
+  "name": "Samuele Damiani",
+  "slug": "samuele-damiani",
+  "jersey_number": 4,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "30.01.1998",
+  "birth_date_iso": "1998-01-30",
+  "age": 28,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/390117-samuele-damiani/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/390117-samuele-damiani/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 60,
+      "uzun_pas": 67,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 71,
+      "dripling": 55,
+      "calim": 63,
+      "sut": 50,
+      "bitiricilik": 49,
+      "ortalar": 57,
+      "kafa_vurusu": 67,
+      "top_kapma": 78,
+      "markaj": 68,
+      "duran_top": 64,
+      "korner": 60,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 71,
+      "dayaniklilik": 74,
+      "guc": 78,
+      "mucadele_gucu": 72,
+      "denge": 65,
+      "esneklik": 60,
+      "ceviklik": 70,
+      "ziplama": 57,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 68,
+      "oyun_gorusu": 58,
+      "karar_alma": 61,
+      "kararlilik": 68,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 59,
+      "liderlik": 67,
+      "caliskanlik": 75,
+      "agresiflik": 63,
+      "cesaret": 64,
+      "onsezi": 73,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 71
+    }
+  }
+}

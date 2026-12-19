@@ -1,0 +1,98 @@
+{
+  "id": 176139,
+  "transfermarkt_id": 176139,
+  "name": "Mattia Bani",
+  "slug": "mattia-bani",
+  "jersey_number": 13,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "10.12.1993",
+  "birth_date_iso": "1993-12-10",
+  "age": 32,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/176139-mattia-bani/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/176139-mattia-bani/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 64,
+      "uzun_pas": 70,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 71,
+      "dripling": 64,
+      "calim": 59,
+      "sut": 49,
+      "bitiricilik": 53,
+      "ortalar": 55,
+      "kafa_vurusu": 72,
+      "top_kapma": 76,
+      "markaj": 71,
+      "duran_top": 60,
+      "korner": 62,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 55,
+      "dayaniklilik": 64,
+      "guc": 73,
+      "mucadele_gucu": 73,
+      "denge": 69,
+      "esneklik": 62,
+      "ceviklik": 62,
+      "ziplama": 70,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 62,
+      "oyun_gorusu": 59,
+      "karar_alma": 72,
+      "kararlilik": 73,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "liderlik": 59,
+      "caliskanlik": 64,
+      "agresiflik": 63,
+      "cesaret": 74,
+      "onsezi": 61,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 68
+    }
+  }
+}

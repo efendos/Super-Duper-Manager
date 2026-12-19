@@ -1,0 +1,100 @@
+{
+  "id": 724068,
+  "transfermarkt_id": 724068,
+  "name": "Kevin Leone",
+  "slug": "kevin-leone",
+  "jersey_number": 7,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.03.2005",
+  "birth_date_iso": "2005-03-28",
+  "age": 21,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "US Sassuolo",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/724068-kevin-leone/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/724068-kevin-leone/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 64,
+      "uzun_pas": 65,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 74,
+      "dripling": 65,
+      "calim": 55,
+      "sut": 61,
+      "bitiricilik": 58,
+      "ortalar": 64,
+      "kafa_vurusu": 67,
+      "top_kapma": 53,
+      "markaj": 51,
+      "duran_top": 61,
+      "korner": 58,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 72,
+      "dayaniklilik": 69,
+      "guc": 64,
+      "mucadele_gucu": 67,
+      "denge": 75,
+      "esneklik": 68,
+      "ceviklik": 65,
+      "ziplama": 72,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 70,
+      "oyun_gorusu": 73,
+      "karar_alma": 75,
+      "kararlilik": 63,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 66,
+      "liderlik": 53,
+      "caliskanlik": 77,
+      "agresiflik": 66,
+      "cesaret": 59,
+      "onsezi": 64,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 73
+    }
+  }
+}

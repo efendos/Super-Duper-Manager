@@ -1,0 +1,100 @@
+{
+  "id": 741090,
+  "transfermarkt_id": 741090,
+  "name": "Jonas Rouhi",
+  "slug": "jonas-rouhi",
+  "jersey_number": 73,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "07.01.2004",
+  "birth_date_iso": "2004-01-07",
+  "age": 22,
+  "height_cm": 183,
+  "nationality": "İsveç",
+  "nationalities": [
+    "İsveç"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Juventus",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "atesli",
+  "photo_file": "players/741090-jonas-rouhi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/741090-jonas-rouhi/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 77,
+      "uzun_pas": 75,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 72,
+      "dripling": 69,
+      "calim": 69,
+      "sut": 65,
+      "bitiricilik": 52,
+      "ortalar": 61,
+      "kafa_vurusu": 63,
+      "top_kapma": 65,
+      "markaj": 51,
+      "duran_top": 64,
+      "korner": 66,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 75,
+      "dayaniklilik": 72,
+      "guc": 73,
+      "mucadele_gucu": 62,
+      "denge": 66,
+      "esneklik": 70,
+      "ceviklik": 74,
+      "ziplama": 75,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 79,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 79,
+      "oyun_gorusu": 80,
+      "karar_alma": 66,
+      "kararlilik": 69,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 74,
+      "liderlik": 57,
+      "caliskanlik": 70,
+      "agresiflik": 60,
+      "cesaret": 64,
+      "onsezi": 64,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 68
+    }
+  }
+}

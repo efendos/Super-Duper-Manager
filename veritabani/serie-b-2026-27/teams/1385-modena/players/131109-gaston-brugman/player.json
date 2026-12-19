@@ -1,0 +1,98 @@
+{
+  "id": 131109,
+  "transfermarkt_id": 131109,
+  "name": "Gastón Brugman",
+  "slug": "gaston-brugman",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "07.09.1992",
+  "birth_date_iso": "1992-09-07",
+  "age": 34,
+  "height_cm": 175,
+  "nationality": "Uruguay",
+  "nationalities": [
+    "Uruguay"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/131109-gaston-brugman/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/131109-gaston-brugman/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 61,
+      "uzun_pas": 64,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 76,
+      "dripling": 66,
+      "calim": 60,
+      "sut": 59,
+      "bitiricilik": 57,
+      "ortalar": 66,
+      "kafa_vurusu": 68,
+      "top_kapma": 69,
+      "markaj": 79,
+      "duran_top": 69,
+      "korner": 58,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 64,
+      "dayaniklilik": 64,
+      "guc": 81,
+      "mucadele_gucu": 69,
+      "denge": 65,
+      "esneklik": 70,
+      "ceviklik": 63,
+      "ziplama": 66,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 75,
+      "oyun_gorusu": 65,
+      "karar_alma": 68,
+      "kararlilik": 64,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 69,
+      "liderlik": 62,
+      "caliskanlik": 69,
+      "agresiflik": 75,
+      "cesaret": 61,
+      "onsezi": 68,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 67
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "id": 10162174,
+  "transfermarkt_id": null,
+  "name": "Quentin Braat",
+  "slug": "quentin-braat",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "06.07.1997",
+  "birth_date_iso": "1997-07-06",
+  "age": 29,
+  "height_cm": 194,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Rodez AF",
+  "joined": null,
+  "joined_from": "Real Oviedo",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2410000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p231720.png?padding=0.7",
+  "photo_file": "players/10162174-quentin-braat/photo.webp",
+  "photo_path": "teams/797384-rodez-af/players/10162174-quentin-braat/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Quentin_Braat",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 69,
+      "uzun_degaj": 75,
+      "oyun_kurma": 75,
+      "top_tutma": 73,
+      "kurtaris": 73,
+      "yumruklama": 73,
+      "refleks_kurtaris": 73,
+      "cizgi_kurtarisi": 73,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 68,
+      "top_kapma": 73,
+      "markaj": 73,
+      "ortalar_hakimiyeti": 72,
+      "duran_top_kurtarma": 73,
+      "degaj_isabeti": 75,
+      "penalti_kurtarma": 73
+    },
+    "fiziksel": {
+      "hiz": 41,
+      "hizlanma": 40,
+      "patlayici_guc": 71,
+      "dayaniklilik": 72,
+      "guc": 74,
+      "ziplama": 78,
+      "ceviklik": 65,
+      "denge": 69,
+      "reaksiyon": 72,
+      "esneklik": 73,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 74,
+      "toparlanma": 68,
+      "sprint_dayanikliligi": 71,
+      "mucadele_gucu": 73,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 69
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 70,
+      "karar_alma": 73,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 72,
+      "agresiflik": 48,
+      "liderlik": 68,
+      "calisma_azmi": 69,
+      "cesaret": 51,
+      "defans_orgutleme": 72,
+      "tutarlilik": 72,
+      "saha_okuma": 73,
+      "kararlilik": 73,
+      "cikis_zamanlamasi": 72,
+      "baski_yonetimi": 68,
+      "caliskanlik": 70,
+      "onsezi": 73
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 72 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Ayak Oyunu",
+        "ea_playstyle": "Footwork",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Gelen Top Ustası",
+        "ea_playstyle": "Cross Claimer",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 72,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 71,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 60,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 77,
+    "uyum": 75,
+    "baski_direnci": 76,
+    "sadakat": 64,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10162174-quentin-braat"
+}

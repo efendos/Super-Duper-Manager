@@ -1,0 +1,98 @@
+{
+  "id": 381794,
+  "transfermarkt_id": 381794,
+  "name": "Lorenzo Carissoni",
+  "slug": "lorenzo-carissoni",
+  "jersey_number": 24,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "07.02.1997",
+  "birth_date_iso": "1997-02-07",
+  "age": 29,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/381794-lorenzo-carissoni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/381794-lorenzo-carissoni/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 67,
+      "uzun_pas": 74,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 62,
+      "dripling": 68,
+      "calim": 76,
+      "sut": 56,
+      "bitiricilik": 54,
+      "ortalar": 69,
+      "kafa_vurusu": 67,
+      "top_kapma": 74,
+      "markaj": 79,
+      "duran_top": 67,
+      "korner": 70,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 82,
+      "dayaniklilik": 64,
+      "guc": 61,
+      "mucadele_gucu": 73,
+      "denge": 65,
+      "esneklik": 70,
+      "ceviklik": 70,
+      "ziplama": 68,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 69,
+      "oyun_gorusu": 67,
+      "karar_alma": 63,
+      "kararlilik": 67,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 71,
+      "liderlik": 66,
+      "caliskanlik": 71,
+      "agresiflik": 63,
+      "cesaret": 71,
+      "onsezi": 64,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 72
+    }
+  }
+}

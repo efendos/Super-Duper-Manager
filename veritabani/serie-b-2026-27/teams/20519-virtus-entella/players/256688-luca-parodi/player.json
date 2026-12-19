@@ -1,0 +1,98 @@
+{
+  "id": 256688,
+  "transfermarkt_id": 256688,
+  "name": "Luca Parodi",
+  "slug": "luca-parodi",
+  "jersey_number": 23,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "06.04.1995",
+  "birth_date_iso": "1995-04-06",
+  "age": 31,
+  "height_cm": 169,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/256688-luca-parodi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/256688-luca-parodi/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 64,
+      "uzun_pas": 61,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 58,
+      "dripling": 53,
+      "calim": 57,
+      "sut": 62,
+      "bitiricilik": 46,
+      "ortalar": 48,
+      "kafa_vurusu": 71,
+      "top_kapma": 69,
+      "markaj": 68,
+      "duran_top": 67,
+      "korner": 65,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 65,
+      "dayaniklilik": 73,
+      "guc": 74,
+      "mucadele_gucu": 70,
+      "denge": 70,
+      "esneklik": 59,
+      "ceviklik": 59,
+      "ziplama": 68,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 74,
+      "oyun_gorusu": 54,
+      "karar_alma": 62,
+      "kararlilik": 67,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 64,
+      "liderlik": 53,
+      "caliskanlik": 73,
+      "agresiflik": 61,
+      "cesaret": 60,
+      "onsezi": 73,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 60
+    }
+  }
+}

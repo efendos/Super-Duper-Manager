@@ -1,0 +1,181 @@
+{
+  "id": 17638730,
+  "transfermarkt_id": null,
+  "name": "Albin Démouchy",
+  "slug": "albin-demouchy",
+  "jersey_number": 36,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "31.05.2002",
+  "birth_date_iso": "2002-05-31",
+  "age": 24,
+  "height_cm": 186,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "EA Guingamp",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 710000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p263461.png?padding=0.7",
+  "photo_file": "players/17638730-albin-demouchy/photo.webp",
+  "photo_path": "teams/721361-ea-guingamp/players/17638730-albin-demouchy/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Albin_Démouchy",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 58,
+      "ara_pas": 53,
+      "sut": 36,
+      "bitiricilik": 35,
+      "kafa_vurusu": 70,
+      "vole": 33,
+      "dripling": 48,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 65,
+      "calim": 46,
+      "top_kapma": 71,
+      "markaj": 68,
+      "ortalar": 52,
+      "duran_top": 34,
+      "korner": 44,
+      "penalti": 45
+    },
+    "fiziksel": {
+      "hiz": 43,
+      "hizlanma": 39,
+      "patlayici_guc": 41,
+      "dayaniklilik": 73,
+      "guc": 73,
+      "ziplama": 66,
+      "ceviklik": 45,
+      "denge": 49,
+      "reaksiyon": 69,
+      "esneklik": 47,
+      "koordinasyon": 47,
+      "hava_topu_gucu": 70,
+      "toparlanma": 73,
+      "sprint_dayanikliligi": 73,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 49
+    },
+    "mental": {
+      "pozisyon_alma": 29,
+      "oyun_gorusu": 41,
+      "karar_alma": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "agresiflik": 66,
+      "liderlik": 53,
+      "calisma_azmi": 73,
+      "cesaret": 63,
+      "takim_oyunu": 53,
+      "tutarlilik": 66,
+      "saha_okuma": 54,
+      "kararlilik": 69,
+      "bos_alan_bulma": 47,
+      "baski_yonetimi": 66,
+      "caliskanlik": 73,
+      "onsezi": 49
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 54,
+    "uyum": 68,
+    "baski_direnci": 64,
+    "sadakat": 72,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17638730-albin-demouchy"
+}

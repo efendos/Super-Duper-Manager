@@ -1,0 +1,98 @@
+{
+  "id": 477556,
+  "transfermarkt_id": 477556,
+  "name": "Emanuele Zuelli",
+  "slug": "emanuele-zuelli",
+  "jersey_number": 21,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "22.11.2001",
+  "birth_date_iso": "2001-11-22",
+  "age": 25,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/477556-emanuele-zuelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/477556-emanuele-zuelli/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 83,
+      "ara_pas": 77,
+      "uzun_pas": 77,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 78,
+      "dripling": 73,
+      "calim": 69,
+      "sut": 71,
+      "bitiricilik": 59,
+      "ortalar": 62,
+      "kafa_vurusu": 76,
+      "top_kapma": 59,
+      "markaj": 55,
+      "duran_top": 69,
+      "korner": 73,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 83,
+      "dayaniklilik": 78,
+      "guc": 76,
+      "mucadele_gucu": 69,
+      "denge": 74,
+      "esneklik": 82,
+      "ceviklik": 69,
+      "ziplama": 70,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 76,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 81
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 85,
+      "oyun_gorusu": 79,
+      "karar_alma": 74,
+      "kararlilik": 83,
+      "konsantrasyon": 82,
+      "sogukkanlilik": 78,
+      "liderlik": 72,
+      "caliskanlik": 73,
+      "agresiflik": 74,
+      "cesaret": 69,
+      "onsezi": 76,
+      "takim_oyunu": 87,
+      "baski_yonetimi": 83
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 298635,
+  "transfermarkt_id": 298635,
+  "name": "Grigoris Kastanos",
+  "slug": "grigoris-kastanos",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "30.01.1998",
+  "birth_date_iso": "1998-01-30",
+  "age": 28,
+  "height_cm": 179,
+  "nationality": "Kıbrıs",
+  "nationalities": [
+    "Kıbrıs"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/298635-grigoris-kastanos/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/298635-grigoris-kastanos/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 71,
+      "uzun_pas": 65,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 77,
+      "dripling": 73,
+      "calim": 67,
+      "sut": 69,
+      "bitiricilik": 62,
+      "ortalar": 68,
+      "kafa_vurusu": 65,
+      "top_kapma": 54,
+      "markaj": 65,
+      "duran_top": 65,
+      "korner": 64,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 67,
+      "dayaniklilik": 83,
+      "guc": 76,
+      "mucadele_gucu": 73,
+      "denge": 67,
+      "esneklik": 73,
+      "ceviklik": 66,
+      "ziplama": 64,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 77,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "saha_okuma": 73,
+      "oyun_gorusu": 77,
+      "karar_alma": 76,
+      "kararlilik": 80,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 69,
+      "liderlik": 58,
+      "caliskanlik": 79,
+      "agresiflik": 63,
+      "cesaret": 76,
+      "onsezi": 71,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 75
+    }
+  }
+}

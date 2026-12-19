@@ -1,0 +1,100 @@
+{
+  "id": 704825,
+  "transfermarkt_id": 704825,
+  "name": "Alessandro Dellavalle",
+  "slug": "alessandro-dellavalle",
+  "jersey_number": 27,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "11.05.2004",
+  "birth_date_iso": "2004-05-11",
+  "age": 22,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Torino FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/704825-alessandro-dellavalle/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/704825-alessandro-dellavalle/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 59,
+      "uzun_pas": 62,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 75,
+      "dripling": 65,
+      "calim": 69,
+      "sut": 60,
+      "bitiricilik": 49,
+      "ortalar": 62,
+      "kafa_vurusu": 78,
+      "top_kapma": 70,
+      "markaj": 71,
+      "duran_top": 60,
+      "korner": 59,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 69,
+      "dayaniklilik": 74,
+      "guc": 79,
+      "mucadele_gucu": 75,
+      "denge": 71,
+      "esneklik": 66,
+      "ceviklik": 69,
+      "ziplama": 71,
+      "hava_mucadelesi": 80,
+      "vucut_kontrolu": 76,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 72,
+      "oyun_gorusu": 62,
+      "karar_alma": 66,
+      "kararlilik": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 66,
+      "liderlik": 71,
+      "caliskanlik": 67,
+      "agresiflik": 73,
+      "cesaret": 72,
+      "onsezi": 73,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 66
+    }
+  }
+}

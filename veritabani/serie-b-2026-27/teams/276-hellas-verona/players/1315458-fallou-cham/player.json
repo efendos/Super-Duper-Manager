@@ -1,0 +1,98 @@
+{
+  "id": 1315458,
+  "transfermarkt_id": 1315458,
+  "name": "Fallou Cham",
+  "slug": "fallou-cham",
+  "jersey_number": 70,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "14.02.2006",
+  "birth_date_iso": "2006-02-14",
+  "age": 20,
+  "height_cm": 185,
+  "nationality": "Gambiya",
+  "nationalities": [
+    "Gambiya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1315458-fallou-cham/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/1315458-fallou-cham/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 54,
+      "uzun_pas": 57,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 68,
+      "dripling": 73,
+      "calim": 74,
+      "sut": 54,
+      "bitiricilik": 55,
+      "ortalar": 74,
+      "kafa_vurusu": 54,
+      "top_kapma": 76,
+      "markaj": 77,
+      "duran_top": 56,
+      "korner": 65,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 78,
+      "dayaniklilik": 61,
+      "guc": 59,
+      "mucadele_gucu": 63,
+      "denge": 73,
+      "esneklik": 61,
+      "ceviklik": 70,
+      "ziplama": 67,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 68,
+      "oyun_gorusu": 66,
+      "karar_alma": 65,
+      "kararlilik": 70,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 70,
+      "liderlik": 63,
+      "caliskanlik": 64,
+      "agresiflik": 71,
+      "cesaret": 67,
+      "onsezi": 61,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 64
+    }
+  }
+}

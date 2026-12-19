@@ -1,0 +1,98 @@
+{
+  "id": 627625,
+  "transfermarkt_id": 627625,
+  "name": "Nicolò Radaelli",
+  "slug": "nicolo-radaelli",
+  "jersey_number": 17,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "24.01.2003",
+  "birth_date_iso": "2003-01-24",
+  "age": 23,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/627625-nicolo-radaelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/627625-nicolo-radaelli/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 59,
+      "uzun_pas": 64,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 62,
+      "dripling": 66,
+      "calim": 74,
+      "sut": 56,
+      "bitiricilik": 56,
+      "ortalar": 65,
+      "kafa_vurusu": 54,
+      "top_kapma": 81,
+      "markaj": 81,
+      "duran_top": 64,
+      "korner": 65,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 76,
+      "dayaniklilik": 64,
+      "guc": 60,
+      "mucadele_gucu": 75,
+      "denge": 72,
+      "esneklik": 68,
+      "ceviklik": 77,
+      "ziplama": 60,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 58,
+      "oyun_gorusu": 61,
+      "karar_alma": 64,
+      "kararlilik": 68,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 64,
+      "liderlik": 60,
+      "caliskanlik": 74,
+      "agresiflik": 67,
+      "cesaret": 66,
+      "onsezi": 70,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 60
+    }
+  }
+}

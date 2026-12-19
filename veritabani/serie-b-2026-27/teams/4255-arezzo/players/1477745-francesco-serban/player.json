@@ -1,0 +1,76 @@
+{
+  "id": 1477745,
+  "transfermarkt_id": 1477745,
+  "name": "Francesco Șerban",
+  "slug": "francesco-serban",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "03.07.2008",
+  "birth_date_iso": "2008-07-03",
+  "age": 18,
+  "height_cm": 205,
+  "nationality": "Romanya",
+  "nationalities": [
+    "Romanya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/1477745-francesco-serban/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/1477745-francesco-serban/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 79,
+      "top_tutma": 79,
+      "refleks_kurtaris": 71,
+      "cizgi_kurtarisi": 75,
+      "ortalar_hakimiyeti": 69,
+      "pas": 64,
+      "top_kontrolu": 58,
+      "uzun_pas": 61
+    },
+    "fiziksel": {
+      "hiz": 44,
+      "dayaniklilik": 65,
+      "guc": 68,
+      "mucadele_gucu": 74,
+      "esneklik": 77,
+      "ceviklik": 79,
+      "ziplama": 79,
+      "hava_topu_gucu": 68
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "konsantrasyon": 77,
+      "karar_alma": 80,
+      "sogukkanlilik": 73,
+      "liderlik": 59,
+      "cesaret": 66
+    }
+  }
+}

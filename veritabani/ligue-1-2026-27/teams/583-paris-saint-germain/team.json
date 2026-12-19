@@ -1,0 +1,148 @@
+{
+  "id": 583,
+  "transfermarkt_id": 583,
+  "name": "Paris Saint-Germain",
+  "tm_full_name": "Paris Saint-Germain FC",
+  "slug": "paris-saint-germain",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/f/ff/Logo_Paris_Saint-Germain_2024.svg/60px-Logo_Paris_Saint-Germain_2024.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 28,
+  "squad_summary": {
+    "kaleci": 4,
+    "stoper": 5,
+    "bek": 3,
+    "orta_saha": 9,
+    "kanat": 4,
+    "forvet": 3,
+    "kiralik_oyuncu": 5,
+    "yabanci_uyruklu": 16
+  },
+  "ovr_summary": {
+    "average": 80.1,
+    "top_players": [
+      {
+        "name": "Vitinha",
+        "ovr": 90,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Ousmane Dembélé",
+        "ovr": 90,
+        "position": "Sağ Kanat"
+      },
+      {
+        "name": "Khvicha Kvaratskhelia",
+        "ovr": 89,
+        "position": "Sol Kanat"
+      },
+      {
+        "name": "Willian Pacho",
+        "ovr": 89,
+        "position": "Stoper"
+      },
+      {
+        "name": "Nuno Mendes",
+        "ovr": 89,
+        "position": "Sol Bek"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 82.1,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Ethan Luvambano",
+        "ovr": 60,
+        "potential": 74,
+        "growth": 14
+      },
+      {
+        "name": "Adam Ayari",
+        "ovr": 59,
+        "potential": 73,
+        "growth": 14
+      },
+      {
+        "name": "Arthur Vignaud",
+        "ovr": 58,
+        "potential": 71,
+        "growth": 13
+      }
+    ]
+  },
+  "budget_million_eur": 900,
+  "loaned_out_players": [
+    {
+      "name": "Renato Marin",
+      "player_id": 961585,
+      "to_club": "CD Nacional",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Yoram Zague",
+      "player_id": 928618,
+      "to_club": "Paphos FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Naoufel El Hannach",
+      "player_id": 968123,
+      "to_club": "Montpellier HSC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Gabriel Moscardo",
+      "player_id": 917975,
+      "to_club": "RCD Espanyol",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Khalil Ayari",
+      "player_id": 947290,
+      "to_club": "USL Dunkerque",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Paris_Saint-Germain_Football_Club",
+  "player_ids": [
+    16323064,
+    14326948,
+    12708853,
+    10486847,
+    15682890,
+    6705191,
+    13610159,
+    6145791,
+    9922422,
+    5087055,
+    15127739,
+    11796383,
+    15160619,
+    14867834,
+    16264295,
+    17090262,
+    15004505,
+    15462126,
+    12603538,
+    11526526,
+    9727460,
+    15005848,
+    16638851,
+    17058669,
+    930315,
+    978754,
+    965063,
+    907041
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "583-paris-saint-germain"
+}

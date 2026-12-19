@@ -1,0 +1,100 @@
+{
+  "id": 991744,
+  "transfermarkt_id": 991744,
+  "name": "Luka Topalović",
+  "slug": "luka-topalovic",
+  "jersey_number": 17,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "23.02.2006",
+  "birth_date_iso": "2006-02-23",
+  "age": 20,
+  "height_cm": 187,
+  "nationality": "Slovenya",
+  "nationalities": [
+    "Slovenya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Inter U23",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/991744-luka-topalovic/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/991744-luka-topalovic/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 76,
+      "uzun_pas": 78,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 77,
+      "dripling": 63,
+      "calim": 61,
+      "sut": 64,
+      "bitiricilik": 65,
+      "ortalar": 63,
+      "kafa_vurusu": 60,
+      "top_kapma": 58,
+      "markaj": 56,
+      "duran_top": 72,
+      "korner": 66,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 67,
+      "dayaniklilik": 76,
+      "guc": 71,
+      "mucadele_gucu": 70,
+      "denge": 78,
+      "esneklik": 79,
+      "ceviklik": 73,
+      "ziplama": 66,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 76,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 68,
+      "oyun_gorusu": 78,
+      "karar_alma": 66,
+      "kararlilik": 77,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 66,
+      "liderlik": 64,
+      "caliskanlik": 80,
+      "agresiflik": 62,
+      "cesaret": 66,
+      "onsezi": 73,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 77
+    }
+  }
+}

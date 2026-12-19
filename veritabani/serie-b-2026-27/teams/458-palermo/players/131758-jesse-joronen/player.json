@@ -1,0 +1,76 @@
+{
+  "id": 131758,
+  "transfermarkt_id": 131758,
+  "name": "Jesse Joronen",
+  "slug": "jesse-joronen",
+  "jersey_number": 66,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "21.03.1993",
+  "birth_date_iso": "1993-03-21",
+  "age": 33,
+  "height_cm": 197,
+  "nationality": "Finlandiya",
+  "nationalities": [
+    "Finlandiya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/131758-jesse-joronen/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/131758-jesse-joronen/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 87,
+      "top_tutma": 84,
+      "refleks_kurtaris": 83,
+      "cizgi_kurtarisi": 85,
+      "ortalar_hakimiyeti": 78,
+      "pas": 79,
+      "top_kontrolu": 66,
+      "uzun_pas": 88
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "dayaniklilik": 78,
+      "guc": 86,
+      "mucadele_gucu": 87,
+      "esneklik": 95,
+      "ceviklik": 79,
+      "ziplama": 92,
+      "hava_topu_gucu": 85
+    },
+    "mental": {
+      "pozisyon_alma": 94,
+      "konsantrasyon": 92,
+      "karar_alma": 84,
+      "sogukkanlilik": 83,
+      "liderlik": 56,
+      "cesaret": 68
+    }
+  }
+}

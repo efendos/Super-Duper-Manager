@@ -1,0 +1,192 @@
+{
+  "id": 963324,
+  "transfermarkt_id": null,
+  "name": "Samir Ben Brahim",
+  "slug": "samir-ben-brahim",
+  "jersey_number": 20,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "28.12.2002",
+  "birth_date_iso": "2002-12-28",
+  "age": 23,
+  "height_cm": null,
+  "birthplace": "FRA",
+  "nationality": "FRA",
+  "nationalities": [
+    "FRA"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "EA Guingamp",
+  "joined": null,
+  "joined_from": "FC Versailles 78",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 63,
+      "uzun_pas": 54,
+      "ara_pas": 60,
+      "sut": 56,
+      "bitiricilik": 58,
+      "kafa_vurusu": 40,
+      "vole": 60,
+      "dripling": 70,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 70,
+      "top_kapma": 36,
+      "markaj": 27,
+      "ortalar": 63,
+      "duran_top": 47,
+      "korner": 57,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 76,
+      "patlayici_guc": 74,
+      "dayaniklilik": 66,
+      "guc": 40,
+      "ziplama": 44,
+      "ceviklik": 70,
+      "denge": 84,
+      "reaksiyon": 45,
+      "esneklik": 77,
+      "koordinasyon": 75,
+      "hava_topu_gucu": 42,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 42,
+      "hava_mucadelesi": 44,
+      "vucut_kontrolu": 84
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 58,
+      "karar_alma": 60,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 60,
+      "agresiflik": 45,
+      "liderlik": 55,
+      "calisma_azmi": 66,
+      "cesaret": 62,
+      "takim_oyunu": 60,
+      "tutarlilik": 60,
+      "saha_okuma": 42,
+      "kararlilik": 45,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 60,
+      "caliskanlik": 66,
+      "onsezi": 54
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 63 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 59,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 72,
+    "baski_direnci": 57,
+    "sadakat": 50,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "963324-samir-ben-brahim"
+}

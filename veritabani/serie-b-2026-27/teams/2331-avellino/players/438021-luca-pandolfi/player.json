@@ -1,0 +1,98 @@
+{
+  "id": 438021,
+  "transfermarkt_id": 438021,
+  "name": "Luca Pandolfi",
+  "slug": "luca-pandolfi",
+  "jersey_number": 7,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "14.03.1998",
+  "birth_date_iso": "1998-03-14",
+  "age": 28,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/438021-luca-pandolfi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/438021-luca-pandolfi/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 60,
+      "uzun_pas": 58,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 65,
+      "dripling": 68,
+      "calim": 52,
+      "sut": 67,
+      "bitiricilik": 72,
+      "ortalar": 63,
+      "kafa_vurusu": 71,
+      "top_kapma": 52,
+      "markaj": 43,
+      "duran_top": 66,
+      "korner": 65,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 69,
+      "dayaniklilik": 73,
+      "guc": 73,
+      "mucadele_gucu": 62,
+      "denge": 73,
+      "esneklik": 63,
+      "ceviklik": 59,
+      "ziplama": 64,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 63,
+      "oyun_gorusu": 65,
+      "karar_alma": 64,
+      "kararlilik": 67,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 64,
+      "liderlik": 52,
+      "caliskanlik": 65,
+      "agresiflik": 52,
+      "cesaret": 61,
+      "onsezi": 64,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 65
+    }
+  }
+}

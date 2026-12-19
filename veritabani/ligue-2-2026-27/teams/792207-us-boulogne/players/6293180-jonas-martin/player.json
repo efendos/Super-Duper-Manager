@@ -1,0 +1,194 @@
+{
+  "id": 6293180,
+  "transfermarkt_id": null,
+  "name": "Jonas Martin",
+  "slug": "jonas-martin",
+  "jersey_number": 90,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "09.04.1990",
+  "birth_date_iso": "1990-04-09",
+  "age": 36,
+  "height_cm": 184,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "US Boulogne",
+  "joined": null,
+  "joined_from": "Stade Brestois",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p197813.png?padding=0.7",
+  "photo_file": "players/6293180-jonas-martin/photo.webp",
+  "photo_path": "teams/792207-us-boulogne/players/6293180-jonas-martin/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jonas_Martin",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 71,
+      "ara_pas": 74,
+      "sut": 62,
+      "bitiricilik": 59,
+      "kafa_vurusu": 55,
+      "vole": 58,
+      "dripling": 65,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 70,
+      "calim": 56,
+      "top_kapma": 63,
+      "markaj": 62,
+      "ortalar": 69,
+      "duran_top": 66,
+      "korner": 70,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 37,
+      "hizlanma": 35,
+      "patlayici_guc": 36,
+      "dayaniklilik": 45,
+      "guc": 77,
+      "ziplama": 59,
+      "ceviklik": 46,
+      "denge": 71,
+      "reaksiyon": 69,
+      "esneklik": 58,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 68,
+      "toparlanma": 45,
+      "sprint_dayanikliligi": 45,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "oyun_gorusu": 73,
+      "karar_alma": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 75,
+      "liderlik": 74,
+      "calisma_azmi": 45,
+      "cesaret": 56,
+      "takim_oyunu": 74,
+      "tutarlilik": 67,
+      "saha_okuma": 68,
+      "kararlilik": 69,
+      "bos_alan_bulma": 64,
+      "baski_yonetimi": 67,
+      "caliskanlik": 45,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 75,
+    "uyum": 55,
+    "baski_direnci": 51,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "6293180-jonas-martin"
+}

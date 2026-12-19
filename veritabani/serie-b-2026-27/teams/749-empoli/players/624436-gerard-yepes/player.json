@@ -1,0 +1,98 @@
+{
+  "id": 624436,
+  "transfermarkt_id": 624436,
+  "name": "Gerard Yepes",
+  "slug": "gerard-yepes",
+  "jersey_number": 21,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "25.08.2002",
+  "birth_date_iso": "2002-08-25",
+  "age": 24,
+  "height_cm": 170,
+  "nationality": "İspanya",
+  "nationalities": [
+    "İspanya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/624436-gerard-yepes/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/624436-gerard-yepes/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 64,
+      "uzun_pas": 66,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 72,
+      "dripling": 62,
+      "calim": 55,
+      "sut": 63,
+      "bitiricilik": 61,
+      "ortalar": 61,
+      "kafa_vurusu": 56,
+      "top_kapma": 77,
+      "markaj": 76,
+      "duran_top": 70,
+      "korner": 62,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 67,
+      "dayaniklilik": 70,
+      "guc": 79,
+      "mucadele_gucu": 74,
+      "denge": 64,
+      "esneklik": 64,
+      "ceviklik": 62,
+      "ziplama": 70,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 69,
+      "oyun_gorusu": 66,
+      "karar_alma": 65,
+      "kararlilik": 73,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 68,
+      "liderlik": 59,
+      "caliskanlik": 74,
+      "agresiflik": 65,
+      "cesaret": 70,
+      "onsezi": 63,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 73
+    }
+  }
+}

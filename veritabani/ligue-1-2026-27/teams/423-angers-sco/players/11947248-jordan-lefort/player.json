@@ -1,0 +1,214 @@
+{
+  "id": 11947248,
+  "transfermarkt_id": null,
+  "name": "Jordan Lefort",
+  "slug": "jordan-lefort",
+  "jersey_number": 21,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "09.08.1993",
+  "birth_date_iso": "1993-08-09",
+  "age": 33,
+  "height_cm": 183,
+  "birthplace": "Moritanya",
+  "nationality": "Moritanya",
+  "nationalities": [
+    "Moritanya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "Paris FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 5570000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p234515.png?padding=0.7",
+  "photo_file": "players/11947248-jordan-lefort/photo.webp",
+  "photo_path": "teams/423-angers-sco/players/11947248-jordan-lefort/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jordan_Lefort",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 77,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 70,
+      "ara_pas": 69,
+      "sut": 25,
+      "bitiricilik": 25,
+      "kafa_vurusu": 76,
+      "vole": 25,
+      "dripling": 64,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 74,
+      "calim": 61,
+      "top_kapma": 78,
+      "markaj": 78,
+      "ortalar": 65,
+      "duran_top": 34,
+      "korner": 56,
+      "penalti": 38
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 65,
+      "patlayici_guc": 65,
+      "dayaniklilik": 83,
+      "guc": 77,
+      "ziplama": 81,
+      "ceviklik": 57,
+      "denge": 57,
+      "reaksiyon": 79,
+      "esneklik": 57,
+      "koordinasyon": 59,
+      "hava_topu_gucu": 79,
+      "toparlanma": 83,
+      "sprint_dayanikliligi": 83,
+      "mucadele_gucu": 75,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 57
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 64,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "agresiflik": 73,
+      "liderlik": 65,
+      "calisma_azmi": 83,
+      "cesaret": 56,
+      "takim_oyunu": 69,
+      "tutarlilik": 72,
+      "saha_okuma": 71,
+      "kararlilik": 79,
+      "bos_alan_bulma": 76,
+      "baski_yonetimi": 72,
+      "caliskanlik": 83,
+      "onsezi": 71
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 76 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 77,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Markajcı",
+        "ea_playstyle": "Jockey",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Blok",
+        "ea_playstyle": "Block",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 70,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 72,
+    "baski_direnci": 58,
+    "sadakat": 55,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "11947248-jordan-lefort"
+}

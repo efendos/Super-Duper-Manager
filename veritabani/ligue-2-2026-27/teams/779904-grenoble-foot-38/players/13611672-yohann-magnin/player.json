@@ -1,0 +1,192 @@
+{
+  "id": 13611672,
+  "transfermarkt_id": null,
+  "name": "Yohann Magnin",
+  "slug": "yohann-magnin",
+  "jersey_number": 6,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "21.06.1997",
+  "birth_date_iso": "1997-06-21",
+  "age": 29,
+  "height_cm": 183,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "CSKA 1948 Sofia",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 890000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p244970.png?padding=0.7",
+  "photo_file": "players/13611672-yohann-magnin/photo.webp",
+  "photo_path": "teams/779904-grenoble-foot-38/players/13611672-yohann-magnin/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Yohann_Magnin",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 69,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 67,
+      "ara_pas": 68,
+      "sut": 60,
+      "bitiricilik": 60,
+      "kafa_vurusu": 64,
+      "vole": 45,
+      "dripling": 63,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 68,
+      "top_kapma": 67,
+      "markaj": 69,
+      "ortalar": 43,
+      "duran_top": 38,
+      "korner": 52,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 65,
+      "patlayici_guc": 66,
+      "dayaniklilik": 84,
+      "guc": 63,
+      "ziplama": 69,
+      "ceviklik": 73,
+      "denge": 62,
+      "reaksiyon": 70,
+      "esneklik": 68,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 66,
+      "toparlanma": 84,
+      "sprint_dayanikliligi": 84,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 62
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "oyun_gorusu": 69,
+      "karar_alma": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 71,
+      "agresiflik": 72,
+      "liderlik": 65,
+      "calisma_azmi": 84,
+      "cesaret": 59,
+      "takim_oyunu": 68,
+      "tutarlilik": 71,
+      "saha_okuma": 69,
+      "kararlilik": 70,
+      "bos_alan_bulma": 63,
+      "baski_yonetimi": 71,
+      "caliskanlik": 84,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 67 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 71,
+    "baski_direnci": 52,
+    "sadakat": 69,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13611672-yohann-magnin"
+}

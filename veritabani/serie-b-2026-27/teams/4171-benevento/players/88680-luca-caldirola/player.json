@@ -1,0 +1,98 @@
+{
+  "id": 88680,
+  "transfermarkt_id": 88680,
+  "name": "Luca Caldirola",
+  "slug": "luca-caldirola",
+  "jersey_number": 5,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "01.02.1991",
+  "birth_date_iso": "1991-02-01",
+  "age": 35,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/88680-luca-caldirola/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/88680-luca-caldirola/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 54,
+      "ara_pas": 53,
+      "uzun_pas": 60,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 59,
+      "dripling": 60,
+      "calim": 59,
+      "sut": 55,
+      "bitiricilik": 45,
+      "ortalar": 51,
+      "kafa_vurusu": 65,
+      "top_kapma": 61,
+      "markaj": 66,
+      "duran_top": 59,
+      "korner": 50,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 52,
+      "hizlanma": 54,
+      "dayaniklilik": 67,
+      "guc": 66,
+      "mucadele_gucu": 70,
+      "denge": 60,
+      "esneklik": 56,
+      "ceviklik": 59,
+      "ziplama": 62,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 56
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 62,
+      "oyun_gorusu": 59,
+      "karar_alma": 61,
+      "kararlilik": 69,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 57,
+      "liderlik": 50,
+      "caliskanlik": 56,
+      "agresiflik": 58,
+      "cesaret": 66,
+      "onsezi": 63,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 56
+    }
+  }
+}

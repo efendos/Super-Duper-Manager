@@ -1,0 +1,98 @@
+{
+  "id": 913461,
+  "transfermarkt_id": 913461,
+  "name": "Alessandro Seghetti",
+  "slug": "alessandro-seghetti",
+  "jersey_number": 11,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "11.01.2004",
+  "birth_date_iso": "2004-01-11",
+  "age": 22,
+  "height_cm": 173,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/913461-alessandro-seghetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/913461-alessandro-seghetti/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 66,
+      "uzun_pas": 63,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 74,
+      "dripling": 72,
+      "calim": 56,
+      "sut": 79,
+      "bitiricilik": 74,
+      "ortalar": 65,
+      "kafa_vurusu": 70,
+      "top_kapma": 50,
+      "markaj": 49,
+      "duran_top": 58,
+      "korner": 65,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 74,
+      "dayaniklilik": 72,
+      "guc": 61,
+      "mucadele_gucu": 73,
+      "denge": 71,
+      "esneklik": 74,
+      "ceviklik": 64,
+      "ziplama": 71,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 66,
+      "oyun_gorusu": 77,
+      "karar_alma": 76,
+      "kararlilik": 64,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 64,
+      "liderlik": 61,
+      "caliskanlik": 77,
+      "agresiflik": 64,
+      "cesaret": 64,
+      "onsezi": 62,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 68
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": 136111,
+  "transfermarkt_id": 136111,
+  "name": "Nicola Leali",
+  "slug": "nicola-leali",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "17.02.1993",
+  "birth_date_iso": "1993-02-17",
+  "age": 33,
+  "height_cm": 193,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/136111-nicola-leali/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/136111-nicola-leali/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 98,
+      "top_tutma": 91,
+      "refleks_kurtaris": 92,
+      "cizgi_kurtarisi": 88,
+      "ortalar_hakimiyeti": 83,
+      "pas": 77,
+      "top_kontrolu": 79,
+      "uzun_pas": 77
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "dayaniklilik": 76,
+      "guc": 85,
+      "mucadele_gucu": 80,
+      "esneklik": 93,
+      "ceviklik": 90,
+      "ziplama": 91,
+      "hava_topu_gucu": 90
+    },
+    "mental": {
+      "pozisyon_alma": 96,
+      "konsantrasyon": 84,
+      "karar_alma": 82,
+      "sogukkanlilik": 84,
+      "liderlik": 68,
+      "cesaret": 75
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 240357,
+  "transfermarkt_id": 240357,
+  "name": "Luca Palmiero",
+  "slug": "luca-palmiero",
+  "jersey_number": 6,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "01.05.1996",
+  "birth_date_iso": "1996-05-01",
+  "age": 30,
+  "height_cm": 177,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/240357-luca-palmiero/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/240357-luca-palmiero/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 56,
+      "uzun_pas": 65,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 73,
+      "dripling": 68,
+      "calim": 66,
+      "sut": 60,
+      "bitiricilik": 53,
+      "ortalar": 59,
+      "kafa_vurusu": 64,
+      "top_kapma": 76,
+      "markaj": 76,
+      "duran_top": 62,
+      "korner": 66,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 68,
+      "dayaniklilik": 70,
+      "guc": 75,
+      "mucadele_gucu": 73,
+      "denge": 64,
+      "esneklik": 66,
+      "ceviklik": 64,
+      "ziplama": 63,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 70,
+      "oyun_gorusu": 56,
+      "karar_alma": 68,
+      "kararlilik": 75,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 68,
+      "liderlik": 60,
+      "caliskanlik": 70,
+      "agresiflik": 69,
+      "cesaret": 61,
+      "onsezi": 64,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 68
+    }
+  }
+}

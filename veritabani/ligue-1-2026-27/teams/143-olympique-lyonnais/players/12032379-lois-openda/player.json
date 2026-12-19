@@ -1,0 +1,216 @@
+{
+  "id": 12032379,
+  "transfermarkt_id": null,
+  "name": "Loïs Openda",
+  "slug": "lois-openda",
+  "jersey_number": 17,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "16.02.2000",
+  "birth_date_iso": "2000-02-16",
+  "age": 26,
+  "height_cm": 177,
+  "birthplace": "Belçika",
+  "nationality": "Belçika",
+  "nationalities": [
+    "Belçika"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique Lyonnais",
+  "joined": null,
+  "joined_from": "Juventus FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 12650000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Juventus FC",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p243580.png?padding=0.7",
+  "photo_file": "players/12032379-lois-openda/photo.webp",
+  "photo_path": "teams/143-olympique-lyonnais/players/12032379-lois-openda/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Loïs_Openda",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 81,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 76,
+      "uzun_pas": 60,
+      "ara_pas": 73,
+      "sut": 83,
+      "bitiricilik": 81,
+      "kafa_vurusu": 77,
+      "vole": 78,
+      "dripling": 78,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 79,
+      "calim": 81,
+      "top_kapma": 25,
+      "markaj": 30,
+      "ortalar": 70,
+      "duran_top": 54,
+      "korner": 69,
+      "penalti": 75
+    },
+    "fiziksel": {
+      "hiz": 95,
+      "hizlanma": 95,
+      "patlayici_guc": 95,
+      "dayaniklilik": 70,
+      "guc": 78,
+      "ziplama": 94,
+      "ceviklik": 84,
+      "denge": 85,
+      "reaksiyon": 75,
+      "esneklik": 85,
+      "koordinasyon": 82,
+      "hava_topu_gucu": 86,
+      "toparlanma": 70,
+      "sprint_dayanikliligi": 70,
+      "mucadele_gucu": 77,
+      "hava_mucadelesi": 94,
+      "vucut_kontrolu": 85
+    },
+    "mental": {
+      "pozisyon_alma": 85,
+      "oyun_gorusu": 70,
+      "karar_alma": 77,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 77,
+      "agresiflik": 75,
+      "liderlik": 59,
+      "calisma_azmi": 70,
+      "cesaret": 58,
+      "takim_oyunu": 73,
+      "tutarlilik": 77,
+      "saha_okuma": 50,
+      "kararlilik": 75,
+      "bos_alan_bulma": 74,
+      "baski_yonetimi": 77,
+      "caliskanlik": 70,
+      "onsezi": 80
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 80 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 81,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Sert Yerden Şut",
+        "ea_playstyle": "Low Driven Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Adım",
+        "ea_playstyle": "Quick Step",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 80,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 80,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 64,
+    "uyum": 72,
+    "baski_direnci": 62,
+    "sadakat": 64,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12032379-lois-openda"
+}

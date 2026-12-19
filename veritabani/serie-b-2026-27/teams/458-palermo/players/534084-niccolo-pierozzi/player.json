@@ -1,0 +1,98 @@
+{
+  "id": 534084,
+  "transfermarkt_id": 534084,
+  "name": "Niccolò Pierozzi",
+  "slug": "niccolo-pierozzi",
+  "jersey_number": 27,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "12.09.2001",
+  "birth_date_iso": "2001-09-12",
+  "age": 25,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 4000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/534084-niccolo-pierozzi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/534084-niccolo-pierozzi/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 77,
+  "potential": 77,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 79,
+      "ara_pas": 71,
+      "uzun_pas": 74,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 74,
+      "dripling": 75,
+      "calim": 86,
+      "sut": 64,
+      "bitiricilik": 67,
+      "ortalar": 84,
+      "kafa_vurusu": 65,
+      "top_kapma": 90,
+      "markaj": 84,
+      "duran_top": 76,
+      "korner": 72,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 86,
+      "hizlanma": 80,
+      "dayaniklilik": 79,
+      "guc": 66,
+      "mucadele_gucu": 78,
+      "denge": 79,
+      "esneklik": 78,
+      "ceviklik": 85,
+      "ziplama": 72,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 85
+    },
+    "mental": {
+      "pozisyon_alma": 81,
+      "saha_okuma": 71,
+      "oyun_gorusu": 67,
+      "karar_alma": 69,
+      "kararlilik": 71,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 83,
+      "liderlik": 64,
+      "caliskanlik": 74,
+      "agresiflik": 83,
+      "cesaret": 79,
+      "onsezi": 71,
+      "takim_oyunu": 84,
+      "baski_yonetimi": 70
+    }
+  }
+}

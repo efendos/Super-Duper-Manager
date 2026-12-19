@@ -1,0 +1,98 @@
+{
+  "id": 1191069,
+  "transfermarkt_id": 1191069,
+  "name": "Louis Buffon",
+  "slug": "louis-buffon",
+  "jersey_number": 16,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "28.12.2007",
+  "birth_date_iso": "2007-12-28",
+  "age": 18,
+  "height_cm": 189,
+  "nationality": "Çek Cumhuriyeti",
+  "nationalities": [
+    "Çek Cumhuriyeti"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1191069-louis-buffon/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/1191069-louis-buffon/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 58,
+      "uzun_pas": 57,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 66,
+      "dripling": 74,
+      "calim": 56,
+      "sut": 74,
+      "bitiricilik": 69,
+      "ortalar": 56,
+      "kafa_vurusu": 71,
+      "top_kapma": 47,
+      "markaj": 44,
+      "duran_top": 59,
+      "korner": 64,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 59,
+      "dayaniklilik": 59,
+      "guc": 72,
+      "mucadele_gucu": 67,
+      "denge": 68,
+      "esneklik": 62,
+      "ceviklik": 61,
+      "ziplama": 69,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 57,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 64,
+      "oyun_gorusu": 61,
+      "karar_alma": 67,
+      "kararlilik": 68,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 57,
+      "liderlik": 56,
+      "caliskanlik": 61,
+      "agresiflik": 58,
+      "cesaret": 56,
+      "onsezi": 67,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 66
+    }
+  }
+}

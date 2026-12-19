@@ -1,0 +1,98 @@
+{
+  "id": 811242,
+  "transfermarkt_id": 811242,
+  "name": "Bruno Verrengia",
+  "slug": "bruno-verrengia",
+  "jersey_number": 26,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "22.09.2003",
+  "birth_date_iso": "2003-09-22",
+  "age": 23,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 650000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/811242-bruno-verrengia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/811242-bruno-verrengia/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 65,
+      "uzun_pas": 58,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 72,
+      "dripling": 53,
+      "calim": 52,
+      "sut": 61,
+      "bitiricilik": 45,
+      "ortalar": 48,
+      "kafa_vurusu": 77,
+      "top_kapma": 76,
+      "markaj": 66,
+      "duran_top": 68,
+      "korner": 53,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 56,
+      "dayaniklilik": 74,
+      "guc": 75,
+      "mucadele_gucu": 62,
+      "denge": 68,
+      "esneklik": 64,
+      "ceviklik": 55,
+      "ziplama": 72,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 58,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 64,
+      "oyun_gorusu": 64,
+      "karar_alma": 64,
+      "kararlilik": 67,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 68,
+      "liderlik": 60,
+      "caliskanlik": 64,
+      "agresiflik": 64,
+      "cesaret": 62,
+      "onsezi": 68,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 63
+    }
+  }
+}

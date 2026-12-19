@@ -1,0 +1,98 @@
+{
+  "id": 315850,
+  "transfermarkt_id": 315850,
+  "name": "Marco Tumminello",
+  "slug": "marco-tumminello",
+  "jersey_number": 93,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "06.11.1998",
+  "birth_date_iso": "1998-11-06",
+  "age": 28,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/315850-marco-tumminello/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/315850-marco-tumminello/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 63,
+      "uzun_pas": 73,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 76,
+      "dripling": 74,
+      "calim": 62,
+      "sut": 81,
+      "bitiricilik": 75,
+      "ortalar": 60,
+      "kafa_vurusu": 74,
+      "top_kapma": 56,
+      "markaj": 54,
+      "duran_top": 69,
+      "korner": 67,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 67,
+      "dayaniklilik": 66,
+      "guc": 76,
+      "mucadele_gucu": 69,
+      "denge": 74,
+      "esneklik": 73,
+      "ceviklik": 72,
+      "ziplama": 71,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 64,
+      "oyun_gorusu": 66,
+      "karar_alma": 74,
+      "kararlilik": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 65,
+      "liderlik": 65,
+      "caliskanlik": 70,
+      "agresiflik": 59,
+      "cesaret": 68,
+      "onsezi": 69,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 64
+    }
+  }
+}

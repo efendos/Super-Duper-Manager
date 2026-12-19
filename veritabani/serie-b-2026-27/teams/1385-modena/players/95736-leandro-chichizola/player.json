@@ -1,0 +1,76 @@
+{
+  "id": 95736,
+  "transfermarkt_id": 95736,
+  "name": "Leandro Chichizola",
+  "slug": "leandro-chichizola",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "27.03.1990",
+  "birth_date_iso": "1990-03-27",
+  "age": 36,
+  "height_cm": 185,
+  "nationality": "Arjantin",
+  "nationalities": [
+    "Arjantin"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 225000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/95736-leandro-chichizola/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/95736-leandro-chichizola/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 75,
+      "top_tutma": 81,
+      "refleks_kurtaris": 77,
+      "cizgi_kurtarisi": 69,
+      "ortalar_hakimiyeti": 79,
+      "pas": 59,
+      "top_kontrolu": 60,
+      "uzun_pas": 69
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "dayaniklilik": 71,
+      "guc": 67,
+      "mucadele_gucu": 75,
+      "esneklik": 80,
+      "ceviklik": 80,
+      "ziplama": 72,
+      "hava_topu_gucu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 81,
+      "konsantrasyon": 74,
+      "karar_alma": 69,
+      "sogukkanlilik": 73,
+      "liderlik": 58,
+      "cesaret": 65
+    }
+  }
+}

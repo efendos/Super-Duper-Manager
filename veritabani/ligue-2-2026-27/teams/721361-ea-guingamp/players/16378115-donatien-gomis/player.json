@@ -1,0 +1,194 @@
+{
+  "id": 16378115,
+  "transfermarkt_id": null,
+  "name": "Donatien Gomis",
+  "slug": "donatien-gomis",
+  "jersey_number": 7,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "07.11.1994",
+  "birth_date_iso": "1994-11-07",
+  "age": 32,
+  "height_cm": 188,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "EA Guingamp",
+  "joined": null,
+  "joined_from": "US Concarneau",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2020000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p271050.png?padding=0.7",
+  "photo_file": "players/16378115-donatien-gomis/photo.webp",
+  "photo_path": "teams/721361-ea-guingamp/players/16378115-donatien-gomis/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Donatien_Gomis",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 55,
+      "ara_pas": 50,
+      "sut": 36,
+      "bitiricilik": 30,
+      "kafa_vurusu": 77,
+      "vole": 29,
+      "dripling": 36,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 65,
+      "calim": 36,
+      "top_kapma": 76,
+      "markaj": 73,
+      "ortalar": 37,
+      "duran_top": 25,
+      "korner": 34,
+      "penalti": 37
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 64,
+      "patlayici_guc": 72,
+      "dayaniklilik": 79,
+      "guc": 89,
+      "ziplama": 87,
+      "ceviklik": 36,
+      "denge": 46,
+      "reaksiyon": 53,
+      "esneklik": 41,
+      "koordinasyon": 39,
+      "hava_topu_gucu": 88,
+      "toparlanma": 79,
+      "sprint_dayanikliligi": 79,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 87,
+      "vucut_kontrolu": 46
+    },
+    "mental": {
+      "pozisyon_alma": 25,
+      "oyun_gorusu": 31,
+      "karar_alma": 58,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 58,
+      "agresiflik": 62,
+      "liderlik": 68,
+      "calisma_azmi": 79,
+      "cesaret": 66,
+      "takim_oyunu": 50,
+      "tutarlilik": 58,
+      "saha_okuma": 52,
+      "kararlilik": 53,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 58,
+      "caliskanlik": 79,
+      "onsezi": 38
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hassas Kafa",
+        "ea_playstyle": "Precision Header",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 76,
+    "uyum": 69,
+    "baski_direnci": 46,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16378115-donatien-gomis"
+}

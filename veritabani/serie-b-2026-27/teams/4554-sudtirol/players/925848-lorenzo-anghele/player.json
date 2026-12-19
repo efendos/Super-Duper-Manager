@@ -1,0 +1,100 @@
+{
+  "id": 925848,
+  "transfermarkt_id": 925848,
+  "name": "Lorenzo Anghelè",
+  "slug": "lorenzo-anghele",
+  "jersey_number": 17,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "26.02.2005",
+  "birth_date_iso": "2005-02-26",
+  "age": 21,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Juventus B",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/925848-lorenzo-anghele/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/925848-lorenzo-anghele/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 71,
+      "uzun_pas": 66,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 64,
+      "dripling": 76,
+      "calim": 58,
+      "sut": 73,
+      "bitiricilik": 68,
+      "ortalar": 57,
+      "kafa_vurusu": 63,
+      "top_kapma": 54,
+      "markaj": 54,
+      "duran_top": 62,
+      "korner": 69,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 68,
+      "dayaniklilik": 77,
+      "guc": 74,
+      "mucadele_gucu": 73,
+      "denge": 66,
+      "esneklik": 64,
+      "ceviklik": 71,
+      "ziplama": 75,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 67,
+      "oyun_gorusu": 74,
+      "karar_alma": 66,
+      "kararlilik": 71,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 70,
+      "liderlik": 61,
+      "caliskanlik": 67,
+      "agresiflik": 68,
+      "cesaret": 71,
+      "onsezi": 76,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 68
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 821038,
+  "transfermarkt_id": 821038,
+  "name": "Stefano Di Mario",
+  "slug": "stefano-di-mario",
+  "jersey_number": 26,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "17.10.2004",
+  "birth_date_iso": "2004-10-17",
+  "age": 22,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/821038-stefano-di-mario/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/821038-stefano-di-mario/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 84,
+      "uzun_pas": 78,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 75,
+      "dripling": 73,
+      "calim": 62,
+      "sut": 72,
+      "bitiricilik": 62,
+      "ortalar": 64,
+      "kafa_vurusu": 63,
+      "top_kapma": 62,
+      "markaj": 63,
+      "duran_top": 76,
+      "korner": 67,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 77,
+      "dayaniklilik": 78,
+      "guc": 69,
+      "mucadele_gucu": 68,
+      "denge": 71,
+      "esneklik": 75,
+      "ceviklik": 72,
+      "ziplama": 73,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 83,
+      "sprint_dayanikliligi": 81,
+      "toparlanma": 79
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 73,
+      "oyun_gorusu": 79,
+      "karar_alma": 68,
+      "kararlilik": 83,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 82,
+      "liderlik": 69,
+      "caliskanlik": 78,
+      "agresiflik": 65,
+      "cesaret": 75,
+      "onsezi": 68,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 80
+    }
+  }
+}

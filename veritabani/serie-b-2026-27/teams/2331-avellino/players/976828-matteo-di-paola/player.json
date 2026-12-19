@@ -1,0 +1,98 @@
+{
+  "id": 976828,
+  "transfermarkt_id": 976828,
+  "name": "Matteo Di Paola",
+  "slug": "matteo-di-paola",
+  "jersey_number": 17,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "24.05.2005",
+  "birth_date_iso": "2005-05-24",
+  "age": 21,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 50000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/976828-matteo-di-paola/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/976828-matteo-di-paola/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 49,
+      "uzun_pas": 65,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 65,
+      "dripling": 60,
+      "calim": 66,
+      "sut": 43,
+      "bitiricilik": 41,
+      "ortalar": 62,
+      "kafa_vurusu": 61,
+      "top_kapma": 73,
+      "markaj": 69,
+      "duran_top": 62,
+      "korner": 60,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 60,
+      "dayaniklilik": 68,
+      "guc": 49,
+      "mucadele_gucu": 67,
+      "denge": 61,
+      "esneklik": 53,
+      "ceviklik": 59,
+      "ziplama": 61,
+      "hava_mucadelesi": 51,
+      "vucut_kontrolu": 55,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 52,
+      "oyun_gorusu": 54,
+      "karar_alma": 65,
+      "kararlilik": 56,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 64,
+      "liderlik": 55,
+      "caliskanlik": 59,
+      "agresiflik": 61,
+      "cesaret": 59,
+      "onsezi": 65,
+      "takim_oyunu": 57,
+      "baski_yonetimi": 58
+    }
+  }
+}

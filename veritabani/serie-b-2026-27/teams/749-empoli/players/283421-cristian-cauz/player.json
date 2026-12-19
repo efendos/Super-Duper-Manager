@@ -1,0 +1,98 @@
+{
+  "id": 283421,
+  "transfermarkt_id": 283421,
+  "name": "Cristian Cauz",
+  "slug": "cristian-cauz",
+  "jersey_number": 33,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "15.08.1996",
+  "birth_date_iso": "1996-08-15",
+  "age": 30,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/283421-cristian-cauz/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/283421-cristian-cauz/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 58,
+      "uzun_pas": 62,
+      "top_kontrolu": 53,
+      "ilk_dokunus": 60,
+      "dripling": 59,
+      "calim": 54,
+      "sut": 45,
+      "bitiricilik": 53,
+      "ortalar": 44,
+      "kafa_vurusu": 71,
+      "top_kapma": 70,
+      "markaj": 68,
+      "duran_top": 53,
+      "korner": 62,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 53,
+      "hizlanma": 64,
+      "dayaniklilik": 66,
+      "guc": 67,
+      "mucadele_gucu": 68,
+      "denge": 66,
+      "esneklik": 66,
+      "ceviklik": 52,
+      "ziplama": 70,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 56,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 57,
+      "toparlanma": 57
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 66,
+      "oyun_gorusu": 64,
+      "karar_alma": 54,
+      "kararlilik": 67,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 68,
+      "liderlik": 63,
+      "caliskanlik": 67,
+      "agresiflik": 61,
+      "cesaret": 69,
+      "onsezi": 56,
+      "takim_oyunu": 59,
+      "baski_yonetimi": 58
+    }
+  }
+}

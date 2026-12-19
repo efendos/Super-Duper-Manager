@@ -1,0 +1,98 @@
+{
+  "id": 1004950,
+  "transfermarkt_id": 1004950,
+  "name": "Joris Manquant",
+  "slug": "joris-manquant",
+  "jersey_number": 18,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "20.10.2005",
+  "birth_date_iso": "2005-10-20",
+  "age": 21,
+  "height_cm": 190,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/1004950-joris-manquant/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/1004950-joris-manquant/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 59,
+      "uzun_pas": 59,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 70,
+      "dripling": 74,
+      "calim": 58,
+      "sut": 65,
+      "bitiricilik": 76,
+      "ortalar": 53,
+      "kafa_vurusu": 67,
+      "top_kapma": 56,
+      "markaj": 46,
+      "duran_top": 56,
+      "korner": 52,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 64,
+      "dayaniklilik": 65,
+      "guc": 63,
+      "mucadele_gucu": 64,
+      "denge": 63,
+      "esneklik": 67,
+      "ceviklik": 55,
+      "ziplama": 64,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 61,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 68,
+      "oyun_gorusu": 52,
+      "karar_alma": 64,
+      "kararlilik": 60,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 59,
+      "liderlik": 57,
+      "caliskanlik": 61,
+      "agresiflik": 51,
+      "cesaret": 58,
+      "onsezi": 63,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 62
+    }
+  }
+}

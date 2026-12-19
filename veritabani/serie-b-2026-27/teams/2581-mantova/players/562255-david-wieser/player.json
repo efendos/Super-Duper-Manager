@@ -1,0 +1,98 @@
+{
+  "id": 562255,
+  "transfermarkt_id": 562255,
+  "name": "David Wieser",
+  "slug": "david-wieser",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "13.02.2002",
+  "birth_date_iso": "2002-02-13",
+  "age": 24,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/562255-david-wieser/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/562255-david-wieser/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 77,
+      "uzun_pas": 64,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 66,
+      "dripling": 66,
+      "calim": 61,
+      "sut": 62,
+      "bitiricilik": 56,
+      "ortalar": 60,
+      "kafa_vurusu": 61,
+      "top_kapma": 60,
+      "markaj": 50,
+      "duran_top": 66,
+      "korner": 61,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 73,
+      "dayaniklilik": 70,
+      "guc": 72,
+      "mucadele_gucu": 61,
+      "denge": 64,
+      "esneklik": 71,
+      "ceviklik": 73,
+      "ziplama": 71,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 74,
+      "oyun_gorusu": 72,
+      "karar_alma": 70,
+      "kararlilik": 66,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 73,
+      "liderlik": 64,
+      "caliskanlik": 68,
+      "agresiflik": 62,
+      "cesaret": 68,
+      "onsezi": 62,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 70
+    }
+  }
+}

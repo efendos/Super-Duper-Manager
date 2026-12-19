@@ -1,0 +1,287 @@
+{
+ "league": "Ligue 1",
+ "country": "Fransa",
+ "season": "2026-27",
+ "data_source": "fr.wikipedia kadro tabloları (Feff) + Vikipedi oyuncu infobox'ları + DNCG/Sportune bütçeleri; OVR/MV analist kalibrasyonu (SL eğrisi)",
+ "data_retrieved_at": "2026-11-30",
+ "teams_count": 18,
+ "players_count": 512,
+ "player_stats": {
+  "total": 51,
+  "categories": [
+   "teknik",
+   "fiziksel",
+   "mental"
+  ],
+  "per_category": 17,
+  "templates": [
+   "outfield",
+   "goalkeeper"
+  ],
+  "values": "dolduruldu — 1-99 tam sayı (saha 51 + kaleci 50; 26.052 değer. null yok)",
+  "schema_file": "stats_schema.json",
+  "generation": {
+   "method": "SL-kalibrasyonlu arketip motoru: Süper Lig 2026-27 paketinin 540 oyuncusundan ölçülen rol-bazlı gerçek stat sapmaları (sl_offsets) + yaş/boy eğrisi + deterministik md5 tohumlu gürültü; rol ağırlıklı OVR uzlaştırması ve üst uç sıkıştırma Serie A paketiyle aynıdır",
+   "individualization": "yaş eğrisi (≤20 fiziksel +2 / mental −5; 30+ fiziksel −3, 33+ −6), boy düzeltmeleri (≤172 cm ve ≥194 cm), deterministik oyuncu-kimliği gürültüsü (md5 tohumlu)",
+   "ovr_reconciliation": "rol ağırlıklı ortalama OVR çapasına ağırlık-orantılı oturtulur; ardından üst uç sıkıştırması (teknik/fiziksel soft 90 → hard 92, mental soft 87 → hard 90)",
+   "character_stats": "agresiflik/liderlik/cesaret OVR'den bağımsız mutlak tabanda (rol primleri + yaş etkisi; 84 sert kelepçe)",
+   "analist_kalibrasyonu": "Tüm kadrolar tek tek analist denetiminden geçirildi (AN tablosu): her oyuncunun OVR'si futbol bilgisine göre ayrı ayrı atandı; L1 güç dengesi (PSG ~77 → Troyes ~59) bütçe orantısıyla (DNCG) hizalandı"
+  },
+  "note_gk": "kaleci şablonunda 50 stat (16 teknik); kaleci hız/hızlanma lig bandı ~30-55"
+ },
+ "positions_and_ovr": {
+  "method": "OVR ve statlar EA SPORTS FC 27 resmi player ratings'ına sabitlendi (ea.com ratings veritabanı, sayfalı resmi tablo): eşleşen oyuncularda OVR + ~30 özellik + playstyle rozetleri doğrudan EA değerlerinden alındı (EA kulüp ataması ile Vikipedi kadro kulübü birebir eşleşme şartıyla; ~%90 kapsama, EA'de olmayan akademi/gençlerde analist EXPLICIT/auto katmanı korunur). Transfermarkt/FotMob/FMInside/SoFIFA bu ortamdan erişilemedi (bot koruması) — FM26 verisi ölçülemedi",
+  "ovr_scale": "40-99 (EA FC 27 değerleri: L1 üst bandı 88-91, PSG ort ~79)",
+  "mv_conversion": "MV ↔ OVR medyan eğrisi SL paketinin 540 oyuncusundan öğrenildi: log(MV) = 3.124212 + 0.119340·OVR + 0.000576·OVR² (yaş-medyan düzlemi); MV yeni OVR'a göre eğriden türetildi",
+  "sources_note": "Mevki detayları Vikipedi infobox pozisyon alanları + analist bilgisi; oynanabilir mevkiler tek kaynaklı sıralama; playstyle rozetleri EA FC 27 resmi"
+ },
+ "potential": {
+  "method": "MV tavanı + yaş faktörü: potential = OVR + (MV eğrisi tavanı − OVR) × yaş_faktörü",
+  "age_factors": "≤21 %100, 22-23 %80, 24-25 %55, 26-27 %35, 28-29 %15, 30+ %5 (kalecilerde +4 yıl)",
+  "constraints": "potential ≥ OVR; büyüme ≤ +14; potential ≤ 94; 33+ yaşta (kalecide 37+) potential = OVR"
+ },
+ "playstyles_and_roles": {
+  "playstyles": "EA FC 27 resmi playstyle rozetleri (EA'de olmayan oyuncularda SL stat eşiği çıkarımı, en fazla 5 rozet). fc_abilities weak_foot/skill_moves yıldızları EA verisidir (EA olmayanlarda analist tahmini)",
+  "specialist_roles": "FM rol taksonomisi (24 rol) — her rol için tanımlı stat setinin oyuncu statlarıyla ağırlıklı ortalaması uyum yüzdesi verir; oynanabilir mevkilerle filtrelenir, ilk 3 liste"
+ },
+ "hidden_attributes": {
+  "key": "gizli_statlar",
+  "count": 4,
+  "stats": [
+   "profesyonellik",
+   "uyum",
+   "baski_direnci",
+   "sadakat"
+  ],
+  "scale": "1-99 (FM 1-20 × 5)"
+ },
+ "budgets": {
+  "source": "DNCG 2026-27 kulüp bütçeleri (Sportune/20minutes.fr derlemesi; Aralık 2026)",
+  "unit": "milyon €",
+  "total": 2298,
+  "median": 87.5,
+  "note": "PSG tek başına 18 kulübün toplam bütçesinin ~%39'una sahip; bu orantı kadro OVR ve piyasa değerlerine yansıtıldı (PSG kadro MV ~1,0 milyar €, Troyes ~35 milyon €)",
+  "teams": {
+   "Paris Saint-Germain": 900,
+   "Marseille": 185,
+   "Rennes": 130,
+   "Paris FC": 130,
+   "Monaco": 125,
+   "Lyon": 110,
+   "Lille": 110,
+   "Lens": 100,
+   "Strasbourg": 100,
+   "Toulouse": 75,
+   "Nice": 60,
+   "Lorient": 60,
+   "Auxerre": 50,
+   "Brest": 40,
+   "Troyes": 40,
+   "Angers": 30,
+   "Le Havre": 28,
+   "Le Mans": 25
+  }
+ },
+ "teams": [
+  {
+   "id": 583,
+   "name": "Paris Saint-Germain",
+   "slug": "paris-saint-germain",
+   "folder": "teams/583-paris-saint-germain",
+   "squad_size": 28,
+   "ovr_average": 79.2,
+   "potential_average": 81.1,
+   "budget_million_eur": 900,
+   "logo": "teams/583-paris-saint-germain/logo.png"
+  },
+  {
+   "id": 242,
+   "name": "Marseille",
+   "slug": "olympique-marseille",
+   "folder": "teams/242-olympique-marseille",
+   "squad_size": 25,
+   "ovr_average": 72.0,
+   "potential_average": 73.0,
+   "budget_million_eur": 185,
+   "logo": "teams/242-olympique-marseille/logo.png"
+  },
+  {
+   "id": 170,
+   "name": "Monaco",
+   "slug": "as-monaco",
+   "folder": "teams/170-as-monaco",
+   "squad_size": 30,
+   "ovr_average": 71.4,
+   "potential_average": 73.2,
+   "budget_million_eur": 125,
+   "logo": "teams/170-as-monaco/logo.png"
+  },
+  {
+   "id": 143,
+   "name": "Lyon",
+   "slug": "olympique-lyonnais",
+   "folder": "teams/143-olympique-lyonnais",
+   "squad_size": 29,
+   "ovr_average": 73.0,
+   "potential_average": 73.1,
+   "budget_million_eur": 110,
+   "logo": "teams/143-olympique-lyonnais/logo.png"
+  },
+  {
+   "id": 191,
+   "name": "Lille",
+   "slug": "losc-lille",
+   "folder": "teams/191-losc-lille",
+   "squad_size": 26,
+   "ovr_average": 72.7,
+   "potential_average": 74.2,
+   "budget_million_eur": 110,
+   "logo": "teams/191-losc-lille/logo.png"
+  },
+  {
+   "id": 245,
+   "name": "Rennes",
+   "slug": "stade-rennais",
+   "folder": "teams/245-stade-rennais",
+   "squad_size": 26,
+   "ovr_average": 72.7,
+   "potential_average": 74.1,
+   "budget_million_eur": 130,
+   "logo": "teams/245-stade-rennais/logo.png"
+  },
+  {
+   "id": 7949,
+   "name": "Paris FC",
+   "slug": "paris-fc",
+   "folder": "teams/7949-paris-fc",
+   "squad_size": 30,
+   "ovr_average": 70.4,
+   "potential_average": 72.2,
+   "budget_million_eur": 130,
+   "logo": "teams/7949-paris-fc/logo.png"
+  },
+  {
+   "id": 655,
+   "name": "Nice",
+   "slug": "ogc-nice",
+   "folder": "teams/655-ogc-nice",
+   "squad_size": 29,
+   "ovr_average": 69.9,
+   "potential_average": 71.0,
+   "budget_million_eur": 60,
+   "logo": "teams/655-ogc-nice/logo.png"
+  },
+  {
+   "id": 196,
+   "name": "Lens",
+   "slug": "rc-lens",
+   "folder": "teams/196-rc-lens",
+   "squad_size": 29,
+   "ovr_average": 72.5,
+   "potential_average": 73.4,
+   "budget_million_eur": 100,
+   "logo": "teams/196-rc-lens/logo.png"
+  },
+  {
+   "id": 1254,
+   "name": "Strasbourg",
+   "slug": "rc-strasbourg-alsace",
+   "folder": "teams/1254-rc-strasbourg-alsace",
+   "squad_size": 32,
+   "ovr_average": 69.0,
+   "potential_average": 71.8,
+   "budget_million_eur": 100,
+   "logo": "teams/1254-rc-strasbourg-alsace/logo.png"
+  },
+  {
+   "id": 219,
+   "name": "Toulouse",
+   "slug": "toulouse-fc",
+   "folder": "teams/219-toulouse-fc",
+   "squad_size": 32,
+   "ovr_average": 66.9,
+   "potential_average": 68.6,
+   "budget_million_eur": 75,
+   "logo": "teams/219-toulouse-fc/logo.png"
+  },
+  {
+   "id": 343,
+   "name": "Auxerre",
+   "slug": "aj-auxerre",
+   "folder": "teams/343-aj-auxerre",
+   "squad_size": 37,
+   "ovr_average": 65.4,
+   "potential_average": 67.2,
+   "budget_million_eur": 50,
+   "logo": "teams/343-aj-auxerre/logo.png"
+  },
+  {
+   "id": 240,
+   "name": "Brest",
+   "slug": "stade-brestois-29",
+   "folder": "teams/240-stade-brestois-29",
+   "squad_size": 26,
+   "ovr_average": 68.0,
+   "potential_average": 71.4,
+   "budget_million_eur": 40,
+   "logo": "teams/240-stade-brestois-29/logo.png"
+  },
+  {
+   "id": 1130,
+   "name": "Lorient",
+   "slug": "fc-lorient",
+   "folder": "teams/1130-fc-lorient",
+   "squad_size": 26,
+   "ovr_average": 68.9,
+   "potential_average": 70.8,
+   "budget_million_eur": 60,
+   "logo": "teams/1130-fc-lorient/logo.png"
+  },
+  {
+   "id": 528,
+   "name": "Le Havre",
+   "slug": "le-havre-ac",
+   "folder": "teams/528-le-havre-ac",
+   "squad_size": 28,
+   "ovr_average": 67.1,
+   "potential_average": 68.4,
+   "budget_million_eur": 28,
+   "logo": "teams/528-le-havre-ac/logo.png"
+  },
+  {
+   "id": 423,
+   "name": "Angers",
+   "slug": "angers-sco",
+   "folder": "teams/423-angers-sco",
+   "squad_size": 25,
+   "ovr_average": 68.4,
+   "potential_average": 70.0,
+   "budget_million_eur": 30,
+   "logo": "teams/423-angers-sco/logo.png"
+  },
+  {
+   "id": 678,
+   "name": "Le Mans",
+   "slug": "le-mans-fc",
+   "folder": "teams/678-le-mans-fc",
+   "squad_size": 28,
+   "ovr_average": 67.0,
+   "potential_average": 67.4,
+   "budget_million_eur": 25,
+   "logo": "teams/678-le-mans-fc/logo.png"
+  },
+  {
+   "id": 377,
+   "name": "Troyes",
+   "slug": "estac-troyes",
+   "folder": "teams/377-estac-troyes",
+   "squad_size": 26,
+   "ovr_average": 66.3,
+   "potential_average": 66.5,
+   "budget_million_eur": 40,
+   "logo": "teams/377-estac-troyes/logo.png"
+  }
+ ],
+ "transfer_notu": "Kadro listeleri fr.wikipedia kulüp sayfalarındaki 'Effectif professionnel actuel' tablolarından alınmıştır (14 Aralık 2026 itibarıyla güncel); kiralık oyuncular ana kulüp kadro listesinde yer almaz, kiralık gidenler team.json → loaned_out_players içinde listelenir. Katılım tarihleri sözleşme yılından türetilmiştir (01.07.<başlangıç>); bonservis bilgileri kaynakta yayınlanmadığından null bırakılmıştır.",
+ "logo": "logo.png"
+}

@@ -1,0 +1,120 @@
+{
+  "id": 528,
+  "transfermarkt_id": 528,
+  "name": "Le Havre",
+  "tm_full_name": "Le Havre AC",
+  "slug": "le-havre-ac",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/e/e6/Logo_Havre_AC_2012.svg/60px-Logo_Havre_AC_2012.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 28,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 6,
+    "bek": 4,
+    "orta_saha": 7,
+    "kanat": 3,
+    "forvet": 5,
+    "kiralik_oyuncu": 1,
+    "yabanci_uyruklu": 15
+  },
+  "ovr_summary": {
+    "average": 69.5,
+    "top_players": [
+      {
+        "name": "Ayumu Seko",
+        "ovr": 76,
+        "position": "Stoper"
+      },
+      {
+        "name": "Rassoul Ndiaye",
+        "ovr": 76,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Lionel Mpasi",
+        "ovr": 75,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Vincent Sasso",
+        "ovr": 75,
+        "position": "Stoper"
+      },
+      {
+        "name": "Elias Jelert",
+        "ovr": 74,
+        "position": "Sağ Bek"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 70.8,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Rayan Fofana",
+        "ovr": 61,
+        "potential": 74,
+        "growth": 13
+      },
+      {
+        "name": "Lamine N'Diaye",
+        "ovr": 61,
+        "potential": 73,
+        "growth": 12
+      },
+      {
+        "name": "Élysée Logbo",
+        "ovr": 58,
+        "potential": 68,
+        "growth": 10
+      }
+    ]
+  },
+  "budget_million_eur": 28,
+  "loaned_out_players": [
+    {
+      "name": "Noam Obougou",
+      "player_id": 913032,
+      "to_club": "AS Nancy-Lorraine",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Le_Havre_Athletic_Club_(football)",
+  "player_ids": [
+    15673731,
+    14777787,
+    13182725,
+    11701039,
+    14990292,
+    14622611,
+    3377632,
+    13733002,
+    5520350,
+    968834,
+    971284,
+    15585291,
+    14921597,
+    14398599,
+    17756820,
+    915438,
+    16523386,
+    15673729,
+    17734439,
+    12729229,
+    13054509,
+    15542784,
+    15675783,
+    5790530,
+    17380374,
+    17523420,
+    17098717,
+    15831831
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "528-le-havre-ac"
+}

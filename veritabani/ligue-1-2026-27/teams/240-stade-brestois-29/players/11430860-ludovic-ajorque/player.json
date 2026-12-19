@@ -1,0 +1,228 @@
+{
+  "id": 11430860,
+  "transfermarkt_id": null,
+  "name": "Ludovic Ajorque",
+  "slug": "ludovic-ajorque",
+  "jersey_number": 19,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "25.02.1994",
+  "birth_date_iso": "1994-02-25",
+  "age": 32,
+  "height_cm": 196,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "FSV Mayence",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 6830000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p219733.png?padding=0.7",
+  "photo_file": "players/11430860-ludovic-ajorque/photo.webp",
+  "photo_path": "teams/240-stade-brestois-29/players/11430860-ludovic-ajorque/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ludovic_Ajorque",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 78,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 49,
+      "ara_pas": 73,
+      "sut": 79,
+      "bitiricilik": 80,
+      "kafa_vurusu": 82,
+      "vole": 80,
+      "dripling": 70,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 77,
+      "calim": 59,
+      "top_kapma": 46,
+      "markaj": 44,
+      "ortalar": 51,
+      "duran_top": 52,
+      "korner": 55,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 51,
+      "patlayici_guc": 63,
+      "dayaniklilik": 72,
+      "guc": 95,
+      "ziplama": 80,
+      "ceviklik": 47,
+      "denge": 34,
+      "reaksiyon": 79,
+      "esneklik": 41,
+      "koordinasyon": 50,
+      "hava_topu_gucu": 87,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 72,
+      "mucadele_gucu": 89,
+      "hava_mucadelesi": 80,
+      "vucut_kontrolu": 34
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "oyun_gorusu": 75,
+      "karar_alma": 83,
+      "konsantrasyon": 83,
+      "sogukkanlilik": 83,
+      "agresiflik": 83,
+      "liderlik": 65,
+      "calisma_azmi": 72,
+      "cesaret": 64,
+      "takim_oyunu": 73,
+      "tutarlilik": 83,
+      "saha_okuma": 59,
+      "kararlilik": 79,
+      "bos_alan_bulma": 73,
+      "baski_yonetimi": 83,
+      "caliskanlik": 72,
+      "onsezi": 81
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 77 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 78,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hassas Kafa",
+        "ea_playstyle": "Precision Header",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yaratıcı",
+        "ea_playstyle": "Inventive",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaba Kuvvet",
+        "ea_playstyle": "Bruiser",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Zorlayıcı",
+        "ea_playstyle": "Enforcer",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 79,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 78,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 63,
+    "baski_direnci": 60,
+    "sadakat": 52,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "11430860-ludovic-ajorque"
+}

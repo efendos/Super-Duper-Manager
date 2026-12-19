@@ -1,0 +1,76 @@
+{
+  "id": 709986,
+  "transfermarkt_id": 709986,
+  "name": "Giacomo Toniolo",
+  "slug": "giacomo-toniolo",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "01.04.2004",
+  "birth_date_iso": "2004-04-01",
+  "age": 22,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 75000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/709986-giacomo-toniolo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/709986-giacomo-toniolo/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 79,
+      "top_tutma": 82,
+      "refleks_kurtaris": 70,
+      "cizgi_kurtarisi": 79,
+      "ortalar_hakimiyeti": 71,
+      "pas": 57,
+      "top_kontrolu": 61,
+      "uzun_pas": 69
+    },
+    "fiziksel": {
+      "hiz": 52,
+      "dayaniklilik": 67,
+      "guc": 65,
+      "mucadele_gucu": 78,
+      "esneklik": 76,
+      "ceviklik": 69,
+      "ziplama": 75,
+      "hava_topu_gucu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "konsantrasyon": 69,
+      "karar_alma": 73,
+      "sogukkanlilik": 76,
+      "liderlik": 51,
+      "cesaret": 61
+    }
+  }
+}

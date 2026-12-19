@@ -1,0 +1,100 @@
+{
+  "id": 721227,
+  "transfermarkt_id": 721227,
+  "name": "Luigi Cherubini",
+  "slug": "luigi-cherubini",
+  "jersey_number": 10,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "15.01.2004",
+  "birth_date_iso": "2004-01-15",
+  "age": 22,
+  "height_cm": 175,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AS Roma",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/721227-luigi-cherubini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/721227-luigi-cherubini/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 67,
+      "uzun_pas": 76,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 79,
+      "dripling": 74,
+      "calim": 82,
+      "sut": 73,
+      "bitiricilik": 72,
+      "ortalar": 73,
+      "kafa_vurusu": 70,
+      "top_kapma": 56,
+      "markaj": 53,
+      "duran_top": 74,
+      "korner": 70,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 86,
+      "hizlanma": 85,
+      "dayaniklilik": 79,
+      "guc": 73,
+      "mucadele_gucu": 64,
+      "denge": 75,
+      "esneklik": 79,
+      "ceviklik": 82,
+      "ziplama": 66,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 82
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 64,
+      "oyun_gorusu": 65,
+      "karar_alma": 72,
+      "kararlilik": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 66,
+      "liderlik": 71,
+      "caliskanlik": 72,
+      "agresiflik": 60,
+      "cesaret": 70,
+      "onsezi": 73,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 76
+    }
+  }
+}

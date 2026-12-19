@@ -1,0 +1,98 @@
+{
+  "id": 497312,
+  "transfermarkt_id": 497312,
+  "name": "Federico Artioli",
+  "slug": "federico-artioli",
+  "jersey_number": 80,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "12.06.2001",
+  "birth_date_iso": "2001-06-12",
+  "age": 25,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/497312-federico-artioli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/497312-federico-artioli/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 65,
+      "uzun_pas": 67,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 73,
+      "dripling": 65,
+      "calim": 59,
+      "sut": 57,
+      "bitiricilik": 50,
+      "ortalar": 65,
+      "kafa_vurusu": 59,
+      "top_kapma": 73,
+      "markaj": 77,
+      "duran_top": 62,
+      "korner": 62,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 73,
+      "dayaniklilik": 74,
+      "guc": 78,
+      "mucadele_gucu": 71,
+      "denge": 75,
+      "esneklik": 73,
+      "ceviklik": 70,
+      "ziplama": 63,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "saha_okuma": 65,
+      "oyun_gorusu": 65,
+      "karar_alma": 64,
+      "kararlilik": 71,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 62,
+      "liderlik": 62,
+      "caliskanlik": 75,
+      "agresiflik": 67,
+      "cesaret": 66,
+      "onsezi": 67,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 62
+    }
+  }
+}

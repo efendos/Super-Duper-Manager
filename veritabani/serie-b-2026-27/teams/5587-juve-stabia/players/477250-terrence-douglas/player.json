@@ -1,0 +1,98 @@
+{
+  "id": 477250,
+  "transfermarkt_id": 477250,
+  "name": "Terrence Douglas",
+  "slug": "terrence-douglas",
+  "jersey_number": 25,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "14.09.2001",
+  "birth_date_iso": "2001-09-14",
+  "age": 25,
+  "height_cm": 186,
+  "nationality": "Hollanda",
+  "nationalities": [
+    "Hollanda"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 325000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/477250-terrence-douglas/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/477250-terrence-douglas/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 56,
+      "uzun_pas": 66,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 63,
+      "dripling": 69,
+      "calim": 73,
+      "sut": 51,
+      "bitiricilik": 52,
+      "ortalar": 67,
+      "kafa_vurusu": 58,
+      "top_kapma": 76,
+      "markaj": 75,
+      "duran_top": 58,
+      "korner": 51,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 63,
+      "dayaniklilik": 72,
+      "guc": 52,
+      "mucadele_gucu": 71,
+      "denge": 64,
+      "esneklik": 69,
+      "ceviklik": 63,
+      "ziplama": 59,
+      "hava_mucadelesi": 51,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 61
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 55,
+      "oyun_gorusu": 55,
+      "karar_alma": 63,
+      "kararlilik": 65,
+      "konsantrasyon": 57,
+      "sogukkanlilik": 56,
+      "liderlik": 55,
+      "caliskanlik": 64,
+      "agresiflik": 69,
+      "cesaret": 64,
+      "onsezi": 69,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 62
+    }
+  }
+}

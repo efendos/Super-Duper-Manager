@@ -1,0 +1,184 @@
+{
+  "id": 909240,
+  "transfermarkt_id": null,
+  "name": "Héliohdino Tavares",
+  "slug": "heliohdino-tavares",
+  "jersey_number": 2,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "14.10.2004",
+  "birth_date_iso": "2004-10-14",
+  "age": 22,
+  "height_cm": null,
+  "birthplace": "Cape Verde",
+  "nationality": "Cape Verde",
+  "nationalities": [
+    "Cape Verde"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "AS Nancy-Lorraine",
+  "joined": null,
+  "joined_from": "EA Guingamp",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 100000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 60,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 50,
+      "uzun_pas": 36,
+      "ara_pas": 44,
+      "sut": 30,
+      "bitiricilik": 32,
+      "kafa_vurusu": 56,
+      "vole": 30,
+      "dripling": 51,
+      "top_kontrolu": 51,
+      "ilk_dokunus": 51,
+      "calim": 55,
+      "top_kapma": 61,
+      "markaj": 52,
+      "ortalar": 54,
+      "duran_top": 35,
+      "korner": 47,
+      "penalti": 40
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 67,
+      "patlayici_guc": 65,
+      "dayaniklilik": 61,
+      "guc": 61,
+      "ziplama": 61,
+      "ceviklik": 59,
+      "denge": 60,
+      "reaksiyon": 50,
+      "esneklik": 59,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 61,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 55,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 60
+    },
+    "mental": {
+      "pozisyon_alma": 48,
+      "oyun_gorusu": 38,
+      "karar_alma": 51,
+      "konsantrasyon": 51,
+      "sogukkanlilik": 51,
+      "agresiflik": 50,
+      "liderlik": 53,
+      "calisma_azmi": 61,
+      "cesaret": 63,
+      "takim_oyunu": 44,
+      "tutarlilik": 51,
+      "saha_okuma": 45,
+      "kararlilik": 50,
+      "bos_alan_bulma": 54,
+      "baski_yonetimi": 51,
+      "caliskanlik": 61,
+      "onsezi": 49
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 57 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 60,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 57,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 55,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 65,
+    "uyum": 72,
+    "baski_direnci": 48,
+    "sadakat": 78,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "909240-heliohdino-tavares"
+}

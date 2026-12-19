@@ -1,0 +1,100 @@
+{
+  "id": 887650,
+  "transfermarkt_id": 887650,
+  "name": "Francesco Gallea",
+  "slug": "francesco-gallea",
+  "jersey_number": 92,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "29.03.2005",
+  "birth_date_iso": "2005-03-29",
+  "age": 21,
+  "height_cm": 192,
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Cagliari Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/887650-francesco-gallea/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/887650-francesco-gallea/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 64,
+      "uzun_pas": 56,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 56,
+      "dripling": 63,
+      "calim": 58,
+      "sut": 50,
+      "bitiricilik": 45,
+      "ortalar": 55,
+      "kafa_vurusu": 63,
+      "top_kapma": 75,
+      "markaj": 75,
+      "duran_top": 55,
+      "korner": 55,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 52,
+      "dayaniklilik": 60,
+      "guc": 73,
+      "mucadele_gucu": 62,
+      "denge": 67,
+      "esneklik": 58,
+      "ceviklik": 59,
+      "ziplama": 69,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 57,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 65,
+      "oyun_gorusu": 54,
+      "karar_alma": 68,
+      "kararlilik": 58,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 70,
+      "liderlik": 62,
+      "caliskanlik": 63,
+      "agresiflik": 73,
+      "cesaret": 67,
+      "onsezi": 66,
+      "takim_oyunu": 58,
+      "baski_yonetimi": 59
+    }
+  }
+}

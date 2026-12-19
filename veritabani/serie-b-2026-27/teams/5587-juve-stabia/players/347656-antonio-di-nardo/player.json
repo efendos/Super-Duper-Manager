@@ -1,0 +1,98 @@
+{
+  "id": 347656,
+  "transfermarkt_id": 347656,
+  "name": "Antonio Di Nardo",
+  "slug": "antonio-di-nardo",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "30.09.1998",
+  "birth_date_iso": "1998-09-30",
+  "age": 28,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/347656-antonio-di-nardo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/347656-antonio-di-nardo/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 72,
+      "uzun_pas": 70,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 77,
+      "dripling": 75,
+      "calim": 67,
+      "sut": 78,
+      "bitiricilik": 82,
+      "ortalar": 62,
+      "kafa_vurusu": 84,
+      "top_kapma": 53,
+      "markaj": 57,
+      "duran_top": 74,
+      "korner": 74,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 77,
+      "dayaniklilik": 71,
+      "guc": 82,
+      "mucadele_gucu": 66,
+      "denge": 69,
+      "esneklik": 76,
+      "ceviklik": 68,
+      "ziplama": 81,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 81,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 75,
+      "oyun_gorusu": 77,
+      "karar_alma": 74,
+      "kararlilik": 70,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 68,
+      "liderlik": 64,
+      "caliskanlik": 70,
+      "agresiflik": 61,
+      "cesaret": 77,
+      "onsezi": 73,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 75
+    }
+  }
+}

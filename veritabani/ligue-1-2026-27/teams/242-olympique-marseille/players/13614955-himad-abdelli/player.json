@@ -1,0 +1,217 @@
+{
+  "id": 13614955,
+  "transfermarkt_id": null,
+  "name": "Himad Abdelli",
+  "slug": "himad-abdelli",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "17.11.1999",
+  "birth_date_iso": "1999-11-17",
+  "age": 27,
+  "height_cm": 185,
+  "birthplace": "Cezayir",
+  "nationality": "Cezayir",
+  "nationalities": [
+    "Cezayir"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique de Marseille",
+  "joined": null,
+  "joined_from": "Angers SCO",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 4450000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p246297.png?padding=0.7",
+  "photo_file": "players/13614955-himad-abdelli/photo.webp",
+  "photo_path": "teams/242-olympique-marseille/players/13614955-himad-abdelli/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Himad_Abdelli",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 79,
+      "uzun_pas": 75,
+      "ara_pas": 79,
+      "sut": 73,
+      "bitiricilik": 69,
+      "kafa_vurusu": 64,
+      "vole": 70,
+      "dripling": 80,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 79,
+      "calim": 76,
+      "top_kapma": 65,
+      "markaj": 55,
+      "ortalar": 74,
+      "duran_top": 72,
+      "korner": 75,
+      "penalti": 76
+    },
+    "fiziksel": {
+      "hiz": 55,
+      "hizlanma": 67,
+      "patlayici_guc": 61,
+      "dayaniklilik": 75,
+      "guc": 74,
+      "ziplama": 74,
+      "ceviklik": 72,
+      "denge": 62,
+      "reaksiyon": 76,
+      "esneklik": 67,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 74,
+      "toparlanma": 75,
+      "sprint_dayanikliligi": 75,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 62
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "oyun_gorusu": 80,
+      "karar_alma": 80,
+      "konsantrasyon": 80,
+      "sogukkanlilik": 80,
+      "agresiflik": 64,
+      "liderlik": 59,
+      "calisma_azmi": 75,
+      "cesaret": 54,
+      "takim_oyunu": 79,
+      "tutarlilik": 80,
+      "saha_okuma": 67,
+      "kararlilik": 76,
+      "bos_alan_bulma": 76,
+      "baski_yonetimi": 80,
+      "caliskanlik": 75,
+      "onsezi": 75
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Delici Pas",
+        "ea_playstyle": "Incisive Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yaratıcı",
+        "ea_playstyle": "Inventive",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "İlk Dokunuş",
+        "ea_playstyle": "First Touch",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 72,
+    "baski_direnci": 49,
+    "sadakat": 68,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13614955-himad-abdelli"
+}

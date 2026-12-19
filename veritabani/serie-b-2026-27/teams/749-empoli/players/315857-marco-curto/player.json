@@ -1,0 +1,98 @@
+{
+  "id": 315857,
+  "transfermarkt_id": 315857,
+  "name": "Marco Curto",
+  "slug": "marco-curto",
+  "jersey_number": 25,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "05.01.1999",
+  "birth_date_iso": "1999-01-05",
+  "age": 27,
+  "height_cm": 191,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/315857-marco-curto/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/315857-marco-curto/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 66,
+      "uzun_pas": 60,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 65,
+      "dripling": 67,
+      "calim": 53,
+      "sut": 59,
+      "bitiricilik": 58,
+      "ortalar": 49,
+      "kafa_vurusu": 72,
+      "top_kapma": 68,
+      "markaj": 78,
+      "duran_top": 57,
+      "korner": 59,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 68,
+      "dayaniklilik": 69,
+      "guc": 72,
+      "mucadele_gucu": 77,
+      "denge": 68,
+      "esneklik": 59,
+      "ceviklik": 59,
+      "ziplama": 66,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 63,
+      "oyun_gorusu": 68,
+      "karar_alma": 70,
+      "kararlilik": 73,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 66,
+      "liderlik": 68,
+      "caliskanlik": 72,
+      "agresiflik": 74,
+      "cesaret": 61,
+      "onsezi": 69,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 71
+    }
+  }
+}

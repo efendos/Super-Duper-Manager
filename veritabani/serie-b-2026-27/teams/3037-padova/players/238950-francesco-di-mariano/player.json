@@ -1,0 +1,98 @@
+{
+  "id": 238950,
+  "transfermarkt_id": 238950,
+  "name": "Francesco Di Mariano",
+  "slug": "francesco-di-mariano",
+  "jersey_number": 23,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "20.04.1996",
+  "birth_date_iso": "1996-04-20",
+  "age": 30,
+  "height_cm": 177,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/238950-francesco-di-mariano/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/238950-francesco-di-mariano/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 66,
+      "uzun_pas": 63,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 66,
+      "dripling": 68,
+      "calim": 65,
+      "sut": 78,
+      "bitiricilik": 72,
+      "ortalar": 76,
+      "kafa_vurusu": 65,
+      "top_kapma": 59,
+      "markaj": 48,
+      "duran_top": 64,
+      "korner": 66,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 65,
+      "dayaniklilik": 67,
+      "guc": 58,
+      "mucadele_gucu": 65,
+      "denge": 70,
+      "esneklik": 71,
+      "ceviklik": 70,
+      "ziplama": 66,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "saha_okuma": 70,
+      "oyun_gorusu": 59,
+      "karar_alma": 69,
+      "kararlilik": 60,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 68,
+      "liderlik": 61,
+      "caliskanlik": 68,
+      "agresiflik": 63,
+      "cesaret": 69,
+      "onsezi": 70,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 67
+    }
+  }
+}

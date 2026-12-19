@@ -1,0 +1,214 @@
+{
+  "id": 12303993,
+  "transfermarkt_id": null,
+  "name": "Mousa Al-Tamari",
+  "slug": "mousa-al-tamari",
+  "jersey_number": 11,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "10.06.1997",
+  "birth_date_iso": "1997-06-10",
+  "age": 29,
+  "height_cm": 176,
+  "birthplace": "Ürdün",
+  "nationality": "Ürdün",
+  "nationalities": [
+    "Ürdün"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade Rennais FC",
+  "joined": null,
+  "joined_from": "Montpellier HSC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 6750000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p259191.png?padding=0.7",
+  "photo_file": "players/12303993-mousa-al-tamari/photo.webp",
+  "photo_path": "teams/245-stade-rennais/players/12303993-mousa-al-tamari/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mousa_Al-Tamari",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 78,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 59,
+      "ara_pas": 71,
+      "sut": 72,
+      "bitiricilik": 72,
+      "kafa_vurusu": 40,
+      "vole": 82,
+      "dripling": 82,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 78,
+      "calim": 88,
+      "top_kapma": 61,
+      "markaj": 57,
+      "ortalar": 71,
+      "duran_top": 59,
+      "korner": 73,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 90,
+      "hizlanma": 89,
+      "patlayici_guc": 89,
+      "dayaniklilik": 81,
+      "guc": 68,
+      "ziplama": 68,
+      "ceviklik": 94,
+      "denge": 86,
+      "reaksiyon": 76,
+      "esneklik": 90,
+      "koordinasyon": 87,
+      "hava_topu_gucu": 68,
+      "toparlanma": 81,
+      "sprint_dayanikliligi": 81,
+      "mucadele_gucu": 67,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 86
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "oyun_gorusu": 73,
+      "karar_alma": 79,
+      "konsantrasyon": 79,
+      "sogukkanlilik": 79,
+      "agresiflik": 67,
+      "liderlik": 62,
+      "calisma_azmi": 81,
+      "cesaret": 56,
+      "takim_oyunu": 71,
+      "tutarlilik": 79,
+      "saha_okuma": 65,
+      "kararlilik": 76,
+      "bos_alan_bulma": 75,
+      "baski_yonetimi": 79,
+      "caliskanlik": 81,
+      "onsezi": 76
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 77 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 78,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Oyun Değiştirici",
+        "ea_playstyle": "Gamechanger",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 82,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 81,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 76,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 66,
+    "uyum": 72,
+    "baski_direnci": 65,
+    "sadakat": 56,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12303993-mousa-al-tamari"
+}

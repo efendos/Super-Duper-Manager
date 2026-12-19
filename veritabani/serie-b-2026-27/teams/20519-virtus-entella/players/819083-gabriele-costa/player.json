@@ -1,0 +1,98 @@
+{
+  "id": 819083,
+  "transfermarkt_id": 819083,
+  "name": "Gabriele Costa",
+  "slug": "gabriele-costa",
+  "jersey_number": 40,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "10.12.2004",
+  "birth_date_iso": "2004-12-10",
+  "age": 21,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 75000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/819083-gabriele-costa/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/819083-gabriele-costa/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 57,
+      "ara_pas": 67,
+      "uzun_pas": 66,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 57,
+      "dripling": 59,
+      "calim": 61,
+      "sut": 58,
+      "bitiricilik": 47,
+      "ortalar": 46,
+      "kafa_vurusu": 59,
+      "top_kapma": 52,
+      "markaj": 53,
+      "duran_top": 57,
+      "korner": 58,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 69,
+      "dayaniklilik": 60,
+      "guc": 65,
+      "mucadele_gucu": 54,
+      "denge": 61,
+      "esneklik": 68,
+      "ceviklik": 61,
+      "ziplama": 53,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 72,
+      "oyun_gorusu": 62,
+      "karar_alma": 70,
+      "kararlilik": 68,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 66,
+      "liderlik": 59,
+      "caliskanlik": 64,
+      "agresiflik": 48,
+      "cesaret": 60,
+      "onsezi": 61,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 59
+    }
+  }
+}

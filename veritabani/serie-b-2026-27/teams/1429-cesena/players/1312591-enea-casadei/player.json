@@ -1,0 +1,98 @@
+{
+  "id": 1312591,
+  "transfermarkt_id": 1312591,
+  "name": "Enea Casadei",
+  "slug": "enea-casadei",
+  "jersey_number": 76,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "03.02.2008",
+  "birth_date_iso": "2008-02-03",
+  "age": 18,
+  "height_cm": 175,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/1312591-enea-casadei/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/1312591-enea-casadei/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 67,
+      "uzun_pas": 56,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 65,
+      "dripling": 56,
+      "calim": 54,
+      "sut": 57,
+      "bitiricilik": 49,
+      "ortalar": 47,
+      "kafa_vurusu": 52,
+      "top_kapma": 51,
+      "markaj": 52,
+      "duran_top": 52,
+      "korner": 59,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 62,
+      "dayaniklilik": 63,
+      "guc": 65,
+      "mucadele_gucu": 62,
+      "denge": 65,
+      "esneklik": 57,
+      "ceviklik": 66,
+      "ziplama": 53,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 55,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 60,
+      "oyun_gorusu": 68,
+      "karar_alma": 58,
+      "kararlilik": 59,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 63,
+      "liderlik": 49,
+      "caliskanlik": 66,
+      "agresiflik": 54,
+      "cesaret": 56,
+      "onsezi": 67,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 65
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": 818882,
+  "transfermarkt_id": 818882,
+  "name": "Riccardo Stivanello",
+  "slug": "riccardo-stivanello",
+  "jersey_number": 4,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "24.04.2004",
+  "birth_date_iso": "2004-04-24",
+  "age": 22,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Bologna FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/818882-riccardo-stivanello/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/818882-riccardo-stivanello/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 65,
+      "uzun_pas": 64,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 72,
+      "dripling": 60,
+      "calim": 64,
+      "sut": 56,
+      "bitiricilik": 62,
+      "ortalar": 60,
+      "kafa_vurusu": 78,
+      "top_kapma": 82,
+      "markaj": 79,
+      "duran_top": 67,
+      "korner": 63,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 64,
+      "dayaniklilik": 75,
+      "guc": 74,
+      "mucadele_gucu": 80,
+      "denge": 72,
+      "esneklik": 74,
+      "ceviklik": 64,
+      "ziplama": 70,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 78,
+      "oyun_gorusu": 68,
+      "karar_alma": 78,
+      "kararlilik": 75,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 70,
+      "liderlik": 72,
+      "caliskanlik": 75,
+      "agresiflik": 68,
+      "cesaret": 71,
+      "onsezi": 71,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 70
+    }
+  }
+}

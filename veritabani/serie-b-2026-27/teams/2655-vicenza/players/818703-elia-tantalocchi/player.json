@@ -1,0 +1,76 @@
+{
+  "id": 818703,
+  "transfermarkt_id": 818703,
+  "name": "Elia Tantalocchi",
+  "slug": "elia-tantalocchi",
+  "jersey_number": 68,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "30.06.2004",
+  "birth_date_iso": "2004-06-30",
+  "age": 22,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/818703-elia-tantalocchi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/818703-elia-tantalocchi/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 84,
+      "top_tutma": 76,
+      "refleks_kurtaris": 81,
+      "cizgi_kurtarisi": 72,
+      "ortalar_hakimiyeti": 72,
+      "pas": 59,
+      "top_kontrolu": 58,
+      "uzun_pas": 66
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "dayaniklilik": 68,
+      "guc": 73,
+      "mucadele_gucu": 68,
+      "esneklik": 82,
+      "ceviklik": 75,
+      "ziplama": 85,
+      "hava_topu_gucu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "konsantrasyon": 84,
+      "karar_alma": 77,
+      "sogukkanlilik": 69,
+      "liderlik": 53,
+      "cesaret": 63
+    }
+  }
+}

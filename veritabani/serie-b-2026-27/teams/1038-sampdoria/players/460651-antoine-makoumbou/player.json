@@ -1,0 +1,100 @@
+{
+  "id": 460651,
+  "transfermarkt_id": 460651,
+  "name": "Antoine Makoumbou",
+  "slug": "antoine-makoumbou",
+  "jersey_number": 45,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "18.07.1998",
+  "birth_date_iso": "1998-07-18",
+  "age": 28,
+  "height_cm": 187,
+  "nationality": "Kongo",
+  "nationalities": [
+    "Kongo"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Samsunspor",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "atesli",
+  "photo_file": "players/460651-antoine-makoumbou/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/460651-antoine-makoumbou/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 68,
+      "uzun_pas": 68,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 69,
+      "dripling": 60,
+      "calim": 63,
+      "sut": 59,
+      "bitiricilik": 57,
+      "ortalar": 57,
+      "kafa_vurusu": 70,
+      "top_kapma": 82,
+      "markaj": 73,
+      "duran_top": 72,
+      "korner": 63,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 74,
+      "dayaniklilik": 73,
+      "guc": 76,
+      "mucadele_gucu": 81,
+      "denge": 69,
+      "esneklik": 71,
+      "ceviklik": 71,
+      "ziplama": 73,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 80,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 69,
+      "oyun_gorusu": 66,
+      "karar_alma": 76,
+      "kararlilik": 78,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 73,
+      "liderlik": 63,
+      "caliskanlik": 71,
+      "agresiflik": 70,
+      "cesaret": 74,
+      "onsezi": 68,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 79
+    }
+  }
+}

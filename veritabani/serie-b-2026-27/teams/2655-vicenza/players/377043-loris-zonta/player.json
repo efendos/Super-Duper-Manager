@@ -1,0 +1,98 @@
+{
+  "id": 377043,
+  "transfermarkt_id": 377043,
+  "name": "Loris Zonta",
+  "slug": "loris-zonta",
+  "jersey_number": 29,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "22.05.1997",
+  "birth_date_iso": "1997-05-22",
+  "age": 29,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/377043-loris-zonta/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/377043-loris-zonta/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 70,
+      "uzun_pas": 65,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 62,
+      "dripling": 68,
+      "calim": 53,
+      "sut": 55,
+      "bitiricilik": 53,
+      "ortalar": 58,
+      "kafa_vurusu": 67,
+      "top_kapma": 50,
+      "markaj": 50,
+      "duran_top": 61,
+      "korner": 62,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 74,
+      "dayaniklilik": 72,
+      "guc": 69,
+      "mucadele_gucu": 69,
+      "denge": 73,
+      "esneklik": 67,
+      "ceviklik": 70,
+      "ziplama": 59,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 71,
+      "oyun_gorusu": 77,
+      "karar_alma": 66,
+      "kararlilik": 72,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 75,
+      "liderlik": 63,
+      "caliskanlik": 66,
+      "agresiflik": 54,
+      "cesaret": 72,
+      "onsezi": 71,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 63
+    }
+  }
+}

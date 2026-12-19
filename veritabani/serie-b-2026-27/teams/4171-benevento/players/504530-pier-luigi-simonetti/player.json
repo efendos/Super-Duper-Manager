@@ -1,0 +1,98 @@
+{
+  "id": 504530,
+  "transfermarkt_id": 504530,
+  "name": "Pier Luigi Simonetti",
+  "slug": "pier-luigi-simonetti",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "04.01.2001",
+  "birth_date_iso": "2001-01-04",
+  "age": 25,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/504530-pier-luigi-simonetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/504530-pier-luigi-simonetti/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 79,
+      "uzun_pas": 63,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 66,
+      "dripling": 64,
+      "calim": 67,
+      "sut": 57,
+      "bitiricilik": 54,
+      "ortalar": 66,
+      "kafa_vurusu": 68,
+      "top_kapma": 58,
+      "markaj": 48,
+      "duran_top": 60,
+      "korner": 59,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 66,
+      "dayaniklilik": 70,
+      "guc": 69,
+      "mucadele_gucu": 65,
+      "denge": 72,
+      "esneklik": 75,
+      "ceviklik": 66,
+      "ziplama": 61,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 67,
+      "oyun_gorusu": 75,
+      "karar_alma": 69,
+      "kararlilik": 69,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 75,
+      "liderlik": 57,
+      "caliskanlik": 70,
+      "agresiflik": 67,
+      "cesaret": 61,
+      "onsezi": 70,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 75
+    }
+  }
+}

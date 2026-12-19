@@ -1,0 +1,76 @@
+{
+  "id": 691978,
+  "transfermarkt_id": 691978,
+  "name": "Christian Marietta",
+  "slug": "christian-marietta",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "14.04.2002",
+  "birth_date_iso": "2002-04-14",
+  "age": 24,
+  "height_cm": 195,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/691978-christian-marietta/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/691978-christian-marietta/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 91,
+      "top_tutma": 92,
+      "refleks_kurtaris": 87,
+      "cizgi_kurtarisi": 82,
+      "ortalar_hakimiyeti": 82,
+      "pas": 65,
+      "top_kontrolu": 72,
+      "uzun_pas": 80
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "dayaniklilik": 82,
+      "guc": 75,
+      "mucadele_gucu": 84,
+      "esneklik": 90,
+      "ceviklik": 83,
+      "ziplama": 87,
+      "hava_topu_gucu": 86
+    },
+    "mental": {
+      "pozisyon_alma": 89,
+      "konsantrasyon": 78,
+      "karar_alma": 89,
+      "sogukkanlilik": 89,
+      "liderlik": 64,
+      "cesaret": 61
+    }
+  }
+}

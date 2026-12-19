@@ -1,0 +1,76 @@
+{
+  "id": 386567,
+  "transfermarkt_id": 386567,
+  "name": "Leonardo Loria",
+  "slug": "leonardo-loria",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "28.03.1999",
+  "birth_date_iso": "1999-03-28",
+  "age": 27,
+  "height_cm": 195,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/386567-leonardo-loria/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/386567-leonardo-loria/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 78,
+      "top_tutma": 78,
+      "refleks_kurtaris": 84,
+      "cizgi_kurtarisi": 76,
+      "ortalar_hakimiyeti": 76,
+      "pas": 66,
+      "top_kontrolu": 61,
+      "uzun_pas": 73
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "dayaniklilik": 74,
+      "guc": 81,
+      "mucadele_gucu": 71,
+      "esneklik": 87,
+      "ceviklik": 85,
+      "ziplama": 78,
+      "hava_topu_gucu": 79
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "konsantrasyon": 78,
+      "karar_alma": 73,
+      "sogukkanlilik": 71,
+      "liderlik": 65,
+      "cesaret": 60
+    }
+  }
+}

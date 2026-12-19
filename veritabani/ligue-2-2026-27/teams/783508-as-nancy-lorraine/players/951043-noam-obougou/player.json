@@ -1,0 +1,192 @@
+{
+  "id": 951043,
+  "transfermarkt_id": null,
+  "name": "Noam Obougou",
+  "slug": "noam-obougou",
+  "jersey_number": 29,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "15.03.2006",
+  "birth_date_iso": "2006-03-15",
+  "age": 20,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "AS Nancy-Lorraine",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 55,
+      "uzun_pas": 39,
+      "ara_pas": 49,
+      "sut": 62,
+      "bitiricilik": 66,
+      "kafa_vurusu": 69,
+      "vole": 50,
+      "dripling": 67,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 61,
+      "calim": 66,
+      "top_kapma": 26,
+      "markaj": 25,
+      "ortalar": 47,
+      "duran_top": 39,
+      "korner": 46,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 75,
+      "patlayici_guc": 77,
+      "dayaniklilik": 55,
+      "guc": 76,
+      "ziplama": 81,
+      "ceviklik": 66,
+      "denge": 77,
+      "reaksiyon": 55,
+      "esneklik": 72,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 78,
+      "toparlanma": 55,
+      "sprint_dayanikliligi": 55,
+      "mucadele_gucu": 58,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "oyun_gorusu": 43,
+      "karar_alma": 57,
+      "konsantrasyon": 57,
+      "sogukkanlilik": 57,
+      "agresiflik": 39,
+      "liderlik": 48,
+      "calisma_azmi": 55,
+      "cesaret": 63,
+      "takim_oyunu": 49,
+      "tutarlilik": 57,
+      "saha_okuma": 34,
+      "kararlilik": 55,
+      "bos_alan_bulma": 57,
+      "baski_yonetimi": 57,
+      "caliskanlik": 55,
+      "onsezi": 56
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 62 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 64,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 59,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 69,
+    "baski_direnci": 65,
+    "sadakat": 79,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "951043-noam-obougou"
+}

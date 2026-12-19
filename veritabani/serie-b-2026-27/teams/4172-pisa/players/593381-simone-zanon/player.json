@@ -1,0 +1,100 @@
+{
+  "id": 593381,
+  "transfermarkt_id": 593381,
+  "name": "Simone Zanon",
+  "slug": "simone-zanon",
+  "jersey_number": 72,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "30.08.2001",
+  "birth_date_iso": "2001-08-30",
+  "age": 25,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Carrarese Calcio 1908",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/593381-simone-zanon/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/593381-simone-zanon/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 64,
+      "uzun_pas": 65,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 74,
+      "dripling": 83,
+      "calim": 70,
+      "sut": 70,
+      "bitiricilik": 65,
+      "ortalar": 78,
+      "kafa_vurusu": 69,
+      "top_kapma": 85,
+      "markaj": 76,
+      "duran_top": 75,
+      "korner": 61,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 76,
+      "dayaniklilik": 72,
+      "guc": 66,
+      "mucadele_gucu": 76,
+      "denge": 81,
+      "esneklik": 79,
+      "ceviklik": 82,
+      "ziplama": 76,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 78,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 69,
+      "oyun_gorusu": 66,
+      "karar_alma": 79,
+      "kararlilik": 74,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 67,
+      "liderlik": 65,
+      "caliskanlik": 82,
+      "agresiflik": 79,
+      "cesaret": 72,
+      "onsezi": 83,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 72
+    }
+  }
+}

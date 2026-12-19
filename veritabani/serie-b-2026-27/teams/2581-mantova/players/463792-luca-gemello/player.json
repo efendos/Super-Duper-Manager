@@ -1,0 +1,76 @@
+{
+  "id": 463792,
+  "transfermarkt_id": 463792,
+  "name": "Luca Gemello",
+  "slug": "luca-gemello",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "03.07.2000",
+  "birth_date_iso": "2000-07-03",
+  "age": 26,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/463792-luca-gemello/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/463792-luca-gemello/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 83,
+      "top_tutma": 82,
+      "refleks_kurtaris": 83,
+      "cizgi_kurtarisi": 87,
+      "ortalar_hakimiyeti": 88,
+      "pas": 80,
+      "top_kontrolu": 76,
+      "uzun_pas": 82
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "dayaniklilik": 73,
+      "guc": 80,
+      "mucadele_gucu": 85,
+      "esneklik": 84,
+      "ceviklik": 93,
+      "ziplama": 87,
+      "hava_topu_gucu": 92
+    },
+    "mental": {
+      "pozisyon_alma": 84,
+      "konsantrasyon": 91,
+      "karar_alma": 85,
+      "sogukkanlilik": 83,
+      "liderlik": 69,
+      "cesaret": 74
+    }
+  }
+}

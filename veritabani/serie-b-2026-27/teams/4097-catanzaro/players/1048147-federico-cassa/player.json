@@ -1,0 +1,100 @@
+{
+  "id": 1048147,
+  "transfermarkt_id": 1048147,
+  "name": "Federico Cassa",
+  "slug": "federico-cassa",
+  "jersey_number": 21,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "01.02.2006",
+  "birth_date_iso": "2006-02-01",
+  "age": 20,
+  "height_cm": 176,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Bologna FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1048147-federico-cassa/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/1048147-federico-cassa/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 74,
+      "uzun_pas": 64,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 68,
+      "dripling": 77,
+      "calim": 61,
+      "sut": 70,
+      "bitiricilik": 64,
+      "ortalar": 53,
+      "kafa_vurusu": 68,
+      "top_kapma": 58,
+      "markaj": 51,
+      "duran_top": 61,
+      "korner": 68,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 68,
+      "dayaniklilik": 71,
+      "guc": 72,
+      "mucadele_gucu": 66,
+      "denge": 66,
+      "esneklik": 68,
+      "ceviklik": 68,
+      "ziplama": 67,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 72,
+      "oyun_gorusu": 72,
+      "karar_alma": 62,
+      "kararlilik": 77,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 69,
+      "liderlik": 54,
+      "caliskanlik": 77,
+      "agresiflik": 62,
+      "cesaret": 59,
+      "onsezi": 62,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 73
+    }
+  }
+}

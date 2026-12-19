@@ -1,0 +1,98 @@
+{
+  "id": 398031,
+  "transfermarkt_id": 398031,
+  "name": "Fabio Maistro",
+  "slug": "fabio-maistro",
+  "jersey_number": 37,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "05.04.1998",
+  "birth_date_iso": "1998-04-05",
+  "age": 28,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/398031-fabio-maistro/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/398031-fabio-maistro/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 75,
+      "uzun_pas": 72,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 66,
+      "dripling": 64,
+      "calim": 57,
+      "sut": 59,
+      "bitiricilik": 53,
+      "ortalar": 63,
+      "kafa_vurusu": 63,
+      "top_kapma": 53,
+      "markaj": 62,
+      "duran_top": 62,
+      "korner": 59,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 70,
+      "dayaniklilik": 66,
+      "guc": 72,
+      "mucadele_gucu": 72,
+      "denge": 76,
+      "esneklik": 73,
+      "ceviklik": 66,
+      "ziplama": 70,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 69,
+      "oyun_gorusu": 81,
+      "karar_alma": 66,
+      "kararlilik": 79,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 76,
+      "liderlik": 68,
+      "caliskanlik": 77,
+      "agresiflik": 58,
+      "cesaret": 60,
+      "onsezi": 75,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 66
+    }
+  }
+}

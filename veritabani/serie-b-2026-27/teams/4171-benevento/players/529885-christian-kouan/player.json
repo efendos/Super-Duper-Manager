@@ -1,0 +1,98 @@
+{
+  "id": 529885,
+  "transfermarkt_id": 529885,
+  "name": "Christian Kouan",
+  "slug": "christian-kouan",
+  "jersey_number": 28,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "20.12.1999",
+  "birth_date_iso": "1999-12-20",
+  "age": 26,
+  "height_cm": 178,
+  "nationality": "Fildişi Sahili",
+  "nationalities": [
+    "Fildişi Sahili"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/529885-christian-kouan/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/529885-christian-kouan/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 76,
+      "uzun_pas": 74,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 66,
+      "dripling": 70,
+      "calim": 54,
+      "sut": 65,
+      "bitiricilik": 50,
+      "ortalar": 53,
+      "kafa_vurusu": 57,
+      "top_kapma": 58,
+      "markaj": 59,
+      "duran_top": 68,
+      "korner": 65,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 74,
+      "dayaniklilik": 70,
+      "guc": 64,
+      "mucadele_gucu": 63,
+      "denge": 67,
+      "esneklik": 68,
+      "ceviklik": 71,
+      "ziplama": 69,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 73,
+      "oyun_gorusu": 68,
+      "karar_alma": 65,
+      "kararlilik": 67,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 72,
+      "liderlik": 63,
+      "caliskanlik": 64,
+      "agresiflik": 58,
+      "cesaret": 62,
+      "onsezi": 61,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 66
+    }
+  }
+}

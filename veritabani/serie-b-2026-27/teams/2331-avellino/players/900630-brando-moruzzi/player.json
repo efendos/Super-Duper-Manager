@@ -1,0 +1,100 @@
+{
+  "id": 900630,
+  "transfermarkt_id": 900630,
+  "name": "Brando Moruzzi",
+  "slug": "brando-moruzzi",
+  "jersey_number": 27,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "20.07.2004",
+  "birth_date_iso": "2004-07-20",
+  "age": 22,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Juventus B",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/900630-brando-moruzzi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/900630-brando-moruzzi/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 63,
+      "uzun_pas": 64,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 76,
+      "dripling": 79,
+      "calim": 69,
+      "sut": 64,
+      "bitiricilik": 49,
+      "ortalar": 75,
+      "kafa_vurusu": 71,
+      "top_kapma": 71,
+      "markaj": 75,
+      "duran_top": 67,
+      "korner": 63,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 83,
+      "hizlanma": 81,
+      "dayaniklilik": 69,
+      "guc": 72,
+      "mucadele_gucu": 70,
+      "denge": 74,
+      "esneklik": 72,
+      "ceviklik": 72,
+      "ziplama": 65,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 61,
+      "oyun_gorusu": 67,
+      "karar_alma": 71,
+      "kararlilik": 78,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 72,
+      "liderlik": 58,
+      "caliskanlik": 69,
+      "agresiflik": 66,
+      "cesaret": 71,
+      "onsezi": 66,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 64
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 391453,
+  "transfermarkt_id": 391453,
+  "name": "Matteo Piacentini",
+  "slug": "matteo-piacentini",
+  "jersey_number": 26,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "20.04.1999",
+  "birth_date_iso": "1999-04-20",
+  "age": 27,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/391453-matteo-piacentini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/391453-matteo-piacentini/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 58,
+      "uzun_pas": 64,
+      "top_kontrolu": 57,
+      "ilk_dokunus": 59,
+      "dripling": 65,
+      "calim": 61,
+      "sut": 49,
+      "bitiricilik": 44,
+      "ortalar": 49,
+      "kafa_vurusu": 70,
+      "top_kapma": 73,
+      "markaj": 66,
+      "duran_top": 66,
+      "korner": 64,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 67,
+      "dayaniklilik": 70,
+      "guc": 77,
+      "mucadele_gucu": 74,
+      "denge": 63,
+      "esneklik": 63,
+      "ceviklik": 61,
+      "ziplama": 65,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 59,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 67,
+      "oyun_gorusu": 56,
+      "karar_alma": 66,
+      "kararlilik": 61,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 67,
+      "liderlik": 58,
+      "caliskanlik": 74,
+      "agresiflik": 66,
+      "cesaret": 65,
+      "onsezi": 69,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 64
+    }
+  }
+}

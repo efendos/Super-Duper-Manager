@@ -1,0 +1,98 @@
+{
+  "id": 685509,
+  "transfermarkt_id": 685509,
+  "name": "Simone Tronchin",
+  "slug": "simone-tronchin",
+  "jersey_number": 5,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "17.10.2002",
+  "birth_date_iso": "2002-10-17",
+  "age": 24,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/685509-simone-tronchin/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/685509-simone-tronchin/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 69,
+      "uzun_pas": 77,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 65,
+      "dripling": 72,
+      "calim": 58,
+      "sut": 65,
+      "bitiricilik": 65,
+      "ortalar": 65,
+      "kafa_vurusu": 61,
+      "top_kapma": 57,
+      "markaj": 58,
+      "duran_top": 69,
+      "korner": 68,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 68,
+      "dayaniklilik": 81,
+      "guc": 73,
+      "mucadele_gucu": 71,
+      "denge": 78,
+      "esneklik": 73,
+      "ceviklik": 62,
+      "ziplama": 66,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 76,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 76,
+      "oyun_gorusu": 75,
+      "karar_alma": 70,
+      "kararlilik": 70,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 65,
+      "liderlik": 56,
+      "caliskanlik": 75,
+      "agresiflik": 64,
+      "cesaret": 74,
+      "onsezi": 77,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 70
+    }
+  }
+}

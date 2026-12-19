@@ -1,0 +1,192 @@
+{
+  "id": 12034571,
+  "transfermarkt_id": null,
+  "name": "Julien Masson",
+  "slug": "julien-masson",
+  "jersey_number": 23,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "19.06.1998",
+  "birth_date_iso": "1998-06-19",
+  "age": 28,
+  "height_cm": 178,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Sochaux-Montbéliard",
+  "joined": null,
+  "joined_from": "Valenciennes FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 590000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p238056.png?padding=0.7",
+  "photo_file": "players/12034571-julien-masson/photo.webp",
+  "photo_path": "teams/781709-fc-sochaux-montbeliard/players/12034571-julien-masson/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Julien_Masson",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 66,
+      "ara_pas": 64,
+      "sut": 57,
+      "bitiricilik": 54,
+      "kafa_vurusu": 63,
+      "vole": 38,
+      "dripling": 60,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 65,
+      "calim": 64,
+      "top_kapma": 63,
+      "markaj": 63,
+      "ortalar": 48,
+      "duran_top": 39,
+      "korner": 46,
+      "penalti": 51
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 65,
+      "patlayici_guc": 66,
+      "dayaniklilik": 83,
+      "guc": 71,
+      "ziplama": 71,
+      "ceviklik": 69,
+      "denge": 61,
+      "reaksiyon": 64,
+      "esneklik": 65,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 71,
+      "toparlanma": 83,
+      "sprint_dayanikliligi": 83,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 61
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 61,
+      "karar_alma": 59,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "agresiflik": 70,
+      "liderlik": 59,
+      "calisma_azmi": 83,
+      "cesaret": 60,
+      "takim_oyunu": 64,
+      "tutarlilik": 59,
+      "saha_okuma": 62,
+      "kararlilik": 64,
+      "bos_alan_bulma": 62,
+      "baski_yonetimi": 59,
+      "caliskanlik": 83,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 70,
+    "baski_direnci": 53,
+    "sadakat": 49,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12034571-julien-masson"
+}

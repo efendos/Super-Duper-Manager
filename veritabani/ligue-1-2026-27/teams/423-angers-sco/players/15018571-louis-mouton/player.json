@@ -1,0 +1,191 @@
+{
+  "id": 15018571,
+  "transfermarkt_id": null,
+  "name": "Louis Mouton",
+  "slug": "louis-mouton",
+  "jersey_number": 6,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "03.06.2002",
+  "birth_date_iso": "2002-06-03",
+  "age": 24,
+  "height_cm": 183,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "AS Saint-Étienne",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2960000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p269725.png?padding=0.7",
+  "photo_file": "players/15018571-louis-mouton/photo.webp",
+  "photo_path": "teams/423-angers-sco/players/15018571-louis-mouton/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Louis_Mouton",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 78,
+      "uzun_pas": 76,
+      "ara_pas": 78,
+      "sut": 58,
+      "bitiricilik": 56,
+      "kafa_vurusu": 56,
+      "vole": 47,
+      "dripling": 79,
+      "top_kontrolu": 82,
+      "ilk_dokunus": 82,
+      "calim": 78,
+      "top_kapma": 72,
+      "markaj": 62,
+      "ortalar": 62,
+      "duran_top": 48,
+      "korner": 61,
+      "penalti": 47
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 76,
+      "patlayici_guc": 73,
+      "dayaniklilik": 89,
+      "guc": 72,
+      "ziplama": 72,
+      "ceviklik": 76,
+      "denge": 67,
+      "reaksiyon": 75,
+      "esneklik": 72,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 72,
+      "toparlanma": 89,
+      "sprint_dayanikliligi": 89,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 67
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "oyun_gorusu": 77,
+      "karar_alma": 76,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 76,
+      "agresiflik": 67,
+      "liderlik": 55,
+      "calisma_azmi": 89,
+      "cesaret": 56,
+      "takim_oyunu": 78,
+      "tutarlilik": 76,
+      "saha_okuma": 70,
+      "kararlilik": 75,
+      "bos_alan_bulma": 70,
+      "baski_yonetimi": 76,
+      "caliskanlik": 89,
+      "onsezi": 74
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 75,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 75,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 71,
+    "uyum": 55,
+    "baski_direnci": 69,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15018571-louis-mouton"
+}

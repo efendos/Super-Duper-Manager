@@ -1,0 +1,100 @@
+{
+  "id": 538063,
+  "transfermarkt_id": 538063,
+  "name": "Lucas Felippe",
+  "slug": "lucas-felippe",
+  "jersey_number": 55,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "03.05.2000",
+  "birth_date_iso": "2000-05-03",
+  "age": 26,
+  "height_cm": 178,
+  "nationality": "Brezilya",
+  "nationalities": [
+    "Brezilya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Potenza Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "atesli",
+  "photo_file": "players/538063-lucas-felippe/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/538063-lucas-felippe/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 58,
+      "ara_pas": 63,
+      "uzun_pas": 60,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 67,
+      "dripling": 54,
+      "calim": 64,
+      "sut": 62,
+      "bitiricilik": 49,
+      "ortalar": 57,
+      "kafa_vurusu": 63,
+      "top_kapma": 77,
+      "markaj": 75,
+      "duran_top": 67,
+      "korner": 54,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 63,
+      "dayaniklilik": 66,
+      "guc": 71,
+      "mucadele_gucu": 68,
+      "denge": 73,
+      "esneklik": 60,
+      "ceviklik": 70,
+      "ziplama": 61,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 75,
+      "oyun_gorusu": 57,
+      "karar_alma": 62,
+      "kararlilik": 60,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 61,
+      "liderlik": 60,
+      "caliskanlik": 75,
+      "agresiflik": 60,
+      "cesaret": 68,
+      "onsezi": 74,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 68
+    }
+  }
+}

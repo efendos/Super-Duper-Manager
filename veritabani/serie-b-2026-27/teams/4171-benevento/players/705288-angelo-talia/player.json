@@ -1,0 +1,98 @@
+{
+  "id": 705288,
+  "transfermarkt_id": 705288,
+  "name": "Angelo Talia",
+  "slug": "angelo-talia",
+  "jersey_number": 38,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "10.03.2003",
+  "birth_date_iso": "2003-03-10",
+  "age": 23,
+  "height_cm": 175,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/705288-angelo-talia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/705288-angelo-talia/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 76,
+      "uzun_pas": 62,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 70,
+      "dripling": 69,
+      "calim": 64,
+      "sut": 54,
+      "bitiricilik": 57,
+      "ortalar": 51,
+      "kafa_vurusu": 55,
+      "top_kapma": 61,
+      "markaj": 48,
+      "duran_top": 68,
+      "korner": 61,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 70,
+      "dayaniklilik": 65,
+      "guc": 64,
+      "mucadele_gucu": 72,
+      "denge": 70,
+      "esneklik": 62,
+      "ceviklik": 59,
+      "ziplama": 67,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 76,
+      "oyun_gorusu": 74,
+      "karar_alma": 61,
+      "kararlilik": 62,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 70,
+      "liderlik": 67,
+      "caliskanlik": 64,
+      "agresiflik": 64,
+      "cesaret": 67,
+      "onsezi": 69,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 73
+    }
+  }
+}

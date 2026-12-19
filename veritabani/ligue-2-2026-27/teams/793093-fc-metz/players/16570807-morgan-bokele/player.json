@@ -1,0 +1,191 @@
+{
+  "id": 16570807,
+  "transfermarkt_id": null,
+  "name": "Morgan Bokele",
+  "slug": "morgan-bokele",
+  "jersey_number": 19,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "13.03.2004",
+  "birth_date_iso": "2004-03-13",
+  "age": 22,
+  "height_cm": 175,
+  "birthplace": "Kamerun",
+  "nationality": "Kamerun",
+  "nationalities": [
+    "Kamerun"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Metz",
+  "joined": null,
+  "joined_from": "USL Dunkerque",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 710000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p73330.png?padding=0.7",
+  "photo_file": "players/16570807-morgan-bokele/photo.webp",
+  "photo_path": "teams/793093-fc-metz/players/16570807-morgan-bokele/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Morgan_Bokele",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 59,
+      "ara_pas": 62,
+      "sut": 62,
+      "bitiricilik": 67,
+      "kafa_vurusu": 42,
+      "vole": 64,
+      "dripling": 73,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 71,
+      "calim": 79,
+      "top_kapma": 30,
+      "markaj": 25,
+      "ortalar": 62,
+      "duran_top": 44,
+      "korner": 57,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 80,
+      "patlayici_guc": 80,
+      "dayaniklilik": 60,
+      "guc": 57,
+      "ziplama": 60,
+      "ceviklik": 85,
+      "denge": 81,
+      "reaksiyon": 54,
+      "esneklik": 83,
+      "koordinasyon": 80,
+      "hava_topu_gucu": 58,
+      "toparlanma": 60,
+      "sprint_dayanikliligi": 60,
+      "mucadele_gucu": 54,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 81
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "oyun_gorusu": 59,
+      "karar_alma": 59,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "agresiflik": 50,
+      "liderlik": 52,
+      "calisma_azmi": 60,
+      "cesaret": 60,
+      "takim_oyunu": 62,
+      "tutarlilik": 59,
+      "saha_okuma": 40,
+      "kararlilik": 54,
+      "bos_alan_bulma": 63,
+      "baski_yonetimi": 59,
+      "caliskanlik": 60,
+      "onsezi": 60
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 64,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 58,
+    "uyum": 72,
+    "baski_direnci": 59,
+    "sadakat": 43,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16570807-morgan-bokele"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 460842,
+  "transfermarkt_id": 460842,
+  "name": "Silvio Merkaj",
+  "slug": "silvio-merkaj",
+  "jersey_number": 33,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "04.12.1997",
+  "birth_date_iso": "1997-12-04",
+  "age": 29,
+  "height_cm": 188,
+  "nationality": "Arnavutluk",
+  "nationalities": [
+    "Arnavutluk"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/460842-silvio-merkaj/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/460842-silvio-merkaj/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 59,
+      "uzun_pas": 67,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 73,
+      "dripling": 78,
+      "calim": 65,
+      "sut": 76,
+      "bitiricilik": 80,
+      "ortalar": 63,
+      "kafa_vurusu": 76,
+      "top_kapma": 49,
+      "markaj": 53,
+      "duran_top": 71,
+      "korner": 65,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 74,
+      "dayaniklilik": 67,
+      "guc": 72,
+      "mucadele_gucu": 73,
+      "denge": 69,
+      "esneklik": 76,
+      "ceviklik": 68,
+      "ziplama": 75,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 63,
+      "oyun_gorusu": 61,
+      "karar_alma": 66,
+      "kararlilik": 67,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 67,
+      "liderlik": 68,
+      "caliskanlik": 67,
+      "agresiflik": 70,
+      "cesaret": 65,
+      "onsezi": 62,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 68
+    }
+  }
+}

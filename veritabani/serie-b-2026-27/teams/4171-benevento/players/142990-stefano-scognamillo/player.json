@@ -1,0 +1,98 @@
+{
+  "id": 142990,
+  "transfermarkt_id": 142990,
+  "name": "Stefano Scognamillo",
+  "slug": "stefano-scognamillo",
+  "jersey_number": 14,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "04.05.1994",
+  "birth_date_iso": "1994-05-04",
+  "age": 32,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/142990-stefano-scognamillo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/142990-stefano-scognamillo/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 54,
+      "uzun_pas": 67,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 71,
+      "dripling": 61,
+      "calim": 54,
+      "sut": 61,
+      "bitiricilik": 49,
+      "ortalar": 61,
+      "kafa_vurusu": 66,
+      "top_kapma": 71,
+      "markaj": 72,
+      "duran_top": 54,
+      "korner": 52,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 67,
+      "dayaniklilik": 66,
+      "guc": 68,
+      "mucadele_gucu": 75,
+      "denge": 60,
+      "esneklik": 69,
+      "ceviklik": 62,
+      "ziplama": 64,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 57,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 58,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 65,
+      "oyun_gorusu": 61,
+      "karar_alma": 62,
+      "kararlilik": 59,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 58,
+      "liderlik": 52,
+      "caliskanlik": 67,
+      "agresiflik": 65,
+      "cesaret": 68,
+      "onsezi": 65,
+      "takim_oyunu": 59,
+      "baski_yonetimi": 57
+    }
+  }
+}

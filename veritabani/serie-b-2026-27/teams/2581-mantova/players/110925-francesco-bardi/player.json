@@ -1,0 +1,76 @@
+{
+  "id": 110925,
+  "transfermarkt_id": 110925,
+  "name": "Francesco Bardi",
+  "slug": "francesco-bardi",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "18.01.1992",
+  "birth_date_iso": "1992-01-18",
+  "age": 34,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/110925-francesco-bardi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/110925-francesco-bardi/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 79,
+      "top_tutma": 83,
+      "refleks_kurtaris": 85,
+      "cizgi_kurtarisi": 79,
+      "ortalar_hakimiyeti": 76,
+      "pas": 72,
+      "top_kontrolu": 75,
+      "uzun_pas": 81
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "dayaniklilik": 80,
+      "guc": 87,
+      "mucadele_gucu": 76,
+      "esneklik": 87,
+      "ceviklik": 83,
+      "ziplama": 86,
+      "hava_topu_gucu": 90
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "konsantrasyon": 84,
+      "karar_alma": 86,
+      "sogukkanlilik": 81,
+      "liderlik": 62,
+      "cesaret": 59
+    }
+  }
+}

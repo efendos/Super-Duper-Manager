@@ -1,0 +1,192 @@
+{
+  "id": 900989,
+  "transfermarkt_id": null,
+  "name": "Amadou Diakité",
+  "slug": "amadou-diakite",
+  "jersey_number": 36,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "31.05.2005",
+  "birth_date_iso": "2005-05-31",
+  "age": 21,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "ESTAC Troyes",
+  "joined": null,
+  "joined_from": "''Formé au club''",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 100000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 60,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 59,
+      "uzun_pas": 52,
+      "ara_pas": 55,
+      "sut": 62,
+      "bitiricilik": 60,
+      "kafa_vurusu": 43,
+      "vole": 48,
+      "dripling": 63,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 62,
+      "calim": 61,
+      "top_kapma": 38,
+      "markaj": 29,
+      "ortalar": 58,
+      "duran_top": 44,
+      "korner": 54,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 71,
+      "patlayici_guc": 73,
+      "dayaniklilik": 41,
+      "guc": 58,
+      "ziplama": 53,
+      "ceviklik": 60,
+      "denge": 77,
+      "reaksiyon": 42,
+      "esneklik": 69,
+      "koordinasyon": 67,
+      "hava_topu_gucu": 55,
+      "toparlanma": 41,
+      "sprint_dayanikliligi": 41,
+      "mucadele_gucu": 58,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 50,
+      "karar_alma": 49,
+      "konsantrasyon": 49,
+      "sogukkanlilik": 49,
+      "agresiflik": 58,
+      "liderlik": 49,
+      "calisma_azmi": 41,
+      "cesaret": 68,
+      "takim_oyunu": 55,
+      "tutarlilik": 49,
+      "saha_okuma": 39,
+      "kararlilik": 42,
+      "bos_alan_bulma": 53,
+      "baski_yonetimi": 49,
+      "caliskanlik": 41,
+      "onsezi": 51
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 57 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 60,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 55,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 55,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 64,
+    "baski_direnci": 52,
+    "sadakat": 69,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "900989-amadou-diakite"
+}

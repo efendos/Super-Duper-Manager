@@ -1,0 +1,188 @@
+{
+  "id": 16005162,
+  "transfermarkt_id": null,
+  "name": "Mathis Amougou",
+  "slug": "mathis-amougou",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "18.01.2006",
+  "birth_date_iso": "2006-01-18",
+  "age": 20,
+  "height_cm": 177,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Toulouse FC",
+  "joined": null,
+  "joined_from": "RC Strasbourg",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 7990000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "RC Strasbourg",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p70020.png?padding=0.7",
+  "photo_file": "players/16005162-mathis-amougou/photo.webp",
+  "photo_path": "teams/219-toulouse-fc/players/16005162-mathis-amougou/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mathis_Amougou",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 63,
+      "ara_pas": 63,
+      "sut": 53,
+      "bitiricilik": 52,
+      "kafa_vurusu": 59,
+      "vole": 56,
+      "dripling": 61,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 66,
+      "calim": 50,
+      "top_kapma": 61,
+      "markaj": 64,
+      "ortalar": 56,
+      "duran_top": 59,
+      "korner": 49,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 66,
+      "patlayici_guc": 71,
+      "dayaniklilik": 76,
+      "guc": 66,
+      "ziplama": 64,
+      "ceviklik": 68,
+      "denge": 71,
+      "reaksiyon": 70,
+      "esneklik": 64,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 63,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 71,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "oyun_gorusu": 64,
+      "karar_alma": 64,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 61,
+      "agresiflik": 57,
+      "liderlik": 52,
+      "calisma_azmi": 63,
+      "cesaret": 62,
+      "takim_oyunu": 62,
+      "tutarlilik": 58,
+      "saha_okuma": 64,
+      "kararlilik": 62,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 61,
+      "caliskanlik": 62,
+      "onsezi": 65
+    }
+  },
+  "potential": 81,
+  "potential_detail": {
+    "growth": 14,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 67,
+    "uyum": 65,
+    "baski_direnci": 48,
+    "sadakat": 41,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16005162-mathis-amougou"
+}

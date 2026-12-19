@@ -1,0 +1,210 @@
+{
+  "id": 10615077,
+  "transfermarkt_id": null,
+  "name": "Nayef Aguerd",
+  "slug": "nayef-aguerd",
+  "jersey_number": 21,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "30.03.1996",
+  "birth_date_iso": "1996-03-30",
+  "age": 30,
+  "height_cm": 190,
+  "birthplace": "Marokko",
+  "nationality": "Marokko",
+  "nationalities": [
+    "Marokko"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Olympique de Marseille",
+  "joined": null,
+  "joined_from": "West Ham United",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 12570000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p244749.png?padding=0.7",
+  "photo_file": "players/10615077-nayef-aguerd/photo.webp",
+  "photo_path": "teams/242-olympique-marseille/players/10615077-nayef-aguerd/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Nayef_Aguerd",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 81,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 78,
+      "uzun_pas": 76,
+      "ara_pas": 73,
+      "sut": 55,
+      "bitiricilik": 41,
+      "kafa_vurusu": 81,
+      "vole": 42,
+      "dripling": 61,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 59,
+      "top_kapma": 82,
+      "markaj": 82,
+      "ortalar": 49,
+      "duran_top": 42,
+      "korner": 53,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 69,
+      "patlayici_guc": 75,
+      "dayaniklilik": 77,
+      "guc": 84,
+      "ziplama": 87,
+      "ceviklik": 58,
+      "denge": 53,
+      "reaksiyon": 80,
+      "esneklik": 55,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 85,
+      "toparlanma": 77,
+      "sprint_dayanikliligi": 77,
+      "mucadele_gucu": 83,
+      "hava_mucadelesi": 87,
+      "vucut_kontrolu": 53
+    },
+    "mental": {
+      "pozisyon_alma": 53,
+      "oyun_gorusu": 69,
+      "karar_alma": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 75,
+      "agresiflik": 81,
+      "liderlik": 66,
+      "calisma_azmi": 77,
+      "cesaret": 60,
+      "takim_oyunu": 73,
+      "tutarlilik": 75,
+      "saha_okuma": 75,
+      "kararlilik": 80,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 75,
+      "caliskanlik": 77,
+      "onsezi": 67
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 80 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 81,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hassas Kafa",
+        "ea_playstyle": "Precision Header",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 75,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 64,
+    "uyum": 72,
+    "baski_direnci": 49,
+    "sadakat": 69,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10615077-nayef-aguerd"
+}

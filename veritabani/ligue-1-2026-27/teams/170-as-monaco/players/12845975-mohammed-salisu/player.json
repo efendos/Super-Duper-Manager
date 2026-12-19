@@ -1,0 +1,198 @@
+{
+  "id": 12845975,
+  "transfermarkt_id": null,
+  "name": "Mohammed Salisu",
+  "slug": "mohammed-salisu",
+  "jersey_number": 22,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "17.04.1999",
+  "birth_date_iso": "1999-04-17",
+  "age": 27,
+  "height_cm": 188,
+  "birthplace": "Gana",
+  "nationality": "Gana",
+  "nationalities": [
+    "Gana"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "AS Monaco",
+  "joined": null,
+  "joined_from": "Southampton FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 5480000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p244915.png?padding=0.7",
+  "photo_file": "players/12845975-mohammed-salisu/photo.webp",
+  "photo_path": "teams/170-as-monaco/players/12845975-mohammed-salisu/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mohammed_Salisu",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 77,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 71,
+      "uzun_pas": 59,
+      "ara_pas": 48,
+      "sut": 46,
+      "bitiricilik": 31,
+      "kafa_vurusu": 72,
+      "vole": 25,
+      "dripling": 50,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "calim": 49,
+      "top_kapma": 79,
+      "markaj": 79,
+      "ortalar": 41,
+      "duran_top": 33,
+      "korner": 46,
+      "penalti": 41
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 56,
+      "patlayici_guc": 57,
+      "dayaniklilik": 68,
+      "guc": 88,
+      "ziplama": 81,
+      "ceviklik": 48,
+      "denge": 50,
+      "reaksiyon": 76,
+      "esneklik": 49,
+      "koordinasyon": 49,
+      "hava_topu_gucu": 85,
+      "toparlanma": 68,
+      "sprint_dayanikliligi": 68,
+      "mucadele_gucu": 84,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 50
+    },
+    "mental": {
+      "pozisyon_alma": 36,
+      "oyun_gorusu": 25,
+      "karar_alma": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 71,
+      "agresiflik": 80,
+      "liderlik": 61,
+      "calisma_azmi": 68,
+      "cesaret": 62,
+      "takim_oyunu": 48,
+      "tutarlilik": 71,
+      "saha_okuma": 52,
+      "kararlilik": 76,
+      "bos_alan_bulma": 56,
+      "baski_yonetimi": 71,
+      "caliskanlik": 68,
+      "onsezi": 56
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 76 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 77,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 72,
+    "baski_direnci": 45,
+    "sadakat": 70,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12845975-mohammed-salisu"
+}

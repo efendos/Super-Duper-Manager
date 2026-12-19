@@ -1,0 +1,163 @@
+{
+  "id": 763433,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Saint-Étienne",
+  "tm_full_name": "AS Saint-Étienne",
+  "slug": "as-saint-etienne",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": null,
+  "logo_url": null,
+  "squad_size": 26,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 4,
+    "bek": 2,
+    "orta_saha": 10,
+    "kanat": 2,
+    "forvet": 5,
+    "kiralik_oyuncu": 9,
+    "yabanci_uyruklu": 19
+  },
+  "ovr_summary": {
+    "average": 68.9,
+    "top_players": [
+      {
+        "name": "Jakob Breum",
+        "ovr": 76,
+        "position": "Sol Kanat"
+      },
+      {
+        "name": "Zuriko Davitashvili",
+        "ovr": 75,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Gautier Larsonneur",
+        "ovr": 74,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Julien Le Cardinal",
+        "ovr": 74,
+        "position": "Sağ Bek"
+      },
+      {
+        "name": "Irvin Cardona",
+        "ovr": 73,
+        "position": "Santrafor"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 69.3,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Nathan Kasia",
+        "ovr": 60,
+        "potential": 70,
+        "growth": 10
+      }
+    ]
+  },
+  "budget_million_eur": 40,
+  "loaned_out_players": [
+    {
+      "name": "Strahinja Stojković",
+      "player_id": 990137,
+      "to_club": "OFK Belgrade",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Ebenezer Annan",
+      "player_id": 979678,
+      "to_club": "FC Rapid Bucarest",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Axel Dodote",
+      "player_id": 957694,
+      "to_club": "Pau FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Pierre Ekwah",
+      "player_id": 952421,
+      "to_club": "AJ Auxerre",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Luan Gadegbeku",
+      "player_id": 929360,
+      "to_club": "Pau FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Igor Miladinović",
+      "player_id": 995973,
+      "to_club": "Partizan Belgrade",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Aïmen Moueffek",
+      "player_id": 995449,
+      "to_club": "Cádiz CF",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Jebryl Sahraoui",
+      "player_id": 920319,
+      "to_club": "SC Aubagne Air-Bel",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Lucas Stassin",
+      "player_id": 931075,
+      "to_club": "Séville FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Association_sportive_de_Saint-Étienne",
+  "player_ids": [
+    16942713,
+    11678627,
+    939929,
+    15113822,
+    15371370,
+    8317729,
+    16995059,
+    16757704,
+    17641667,
+    15059687,
+    16986729,
+    993915,
+    967188,
+    16688677,
+    15146521,
+    16879361,
+    17250510,
+    16864501,
+    941843,
+    953253,
+    10767395,
+    15606328,
+    17438561,
+    16266992,
+    12763592,
+    17125388
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "763433-as-saint-etienne"
+}

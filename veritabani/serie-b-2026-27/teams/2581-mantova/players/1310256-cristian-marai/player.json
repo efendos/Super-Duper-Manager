@@ -1,0 +1,98 @@
+{
+  "id": 1310256,
+  "transfermarkt_id": 1310256,
+  "name": "Cristian Marai",
+  "slug": "cristian-marai",
+  "jersey_number": 33,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "16.09.2008",
+  "birth_date_iso": "2008-09-16",
+  "age": 18,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/1310256-cristian-marai/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/1310256-cristian-marai/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 55,
+      "uzun_pas": 56,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 67,
+      "dripling": 57,
+      "calim": 53,
+      "sut": 52,
+      "bitiricilik": 48,
+      "ortalar": 54,
+      "kafa_vurusu": 71,
+      "top_kapma": 64,
+      "markaj": 75,
+      "duran_top": 59,
+      "korner": 63,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 56,
+      "dayaniklilik": 71,
+      "guc": 73,
+      "mucadele_gucu": 66,
+      "denge": 69,
+      "esneklik": 69,
+      "ceviklik": 64,
+      "ziplama": 63,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 61,
+      "oyun_gorusu": 64,
+      "karar_alma": 64,
+      "kararlilik": 62,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 65,
+      "liderlik": 64,
+      "caliskanlik": 60,
+      "agresiflik": 73,
+      "cesaret": 62,
+      "onsezi": 64,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 58
+    }
+  }
+}

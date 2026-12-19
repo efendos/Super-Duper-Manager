@@ -1,0 +1,76 @@
+{
+  "id": 334992,
+  "transfermarkt_id": 334992,
+  "name": "Jonathan Klinsmann",
+  "slug": "jonathan-klinsmann",
+  "jersey_number": 33,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "08.04.1997",
+  "birth_date_iso": "1997-04-08",
+  "age": 29,
+  "height_cm": 195,
+  "nationality": "Amerika Birleşik Devletleri",
+  "nationalities": [
+    "Amerika Birleşik Devletleri"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/334992-jonathan-klinsmann/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/334992-jonathan-klinsmann/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 97,
+      "top_tutma": 93,
+      "refleks_kurtaris": 95,
+      "cizgi_kurtarisi": 90,
+      "ortalar_hakimiyeti": 83,
+      "pas": 72,
+      "top_kontrolu": 78,
+      "uzun_pas": 85
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "dayaniklilik": 85,
+      "guc": 89,
+      "mucadele_gucu": 93,
+      "esneklik": 84,
+      "ceviklik": 83,
+      "ziplama": 92,
+      "hava_topu_gucu": 93
+    },
+    "mental": {
+      "pozisyon_alma": 98,
+      "konsantrasyon": 90,
+      "karar_alma": 94,
+      "sogukkanlilik": 88,
+      "liderlik": 71,
+      "cesaret": 69
+    }
+  }
+}

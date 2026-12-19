@@ -1,0 +1,98 @@
+{
+  "id": 424275,
+  "transfermarkt_id": 424275,
+  "name": "Giuseppe Sibilli",
+  "slug": "giuseppe-sibilli",
+  "jersey_number": 33,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "07.08.1996",
+  "birth_date_iso": "1996-08-07",
+  "age": 30,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/424275-giuseppe-sibilli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/424275-giuseppe-sibilli/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 61,
+      "uzun_pas": 61,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 73,
+      "dripling": 67,
+      "calim": 64,
+      "sut": 75,
+      "bitiricilik": 68,
+      "ortalar": 61,
+      "kafa_vurusu": 65,
+      "top_kapma": 48,
+      "markaj": 47,
+      "duran_top": 59,
+      "korner": 57,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 65,
+      "dayaniklilik": 68,
+      "guc": 66,
+      "mucadele_gucu": 56,
+      "denge": 71,
+      "esneklik": 60,
+      "ceviklik": 58,
+      "ziplama": 67,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 61,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 60,
+      "oyun_gorusu": 76,
+      "karar_alma": 59,
+      "kararlilik": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 73,
+      "liderlik": 60,
+      "caliskanlik": 69,
+      "agresiflik": 59,
+      "cesaret": 63,
+      "onsezi": 70,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 64
+    }
+  }
+}

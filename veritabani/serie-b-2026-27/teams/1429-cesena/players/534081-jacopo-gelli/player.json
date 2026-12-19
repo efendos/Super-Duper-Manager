@@ -1,0 +1,100 @@
+{
+  "id": 534081,
+  "transfermarkt_id": 534081,
+  "name": "Jacopo Gelli",
+  "slug": "jacopo-gelli",
+  "jersey_number": 4,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "11.05.2001",
+  "birth_date_iso": "2001-05-11",
+  "age": 25,
+  "height_cm": 197,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Frosinone Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "atesli",
+  "photo_file": "players/534081-jacopo-gelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/534081-jacopo-gelli/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 59,
+      "uzun_pas": 72,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 70,
+      "dripling": 57,
+      "calim": 64,
+      "sut": 51,
+      "bitiricilik": 47,
+      "ortalar": 63,
+      "kafa_vurusu": 70,
+      "top_kapma": 80,
+      "markaj": 81,
+      "duran_top": 60,
+      "korner": 61,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 61,
+      "dayaniklilik": 63,
+      "guc": 69,
+      "mucadele_gucu": 67,
+      "denge": 66,
+      "esneklik": 62,
+      "ceviklik": 71,
+      "ziplama": 71,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 68,
+      "oyun_gorusu": 60,
+      "karar_alma": 70,
+      "kararlilik": 65,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 71,
+      "liderlik": 71,
+      "caliskanlik": 75,
+      "agresiflik": 78,
+      "cesaret": 72,
+      "onsezi": 66,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 73
+    }
+  }
+}

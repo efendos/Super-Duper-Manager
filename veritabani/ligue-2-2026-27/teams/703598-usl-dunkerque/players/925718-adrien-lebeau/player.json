@@ -1,0 +1,200 @@
+{
+  "id": 925718,
+  "transfermarkt_id": null,
+  "name": "Adrien Lebeau",
+  "slug": "adrien-lebeau",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "USL Dunkerque",
+  "joined": null,
+  "joined_from": "FC Hansa Rostock",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 590000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p251107.png?padding=0.7",
+  "photo_file": "players/925718-adrien-lebeau/photo.webp",
+  "photo_path": "teams/703598-usl-dunkerque/players/925718-adrien-lebeau/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 67,
+      "uzun_pas": 64,
+      "ara_pas": 68,
+      "sut": 59,
+      "bitiricilik": 56,
+      "kafa_vurusu": 44,
+      "vole": 49,
+      "dripling": 70,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 78,
+      "top_kapma": 56,
+      "markaj": 43,
+      "ortalar": 65,
+      "duran_top": 68,
+      "korner": 66,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 83,
+      "patlayici_guc": 78,
+      "dayaniklilik": 67,
+      "guc": 47,
+      "ziplama": 55,
+      "ceviklik": 86,
+      "denge": 83,
+      "reaksiyon": 59,
+      "esneklik": 84,
+      "koordinasyon": 80,
+      "hava_topu_gucu": 51,
+      "toparlanma": 67,
+      "sprint_dayanikliligi": 67,
+      "mucadele_gucu": 52,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 83
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 70,
+      "karar_alma": 57,
+      "konsantrasyon": 57,
+      "sogukkanlilik": 57,
+      "agresiflik": 58,
+      "liderlik": 57,
+      "calisma_azmi": 67,
+      "cesaret": 59,
+      "takim_oyunu": 68,
+      "tutarlilik": 57,
+      "saha_okuma": 56,
+      "kararlilik": 59,
+      "bos_alan_bulma": 62,
+      "baski_yonetimi": 57,
+      "caliskanlik": 67,
+      "onsezi": 61
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 66,
+    "baski_direnci": 47,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "925718-adrien-lebeau"
+}

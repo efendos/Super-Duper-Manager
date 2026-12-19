@@ -1,0 +1,98 @@
+{
+  "id": 536451,
+  "transfermarkt_id": 536451,
+  "name": "Andrea Silipo",
+  "slug": "andrea-silipo",
+  "jersey_number": 7,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "17.04.2001",
+  "birth_date_iso": "2001-04-17",
+  "age": 25,
+  "height_cm": 173,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 650000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/536451-andrea-silipo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/536451-andrea-silipo/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 64,
+      "uzun_pas": 65,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 68,
+      "dripling": 73,
+      "calim": 64,
+      "sut": 73,
+      "bitiricilik": 68,
+      "ortalar": 76,
+      "kafa_vurusu": 54,
+      "top_kapma": 48,
+      "markaj": 52,
+      "duran_top": 55,
+      "korner": 59,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 72,
+      "dayaniklilik": 62,
+      "guc": 67,
+      "mucadele_gucu": 57,
+      "denge": 65,
+      "esneklik": 60,
+      "ceviklik": 72,
+      "ziplama": 59,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "saha_okuma": 63,
+      "oyun_gorusu": 67,
+      "karar_alma": 64,
+      "kararlilik": 65,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 73,
+      "liderlik": 61,
+      "caliskanlik": 67,
+      "agresiflik": 56,
+      "cesaret": 68,
+      "onsezi": 69,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 61
+    }
+  }
+}

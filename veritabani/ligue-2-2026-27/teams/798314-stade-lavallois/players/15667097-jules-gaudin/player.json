@@ -1,0 +1,191 @@
+{
+  "id": 15667097,
+  "transfermarkt_id": null,
+  "name": "Jules Gaudin",
+  "slug": "jules-gaudin",
+  "jersey_number": 22,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "09.05.2000",
+  "birth_date_iso": "2000-05-09",
+  "age": 26,
+  "height_cm": 180,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Lavallois",
+  "joined": null,
+  "joined_from": "Charleroi SC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1080000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p263465.png?padding=0.7",
+  "photo_file": "players/15667097-jules-gaudin/photo.webp",
+  "photo_path": "teams/798314-stade-lavallois/players/15667097-jules-gaudin/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jules_Gaudin",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 59,
+      "ara_pas": 64,
+      "sut": 59,
+      "bitiricilik": 58,
+      "kafa_vurusu": 66,
+      "vole": 50,
+      "dripling": 66,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 66,
+      "top_kapma": 66,
+      "markaj": 64,
+      "ortalar": 70,
+      "duran_top": 57,
+      "korner": 66,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 61,
+      "patlayici_guc": 66,
+      "dayaniklilik": 78,
+      "guc": 61,
+      "ziplama": 66,
+      "ceviklik": 65,
+      "denge": 66,
+      "reaksiyon": 71,
+      "esneklik": 66,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 64,
+      "toparlanma": 78,
+      "sprint_dayanikliligi": 78,
+      "mucadele_gucu": 64,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 63,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 66,
+      "liderlik": 57,
+      "calisma_azmi": 78,
+      "cesaret": 65,
+      "takim_oyunu": 64,
+      "tutarlilik": 68,
+      "saha_okuma": 64,
+      "kararlilik": 71,
+      "bos_alan_bulma": 49,
+      "baski_yonetimi": 68,
+      "caliskanlik": 78,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 72,
+    "baski_direnci": 64,
+    "sadakat": 70,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15667097-jules-gaudin"
+}

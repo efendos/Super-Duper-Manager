@@ -1,0 +1,98 @@
+{
+  "id": 394920,
+  "transfermarkt_id": 394920,
+  "name": "Filippo Sgarbi",
+  "slug": "filippo-sgarbi",
+  "jersey_number": 32,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "29.12.1997",
+  "birth_date_iso": "1997-12-29",
+  "age": 28,
+  "height_cm": 191,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/394920-filippo-sgarbi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/394920-filippo-sgarbi/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 61,
+      "uzun_pas": 61,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 60,
+      "dripling": 57,
+      "calim": 65,
+      "sut": 58,
+      "bitiricilik": 49,
+      "ortalar": 58,
+      "kafa_vurusu": 67,
+      "top_kapma": 77,
+      "markaj": 72,
+      "duran_top": 60,
+      "korner": 57,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 56,
+      "dayaniklilik": 62,
+      "guc": 71,
+      "mucadele_gucu": 76,
+      "denge": 73,
+      "esneklik": 71,
+      "ceviklik": 70,
+      "ziplama": 66,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 66,
+      "oyun_gorusu": 59,
+      "karar_alma": 73,
+      "kararlilik": 70,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "liderlik": 64,
+      "caliskanlik": 74,
+      "agresiflik": 62,
+      "cesaret": 67,
+      "onsezi": 69,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 61
+    }
+  }
+}

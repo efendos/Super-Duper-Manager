@@ -1,0 +1,100 @@
+{
+  "id": 1053217,
+  "transfermarkt_id": 1053217,
+  "name": "Filippo Reale",
+  "slug": "filippo-reale",
+  "jersey_number": 33,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "24.02.2006",
+  "birth_date_iso": "2006-02-24",
+  "age": 20,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AS Roma",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1053217-filippo-reale/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/1053217-filippo-reale/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 66,
+      "uzun_pas": 59,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 58,
+      "dripling": 58,
+      "calim": 56,
+      "sut": 58,
+      "bitiricilik": 44,
+      "ortalar": 57,
+      "kafa_vurusu": 71,
+      "top_kapma": 72,
+      "markaj": 67,
+      "duran_top": 53,
+      "korner": 55,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 61,
+      "dayaniklilik": 60,
+      "guc": 71,
+      "mucadele_gucu": 74,
+      "denge": 68,
+      "esneklik": 63,
+      "ceviklik": 54,
+      "ziplama": 70,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 69,
+      "oyun_gorusu": 53,
+      "karar_alma": 62,
+      "kararlilik": 61,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 67,
+      "liderlik": 60,
+      "caliskanlik": 67,
+      "agresiflik": 70,
+      "cesaret": 57,
+      "onsezi": 61,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 64
+    }
+  }
+}

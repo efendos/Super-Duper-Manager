@@ -1,0 +1,98 @@
+{
+  "id": 163212,
+  "transfermarkt_id": 163212,
+  "name": "Davide Adorni",
+  "slug": "davide-adorni",
+  "jersey_number": 28,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "09.08.1992",
+  "birth_date_iso": "1992-08-09",
+  "age": 34,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/163212-davide-adorni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/163212-davide-adorni/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 52,
+      "uzun_pas": 62,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 59,
+      "dripling": 53,
+      "calim": 51,
+      "sut": 47,
+      "bitiricilik": 54,
+      "ortalar": 50,
+      "kafa_vurusu": 66,
+      "top_kapma": 76,
+      "markaj": 73,
+      "duran_top": 61,
+      "korner": 62,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 67,
+      "dayaniklilik": 59,
+      "guc": 63,
+      "mucadele_gucu": 65,
+      "denge": 61,
+      "esneklik": 58,
+      "ceviklik": 64,
+      "ziplama": 64,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 72,
+      "oyun_gorusu": 63,
+      "karar_alma": 59,
+      "kararlilik": 70,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 71,
+      "liderlik": 54,
+      "caliskanlik": 63,
+      "agresiflik": 71,
+      "cesaret": 61,
+      "onsezi": 63,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 71
+    }
+  }
+}

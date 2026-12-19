@@ -1,0 +1,100 @@
+{
+  "id": 930780,
+  "transfermarkt_id": 930780,
+  "name": "Thomas Berenbruch",
+  "slug": "thomas-berenbruch",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "31.05.2005",
+  "birth_date_iso": "2005-05-31",
+  "age": 21,
+  "height_cm": 177,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Inter U23",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/930780-thomas-berenbruch/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/930780-thomas-berenbruch/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 76,
+      "uzun_pas": 76,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 69,
+      "dripling": 59,
+      "calim": 61,
+      "sut": 61,
+      "bitiricilik": 64,
+      "ortalar": 62,
+      "kafa_vurusu": 66,
+      "top_kapma": 53,
+      "markaj": 56,
+      "duran_top": 70,
+      "korner": 69,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 74,
+      "dayaniklilik": 69,
+      "guc": 67,
+      "mucadele_gucu": 61,
+      "denge": 69,
+      "esneklik": 64,
+      "ceviklik": 75,
+      "ziplama": 68,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 73,
+      "oyun_gorusu": 69,
+      "karar_alma": 77,
+      "kararlilik": 65,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 64,
+      "liderlik": 68,
+      "caliskanlik": 66,
+      "agresiflik": 55,
+      "cesaret": 69,
+      "onsezi": 65,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 66
+    }
+  }
+}

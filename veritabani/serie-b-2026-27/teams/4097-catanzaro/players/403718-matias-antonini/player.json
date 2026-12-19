@@ -1,0 +1,98 @@
+{
+  "id": 403718,
+  "transfermarkt_id": 403718,
+  "name": "Matias Antonini",
+  "slug": "matias-antonini",
+  "jersey_number": 4,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "09.04.1998",
+  "birth_date_iso": "1998-04-09",
+  "age": 28,
+  "height_cm": 193,
+  "nationality": "Brezilya",
+  "nationalities": [
+    "Brezilya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/403718-matias-antonini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/403718-matias-antonini/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 57,
+      "uzun_pas": 67,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 73,
+      "dripling": 64,
+      "calim": 66,
+      "sut": 54,
+      "bitiricilik": 57,
+      "ortalar": 64,
+      "kafa_vurusu": 77,
+      "top_kapma": 69,
+      "markaj": 76,
+      "duran_top": 59,
+      "korner": 60,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 62,
+      "dayaniklilik": 72,
+      "guc": 76,
+      "mucadele_gucu": 69,
+      "denge": 63,
+      "esneklik": 71,
+      "ceviklik": 65,
+      "ziplama": 71,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 71,
+      "oyun_gorusu": 62,
+      "karar_alma": 76,
+      "kararlilik": 75,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 66,
+      "liderlik": 59,
+      "caliskanlik": 74,
+      "agresiflik": 69,
+      "cesaret": 74,
+      "onsezi": 73,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 76
+    }
+  }
+}

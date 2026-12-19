@@ -1,0 +1,98 @@
+{
+  "id": 261056,
+  "transfermarkt_id": 261056,
+  "name": "Giacomo Ricci",
+  "slug": "giacomo-ricci",
+  "jersey_number": 31,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "02.09.1996",
+  "birth_date_iso": "1996-09-02",
+  "age": 30,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 225000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/261056-giacomo-ricci/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/261056-giacomo-ricci/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 58,
+      "ara_pas": 57,
+      "uzun_pas": 55,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 57,
+      "dripling": 64,
+      "calim": 58,
+      "sut": 53,
+      "bitiricilik": 49,
+      "ortalar": 65,
+      "kafa_vurusu": 55,
+      "top_kapma": 75,
+      "markaj": 73,
+      "duran_top": 60,
+      "korner": 57,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 73,
+      "dayaniklilik": 69,
+      "guc": 51,
+      "mucadele_gucu": 69,
+      "denge": 61,
+      "esneklik": 61,
+      "ceviklik": 68,
+      "ziplama": 64,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 57,
+      "oyun_gorusu": 53,
+      "karar_alma": 65,
+      "kararlilik": 66,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 62,
+      "liderlik": 54,
+      "caliskanlik": 62,
+      "agresiflik": 68,
+      "cesaret": 66,
+      "onsezi": 57,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 55
+    }
+  }
+}

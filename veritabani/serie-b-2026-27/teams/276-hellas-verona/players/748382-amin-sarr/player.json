@@ -1,0 +1,98 @@
+{
+  "id": 748382,
+  "transfermarkt_id": 748382,
+  "name": "Amin Sarr",
+  "slug": "amin-sarr",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "11.03.2001",
+  "birth_date_iso": "2001-03-11",
+  "age": 25,
+  "height_cm": 188,
+  "nationality": "İsveç",
+  "nationalities": [
+    "İsveç"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/748382-amin-sarr/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/748382-amin-sarr/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 80,
+      "ara_pas": 67,
+      "uzun_pas": 75,
+      "top_kontrolu": 81,
+      "ilk_dokunus": 77,
+      "dripling": 81,
+      "calim": 65,
+      "sut": 81,
+      "bitiricilik": 86,
+      "ortalar": 68,
+      "kafa_vurusu": 76,
+      "top_kapma": 63,
+      "markaj": 51,
+      "duran_top": 77,
+      "korner": 68,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 73,
+      "dayaniklilik": 81,
+      "guc": 78,
+      "mucadele_gucu": 74,
+      "denge": 73,
+      "esneklik": 80,
+      "ceviklik": 70,
+      "ziplama": 78,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 79,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 65,
+      "oyun_gorusu": 70,
+      "karar_alma": 81,
+      "kararlilik": 80,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 74,
+      "liderlik": 64,
+      "caliskanlik": 81,
+      "agresiflik": 74,
+      "cesaret": 68,
+      "onsezi": 65,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 80
+    }
+  }
+}

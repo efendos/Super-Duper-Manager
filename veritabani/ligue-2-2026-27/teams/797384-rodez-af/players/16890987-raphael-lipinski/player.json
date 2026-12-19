@@ -1,0 +1,191 @@
+{
+  "id": 16890987,
+  "transfermarkt_id": null,
+  "name": "Raphaël Lipinski",
+  "slug": "raphael-lipinski",
+  "jersey_number": 3,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "30.07.2002",
+  "birth_date_iso": "2002-07-30",
+  "age": 24,
+  "height_cm": 181,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Rodez AF",
+  "joined": null,
+  "joined_from": "AJ Auxerre",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 700000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p277431.png?padding=0.7",
+  "photo_file": "players/16890987-raphael-lipinski/photo.webp",
+  "photo_path": "teams/797384-rodez-af/players/16890987-raphael-lipinski/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Raphaël_Lipinski",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 60,
+      "ara_pas": 56,
+      "sut": 56,
+      "bitiricilik": 50,
+      "kafa_vurusu": 58,
+      "vole": 44,
+      "dripling": 57,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 60,
+      "calim": 60,
+      "top_kapma": 72,
+      "markaj": 70,
+      "ortalar": 66,
+      "duran_top": 34,
+      "korner": 56,
+      "penalti": 41
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 69,
+      "patlayici_guc": 70,
+      "dayaniklilik": 92,
+      "guc": 73,
+      "ziplama": 72,
+      "ceviklik": 62,
+      "denge": 69,
+      "reaksiyon": 65,
+      "esneklik": 66,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 72,
+      "toparlanma": 92,
+      "sprint_dayanikliligi": 92,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 69
+    },
+    "mental": {
+      "pozisyon_alma": 52,
+      "oyun_gorusu": 47,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 66,
+      "liderlik": 59,
+      "calisma_azmi": 92,
+      "cesaret": 67,
+      "takim_oyunu": 56,
+      "tutarlilik": 68,
+      "saha_okuma": 58,
+      "kararlilik": 65,
+      "bos_alan_bulma": 47,
+      "baski_yonetimi": 68,
+      "caliskanlik": 92,
+      "onsezi": 58
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 52,
+    "baski_direnci": 46,
+    "sadakat": 71,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16890987-raphael-lipinski"
+}

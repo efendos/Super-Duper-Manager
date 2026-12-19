@@ -1,0 +1,198 @@
+{
+  "id": 15673270,
+  "transfermarkt_id": null,
+  "name": "Paris Brunner",
+  "slug": "paris-brunner",
+  "jersey_number": 29,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "15.02.2006",
+  "birth_date_iso": "2006-02-15",
+  "age": 20,
+  "height_cm": 186,
+  "birthplace": "Almanya",
+  "nationality": "Almanya",
+  "nationalities": [
+    "Almanya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AS Monaco",
+  "joined": null,
+  "joined_from": "Borussia Dortmund",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 700000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p274126.png?padding=0.7",
+  "photo_file": "players/15673270-paris-brunner/photo.webp",
+  "photo_path": "teams/170-as-monaco/players/15673270-paris-brunner/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Paris_Brunner",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 48,
+      "ara_pas": 60,
+      "sut": 70,
+      "bitiricilik": 74,
+      "kafa_vurusu": 64,
+      "vole": 65,
+      "dripling": 72,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 73,
+      "top_kapma": 30,
+      "markaj": 25,
+      "ortalar": 49,
+      "duran_top": 42,
+      "korner": 57,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 71,
+      "patlayici_guc": 68,
+      "dayaniklilik": 57,
+      "guc": 67,
+      "ziplama": 72,
+      "ceviklik": 74,
+      "denge": 67,
+      "reaksiyon": 64,
+      "esneklik": 70,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 70,
+      "toparlanma": 57,
+      "sprint_dayanikliligi": 57,
+      "mucadele_gucu": 58,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 67
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "oyun_gorusu": 54,
+      "karar_alma": 61,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 61,
+      "agresiflik": 50,
+      "liderlik": 53,
+      "calisma_azmi": 57,
+      "cesaret": 66,
+      "takim_oyunu": 60,
+      "tutarlilik": 61,
+      "saha_okuma": 38,
+      "kararlilik": 64,
+      "bos_alan_bulma": 60,
+      "baski_yonetimi": 61,
+      "caliskanlik": 57,
+      "onsezi": 65
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 65,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 60,
+    "uyum": 72,
+    "baski_direnci": 44,
+    "sadakat": 58,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15673270-paris-brunner"
+}

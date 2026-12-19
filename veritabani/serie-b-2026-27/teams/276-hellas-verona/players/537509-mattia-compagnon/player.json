@@ -1,0 +1,100 @@
+{
+  "id": 537509,
+  "transfermarkt_id": 537509,
+  "name": "Mattia Compagnon",
+  "slug": "mattia-compagnon",
+  "jersey_number": 11,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "06.11.2001",
+  "birth_date_iso": "2001-11-06",
+  "age": 25,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Venezia FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/537509-mattia-compagnon/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/537509-mattia-compagnon/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 78,
+      "ara_pas": 69,
+      "uzun_pas": 65,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 67,
+      "dripling": 70,
+      "calim": 71,
+      "sut": 72,
+      "bitiricilik": 72,
+      "ortalar": 82,
+      "kafa_vurusu": 67,
+      "top_kapma": 61,
+      "markaj": 52,
+      "duran_top": 65,
+      "korner": 65,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 83,
+      "hizlanma": 70,
+      "dayaniklilik": 65,
+      "guc": 59,
+      "mucadele_gucu": 69,
+      "denge": 63,
+      "esneklik": 76,
+      "ceviklik": 80,
+      "ziplama": 60,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 61,
+      "oyun_gorusu": 65,
+      "karar_alma": 68,
+      "kararlilik": 78,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 76,
+      "liderlik": 67,
+      "caliskanlik": 73,
+      "agresiflik": 69,
+      "cesaret": 70,
+      "onsezi": 72,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 77
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 692187,
+  "transfermarkt_id": 692187,
+  "name": "Daniel Denoon",
+  "slug": "daniel-denoon",
+  "jersey_number": 44,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "28.01.2004",
+  "birth_date_iso": "2004-01-28",
+  "age": 22,
+  "height_cm": 188,
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/692187-daniel-denoon/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/692187-daniel-denoon/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 66,
+      "uzun_pas": 68,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 73,
+      "dripling": 54,
+      "calim": 63,
+      "sut": 63,
+      "bitiricilik": 51,
+      "ortalar": 62,
+      "kafa_vurusu": 69,
+      "top_kapma": 75,
+      "markaj": 71,
+      "duran_top": 63,
+      "korner": 61,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 69,
+      "dayaniklilik": 68,
+      "guc": 78,
+      "mucadele_gucu": 64,
+      "denge": 69,
+      "esneklik": 61,
+      "ceviklik": 65,
+      "ziplama": 67,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 75,
+      "oyun_gorusu": 65,
+      "karar_alma": 68,
+      "kararlilik": 67,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 66,
+      "liderlik": 65,
+      "caliskanlik": 71,
+      "agresiflik": 70,
+      "cesaret": 66,
+      "onsezi": 71,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 60
+    }
+  }
+}

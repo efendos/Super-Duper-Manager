@@ -1,0 +1,100 @@
+{
+  "id": 702324,
+  "transfermarkt_id": 702324,
+  "name": "Rachid Kouda",
+  "slug": "rachid-kouda",
+  "jersey_number": 80,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "25.07.2002",
+  "birth_date_iso": "2002-07-25",
+  "age": 24,
+  "height_cm": 188,
+  "nationality": "Burkina Faso",
+  "nationalities": [
+    "Burkina Faso"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2200000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Parma Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/702324-rachid-kouda/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/702324-rachid-kouda/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 72,
+      "uzun_pas": 69,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 75,
+      "dripling": 73,
+      "calim": 58,
+      "sut": 69,
+      "bitiricilik": 52,
+      "ortalar": 58,
+      "kafa_vurusu": 73,
+      "top_kapma": 66,
+      "markaj": 54,
+      "duran_top": 74,
+      "korner": 64,
+      "penalti": 74
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 68,
+      "dayaniklilik": 72,
+      "guc": 74,
+      "mucadele_gucu": 69,
+      "denge": 68,
+      "esneklik": 80,
+      "ceviklik": 68,
+      "ziplama": 76,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 79
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 72,
+      "oyun_gorusu": 70,
+      "karar_alma": 67,
+      "kararlilik": 75,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 77,
+      "liderlik": 63,
+      "caliskanlik": 69,
+      "agresiflik": 61,
+      "cesaret": 74,
+      "onsezi": 67,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 68
+    }
+  }
+}

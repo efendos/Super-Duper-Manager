@@ -1,0 +1,216 @@
+{
+  "id": 15045295,
+  "transfermarkt_id": null,
+  "name": "Charlie Cresswell",
+  "slug": "charlie-cresswell",
+  "jersey_number": 4,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "17.08.2002",
+  "birth_date_iso": "2002-08-17",
+  "age": 24,
+  "height_cm": 190,
+  "birthplace": "İngiltere",
+  "nationality": "İngiltere",
+  "nationalities": [
+    "İngiltere"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Rennais FC",
+  "joined": null,
+  "joined_from": "Toulouse FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 8230000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Toulouse FC",
+    "loan_end": "30.06.2031",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p254121.png?padding=0.7",
+  "photo_file": "players/15045295-charlie-cresswell/photo.webp",
+  "photo_path": "teams/245-stade-rennais/players/15045295-charlie-cresswell/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Charlie_Cresswell",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 79,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 73,
+      "uzun_pas": 63,
+      "ara_pas": 53,
+      "sut": 40,
+      "bitiricilik": 25,
+      "kafa_vurusu": 84,
+      "vole": 25,
+      "dripling": 56,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 46,
+      "top_kapma": 81,
+      "markaj": 81,
+      "ortalar": 37,
+      "duran_top": 31,
+      "korner": 39,
+      "penalti": 42
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 55,
+      "patlayici_guc": 57,
+      "dayaniklilik": 69,
+      "guc": 81,
+      "ziplama": 84,
+      "ceviklik": 36,
+      "denge": 53,
+      "reaksiyon": 78,
+      "esneklik": 45,
+      "koordinasyon": 48,
+      "hava_topu_gucu": 83,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 81,
+      "hava_mucadelesi": 84,
+      "vucut_kontrolu": 53
+    },
+    "mental": {
+      "pozisyon_alma": 42,
+      "oyun_gorusu": 34,
+      "karar_alma": 76,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 76,
+      "agresiflik": 81,
+      "liderlik": 52,
+      "calisma_azmi": 69,
+      "cesaret": 66,
+      "takim_oyunu": 53,
+      "tutarlilik": 76,
+      "saha_okuma": 57,
+      "kararlilik": 78,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 76,
+      "caliskanlik": 69,
+      "onsezi": 60
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 78 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 79,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hassas Kafa",
+        "ea_playstyle": "Precision Header",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Blok",
+        "ea_playstyle": "Block",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kayan Müdahale",
+        "ea_playstyle": "Slide Tackle",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 72,
+    "baski_direnci": 58,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15045295-charlie-cresswell"
+}

@@ -1,0 +1,196 @@
+{
+  "id": 934348,
+  "transfermarkt_id": null,
+  "name": "Xiangxin Wei",
+  "slug": "xiangxin-wei",
+  "jersey_number": 49,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "05.03.2008",
+  "birth_date_iso": "2008-03-05",
+  "age": 18,
+  "height_cm": null,
+  "birthplace": "Çin",
+  "nationality": "Çin",
+  "nationalities": [
+    "Çin"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AJ Auxerre",
+  "joined": null,
+  "joined_from": "Meizhou Hakka FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 63,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 62,
+      "uzun_pas": 52,
+      "ara_pas": 57,
+      "sut": 62,
+      "bitiricilik": 65,
+      "kafa_vurusu": 51,
+      "vole": 50,
+      "dripling": 72,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 71,
+      "top_kapma": 44,
+      "markaj": 40,
+      "ortalar": 50,
+      "duran_top": 42,
+      "korner": 53,
+      "penalti": 45
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 72,
+      "patlayici_guc": 71,
+      "dayaniklilik": 37,
+      "guc": 66,
+      "ziplama": 63,
+      "ceviklik": 71,
+      "denge": 70,
+      "reaksiyon": 54,
+      "esneklik": 71,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 65,
+      "toparlanma": 37,
+      "sprint_dayanikliligi": 37,
+      "mucadele_gucu": 53,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 51,
+      "karar_alma": 58,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 58,
+      "agresiflik": 39,
+      "liderlik": 50,
+      "calisma_azmi": 37,
+      "cesaret": 62,
+      "takim_oyunu": 57,
+      "tutarlilik": 58,
+      "saha_okuma": 45,
+      "kararlilik": 54,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 58,
+      "caliskanlik": 37,
+      "onsezi": 57
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 60 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 63,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 62,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 59,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 72,
+    "baski_direnci": 52,
+    "sadakat": 44,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "934348-xiangxin-wei"
+}

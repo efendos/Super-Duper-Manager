@@ -1,0 +1,191 @@
+{
+  "id": 15447906,
+  "transfermarkt_id": null,
+  "name": "Youssouf Ndayishimiye",
+  "slug": "youssouf-ndayishimiye",
+  "jersey_number": 55,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "07.10.1998",
+  "birth_date_iso": "1998-10-07",
+  "age": 28,
+  "height_cm": 183,
+  "birthplace": "Burundi",
+  "nationality": "Burundi",
+  "nationalities": [
+    "Burundi"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "OGC Nice",
+  "joined": null,
+  "joined_from": "İstanbul Başakşehir",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4440000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p255533.png?padding=0.7",
+  "photo_file": "players/15447906-youssouf-ndayishimiye/photo.webp",
+  "photo_path": "teams/655-ogc-nice/players/15447906-youssouf-ndayishimiye/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Youssouf_Ndayishimiye",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 77,
+      "uzun_pas": 71,
+      "ara_pas": 71,
+      "sut": 54,
+      "bitiricilik": 47,
+      "kafa_vurusu": 76,
+      "vole": 50,
+      "dripling": 72,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 70,
+      "top_kapma": 78,
+      "markaj": 76,
+      "ortalar": 60,
+      "duran_top": 60,
+      "korner": 59,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 65,
+      "patlayici_guc": 67,
+      "dayaniklilik": 76,
+      "guc": 84,
+      "ziplama": 84,
+      "ceviklik": 68,
+      "denge": 65,
+      "reaksiyon": 72,
+      "esneklik": 67,
+      "koordinasyon": 68,
+      "hava_topu_gucu": 84,
+      "toparlanma": 76,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 77,
+      "hava_mucadelesi": 84,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 66,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "agresiflik": 71,
+      "liderlik": 56,
+      "calisma_azmi": 76,
+      "cesaret": 66,
+      "takim_oyunu": 71,
+      "tutarlilik": 72,
+      "saha_okuma": 71,
+      "kararlilik": 72,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 72,
+      "caliskanlik": 76,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 71,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 67,
+    "uyum": 72,
+    "baski_direnci": 63,
+    "sadakat": 54,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15447906-youssouf-ndayishimiye"
+}

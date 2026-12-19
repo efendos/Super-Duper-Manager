@@ -1,0 +1,76 @@
+{
+  "id": 487828,
+  "transfermarkt_id": 487828,
+  "name": "Manuel Gasparini",
+  "slug": "manuel-gasparini",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "19.05.2002",
+  "birth_date_iso": "2002-05-19",
+  "age": 24,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/487828-manuel-gasparini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/487828-manuel-gasparini/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 77,
+      "top_tutma": 77,
+      "refleks_kurtaris": 84,
+      "cizgi_kurtarisi": 79,
+      "ortalar_hakimiyeti": 79,
+      "pas": 65,
+      "top_kontrolu": 68,
+      "uzun_pas": 76
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "dayaniklilik": 76,
+      "guc": 74,
+      "mucadele_gucu": 70,
+      "esneklik": 81,
+      "ceviklik": 84,
+      "ziplama": 78,
+      "hava_topu_gucu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "konsantrasyon": 83,
+      "karar_alma": 70,
+      "sogukkanlilik": 79,
+      "liderlik": 58,
+      "cesaret": 69
+    }
+  }
+}

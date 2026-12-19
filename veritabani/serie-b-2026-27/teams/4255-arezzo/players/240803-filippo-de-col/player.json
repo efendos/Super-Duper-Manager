@@ -1,0 +1,98 @@
+{
+  "id": 240803,
+  "transfermarkt_id": 240803,
+  "name": "Filippo De Col",
+  "slug": "filippo-de-col",
+  "jersey_number": 26,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "28.10.1993",
+  "birth_date_iso": "1993-10-28",
+  "age": 33,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/240803-filippo-de-col/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/240803-filippo-de-col/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 64,
+      "uzun_pas": 61,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 67,
+      "dripling": 64,
+      "calim": 62,
+      "sut": 52,
+      "bitiricilik": 54,
+      "ortalar": 73,
+      "kafa_vurusu": 58,
+      "top_kapma": 75,
+      "markaj": 72,
+      "duran_top": 51,
+      "korner": 58,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 65,
+      "dayaniklilik": 64,
+      "guc": 54,
+      "mucadele_gucu": 62,
+      "denge": 57,
+      "esneklik": 63,
+      "ceviklik": 67,
+      "ziplama": 57,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 61
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "saha_okuma": 60,
+      "oyun_gorusu": 63,
+      "karar_alma": 61,
+      "kararlilik": 62,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 68,
+      "liderlik": 51,
+      "caliskanlik": 57,
+      "agresiflik": 62,
+      "cesaret": 56,
+      "onsezi": 60,
+      "takim_oyunu": 59,
+      "baski_yonetimi": 69
+    }
+  }
+}

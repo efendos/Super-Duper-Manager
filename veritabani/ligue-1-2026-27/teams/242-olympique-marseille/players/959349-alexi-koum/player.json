@@ -1,0 +1,177 @@
+{
+  "id": 959349,
+  "transfermarkt_id": null,
+  "name": "Alexi Koum",
+  "slug": "alexi-koum",
+  "jersey_number": 46,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "05.02.2006",
+  "birth_date_iso": "2006-02-05",
+  "age": 20,
+  "height_cm": null,
+  "birthplace": "Kamerun",
+  "nationality": "Kamerun",
+  "nationalities": [
+    "Kamerun"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique de Marseille",
+  "joined": null,
+  "joined_from": "AJ Auxerre",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 4930000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/a4elkq1797450050.jpg",
+  "photo_file": "players/959349-alexi-koum/photo.webp",
+  "photo_path": "teams/242-olympique-marseille/players/959349-alexi-koum/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 53,
+      "uzun_pas": 61,
+      "ara_pas": 45,
+      "sut": 31,
+      "bitiricilik": 31,
+      "kafa_vurusu": 67,
+      "vole": 37,
+      "dripling": 37,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 60,
+      "calim": 31,
+      "top_kapma": 66,
+      "markaj": 67,
+      "ortalar": 44,
+      "duran_top": 50,
+      "korner": 42,
+      "penalti": 44
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 59,
+      "patlayici_guc": 65,
+      "dayaniklilik": 71,
+      "guc": 70,
+      "ziplama": 69,
+      "ceviklik": 55,
+      "denge": 62,
+      "reaksiyon": 65,
+      "esneklik": 58,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 67,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 65,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 59
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "oyun_gorusu": 47,
+      "karar_alma": 57,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 53,
+      "agresiflik": 64,
+      "liderlik": 47,
+      "calisma_azmi": 58,
+      "cesaret": 65,
+      "takim_oyunu": 58,
+      "tutarlilik": 55,
+      "saha_okuma": 63,
+      "kararlilik": 60,
+      "bos_alan_bulma": 39,
+      "baski_yonetimi": 53,
+      "caliskanlik": 58,
+      "onsezi": 60
+    }
+  },
+  "potential": 78,
+  "potential_detail": {
+    "growth": 13,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 72,
+    "baski_direnci": 50,
+    "sadakat": 69,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "959349-alexi-koum"
+}

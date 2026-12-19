@@ -1,0 +1,98 @@
+{
+  "id": 798927,
+  "transfermarkt_id": 798927,
+  "name": "N'Dri Koffi",
+  "slug": "ndri-koffi",
+  "jersey_number": 19,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "09.03.2002",
+  "birth_date_iso": "2002-03-09",
+  "age": 24,
+  "height_cm": 188,
+  "nationality": "Fildişi Sahili",
+  "nationalities": [
+    "Fildişi Sahili"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/798927-ndri-koffi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/798927-ndri-koffi/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 67,
+      "uzun_pas": 70,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 70,
+      "dripling": 72,
+      "calim": 65,
+      "sut": 71,
+      "bitiricilik": 73,
+      "ortalar": 53,
+      "kafa_vurusu": 73,
+      "top_kapma": 59,
+      "markaj": 54,
+      "duran_top": 71,
+      "korner": 66,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 74,
+      "dayaniklilik": 70,
+      "guc": 73,
+      "mucadele_gucu": 62,
+      "denge": 75,
+      "esneklik": 63,
+      "ceviklik": 58,
+      "ziplama": 71,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 64,
+      "oyun_gorusu": 65,
+      "karar_alma": 72,
+      "kararlilik": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 73,
+      "liderlik": 61,
+      "caliskanlik": 77,
+      "agresiflik": 58,
+      "cesaret": 66,
+      "onsezi": 64,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 71
+    }
+  }
+}

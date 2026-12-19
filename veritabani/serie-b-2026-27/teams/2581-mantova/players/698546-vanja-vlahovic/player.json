@@ -1,0 +1,100 @@
+{
+  "id": 698546,
+  "transfermarkt_id": 698546,
+  "name": "Vanja Vlahović",
+  "slug": "vanja-vlahovic",
+  "jersey_number": 99,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "23.03.2004",
+  "birth_date_iso": "2004-03-23",
+  "age": 22,
+  "height_cm": 184,
+  "nationality": "Sırbistan",
+  "nationalities": [
+    "Sırbistan"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3800000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Atalanta Bergamo U23",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/698546-vanja-vlahovic/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/698546-vanja-vlahovic/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 72,
+      "uzun_pas": 75,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 77,
+      "dripling": 81,
+      "calim": 56,
+      "sut": 69,
+      "bitiricilik": 78,
+      "ortalar": 58,
+      "kafa_vurusu": 80,
+      "top_kapma": 62,
+      "markaj": 57,
+      "duran_top": 66,
+      "korner": 69,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 67,
+      "dayaniklilik": 69,
+      "guc": 80,
+      "mucadele_gucu": 74,
+      "denge": 72,
+      "esneklik": 67,
+      "ceviklik": 72,
+      "ziplama": 73,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 71,
+      "oyun_gorusu": 67,
+      "karar_alma": 71,
+      "kararlilik": 71,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 76,
+      "liderlik": 59,
+      "caliskanlik": 77,
+      "agresiflik": 59,
+      "cesaret": 75,
+      "onsezi": 63,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 76
+    }
+  }
+}

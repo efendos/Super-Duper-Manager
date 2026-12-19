@@ -1,0 +1,76 @@
+{
+  "id": 1312295,
+  "transfermarkt_id": 1312295,
+  "name": "Andrey Krastev",
+  "slug": "andrey-krastev",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "04.08.2008",
+  "birth_date_iso": "2008-08-04",
+  "age": 18,
+  "height_cm": 196,
+  "nationality": "Bulgaristan",
+  "nationalities": [
+    "Bulgaristan"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/1312295-andrey-krastev/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/1312295-andrey-krastev/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 73,
+      "top_tutma": 69,
+      "refleks_kurtaris": 80,
+      "cizgi_kurtarisi": 73,
+      "ortalar_hakimiyeti": 64,
+      "pas": 62,
+      "top_kontrolu": 57,
+      "uzun_pas": 71
+    },
+    "fiziksel": {
+      "hiz": 49,
+      "dayaniklilik": 68,
+      "guc": 73,
+      "mucadele_gucu": 66,
+      "esneklik": 79,
+      "ceviklik": 70,
+      "ziplama": 69,
+      "hava_topu_gucu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "konsantrasyon": 69,
+      "karar_alma": 72,
+      "sogukkanlilik": 75,
+      "liderlik": 54,
+      "cesaret": 64
+    }
+  }
+}

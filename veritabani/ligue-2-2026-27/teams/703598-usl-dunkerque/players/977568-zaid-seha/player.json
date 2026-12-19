@@ -1,0 +1,188 @@
+{
+  "id": 977568,
+  "transfermarkt_id": null,
+  "name": "Zaid Seha",
+  "slug": "zaid-seha",
+  "jersey_number": 57,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "25.01.2007",
+  "birth_date_iso": "2007-01-25",
+  "age": 19,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": null,
+  "current_club": "USL Dunkerque",
+  "joined": null,
+  "joined_from": "AJ Auxerre",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 61,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 52,
+      "uzun_pas": 38,
+      "ara_pas": 48,
+      "sut": 61,
+      "bitiricilik": 64,
+      "kafa_vurusu": 60,
+      "vole": 61,
+      "dripling": 52,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 63,
+      "calim": 49,
+      "top_kapma": 42,
+      "markaj": 39,
+      "ortalar": 44,
+      "duran_top": 55,
+      "korner": 41,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 69,
+      "patlayici_guc": 68,
+      "dayaniklilik": 61,
+      "guc": 63,
+      "ziplama": 62,
+      "ceviklik": 61,
+      "denge": 65,
+      "reaksiyon": 66,
+      "esneklik": 59,
+      "koordinasyon": 65,
+      "hava_topu_gucu": 66,
+      "toparlanma": 62,
+      "sprint_dayanikliligi": 62,
+      "mucadele_gucu": 65,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 46,
+      "oyun_gorusu": 46,
+      "karar_alma": 52,
+      "konsantrasyon": 55,
+      "sogukkanlilik": 56,
+      "agresiflik": 60,
+      "liderlik": 51,
+      "calisma_azmi": 50,
+      "cesaret": 62,
+      "takim_oyunu": 47,
+      "tutarlilik": 50,
+      "saha_okuma": 47,
+      "kararlilik": 50,
+      "bos_alan_bulma": 56,
+      "baski_yonetimi": 55,
+      "caliskanlik": 50,
+      "onsezi": 50
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 1,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 58,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 54,
+    "uyum": 72,
+    "baski_direnci": 59,
+    "sadakat": 68,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "977568-zaid-seha"
+}

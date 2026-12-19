@@ -1,0 +1,98 @@
+{
+  "id": 986234,
+  "transfermarkt_id": 986234,
+  "name": "Davide De Battisti",
+  "slug": "davide-de-battisti",
+  "jersey_number": 71,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "21.03.2006",
+  "birth_date_iso": "2006-03-21",
+  "age": 20,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/986234-davide-de-battisti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/986234-davide-de-battisti/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 57,
+      "ara_pas": 59,
+      "uzun_pas": 55,
+      "top_kontrolu": 53,
+      "ilk_dokunus": 58,
+      "dripling": 59,
+      "calim": 59,
+      "sut": 45,
+      "bitiricilik": 42,
+      "ortalar": 73,
+      "kafa_vurusu": 55,
+      "top_kapma": 63,
+      "markaj": 73,
+      "duran_top": 61,
+      "korner": 58,
+      "penalti": 50
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 71,
+      "dayaniklilik": 67,
+      "guc": 59,
+      "mucadele_gucu": 65,
+      "denge": 59,
+      "esneklik": 60,
+      "ceviklik": 71,
+      "ziplama": 65,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 60,
+      "oyun_gorusu": 62,
+      "karar_alma": 66,
+      "kararlilik": 67,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 62,
+      "liderlik": 58,
+      "caliskanlik": 64,
+      "agresiflik": 64,
+      "cesaret": 68,
+      "onsezi": 63,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 60
+    }
+  }
+}

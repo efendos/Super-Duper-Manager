@@ -1,0 +1,100 @@
+{
+  "id": 909894,
+  "transfermarkt_id": 909894,
+  "name": "Giacomo Corona",
+  "slug": "giacomo-corona",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "24.02.2004",
+  "birth_date_iso": "2004-02-24",
+  "age": 22,
+  "height_cm": 195,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 450000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Palermo FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/909894-giacomo-corona/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/909894-giacomo-corona/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 68,
+      "uzun_pas": 61,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 66,
+      "dripling": 73,
+      "calim": 59,
+      "sut": 70,
+      "bitiricilik": 74,
+      "ortalar": 50,
+      "kafa_vurusu": 67,
+      "top_kapma": 54,
+      "markaj": 43,
+      "duran_top": 69,
+      "korner": 53,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 71,
+      "dayaniklilik": 71,
+      "guc": 71,
+      "mucadele_gucu": 62,
+      "denge": 72,
+      "esneklik": 71,
+      "ceviklik": 57,
+      "ziplama": 69,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "saha_okuma": 65,
+      "oyun_gorusu": 55,
+      "karar_alma": 65,
+      "kararlilik": 64,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 62,
+      "liderlik": 65,
+      "caliskanlik": 74,
+      "agresiflik": 54,
+      "cesaret": 64,
+      "onsezi": 68,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 66
+    }
+  }
+}

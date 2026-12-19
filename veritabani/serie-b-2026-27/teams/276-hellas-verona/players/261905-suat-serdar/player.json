@@ -1,0 +1,98 @@
+{
+  "id": 261905,
+  "transfermarkt_id": 261905,
+  "name": "Suat Serdar",
+  "slug": "suat-serdar",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "11.04.1997",
+  "birth_date_iso": "1997-04-11",
+  "age": 29,
+  "height_cm": 184,
+  "nationality": "Almanya",
+  "nationalities": [
+    "Almanya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/261905-suat-serdar/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/261905-suat-serdar/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 82,
+      "uzun_pas": 66,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 80,
+      "dripling": 69,
+      "calim": 69,
+      "sut": 56,
+      "bitiricilik": 64,
+      "ortalar": 58,
+      "kafa_vurusu": 62,
+      "top_kapma": 63,
+      "markaj": 53,
+      "duran_top": 62,
+      "korner": 66,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 75,
+      "dayaniklilik": 80,
+      "guc": 73,
+      "mucadele_gucu": 66,
+      "denge": 69,
+      "esneklik": 78,
+      "ceviklik": 67,
+      "ziplama": 66,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 78,
+      "patlayici_guc": 81,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 79
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "saha_okuma": 73,
+      "oyun_gorusu": 79,
+      "karar_alma": 67,
+      "kararlilik": 81,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 70,
+      "liderlik": 58,
+      "caliskanlik": 75,
+      "agresiflik": 60,
+      "cesaret": 73,
+      "onsezi": 67,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 66
+    }
+  }
+}

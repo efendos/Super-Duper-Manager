@@ -1,0 +1,198 @@
+{
+  "id": 12332546,
+  "transfermarkt_id": null,
+  "name": "Derek Cornelius",
+  "slug": "derek-cornelius",
+  "jersey_number": 13,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "25.11.1997",
+  "birth_date_iso": "1997-11-25",
+  "age": 29,
+  "height_cm": 186,
+  "birthplace": "Canada",
+  "nationality": "Canada",
+  "nationalities": [
+    "Canada"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique de Marseille",
+  "joined": null,
+  "joined_from": "Malmö FF",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3560000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p243009.png?padding=0.7",
+  "photo_file": "players/12332546-derek-cornelius/photo.webp",
+  "photo_path": "teams/242-olympique-marseille/players/12332546-derek-cornelius/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Derek_Cornelius",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 65,
+      "ara_pas": 62,
+      "sut": 54,
+      "bitiricilik": 29,
+      "kafa_vurusu": 78,
+      "vole": 49,
+      "dripling": 54,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 58,
+      "top_kapma": 73,
+      "markaj": 71,
+      "ortalar": 36,
+      "duran_top": 58,
+      "korner": 42,
+      "penalti": 34
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 63,
+      "patlayici_guc": 68,
+      "dayaniklilik": 72,
+      "guc": 91,
+      "ziplama": 89,
+      "ceviklik": 63,
+      "denge": 54,
+      "reaksiyon": 72,
+      "esneklik": 58,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 90,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 72,
+      "mucadele_gucu": 90,
+      "hava_mucadelesi": 89,
+      "vucut_kontrolu": 54
+    },
+    "mental": {
+      "pozisyon_alma": 46,
+      "oyun_gorusu": 54,
+      "karar_alma": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 90,
+      "liderlik": 58,
+      "calisma_azmi": 72,
+      "cesaret": 66,
+      "takim_oyunu": 62,
+      "tutarlilik": 67,
+      "saha_okuma": 62,
+      "kararlilik": 72,
+      "bos_alan_bulma": 56,
+      "baski_yonetimi": 67,
+      "caliskanlik": 72,
+      "onsezi": 59
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 74 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kaba Kuvvet",
+        "ea_playstyle": "Bruiser",
+        "aciklama": "Fiziksel mücadelede güçlü",
+        "kaynak": "çıkarım (stat eşiği)"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 80,
+    "uyum": 72,
+    "baski_direnci": 69,
+    "sadakat": 64,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12332546-derek-cornelius"
+}

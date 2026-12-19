@@ -1,0 +1,98 @@
+{
+  "id": 565162,
+  "transfermarkt_id": 565162,
+  "name": "Giacomo Fedel",
+  "slug": "giacomo-fedel",
+  "jersey_number": 69,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "05.08.2002",
+  "birth_date_iso": "2002-08-05",
+  "age": 24,
+  "height_cm": 171,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/565162-giacomo-fedel/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/565162-giacomo-fedel/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 75,
+      "uzun_pas": 71,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 67,
+      "dripling": 54,
+      "calim": 61,
+      "sut": 64,
+      "bitiricilik": 52,
+      "ortalar": 56,
+      "kafa_vurusu": 59,
+      "top_kapma": 55,
+      "markaj": 54,
+      "duran_top": 68,
+      "korner": 57,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 61,
+      "dayaniklilik": 74,
+      "guc": 61,
+      "mucadele_gucu": 71,
+      "denge": 66,
+      "esneklik": 72,
+      "ceviklik": 62,
+      "ziplama": 65,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 74,
+      "oyun_gorusu": 67,
+      "karar_alma": 60,
+      "kararlilik": 63,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 64,
+      "liderlik": 65,
+      "caliskanlik": 64,
+      "agresiflik": 61,
+      "cesaret": 68,
+      "onsezi": 59,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 60
+    }
+  }
+}

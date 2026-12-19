@@ -1,0 +1,98 @@
+{
+  "id": 457672,
+  "transfermarkt_id": 457672,
+  "name": "Manuel Ricciardi",
+  "slug": "manuel-ricciardi",
+  "jersey_number": 2,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "17.04.2000",
+  "birth_date_iso": "2000-04-17",
+  "age": 26,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/457672-manuel-ricciardi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/457672-manuel-ricciardi/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 65,
+      "uzun_pas": 69,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 67,
+      "dripling": 72,
+      "calim": 69,
+      "sut": 62,
+      "bitiricilik": 53,
+      "ortalar": 72,
+      "kafa_vurusu": 70,
+      "top_kapma": 77,
+      "markaj": 74,
+      "duran_top": 68,
+      "korner": 64,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 70,
+      "dayaniklilik": 66,
+      "guc": 70,
+      "mucadele_gucu": 76,
+      "denge": 74,
+      "esneklik": 72,
+      "ceviklik": 71,
+      "ziplama": 66,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 66,
+      "oyun_gorusu": 65,
+      "karar_alma": 67,
+      "kararlilik": 77,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 71,
+      "liderlik": 59,
+      "caliskanlik": 71,
+      "agresiflik": 63,
+      "cesaret": 68,
+      "onsezi": 67,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 75
+    }
+  }
+}

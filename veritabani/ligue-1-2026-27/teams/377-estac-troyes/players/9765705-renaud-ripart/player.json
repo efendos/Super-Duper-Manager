@@ -1,0 +1,205 @@
+{
+  "id": 9765705,
+  "transfermarkt_id": null,
+  "name": "Renaud Ripart",
+  "slug": "renaud-ripart",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "14.03.1993",
+  "birth_date_iso": "1993-03-14",
+  "age": 33,
+  "height_cm": 181,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "ESTAC Troyes",
+  "joined": null,
+  "joined_from": "Nîmes Olympique",
+  "transfer_fee": null,
+  "contract_until": "30.06.2026",
+  "market_value_eur": 1300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p209430.png?padding=0.7",
+  "photo_file": "players/9765705-renaud-ripart/photo.webp",
+  "photo_path": "teams/377-estac-troyes/players/9765705-renaud-ripart/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Renaud_Ripart",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 72,
+      "uzun_pas": 65,
+      "ara_pas": 70,
+      "sut": 70,
+      "bitiricilik": 66,
+      "kafa_vurusu": 70,
+      "vole": 72,
+      "dripling": 70,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 70,
+      "top_kapma": 66,
+      "markaj": 66,
+      "ortalar": 65,
+      "duran_top": 58,
+      "korner": 66,
+      "penalti": 74
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 60,
+      "patlayici_guc": 62,
+      "dayaniklilik": 82,
+      "guc": 85,
+      "ziplama": 79,
+      "ceviklik": 69,
+      "denge": 67,
+      "reaksiyon": 70,
+      "esneklik": 68,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 82,
+      "toparlanma": 82,
+      "sprint_dayanikliligi": 82,
+      "mucadele_gucu": 78,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 67
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "oyun_gorusu": 67,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 72,
+      "liderlik": 66,
+      "calisma_azmi": 82,
+      "cesaret": 62,
+      "takim_oyunu": 70,
+      "tutarlilik": 68,
+      "saha_okuma": 66,
+      "kararlilik": 70,
+      "bos_alan_bulma": 69,
+      "baski_yonetimi": 68,
+      "caliskanlik": 82,
+      "onsezi": 72
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Güçlü Şut",
+        "ea_playstyle": "Power Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 66,
+    "uyum": 71,
+    "baski_direnci": 45,
+    "sadakat": 80,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "9765705-renaud-ripart"
+}

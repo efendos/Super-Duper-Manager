@@ -1,0 +1,98 @@
+{
+  "id": 934202,
+  "transfermarkt_id": 934202,
+  "name": "Raffaele Romano",
+  "slug": "raffaele-romano",
+  "jersey_number": 25,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "21.04.2005",
+  "birth_date_iso": "2005-04-21",
+  "age": 21,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 275000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/934202-raffaele-romano/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/934202-raffaele-romano/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 54,
+      "uzun_pas": 62,
+      "top_kontrolu": 55,
+      "ilk_dokunus": 68,
+      "dripling": 57,
+      "calim": 46,
+      "sut": 52,
+      "bitiricilik": 53,
+      "ortalar": 47,
+      "kafa_vurusu": 66,
+      "top_kapma": 73,
+      "markaj": 70,
+      "duran_top": 62,
+      "korner": 52,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "hizlanma": 60,
+      "dayaniklilik": 58,
+      "guc": 73,
+      "mucadele_gucu": 65,
+      "denge": 65,
+      "esneklik": 66,
+      "ceviklik": 62,
+      "ziplama": 61,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 57,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "saha_okuma": 58,
+      "oyun_gorusu": 58,
+      "karar_alma": 66,
+      "kararlilik": 56,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 68,
+      "liderlik": 61,
+      "caliskanlik": 65,
+      "agresiflik": 57,
+      "cesaret": 55,
+      "onsezi": 64,
+      "takim_oyunu": 57,
+      "baski_yonetimi": 67
+    }
+  }
+}

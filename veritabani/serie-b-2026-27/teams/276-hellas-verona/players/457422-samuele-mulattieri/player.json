@@ -1,0 +1,100 @@
+{
+  "id": 457422,
+  "transfermarkt_id": 457422,
+  "name": "Samuele Mulattieri",
+  "slug": "samuele-mulattieri",
+  "jersey_number": 19,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "07.10.2000",
+  "birth_date_iso": "2000-10-07",
+  "age": 26,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "US Sassuolo",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/457422-samuele-mulattieri/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/457422-samuele-mulattieri/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 67,
+      "uzun_pas": 75,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 69,
+      "dripling": 76,
+      "calim": 56,
+      "sut": 70,
+      "bitiricilik": 81,
+      "ortalar": 63,
+      "kafa_vurusu": 69,
+      "top_kapma": 64,
+      "markaj": 57,
+      "duran_top": 68,
+      "korner": 66,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 69,
+      "dayaniklilik": 76,
+      "guc": 74,
+      "mucadele_gucu": 68,
+      "denge": 75,
+      "esneklik": 77,
+      "ceviklik": 69,
+      "ziplama": 81,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 78,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 77,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 63,
+      "oyun_gorusu": 61,
+      "karar_alma": 66,
+      "kararlilik": 71,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 77,
+      "liderlik": 63,
+      "caliskanlik": 74,
+      "agresiflik": 65,
+      "cesaret": 67,
+      "onsezi": 75,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 66
+    }
+  }
+}

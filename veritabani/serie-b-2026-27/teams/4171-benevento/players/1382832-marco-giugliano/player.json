@@ -1,0 +1,98 @@
+{
+  "id": 1382832,
+  "transfermarkt_id": 1382832,
+  "name": "Marco Giugliano",
+  "slug": "marco-giugliano",
+  "jersey_number": 24,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "24.09.2008",
+  "birth_date_iso": "2008-09-24",
+  "age": 18,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1382832-marco-giugliano/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/1382832-marco-giugliano/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 60,
+      "uzun_pas": 66,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 65,
+      "dripling": 70,
+      "calim": 56,
+      "sut": 62,
+      "bitiricilik": 72,
+      "ortalar": 51,
+      "kafa_vurusu": 73,
+      "top_kapma": 50,
+      "markaj": 47,
+      "duran_top": 50,
+      "korner": 54,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 63,
+      "dayaniklilik": 69,
+      "guc": 66,
+      "mucadele_gucu": 53,
+      "denge": 64,
+      "esneklik": 64,
+      "ceviklik": 60,
+      "ziplama": 62,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 60,
+      "oyun_gorusu": 54,
+      "karar_alma": 54,
+      "kararlilik": 68,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 65,
+      "liderlik": 58,
+      "caliskanlik": 62,
+      "agresiflik": 61,
+      "cesaret": 54,
+      "onsezi": 53,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 65
+    }
+  }
+}

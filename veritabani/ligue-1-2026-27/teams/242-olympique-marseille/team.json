@@ -1,0 +1,118 @@
+{
+  "id": 242,
+  "transfermarkt_id": 242,
+  "name": "Marseille",
+  "tm_full_name": "Olympique de Marseille",
+  "slug": "olympique-marseille",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Olympique_de_Marseille_2026_logo.svg/60px-Olympique_de_Marseille_2026_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 25,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 6,
+    "bek": 3,
+    "orta_saha": 7,
+    "kanat": 1,
+    "forvet": 5,
+    "kiralik_oyuncu": 2,
+    "yabanci_uyruklu": 21
+  },
+  "ovr_summary": {
+    "average": 73.8,
+    "top_players": [
+      {
+        "name": "Nayef Aguerd",
+        "ovr": 81,
+        "position": "Stoper"
+      },
+      {
+        "name": "Amine Gouiri",
+        "ovr": 81,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Pierre-Emile Højbjerg",
+        "ovr": 81,
+        "position": "Ön Libero"
+      },
+      {
+        "name": "Igor Paixão",
+        "ovr": 80,
+        "position": "Sol Kanat"
+      },
+      {
+        "name": "Timothy Weah",
+        "ovr": 79,
+        "position": "Sağ Bek"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 74.8,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Alexi Koum",
+        "ovr": 62,
+        "potential": 75,
+        "growth": 13
+      },
+      {
+        "name": "Kelyann Bezahaf",
+        "ovr": 60,
+        "potential": 73,
+        "growth": 13
+      }
+    ]
+  },
+  "budget_million_eur": 185,
+  "loaned_out_players": [
+    {
+      "name": "Leonardo Balerdi",
+      "player_id": 955773,
+      "to_club": "AS Roma",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Hamed Junior Traoré",
+      "player_id": 966527,
+      "to_club": "Genoa CFC",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Olympique_de_Marseille",
+  "player_ids": [
+    16417577,
+    915280,
+    907976,
+    14841467,
+    12332546,
+    15562275,
+    10615077,
+    10962291,
+    12618214,
+    11460544,
+    959349,
+    962780,
+    15861318,
+    11198409,
+    13614955,
+    6346583,
+    7241663,
+    17673949,
+    10161573,
+    12772838,
+    6797266,
+    15127011,
+    15729209,
+    17116899,
+    17577351
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "242-olympique-marseille"
+}

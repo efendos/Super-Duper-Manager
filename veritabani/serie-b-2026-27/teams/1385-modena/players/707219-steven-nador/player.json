@@ -1,0 +1,98 @@
+{
+  "id": 707219,
+  "transfermarkt_id": 707219,
+  "name": "Steven Nador",
+  "slug": "steven-nador",
+  "jersey_number": 19,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "23.06.2002",
+  "birth_date_iso": "2002-06-23",
+  "age": 24,
+  "height_cm": 193,
+  "nationality": "Togo",
+  "nationalities": [
+    "Togo"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/707219-steven-nador/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/707219-steven-nador/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 70,
+      "uzun_pas": 61,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "dripling": 65,
+      "calim": 55,
+      "sut": 57,
+      "bitiricilik": 57,
+      "ortalar": 60,
+      "kafa_vurusu": 80,
+      "top_kapma": 80,
+      "markaj": 81,
+      "duran_top": 71,
+      "korner": 64,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 60,
+      "dayaniklilik": 72,
+      "guc": 75,
+      "mucadele_gucu": 68,
+      "denge": 72,
+      "esneklik": 74,
+      "ceviklik": 72,
+      "ziplama": 76,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 74,
+      "oyun_gorusu": 64,
+      "karar_alma": 66,
+      "kararlilik": 66,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 62,
+      "liderlik": 58,
+      "caliskanlik": 75,
+      "agresiflik": 66,
+      "cesaret": 71,
+      "onsezi": 63,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 64
+    }
+  }
+}

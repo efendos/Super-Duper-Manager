@@ -1,0 +1,100 @@
+{
+  "id": 717900,
+  "transfermarkt_id": 717900,
+  "name": "Tommaso Guercio",
+  "slug": "tommaso-guercio",
+  "jersey_number": 78,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "01.06.2005",
+  "birth_date_iso": "2005-06-01",
+  "age": 21,
+  "height_cm": 186,
+  "nationality": "Polonya",
+  "nationalities": [
+    "Polonya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Slask Wroclaw",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/717900-tommaso-guercio/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/717900-tommaso-guercio/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 70,
+      "uzun_pas": 63,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 71,
+      "dripling": 77,
+      "calim": 75,
+      "sut": 56,
+      "bitiricilik": 58,
+      "ortalar": 68,
+      "kafa_vurusu": 57,
+      "top_kapma": 71,
+      "markaj": 72,
+      "duran_top": 64,
+      "korner": 62,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 77,
+      "dayaniklilik": 71,
+      "guc": 61,
+      "mucadele_gucu": 67,
+      "denge": 63,
+      "esneklik": 68,
+      "ceviklik": 67,
+      "ziplama": 58,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 64,
+      "oyun_gorusu": 59,
+      "karar_alma": 69,
+      "kararlilik": 63,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 70,
+      "liderlik": 63,
+      "caliskanlik": 74,
+      "agresiflik": 74,
+      "cesaret": 59,
+      "onsezi": 63,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 70
+    }
+  }
+}

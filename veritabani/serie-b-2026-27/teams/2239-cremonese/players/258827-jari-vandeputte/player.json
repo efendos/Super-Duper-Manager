@@ -1,0 +1,98 @@
+{
+  "id": 258827,
+  "transfermarkt_id": 258827,
+  "name": "Jari Vandeputte",
+  "slug": "jari-vandeputte",
+  "jersey_number": 27,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "14.02.1996",
+  "birth_date_iso": "1996-02-14",
+  "age": 30,
+  "height_cm": 177,
+  "nationality": "Belçika",
+  "nationalities": [
+    "Belçika"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/258827-jari-vandeputte/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/258827-jari-vandeputte/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 80,
+      "ara_pas": 85,
+      "uzun_pas": 69,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 71,
+      "dripling": 67,
+      "calim": 66,
+      "sut": 66,
+      "bitiricilik": 59,
+      "ortalar": 73,
+      "kafa_vurusu": 68,
+      "top_kapma": 62,
+      "markaj": 55,
+      "duran_top": 71,
+      "korner": 69,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 77,
+      "dayaniklilik": 83,
+      "guc": 76,
+      "mucadele_gucu": 70,
+      "denge": 84,
+      "esneklik": 77,
+      "ceviklik": 75,
+      "ziplama": 76,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 81,
+      "toparlanma": 84
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 75,
+      "oyun_gorusu": 77,
+      "karar_alma": 80,
+      "kararlilik": 83,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 82,
+      "liderlik": 71,
+      "caliskanlik": 81,
+      "agresiflik": 74,
+      "cesaret": 68,
+      "onsezi": 74,
+      "takim_oyunu": 86,
+      "baski_yonetimi": 74
+    }
+  }
+}

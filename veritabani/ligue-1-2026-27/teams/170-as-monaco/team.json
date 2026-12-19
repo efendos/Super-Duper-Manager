@@ -1,0 +1,157 @@
+{
+  "id": 170,
+  "transfermarkt_id": 170,
+  "name": "Monaco",
+  "tm_full_name": "AS Monaco",
+  "slug": "as-monaco",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": null,
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/1/1d/Logo_AS_Monaco_FC_2021.svg/60px-Logo_AS_Monaco_FC_2021.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 30,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 5,
+    "bek": 3,
+    "orta_saha": 12,
+    "kanat": 3,
+    "forvet": 4,
+    "kiralik_oyuncu": 6,
+    "yabanci_uyruklu": 22
+  },
+  "ovr_summary": {
+    "average": 73.1,
+    "top_players": [
+      {
+        "name": "Denis Zakaria",
+        "ovr": 82,
+        "position": "Ön Libero"
+      },
+      {
+        "name": "Folarin Balogun",
+        "ovr": 81,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Lamine Camara",
+        "ovr": 81,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Lukáš Hrádecký",
+        "ovr": 80,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Aleksandr Golovine",
+        "ovr": 79,
+        "position": "Ofansif Orta Saha"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 75.0,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Aymen Assab",
+        "ovr": 60,
+        "potential": 74,
+        "growth": 14
+      },
+      {
+        "name": "Anis Soubeir",
+        "ovr": 60,
+        "potential": 74,
+        "growth": 14
+      },
+      {
+        "name": "Safouane Benzahra",
+        "ovr": 59,
+        "potential": 73,
+        "growth": 14
+      }
+    ]
+  },
+  "budget_million_eur": 125,
+  "loaned_out_players": [
+    {
+      "name": "Radosław Majecki",
+      "player_id": 913381,
+      "to_club": "Páfos FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Yann Liénard",
+      "player_id": 978746,
+      "to_club": "Cercle Bruges",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Thilo Kehrer",
+      "player_id": 907104,
+      "to_club": "Ajax Amsterdam",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Valy Konaté",
+      "player_id": 966659,
+      "to_club": "Cercle Bruges",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Lucas Michal",
+      "player_id": 964242,
+      "to_club": "Cercle Bruges",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Oumar Konaté",
+      "player_id": 941719,
+      "to_club": "Stade lavallois",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Association_sportive_de_Monaco_Football_Club",
+  "player_ids": [
+    5443246,
+    15283669,
+    982565,
+    14932477,
+    14049672,
+    15012518,
+    7578316,
+    14488008,
+    12845975,
+    17306625,
+    16253478,
+    10023801,
+    15507286,
+    10071348,
+    16745420,
+    9149967,
+    17115389,
+    1440704,
+    16022138,
+    981365,
+    983286,
+    928806,
+    909446,
+    17220317,
+    14344576,
+    16797194,
+    14998927,
+    16174492,
+    15673270,
+    12768610
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "170-as-monaco"
+}

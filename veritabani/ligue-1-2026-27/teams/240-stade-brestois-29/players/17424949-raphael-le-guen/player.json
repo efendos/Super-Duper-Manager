@@ -1,0 +1,189 @@
+{
+  "id": 17424949,
+  "transfermarkt_id": null,
+  "name": "Raphaël Le Guen",
+  "slug": "raphael-le-guen",
+  "jersey_number": 71,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "01.09.2006",
+  "birth_date_iso": "2006-09-01",
+  "age": 20,
+  "height_cm": 196,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1610000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Raphaël_Le_Guen",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 72,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 60,
+      "uzun_pas": 52,
+      "ara_pas": 52,
+      "sut": 34,
+      "bitiricilik": 28,
+      "kafa_vurusu": 74,
+      "vole": 25,
+      "dripling": 49,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 56,
+      "calim": 46,
+      "top_kapma": 76,
+      "markaj": 68,
+      "ortalar": 41,
+      "duran_top": 30,
+      "korner": 40,
+      "penalti": 34
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 57,
+      "patlayici_guc": 62,
+      "dayaniklilik": 53,
+      "guc": 82,
+      "ziplama": 81,
+      "ceviklik": 42,
+      "denge": 41,
+      "reaksiyon": 66,
+      "esneklik": 42,
+      "koordinasyon": 44,
+      "hava_topu_gucu": 82,
+      "toparlanma": 53,
+      "sprint_dayanikliligi": 53,
+      "mucadele_gucu": 77,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 41
+    },
+    "mental": {
+      "pozisyon_alma": 25,
+      "oyun_gorusu": 44,
+      "karar_alma": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 70,
+      "agresiflik": 72,
+      "liderlik": 54,
+      "calisma_azmi": 53,
+      "cesaret": 63,
+      "takim_oyunu": 52,
+      "tutarlilik": 70,
+      "saha_okuma": 56,
+      "kararlilik": 66,
+      "bos_alan_bulma": 47,
+      "baski_yonetimi": 70,
+      "caliskanlik": 53,
+      "onsezi": 46
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 70 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 72,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Blok",
+        "ea_playstyle": "Block",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 70,
+    "uyum": 52,
+    "baski_direnci": 67,
+    "sadakat": 61,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "17424949-raphael-le-guen"
+}

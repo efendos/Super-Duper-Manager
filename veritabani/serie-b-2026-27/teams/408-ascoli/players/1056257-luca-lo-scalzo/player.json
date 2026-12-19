@@ -1,0 +1,98 @@
+{
+  "id": 1056257,
+  "transfermarkt_id": 1056257,
+  "name": "Luca Lo Scalzo",
+  "slug": "luca-lo-scalzo",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "02.02.2007",
+  "birth_date_iso": "2007-02-02",
+  "age": 19,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/1056257-luca-lo-scalzo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/1056257-luca-lo-scalzo/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 60,
+      "uzun_pas": 57,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 57,
+      "dripling": 56,
+      "calim": 62,
+      "sut": 56,
+      "bitiricilik": 53,
+      "ortalar": 60,
+      "kafa_vurusu": 60,
+      "top_kapma": 55,
+      "markaj": 43,
+      "duran_top": 60,
+      "korner": 51,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 69,
+      "dayaniklilik": 73,
+      "guc": 56,
+      "mucadele_gucu": 55,
+      "denge": 66,
+      "esneklik": 59,
+      "ceviklik": 55,
+      "ziplama": 60,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 70,
+      "oyun_gorusu": 61,
+      "karar_alma": 65,
+      "kararlilik": 59,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 60,
+      "liderlik": 61,
+      "caliskanlik": 64,
+      "agresiflik": 59,
+      "cesaret": 67,
+      "onsezi": 62,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 66
+    }
+  }
+}

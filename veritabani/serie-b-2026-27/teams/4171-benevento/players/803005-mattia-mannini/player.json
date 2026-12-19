@@ -1,0 +1,100 @@
+{
+  "id": 803005,
+  "transfermarkt_id": 803005,
+  "name": "Mattia Mannini",
+  "slug": "mattia-mannini",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "08.07.2006",
+  "birth_date_iso": "2006-07-08",
+  "age": 20,
+  "height_cm": 172,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AS Roma",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/803005-mattia-mannini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/803005-mattia-mannini/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 72,
+      "uzun_pas": 61,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 72,
+      "dripling": 70,
+      "calim": 62,
+      "sut": 56,
+      "bitiricilik": 59,
+      "ortalar": 60,
+      "kafa_vurusu": 61,
+      "top_kapma": 53,
+      "markaj": 56,
+      "duran_top": 69,
+      "korner": 69,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 75,
+      "dayaniklilik": 77,
+      "guc": 59,
+      "mucadele_gucu": 64,
+      "denge": 72,
+      "esneklik": 76,
+      "ceviklik": 72,
+      "ziplama": 70,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 69,
+      "oyun_gorusu": 73,
+      "karar_alma": 72,
+      "kararlilik": 65,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 63,
+      "liderlik": 63,
+      "caliskanlik": 73,
+      "agresiflik": 63,
+      "cesaret": 61,
+      "onsezi": 63,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 65
+    }
+  }
+}

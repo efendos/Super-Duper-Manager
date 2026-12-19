@@ -1,0 +1,98 @@
+{
+  "id": 497693,
+  "transfermarkt_id": 497693,
+  "name": "Tommaso Maggioni",
+  "slug": "tommaso-maggioni",
+  "jersey_number": 96,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "22.08.2001",
+  "birth_date_iso": "2001-08-22",
+  "age": 25,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/497693-tommaso-maggioni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/497693-tommaso-maggioni/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 57,
+      "ara_pas": 55,
+      "uzun_pas": 62,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 62,
+      "dripling": 73,
+      "calim": 64,
+      "sut": 59,
+      "bitiricilik": 58,
+      "ortalar": 74,
+      "kafa_vurusu": 63,
+      "top_kapma": 79,
+      "markaj": 72,
+      "duran_top": 58,
+      "korner": 59,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 64,
+      "dayaniklilik": 64,
+      "guc": 57,
+      "mucadele_gucu": 67,
+      "denge": 71,
+      "esneklik": 72,
+      "ceviklik": 70,
+      "ziplama": 66,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 58,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 70,
+      "oyun_gorusu": 56,
+      "karar_alma": 58,
+      "kararlilik": 72,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 71,
+      "liderlik": 64,
+      "caliskanlik": 69,
+      "agresiflik": 66,
+      "cesaret": 62,
+      "onsezi": 74,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 68
+    }
+  }
+}

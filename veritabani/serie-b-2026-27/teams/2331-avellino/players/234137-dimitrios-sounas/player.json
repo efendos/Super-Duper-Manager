@@ -1,0 +1,98 @@
+{
+  "id": 234137,
+  "transfermarkt_id": 234137,
+  "name": "Dimitrios Sounas",
+  "slug": "dimitrios-sounas",
+  "jersey_number": 24,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "12.08.1994",
+  "birth_date_iso": "1994-08-12",
+  "age": 32,
+  "height_cm": 179,
+  "nationality": "Yunanistan",
+  "nationalities": [
+    "Yunanistan"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/234137-dimitrios-sounas/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/234137-dimitrios-sounas/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 64,
+      "uzun_pas": 70,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 72,
+      "dripling": 61,
+      "calim": 53,
+      "sut": 62,
+      "bitiricilik": 57,
+      "ortalar": 63,
+      "kafa_vurusu": 66,
+      "top_kapma": 67,
+      "markaj": 80,
+      "duran_top": 57,
+      "korner": 53,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 63,
+      "dayaniklilik": 66,
+      "guc": 71,
+      "mucadele_gucu": 71,
+      "denge": 73,
+      "esneklik": 63,
+      "ceviklik": 56,
+      "ziplama": 58,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 66,
+      "oyun_gorusu": 63,
+      "karar_alma": 61,
+      "kararlilik": 69,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 61,
+      "liderlik": 60,
+      "caliskanlik": 62,
+      "agresiflik": 64,
+      "cesaret": 64,
+      "onsezi": 72,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 69
+    }
+  }
+}

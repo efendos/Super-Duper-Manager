@@ -1,0 +1,183 @@
+{
+  "id": 15439929,
+  "transfermarkt_id": null,
+  "name": "Dylan Tavares",
+  "slug": "dylan-tavares",
+  "jersey_number": 42,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "30.08.1996",
+  "birth_date_iso": "1996-08-30",
+  "age": 30,
+  "height_cm": 172,
+  "birthplace": "Cape Verde",
+  "nationality": "Cape Verde",
+  "nationalities": [
+    "Cape Verde"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "FC Sochaux-Montbéliard",
+  "joined": null,
+  "joined_from": "SC Bastia",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 410000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p270282.png?padding=0.7",
+  "photo_file": "players/15439929-dylan-tavares/photo.webp",
+  "photo_path": "teams/781709-fc-sochaux-montbeliard/players/15439929-dylan-tavares/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Dylan_Tavares",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 59,
+      "uzun_pas": 50,
+      "ara_pas": 54,
+      "sut": 48,
+      "bitiricilik": 44,
+      "kafa_vurusu": 54,
+      "vole": 25,
+      "dripling": 65,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "calim": 66,
+      "top_kapma": 61,
+      "markaj": 62,
+      "ortalar": 59,
+      "duran_top": 39,
+      "korner": 54,
+      "penalti": 47
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 75,
+      "patlayici_guc": 74,
+      "dayaniklilik": 76,
+      "guc": 54,
+      "ziplama": 62,
+      "ceviklik": 68,
+      "denge": 77,
+      "reaksiyon": 58,
+      "esneklik": 72,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 58,
+      "toparlanma": 76,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 58,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 53,
+      "oyun_gorusu": 48,
+      "karar_alma": 53,
+      "konsantrasyon": 53,
+      "sogukkanlilik": 53,
+      "agresiflik": 61,
+      "liderlik": 66,
+      "calisma_azmi": 76,
+      "cesaret": 60,
+      "takim_oyunu": 54,
+      "tutarlilik": 53,
+      "saha_okuma": 55,
+      "kararlilik": 58,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 53,
+      "caliskanlik": 76,
+      "onsezi": 56
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 63 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 68,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 67,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 72,
+    "baski_direnci": 68,
+    "sadakat": 57,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15439929-dylan-tavares"
+}

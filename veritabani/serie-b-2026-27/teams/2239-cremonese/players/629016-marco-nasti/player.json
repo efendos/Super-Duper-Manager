@@ -1,0 +1,98 @@
+{
+  "id": 629016,
+  "transfermarkt_id": 629016,
+  "name": "Marco Nasti",
+  "slug": "marco-nasti",
+  "jersey_number": 19,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "17.09.2003",
+  "birth_date_iso": "2003-09-17",
+  "age": 23,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/629016-marco-nasti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/629016-marco-nasti/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 57,
+      "uzun_pas": 68,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 72,
+      "dripling": 73,
+      "calim": 55,
+      "sut": 71,
+      "bitiricilik": 73,
+      "ortalar": 65,
+      "kafa_vurusu": 73,
+      "top_kapma": 59,
+      "markaj": 53,
+      "duran_top": 69,
+      "korner": 68,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 71,
+      "dayaniklilik": 72,
+      "guc": 72,
+      "mucadele_gucu": 68,
+      "denge": 74,
+      "esneklik": 66,
+      "ceviklik": 66,
+      "ziplama": 75,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 67,
+      "oyun_gorusu": 64,
+      "karar_alma": 72,
+      "kararlilik": 68,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 65,
+      "liderlik": 55,
+      "caliskanlik": 65,
+      "agresiflik": 61,
+      "cesaret": 74,
+      "onsezi": 62,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 70
+    }
+  }
+}

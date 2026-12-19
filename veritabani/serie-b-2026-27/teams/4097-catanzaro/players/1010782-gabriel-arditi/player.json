@@ -1,0 +1,98 @@
+{
+  "id": 1010782,
+  "transfermarkt_id": 1010782,
+  "name": "Gabriel Arditi",
+  "slug": "gabriel-arditi",
+  "jersey_number": 91,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "13.10.2006",
+  "birth_date_iso": "2006-10-13",
+  "age": 20,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1010782-gabriel-arditi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/1010782-gabriel-arditi/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 60,
+      "uzun_pas": 63,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 63,
+      "dripling": 65,
+      "calim": 53,
+      "sut": 71,
+      "bitiricilik": 77,
+      "ortalar": 51,
+      "kafa_vurusu": 73,
+      "top_kapma": 55,
+      "markaj": 47,
+      "duran_top": 59,
+      "korner": 61,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 60,
+      "dayaniklilik": 71,
+      "guc": 72,
+      "mucadele_gucu": 71,
+      "denge": 63,
+      "esneklik": 63,
+      "ceviklik": 64,
+      "ziplama": 69,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 67,
+      "oyun_gorusu": 56,
+      "karar_alma": 73,
+      "kararlilik": 65,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 62,
+      "liderlik": 60,
+      "caliskanlik": 64,
+      "agresiflik": 60,
+      "cesaret": 59,
+      "onsezi": 72,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 63
+    }
+  }
+}

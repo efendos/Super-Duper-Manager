@@ -1,0 +1,98 @@
+{
+  "id": 202979,
+  "transfermarkt_id": 202979,
+  "name": "Gennaro Tutino",
+  "slug": "gennaro-tutino",
+  "jersey_number": 99,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "20.08.1996",
+  "birth_date_iso": "1996-08-20",
+  "age": 30,
+  "height_cm": 177,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/202979-gennaro-tutino/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/202979-gennaro-tutino/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 63,
+      "uzun_pas": 69,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 75,
+      "dripling": 75,
+      "calim": 61,
+      "sut": 73,
+      "bitiricilik": 77,
+      "ortalar": 60,
+      "kafa_vurusu": 77,
+      "top_kapma": 52,
+      "markaj": 61,
+      "duran_top": 59,
+      "korner": 69,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 66,
+      "dayaniklilik": 67,
+      "guc": 76,
+      "mucadele_gucu": 70,
+      "denge": 66,
+      "esneklik": 66,
+      "ceviklik": 61,
+      "ziplama": 77,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 77,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 65,
+      "oyun_gorusu": 63,
+      "karar_alma": 77,
+      "kararlilik": 66,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 66,
+      "liderlik": 56,
+      "caliskanlik": 69,
+      "agresiflik": 70,
+      "cesaret": 75,
+      "onsezi": 72,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 63
+    }
+  }
+}

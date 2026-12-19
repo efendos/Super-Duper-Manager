@@ -1,0 +1,98 @@
+{
+  "id": 724107,
+  "transfermarkt_id": 724107,
+  "name": "Luca Di Maggio",
+  "slug": "luca-di-maggio",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "31.03.2005",
+  "birth_date_iso": "2005-03-31",
+  "age": 21,
+  "height_cm": 175,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/724107-luca-di-maggio/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/724107-luca-di-maggio/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 73,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 71,
+      "uzun_pas": 68,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 70,
+      "dripling": 64,
+      "calim": 69,
+      "sut": 67,
+      "bitiricilik": 54,
+      "ortalar": 70,
+      "kafa_vurusu": 62,
+      "top_kapma": 61,
+      "markaj": 54,
+      "duran_top": 69,
+      "korner": 64,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 73,
+      "dayaniklilik": 72,
+      "guc": 72,
+      "mucadele_gucu": 67,
+      "denge": 78,
+      "esneklik": 78,
+      "ceviklik": 64,
+      "ziplama": 77,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 71,
+      "oyun_gorusu": 70,
+      "karar_alma": 80,
+      "kararlilik": 81,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 78,
+      "liderlik": 58,
+      "caliskanlik": 75,
+      "agresiflik": 68,
+      "cesaret": 71,
+      "onsezi": 68,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 70
+    }
+  }
+}

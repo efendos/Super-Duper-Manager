@@ -1,0 +1,191 @@
+{
+  "id": 16864449,
+  "transfermarkt_id": null,
+  "name": "Ilyas Azizi",
+  "slug": "ilyas-azizi",
+  "jersey_number": 37,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "13.04.2008",
+  "birth_date_iso": "2008-04-13",
+  "age": 18,
+  "height_cm": 173,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Toulouse FC",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p78379.png?padding=0.7",
+  "photo_file": "players/16864449-ilyas-azizi/photo.webp",
+  "photo_path": "teams/219-toulouse-fc/players/16864449-ilyas-azizi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ilyas_Azizi",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 60,
+      "ara_pas": 68,
+      "sut": 60,
+      "bitiricilik": 58,
+      "kafa_vurusu": 45,
+      "vole": 48,
+      "dripling": 70,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 77,
+      "top_kapma": 27,
+      "markaj": 25,
+      "ortalar": 60,
+      "duran_top": 58,
+      "korner": 58,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 80,
+      "patlayici_guc": 78,
+      "dayaniklilik": 53,
+      "guc": 47,
+      "ziplama": 54,
+      "ceviklik": 84,
+      "denge": 85,
+      "reaksiyon": 66,
+      "esneklik": 84,
+      "koordinasyon": 80,
+      "hava_topu_gucu": 50,
+      "toparlanma": 53,
+      "sprint_dayanikliligi": 53,
+      "mucadele_gucu": 44,
+      "hava_mucadelesi": 54,
+      "vucut_kontrolu": 85
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "oyun_gorusu": 65,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 40,
+      "liderlik": 54,
+      "calisma_azmi": 53,
+      "cesaret": 60,
+      "takim_oyunu": 68,
+      "tutarlilik": 65,
+      "saha_okuma": 42,
+      "kararlilik": 66,
+      "bos_alan_bulma": 60,
+      "baski_yonetimi": 65,
+      "caliskanlik": 53,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 59,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 60,
+    "uyum": 67,
+    "baski_direnci": 43,
+    "sadakat": 72,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16864449-ilyas-azizi"
+}

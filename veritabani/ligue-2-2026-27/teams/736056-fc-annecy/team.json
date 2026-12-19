@@ -1,0 +1,107 @@
+{
+  "id": 736056,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Annecy",
+  "tm_full_name": "FC Annecy",
+  "slug": "fc-annecy",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/h6981f1655120883.png",
+  "squad_size": 26,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 7,
+    "bek": 0,
+    "orta_saha": 8,
+    "kanat": 0,
+    "forvet": 8,
+    "kiralik_oyuncu": 2,
+    "yabanci_uyruklu": 9
+  },
+  "ovr_summary": {
+    "average": 65.3,
+    "top_players": [
+      {
+        "name": "Antoine Larose",
+        "ovr": 73,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Florian Escales",
+        "ovr": 72,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Clément Billemaz",
+        "ovr": 71,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Ahmed Kashi",
+        "ovr": 71,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Moïse Sahi Dion",
+        "ovr": 70,
+        "position": "Santrafor"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 65.3,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 8,
+  "loaned_out_players": [
+    {
+      "name": "Cédric Makutungu",
+      "player_id": 953990,
+      "to_club": "AS Cannes",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Ranjan Neelakandan",
+      "player_id": 901625,
+      "to_club": "FC Vaduz",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Football_Club_d'Annecy",
+  "player_ids": [
+    12617184,
+    926455,
+    957896,
+    968848,
+    15684171,
+    951983,
+    906940,
+    999802,
+    16657067,
+    17621863,
+    4354567,
+    901496,
+    1630841,
+    978753,
+    910588,
+    15673761,
+    17582869,
+    970184,
+    16829670,
+    16889698,
+    948978,
+    16717881,
+    920056,
+    16504145,
+    16489152,
+    14627322
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "736056-fc-annecy"
+}

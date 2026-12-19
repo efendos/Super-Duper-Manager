@@ -1,0 +1,98 @@
+{
+  "id": 240129,
+  "transfermarkt_id": 240129,
+  "name": "Tommaso Biasci",
+  "slug": "tommaso-biasci",
+  "jersey_number": 14,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "10.11.1994",
+  "birth_date_iso": "1994-11-10",
+  "age": 32,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/240129-tommaso-biasci/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/240129-tommaso-biasci/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 78,
+      "uzun_pas": 62,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 69,
+      "dripling": 66,
+      "calim": 57,
+      "sut": 67,
+      "bitiricilik": 70,
+      "ortalar": 64,
+      "kafa_vurusu": 65,
+      "top_kapma": 60,
+      "markaj": 48,
+      "duran_top": 61,
+      "korner": 59,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 70,
+      "dayaniklilik": 74,
+      "guc": 72,
+      "mucadele_gucu": 73,
+      "denge": 66,
+      "esneklik": 76,
+      "ceviklik": 69,
+      "ziplama": 67,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 67,
+      "oyun_gorusu": 72,
+      "karar_alma": 63,
+      "kararlilik": 75,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 73,
+      "liderlik": 60,
+      "caliskanlik": 70,
+      "agresiflik": 57,
+      "cesaret": 70,
+      "onsezi": 65,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 64
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": 17729852,
+  "transfermarkt_id": null,
+  "name": "Soumaïla Sylla",
+  "slug": "soumaila-sylla",
+  "jersey_number": 94,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "15.03.2004",
+  "birth_date_iso": "2004-03-15",
+  "age": 22,
+  "height_cm": 191,
+  "birthplace": "Gine",
+  "nationality": "Gine",
+  "nationalities": [
+    "Gine"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade de Reims",
+  "joined": null,
+  "joined_from": "''Formé au club''",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p79531.png?padding=0.7",
+  "photo_file": "players/17729852-soumaila-sylla/photo.webp",
+  "photo_path": "teams/725206-stade-de-reims/players/17729852-soumaila-sylla/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Soumaïla_Sylla",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 63,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 61,
+      "ara_pas": 62,
+      "sut": 52,
+      "bitiricilik": 50,
+      "kafa_vurusu": 57,
+      "vole": 54,
+      "dripling": 58,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 62,
+      "calim": 46,
+      "top_kapma": 64,
+      "markaj": 62,
+      "ortalar": 54,
+      "duran_top": 56,
+      "korner": 47,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 60,
+      "patlayici_guc": 64,
+      "dayaniklilik": 68,
+      "guc": 60,
+      "ziplama": 57,
+      "ceviklik": 63,
+      "denge": 64,
+      "reaksiyon": 63,
+      "esneklik": 57,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 58,
+      "toparlanma": 62,
+      "sprint_dayanikliligi": 65,
+      "mucadele_gucu": 60,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 64
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 60,
+      "karar_alma": 62,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "agresiflik": 57,
+      "liderlik": 53,
+      "calisma_azmi": 59,
+      "cesaret": 62,
+      "takim_oyunu": 59,
+      "tutarlilik": 57,
+      "saha_okuma": 61,
+      "kararlilik": 60,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 58,
+      "caliskanlik": 61,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 60 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 63,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 73,
+    "uyum": 72,
+    "baski_direnci": 44,
+    "sadakat": 66,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17729852-soumaila-sylla"
+}

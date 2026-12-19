@@ -1,0 +1,98 @@
+{
+  "id": 183321,
+  "transfermarkt_id": 183321,
+  "name": "Kevin Mbabu",
+  "slug": "kevin-mbabu",
+  "jersey_number": 43,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "19.04.1995",
+  "birth_date_iso": "1995-04-19",
+  "age": 31,
+  "height_cm": 184,
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/183321-kevin-mbabu/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/183321-kevin-mbabu/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 58,
+      "uzun_pas": 68,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 74,
+      "dripling": 81,
+      "calim": 66,
+      "sut": 53,
+      "bitiricilik": 53,
+      "ortalar": 73,
+      "kafa_vurusu": 64,
+      "top_kapma": 75,
+      "markaj": 70,
+      "duran_top": 64,
+      "korner": 67,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 79,
+      "dayaniklilik": 72,
+      "guc": 67,
+      "mucadele_gucu": 67,
+      "denge": 71,
+      "esneklik": 75,
+      "ceviklik": 66,
+      "ziplama": 62,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "saha_okuma": 64,
+      "oyun_gorusu": 69,
+      "karar_alma": 64,
+      "kararlilik": 66,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 65,
+      "liderlik": 61,
+      "caliskanlik": 76,
+      "agresiflik": 67,
+      "cesaret": 65,
+      "onsezi": 68,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 71
+    }
+  }
+}

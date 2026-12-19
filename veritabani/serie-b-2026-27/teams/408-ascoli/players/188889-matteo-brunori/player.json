@@ -1,0 +1,100 @@
+{
+  "id": 188889,
+  "transfermarkt_id": 188889,
+  "name": "Matteo Brunori",
+  "slug": "matteo-brunori",
+  "jersey_number": 99,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "01.11.1994",
+  "birth_date_iso": "1994-11-01",
+  "age": 32,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Palermo FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/188889-matteo-brunori/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/188889-matteo-brunori/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 72,
+      "uzun_pas": 71,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 68,
+      "dripling": 69,
+      "calim": 65,
+      "sut": 79,
+      "bitiricilik": 71,
+      "ortalar": 58,
+      "kafa_vurusu": 81,
+      "top_kapma": 58,
+      "markaj": 50,
+      "duran_top": 63,
+      "korner": 61,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 63,
+      "dayaniklilik": 72,
+      "guc": 81,
+      "mucadele_gucu": 60,
+      "denge": 77,
+      "esneklik": 69,
+      "ceviklik": 60,
+      "ziplama": 70,
+      "hava_mucadelesi": 80,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 74,
+      "oyun_gorusu": 70,
+      "karar_alma": 70,
+      "kararlilik": 68,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 72,
+      "liderlik": 67,
+      "caliskanlik": 66,
+      "agresiflik": 67,
+      "cesaret": 61,
+      "onsezi": 64,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 66
+    }
+  }
+}

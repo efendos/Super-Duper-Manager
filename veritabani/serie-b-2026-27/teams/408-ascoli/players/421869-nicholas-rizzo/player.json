@@ -1,0 +1,98 @@
+{
+  "id": 421869,
+  "transfermarkt_id": 421869,
+  "name": "Nicholas Rizzo",
+  "slug": "nicholas-rizzo",
+  "jersey_number": 33,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "11.03.2000",
+  "birth_date_iso": "2000-03-11",
+  "age": 26,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 450000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/421869-nicholas-rizzo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/421869-nicholas-rizzo/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 58,
+      "ara_pas": 55,
+      "uzun_pas": 62,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 68,
+      "dripling": 64,
+      "calim": 52,
+      "sut": 52,
+      "bitiricilik": 51,
+      "ortalar": 49,
+      "kafa_vurusu": 63,
+      "top_kapma": 78,
+      "markaj": 68,
+      "duran_top": 67,
+      "korner": 57,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 63,
+      "dayaniklilik": 63,
+      "guc": 73,
+      "mucadele_gucu": 69,
+      "denge": 59,
+      "esneklik": 68,
+      "ceviklik": 54,
+      "ziplama": 75,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 59,
+      "oyun_gorusu": 56,
+      "karar_alma": 63,
+      "kararlilik": 61,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 68,
+      "liderlik": 55,
+      "caliskanlik": 61,
+      "agresiflik": 64,
+      "cesaret": 59,
+      "onsezi": 64,
+      "takim_oyunu": 59,
+      "baski_yonetimi": 69
+    }
+  }
+}

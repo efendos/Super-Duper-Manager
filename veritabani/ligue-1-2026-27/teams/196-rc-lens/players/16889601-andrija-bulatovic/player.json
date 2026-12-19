@@ -1,0 +1,193 @@
+{
+  "id": 16889601,
+  "transfermarkt_id": null,
+  "name": "Andrija Bulatović",
+  "slug": "andrija-bulatovic",
+  "jersey_number": 5,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "27.12.2006",
+  "birth_date_iso": "2006-12-27",
+  "age": 19,
+  "height_cm": 180,
+  "birthplace": "Karadağ",
+  "nationality": "Karadağ",
+  "nationalities": [
+    "Karadağ"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Racing Club de Lens",
+  "joined": null,
+  "joined_from": "Budućnost Podgorica",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 3040000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p77105.png?padding=0.7",
+  "photo_file": "players/16889601-andrija-bulatovic/photo.webp",
+  "photo_path": "teams/196-rc-lens/players/16889601-andrija-bulatovic/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Andrija_Bulatović",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 80,
+      "uzun_pas": 79,
+      "ara_pas": 76,
+      "sut": 63,
+      "bitiricilik": 61,
+      "kafa_vurusu": 59,
+      "vole": 47,
+      "dripling": 75,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 77,
+      "calim": 71,
+      "top_kapma": 70,
+      "markaj": 64,
+      "ortalar": 73,
+      "duran_top": 76,
+      "korner": 73,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 67,
+      "patlayici_guc": 70,
+      "dayaniklilik": 78,
+      "guc": 59,
+      "ziplama": 65,
+      "ceviklik": 67,
+      "denge": 73,
+      "reaksiyon": 74,
+      "esneklik": 70,
+      "koordinasyon": 72,
+      "hava_topu_gucu": 62,
+      "toparlanma": 78,
+      "sprint_dayanikliligi": 78,
+      "mucadele_gucu": 60,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 73
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "oyun_gorusu": 72,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "agresiflik": 62,
+      "liderlik": 49,
+      "calisma_azmi": 78,
+      "cesaret": 62,
+      "takim_oyunu": 76,
+      "tutarlilik": 72,
+      "saha_okuma": 68,
+      "kararlilik": 74,
+      "bos_alan_bulma": 65,
+      "baski_yonetimi": 72,
+      "caliskanlik": 78,
+      "onsezi": 72
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 72,
+    "baski_direnci": 61,
+    "sadakat": 42,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16889601-andrija-bulatovic"
+}

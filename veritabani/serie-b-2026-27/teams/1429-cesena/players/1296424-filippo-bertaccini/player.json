@@ -1,0 +1,98 @@
+{
+  "id": 1296424,
+  "transfermarkt_id": 1296424,
+  "name": "Filippo Bertaccini",
+  "slug": "filippo-bertaccini",
+  "jersey_number": 43,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "04.03.2007",
+  "birth_date_iso": "2007-03-04",
+  "age": 19,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1296424-filippo-bertaccini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/1296424-filippo-bertaccini/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 58,
+      "ara_pas": 60,
+      "uzun_pas": 58,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 59,
+      "dripling": 73,
+      "calim": 53,
+      "sut": 66,
+      "bitiricilik": 64,
+      "ortalar": 49,
+      "kafa_vurusu": 53,
+      "top_kapma": 49,
+      "markaj": 47,
+      "duran_top": 65,
+      "korner": 61,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 62,
+      "dayaniklilik": 70,
+      "guc": 65,
+      "mucadele_gucu": 64,
+      "denge": 57,
+      "esneklik": 64,
+      "ceviklik": 64,
+      "ziplama": 66,
+      "hava_mucadelesi": 57,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "saha_okuma": 56,
+      "oyun_gorusu": 67,
+      "karar_alma": 65,
+      "kararlilik": 60,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 61,
+      "liderlik": 53,
+      "caliskanlik": 65,
+      "agresiflik": 49,
+      "cesaret": 64,
+      "onsezi": 66,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 61
+    }
+  }
+}

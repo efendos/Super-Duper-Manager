@@ -1,0 +1,98 @@
+{
+  "id": 925838,
+  "transfermarkt_id": 925838,
+  "name": "Francesco Coppola",
+  "slug": "francesco-coppola",
+  "jersey_number": 26,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "11.04.2005",
+  "birth_date_iso": "2005-04-11",
+  "age": 21,
+  "height_cm": 195,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/925838-francesco-coppola/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/925838-francesco-coppola/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 77,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 68,
+      "uzun_pas": 65,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 67,
+      "dripling": 67,
+      "calim": 66,
+      "sut": 61,
+      "bitiricilik": 54,
+      "ortalar": 56,
+      "kafa_vurusu": 82,
+      "top_kapma": 85,
+      "markaj": 77,
+      "duran_top": 73,
+      "korner": 64,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 76,
+      "dayaniklilik": 75,
+      "guc": 83,
+      "mucadele_gucu": 80,
+      "denge": 70,
+      "esneklik": 71,
+      "ceviklik": 70,
+      "ziplama": 77,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 77,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 70,
+      "oyun_gorusu": 73,
+      "karar_alma": 80,
+      "kararlilik": 81,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 77,
+      "liderlik": 71,
+      "caliskanlik": 73,
+      "agresiflik": 71,
+      "cesaret": 79,
+      "onsezi": 70,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 80
+    }
+  }
+}

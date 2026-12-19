@@ -1,0 +1,98 @@
+{
+  "id": 173491,
+  "transfermarkt_id": 173491,
+  "name": "Joel Pohjanpalo",
+  "slug": "joel-pohjanpalo",
+  "jersey_number": 20,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "13.09.1994",
+  "birth_date_iso": "1994-09-13",
+  "age": 32,
+  "height_cm": 186,
+  "nationality": "Finlandiya",
+  "nationalities": [
+    "Finlandiya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/173491-joel-pohjanpalo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/173491-joel-pohjanpalo/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 73,
+      "uzun_pas": 65,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 70,
+      "dripling": 73,
+      "calim": 66,
+      "sut": 73,
+      "bitiricilik": 76,
+      "ortalar": 62,
+      "kafa_vurusu": 73,
+      "top_kapma": 61,
+      "markaj": 50,
+      "duran_top": 64,
+      "korner": 73,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 73,
+      "dayaniklilik": 74,
+      "guc": 75,
+      "mucadele_gucu": 72,
+      "denge": 73,
+      "esneklik": 68,
+      "ceviklik": 64,
+      "ziplama": 70,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 80,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 76,
+      "oyun_gorusu": 68,
+      "karar_alma": 76,
+      "kararlilik": 73,
+      "konsantrasyon": 79,
+      "sogukkanlilik": 76,
+      "liderlik": 64,
+      "caliskanlik": 80,
+      "agresiflik": 64,
+      "cesaret": 70,
+      "onsezi": 71,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 74
+    }
+  }
+}

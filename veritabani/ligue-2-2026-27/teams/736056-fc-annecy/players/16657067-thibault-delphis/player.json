@@ -1,0 +1,188 @@
+{
+  "id": 16657067,
+  "transfermarkt_id": null,
+  "name": "Thibault Delphis",
+  "slug": "thibault-delphis",
+  "jersey_number": 41,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "05.10.2002",
+  "birth_date_iso": "2002-10-05",
+  "age": 24,
+  "height_cm": 183,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Annecy",
+  "joined": null,
+  "joined_from": "''Formé au club''",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p277499.png?padding=0.7",
+  "photo_file": "players/16657067-thibault-delphis/photo.webp",
+  "photo_path": "teams/736056-fc-annecy/players/16657067-thibault-delphis/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Thibault_Delphis",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 61,
+      "ara_pas": 54,
+      "sut": 45,
+      "bitiricilik": 40,
+      "kafa_vurusu": 68,
+      "vole": 31,
+      "dripling": 49,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 60,
+      "calim": 52,
+      "top_kapma": 72,
+      "markaj": 62,
+      "ortalar": 60,
+      "duran_top": 40,
+      "korner": 52,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 72,
+      "patlayici_guc": 70,
+      "dayaniklilik": 80,
+      "guc": 76,
+      "ziplama": 78,
+      "ceviklik": 54,
+      "denge": 63,
+      "reaksiyon": 58,
+      "esneklik": 58,
+      "koordinasyon": 55,
+      "hava_topu_gucu": 77,
+      "toparlanma": 80,
+      "sprint_dayanikliligi": 80,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 40,
+      "oyun_gorusu": 42,
+      "karar_alma": 56,
+      "konsantrasyon": 56,
+      "sogukkanlilik": 56,
+      "agresiflik": 60,
+      "liderlik": 56,
+      "calisma_azmi": 80,
+      "cesaret": 64,
+      "takim_oyunu": 54,
+      "tutarlilik": 56,
+      "saha_okuma": 52,
+      "kararlilik": 58,
+      "bos_alan_bulma": 45,
+      "baski_yonetimi": 56,
+      "caliskanlik": 80,
+      "onsezi": 49
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 64 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Blok",
+        "ea_playstyle": "Block",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 54,
+    "uyum": 58,
+    "baski_direnci": 69,
+    "sadakat": 71,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16657067-thibault-delphis"
+}

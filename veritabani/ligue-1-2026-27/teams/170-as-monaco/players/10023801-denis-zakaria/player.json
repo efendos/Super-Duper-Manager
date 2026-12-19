@@ -1,0 +1,208 @@
+{
+  "id": 10023801,
+  "transfermarkt_id": null,
+  "name": "Denis Zakaria",
+  "slug": "denis-zakaria",
+  "jersey_number": 6,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "20.11.1996",
+  "birth_date_iso": "1996-11-20",
+  "age": 30,
+  "height_cm": 190,
+  "birthplace": "İsviçre",
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AS Monaco",
+  "joined": null,
+  "joined_from": "Juventus FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 15560000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p229261.png?padding=0.7",
+  "photo_file": "players/10023801-denis-zakaria/photo.webp",
+  "photo_path": "teams/170-as-monaco/players/10023801-denis-zakaria/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Denis_Zakaria",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 82,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 83,
+      "uzun_pas": 80,
+      "ara_pas": 79,
+      "sut": 73,
+      "bitiricilik": 65,
+      "kafa_vurusu": 79,
+      "vole": 47,
+      "dripling": 79,
+      "top_kontrolu": 81,
+      "ilk_dokunus": 81,
+      "calim": 73,
+      "top_kapma": 83,
+      "markaj": 81,
+      "ortalar": 69,
+      "duran_top": 47,
+      "korner": 67,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 87,
+      "hizlanma": 73,
+      "patlayici_guc": 80,
+      "dayaniklilik": 81,
+      "guc": 87,
+      "ziplama": 90,
+      "ceviklik": 68,
+      "denge": 59,
+      "reaksiyon": 79,
+      "esneklik": 63,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 89,
+      "toparlanma": 81,
+      "sprint_dayanikliligi": 81,
+      "mucadele_gucu": 87,
+      "hava_mucadelesi": 90,
+      "vucut_kontrolu": 59
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "oyun_gorusu": 75,
+      "karar_alma": 83,
+      "konsantrasyon": 83,
+      "sogukkanlilik": 83,
+      "agresiflik": 87,
+      "liderlik": 79,
+      "calisma_azmi": 81,
+      "cesaret": 61,
+      "takim_oyunu": 79,
+      "tutarlilik": 83,
+      "saha_okuma": 78,
+      "kararlilik": 79,
+      "bos_alan_bulma": 77,
+      "baski_yonetimi": 83,
+      "caliskanlik": 81,
+      "onsezi": 73
+    },
+    "meta": {
+      "analist_duzeltmesi": "kaptan: liderlik +18 (analist paketi)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 82,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hassas Kafa",
+        "ea_playstyle": "Precision Header",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 81,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 79,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 72,
+    "baski_direnci": 62,
+    "sadakat": 55,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10023801-denis-zakaria"
+}

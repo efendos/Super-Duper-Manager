@@ -1,0 +1,100 @@
+{
+  "id": 866247,
+  "transfermarkt_id": 866247,
+  "name": "Tommaso Rubino",
+  "slug": "tommaso-rubino",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "10.11.2006",
+  "birth_date_iso": "2006-11-10",
+  "age": 20,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "ACF Fiorentina",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/866247-tommaso-rubino/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/866247-tommaso-rubino/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 78,
+      "uzun_pas": 64,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 72,
+      "dripling": 72,
+      "calim": 62,
+      "sut": 83,
+      "bitiricilik": 79,
+      "ortalar": 56,
+      "kafa_vurusu": 61,
+      "top_kapma": 63,
+      "markaj": 61,
+      "duran_top": 75,
+      "korner": 66,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 76,
+      "dayaniklilik": 73,
+      "guc": 62,
+      "mucadele_gucu": 74,
+      "denge": 70,
+      "esneklik": 79,
+      "ceviklik": 74,
+      "ziplama": 77,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 68,
+      "oyun_gorusu": 71,
+      "karar_alma": 79,
+      "kararlilik": 81,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 70,
+      "liderlik": 59,
+      "caliskanlik": 74,
+      "agresiflik": 70,
+      "cesaret": 65,
+      "onsezi": 78,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 69
+    }
+  }
+}

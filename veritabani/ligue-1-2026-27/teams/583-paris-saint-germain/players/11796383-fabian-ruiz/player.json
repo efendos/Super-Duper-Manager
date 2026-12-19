@@ -1,0 +1,212 @@
+{
+  "id": 11796383,
+  "transfermarkt_id": null,
+  "name": "Fabián Ruiz",
+  "slug": "fabian-ruiz",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "03.04.1996",
+  "birth_date_iso": "1996-04-03",
+  "age": 30,
+  "height_cm": 189,
+  "birthplace": "İspanya",
+  "nationality": "İspanya",
+  "nationalities": [
+    "İspanya"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Paris Saint-Germain FC",
+  "joined": null,
+  "joined_from": "SSC Napoli",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 46850000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p226271.png?padding=0.7",
+  "photo_file": "players/11796383-fabian-ruiz/photo.webp",
+  "photo_path": "teams/583-paris-saint-germain/players/11796383-fabian-ruiz/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Fabián_Ruiz",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 86,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 88,
+      "uzun_pas": 84,
+      "ara_pas": 88,
+      "sut": 77,
+      "bitiricilik": 76,
+      "kafa_vurusu": 70,
+      "vole": 68,
+      "dripling": 82,
+      "top_kontrolu": 87,
+      "ilk_dokunus": 87,
+      "calim": 74,
+      "top_kapma": 80,
+      "markaj": 74,
+      "ortalar": 77,
+      "duran_top": 62,
+      "korner": 76,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 61,
+      "patlayici_guc": 60,
+      "dayaniklilik": 83,
+      "guc": 70,
+      "ziplama": 72,
+      "ceviklik": 65,
+      "denge": 67,
+      "reaksiyon": 92,
+      "esneklik": 66,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 71,
+      "toparlanma": 83,
+      "sprint_dayanikliligi": 83,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 67
+    },
+    "mental": {
+      "pozisyon_alma": 84,
+      "oyun_gorusu": 88,
+      "karar_alma": 85,
+      "konsantrasyon": 85,
+      "sogukkanlilik": 85,
+      "agresiflik": 68,
+      "liderlik": 62,
+      "calisma_azmi": 83,
+      "cesaret": 56,
+      "takim_oyunu": 88,
+      "tutarlilik": 85,
+      "saha_okuma": 81,
+      "kararlilik": 92,
+      "bos_alan_bulma": 82,
+      "baski_yonetimi": 85,
+      "caliskanlik": 83,
+      "onsezi": 88
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 86 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 86,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "İlk Dokunuş",
+        "ea_playstyle": "First Touch",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Tiki Taka",
+        "ea_playstyle": "Tiki Taka+",
+        "aciklama": "EA FC 27 resmi playstyle+",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 86,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 86,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 85,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 72,
+    "baski_direnci": 52,
+    "sadakat": 54,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "11796383-fabian-ruiz"
+}

@@ -1,0 +1,100 @@
+{
+  "id": 393904,
+  "transfermarkt_id": 393904,
+  "name": "Filippo Delli Carri",
+  "slug": "filippo-delli-carri",
+  "jersey_number": 15,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "03.05.1999",
+  "birth_date_iso": "1999-05-03",
+  "age": 27,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AC Monza",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/393904-filippo-delli-carri/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/393904-filippo-delli-carri/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 58,
+      "ara_pas": 57,
+      "uzun_pas": 69,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 73,
+      "dripling": 60,
+      "calim": 57,
+      "sut": 59,
+      "bitiricilik": 50,
+      "ortalar": 57,
+      "kafa_vurusu": 79,
+      "top_kapma": 79,
+      "markaj": 74,
+      "duran_top": 61,
+      "korner": 68,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 64,
+      "dayaniklilik": 67,
+      "guc": 79,
+      "mucadele_gucu": 71,
+      "denge": 69,
+      "esneklik": 69,
+      "ceviklik": 65,
+      "ziplama": 70,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 72,
+      "oyun_gorusu": 63,
+      "karar_alma": 60,
+      "kararlilik": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 60,
+      "liderlik": 60,
+      "caliskanlik": 74,
+      "agresiflik": 75,
+      "cesaret": 71,
+      "onsezi": 70,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 61
+    }
+  }
+}

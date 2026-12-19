@@ -1,0 +1,186 @@
+{
+  "id": 16067571,
+  "transfermarkt_id": null,
+  "name": "Hillel Konaté",
+  "slug": "hillel-konate",
+  "jersey_number": 40,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "28.12.1994",
+  "birth_date_iso": "1994-12-28",
+  "age": 31,
+  "height_cm": 182,
+  "birthplace": "Burkina Faso",
+  "nationality": "Burkina Faso",
+  "nationalities": [
+    "Burkina Faso"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "ESTAC Troyes",
+  "joined": null,
+  "joined_from": "LB Châteauroux",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1320000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p224068.png?padding=0.7",
+  "photo_file": "players/16067571-hillel-konate/photo.webp",
+  "photo_path": "teams/377-estac-troyes/players/16067571-hillel-konate/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Hillel_Konaté",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 69,
+      "uzun_degaj": 69,
+      "oyun_kurma": 69,
+      "top_tutma": 68,
+      "kurtaris": 70,
+      "yumruklama": 68,
+      "refleks_kurtaris": 71,
+      "cizgi_kurtarisi": 68,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 67,
+      "top_kapma": 68,
+      "markaj": 72,
+      "ortalar_hakimiyeti": 70,
+      "duran_top_kurtarma": 70,
+      "degaj_isabeti": 69,
+      "penalti_kurtarma": 70
+    },
+    "fiziksel": {
+      "hiz": 38,
+      "hizlanma": 39,
+      "patlayici_guc": 67,
+      "dayaniklilik": 63,
+      "guc": 65,
+      "ziplama": 68,
+      "ceviklik": 65,
+      "denge": 63,
+      "reaksiyon": 69,
+      "esneklik": 68,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 66,
+      "toparlanma": 63,
+      "sprint_dayanikliligi": 67,
+      "mucadele_gucu": 64,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 69,
+      "karar_alma": 73,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 71,
+      "agresiflik": 55,
+      "liderlik": 72,
+      "calisma_azmi": 69,
+      "cesaret": 55,
+      "defans_orgutleme": 70,
+      "tutarlilik": 71,
+      "saha_okuma": 73,
+      "kararlilik": 68,
+      "cikis_zamanlamasi": 70,
+      "baski_yonetimi": 69,
+      "caliskanlik": 68,
+      "onsezi": 71
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 68,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 68,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 58,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 72,
+    "baski_direnci": 79,
+    "sadakat": 69,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16067571-hillel-konate"
+}

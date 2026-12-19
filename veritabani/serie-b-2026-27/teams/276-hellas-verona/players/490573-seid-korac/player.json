@@ -1,0 +1,100 @@
+{
+  "id": 490573,
+  "transfermarkt_id": 490573,
+  "name": "Seid Korac",
+  "slug": "seid-korac",
+  "jersey_number": 48,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "20.10.2001",
+  "birth_date_iso": "2001-10-20",
+  "age": 25,
+  "height_cm": 191,
+  "nationality": "Lüksemburg",
+  "nationalities": [
+    "Lüksemburg"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Venezia FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/490573-seid-korac/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/490573-seid-korac/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 57,
+      "uzun_pas": 66,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 60,
+      "dripling": 56,
+      "calim": 52,
+      "sut": 61,
+      "bitiricilik": 49,
+      "ortalar": 59,
+      "kafa_vurusu": 74,
+      "top_kapma": 78,
+      "markaj": 69,
+      "duran_top": 64,
+      "korner": 59,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 64,
+      "dayaniklilik": 65,
+      "guc": 65,
+      "mucadele_gucu": 68,
+      "denge": 72,
+      "esneklik": 69,
+      "ceviklik": 62,
+      "ziplama": 65,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 62,
+      "oyun_gorusu": 62,
+      "karar_alma": 62,
+      "kararlilik": 65,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 67,
+      "liderlik": 66,
+      "caliskanlik": 71,
+      "agresiflik": 67,
+      "cesaret": 70,
+      "onsezi": 66,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 70
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "id": 17098097,
+  "transfermarkt_id": null,
+  "name": "Nehemiah Fernandez",
+  "slug": "nehemiah-fernandez",
+  "jersey_number": 4,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "11.12.2004",
+  "birth_date_iso": "2004-12-11",
+  "age": 21,
+  "height_cm": 184,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AS Nancy-Lorraine",
+  "joined": null,
+  "joined_from": "USL Dunkerque",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p278034.png?padding=0.7",
+  "photo_file": "players/17098097-nehemiah-fernandez/photo.webp",
+  "photo_path": "teams/783508-as-nancy-lorraine/players/17098097-nehemiah-fernandez/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Nehemiah_Fernandez",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 63,
+      "uzun_pas": 53,
+      "ara_pas": 56,
+      "sut": 42,
+      "bitiricilik": 36,
+      "kafa_vurusu": 68,
+      "vole": 33,
+      "dripling": 51,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 58,
+      "calim": 52,
+      "top_kapma": 66,
+      "markaj": 65,
+      "ortalar": 46,
+      "duran_top": 34,
+      "korner": 48,
+      "penalti": 43
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 49,
+      "patlayici_guc": 58,
+      "dayaniklilik": 75,
+      "guc": 80,
+      "ziplama": 73,
+      "ceviklik": 52,
+      "denge": 58,
+      "reaksiyon": 60,
+      "esneklik": 55,
+      "koordinasyon": 54,
+      "hava_topu_gucu": 76,
+      "toparlanma": 75,
+      "sprint_dayanikliligi": 75,
+      "mucadele_gucu": 71,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 58
+    },
+    "mental": {
+      "pozisyon_alma": 41,
+      "oyun_gorusu": 49,
+      "karar_alma": 64,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 64,
+      "agresiflik": 62,
+      "liderlik": 52,
+      "calisma_azmi": 75,
+      "cesaret": 59,
+      "takim_oyunu": 56,
+      "tutarlilik": 64,
+      "saha_okuma": 57,
+      "kararlilik": 60,
+      "bos_alan_bulma": 59,
+      "baski_yonetimi": 64,
+      "caliskanlik": 75,
+      "onsezi": 50
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 59,
+    "uyum": 66,
+    "baski_direnci": 49,
+    "sadakat": 66,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17098097-nehemiah-fernandez"
+}

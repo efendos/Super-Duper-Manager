@@ -1,0 +1,195 @@
+{
+  "id": 16832671,
+  "transfermarkt_id": null,
+  "name": "Santiago Hidalgo",
+  "slug": "santiago-hidalgo",
+  "jersey_number": 9,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "17.02.2005",
+  "birth_date_iso": "2005-02-17",
+  "age": 21,
+  "height_cm": 174,
+  "birthplace": "Arjantin",
+  "nationality": "Arjantin",
+  "nationalities": [
+    "Arjantin"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Toulouse FC",
+  "joined": null,
+  "joined_from": "CA Independiente",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3040000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p269719.png?padding=0.7",
+  "photo_file": "players/16832671-santiago-hidalgo/photo.webp",
+  "photo_path": "teams/219-toulouse-fc/players/16832671-santiago-hidalgo/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Santiago_Hidalgo",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 75,
+      "uzun_pas": 68,
+      "ara_pas": 72,
+      "sut": 75,
+      "bitiricilik": 74,
+      "kafa_vurusu": 76,
+      "vole": 68,
+      "dripling": 77,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 77,
+      "calim": 80,
+      "top_kapma": 29,
+      "markaj": 39,
+      "ortalar": 68,
+      "duran_top": 60,
+      "korner": 71,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 80,
+      "patlayici_guc": 79,
+      "dayaniklilik": 72,
+      "guc": 74,
+      "ziplama": 87,
+      "ceviklik": 83,
+      "denge": 85,
+      "reaksiyon": 70,
+      "esneklik": 84,
+      "koordinasyon": 82,
+      "hava_topu_gucu": 80,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 72,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 87,
+      "vucut_kontrolu": 85
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "oyun_gorusu": 70,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "agresiflik": 67,
+      "liderlik": 55,
+      "calisma_azmi": 72,
+      "cesaret": 60,
+      "takim_oyunu": 72,
+      "tutarlilik": 72,
+      "saha_okuma": 54,
+      "kararlilik": 70,
+      "bos_alan_bulma": 69,
+      "baski_yonetimi": 72,
+      "caliskanlik": 72,
+      "onsezi": 72
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 76,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 65,
+    "uyum": 72,
+    "baski_direnci": 53,
+    "sadakat": 44,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16832671-santiago-hidalgo"
+}

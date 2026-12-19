@@ -1,0 +1,98 @@
+{
+  "id": 67556,
+  "transfermarkt_id": 67556,
+  "name": "Milan Djuric",
+  "slug": "milan-djuric",
+  "jersey_number": 11,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "22.05.1990",
+  "birth_date_iso": "1990-05-22",
+  "age": 36,
+  "height_cm": 199,
+  "nationality": "Bosna-Hersek",
+  "nationalities": [
+    "Bosna-Hersek"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/67556-milan-djuric/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/67556-milan-djuric/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 65,
+      "uzun_pas": 59,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 70,
+      "dripling": 73,
+      "calim": 56,
+      "sut": 78,
+      "bitiricilik": 72,
+      "ortalar": 54,
+      "kafa_vurusu": 70,
+      "top_kapma": 60,
+      "markaj": 57,
+      "duran_top": 70,
+      "korner": 56,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 65,
+      "dayaniklilik": 71,
+      "guc": 78,
+      "mucadele_gucu": 69,
+      "denge": 63,
+      "esneklik": 65,
+      "ceviklik": 60,
+      "ziplama": 72,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 64,
+      "oyun_gorusu": 62,
+      "karar_alma": 69,
+      "kararlilik": 72,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 68,
+      "liderlik": 60,
+      "caliskanlik": 65,
+      "agresiflik": 59,
+      "cesaret": 63,
+      "onsezi": 65,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 66
+    }
+  }
+}

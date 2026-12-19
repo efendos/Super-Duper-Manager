@@ -1,0 +1,98 @@
+{
+  "id": 416386,
+  "transfermarkt_id": 416386,
+  "name": "Abdou Harroui",
+  "slug": "abdou-harroui",
+  "jersey_number": 21,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "13.01.1998",
+  "birth_date_iso": "1998-01-13",
+  "age": 28,
+  "height_cm": 182,
+  "nationality": "Fas",
+  "nationalities": [
+    "Fas"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/416386-abdou-harroui/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/416386-abdou-harroui/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 73,
+      "uzun_pas": 61,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 75,
+      "dripling": 58,
+      "calim": 69,
+      "sut": 61,
+      "bitiricilik": 54,
+      "ortalar": 65,
+      "kafa_vurusu": 65,
+      "top_kapma": 57,
+      "markaj": 59,
+      "duran_top": 72,
+      "korner": 71,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 75,
+      "dayaniklilik": 70,
+      "guc": 69,
+      "mucadele_gucu": 71,
+      "denge": 74,
+      "esneklik": 70,
+      "ceviklik": 68,
+      "ziplama": 74,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 74,
+      "oyun_gorusu": 72,
+      "karar_alma": 70,
+      "kararlilik": 75,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 66,
+      "liderlik": 68,
+      "caliskanlik": 65,
+      "agresiflik": 68,
+      "cesaret": 66,
+      "onsezi": 62,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 65
+    }
+  }
+}

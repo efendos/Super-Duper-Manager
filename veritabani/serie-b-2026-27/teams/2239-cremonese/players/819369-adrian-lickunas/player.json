@@ -1,0 +1,98 @@
+{
+  "id": 819369,
+  "transfermarkt_id": 819369,
+  "name": "Adrian Lickūnas",
+  "slug": "adrian-lickunas",
+  "jersey_number": 17,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.03.2006",
+  "birth_date_iso": "2006-03-28",
+  "age": 20,
+  "height_cm": 184,
+  "nationality": "Litvanya",
+  "nationalities": [
+    "Litvanya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2031",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/819369-adrian-lickunas/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/819369-adrian-lickunas/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 62,
+      "uzun_pas": 62,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 68,
+      "dripling": 53,
+      "calim": 55,
+      "sut": 60,
+      "bitiricilik": 51,
+      "ortalar": 51,
+      "kafa_vurusu": 56,
+      "top_kapma": 44,
+      "markaj": 56,
+      "duran_top": 61,
+      "korner": 62,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 67,
+      "dayaniklilik": 66,
+      "guc": 56,
+      "mucadele_gucu": 62,
+      "denge": 69,
+      "esneklik": 61,
+      "ceviklik": 68,
+      "ziplama": 55,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 59,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 60,
+      "oyun_gorusu": 70,
+      "karar_alma": 70,
+      "kararlilik": 59,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 59,
+      "liderlik": 56,
+      "caliskanlik": 61,
+      "agresiflik": 61,
+      "cesaret": 67,
+      "onsezi": 62,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 62
+    }
+  }
+}

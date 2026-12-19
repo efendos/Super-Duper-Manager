@@ -1,0 +1,76 @@
+{
+  "id": 165893,
+  "transfermarkt_id": 165893,
+  "name": "Mirko Pigliacelli",
+  "slug": "mirko-pigliacelli",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "30.06.1993",
+  "birth_date_iso": "1993-06-30",
+  "age": 33,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/165893-mirko-pigliacelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/165893-mirko-pigliacelli/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 88,
+      "top_tutma": 82,
+      "refleks_kurtaris": 77,
+      "cizgi_kurtarisi": 72,
+      "ortalar_hakimiyeti": 83,
+      "pas": 71,
+      "top_kontrolu": 67,
+      "uzun_pas": 67
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "dayaniklilik": 72,
+      "guc": 81,
+      "mucadele_gucu": 71,
+      "esneklik": 81,
+      "ceviklik": 73,
+      "ziplama": 81,
+      "hava_topu_gucu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "konsantrasyon": 72,
+      "karar_alma": 76,
+      "sogukkanlilik": 71,
+      "liderlik": 66,
+      "cesaret": 61
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 1225933,
+  "transfermarkt_id": 1225933,
+  "name": "Edoardo Biondini",
+  "slug": "edoardo-biondini",
+  "jersey_number": 39,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "01.01.2009",
+  "birth_date_iso": "2009-01-01",
+  "age": 17,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 8000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/1225933-edoardo-biondini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/1225933-edoardo-biondini/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 76,
+  "potential": 78,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 85,
+      "uzun_pas": 78,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 80,
+      "dripling": 69,
+      "calim": 69,
+      "sut": 73,
+      "bitiricilik": 61,
+      "ortalar": 68,
+      "kafa_vurusu": 72,
+      "top_kapma": 65,
+      "markaj": 55,
+      "duran_top": 70,
+      "korner": 77,
+      "penalti": 79
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 72,
+      "dayaniklilik": 79,
+      "guc": 78,
+      "mucadele_gucu": 75,
+      "denge": 77,
+      "esneklik": 76,
+      "ceviklik": 79,
+      "ziplama": 67,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 84,
+      "sprint_dayanikliligi": 84,
+      "toparlanma": 85
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 80,
+      "oyun_gorusu": 82,
+      "karar_alma": 70,
+      "kararlilik": 77,
+      "konsantrasyon": 80,
+      "sogukkanlilik": 78,
+      "liderlik": 75,
+      "caliskanlik": 81,
+      "agresiflik": 65,
+      "cesaret": 80,
+      "onsezi": 81,
+      "takim_oyunu": 83,
+      "baski_yonetimi": 81
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": 14622611,
+  "transfermarkt_id": null,
+  "name": "Fodé Doucouré",
+  "slug": "fode-doucoure",
+  "jersey_number": 13,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": 172,
+  "birthplace": "Mali",
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Nantes",
+  "joined": null,
+  "joined_from": "Havre AC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1490000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/1ed13ea1260566a568d0ccffad953a8b.jpg",
+  "photo_file": "players/14622611-fode-doucoure/photo.webp",
+  "photo_path": "teams/778079-fc-nantes/players/14622611-fode-doucoure/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Fodé_Doucouré",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 57,
+      "ara_pas": 61,
+      "sut": 48,
+      "bitiricilik": 46,
+      "kafa_vurusu": 49,
+      "vole": 53,
+      "dripling": 58,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 64,
+      "calim": 53,
+      "top_kapma": 62,
+      "markaj": 64,
+      "ortalar": 71,
+      "duran_top": 56,
+      "korner": 52,
+      "penalti": 44
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 68,
+      "patlayici_guc": 65,
+      "dayaniklilik": 68,
+      "guc": 53,
+      "ziplama": 53,
+      "ceviklik": 68,
+      "denge": 69,
+      "reaksiyon": 64,
+      "esneklik": 57,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 53,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 70,
+      "mucadele_gucu": 54,
+      "hava_mucadelesi": 50,
+      "vucut_kontrolu": 64
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 58,
+      "karar_alma": 60,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 61,
+      "agresiflik": 57,
+      "liderlik": 52,
+      "calisma_azmi": 63,
+      "cesaret": 58,
+      "takim_oyunu": 65,
+      "tutarlilik": 55,
+      "saha_okuma": 65,
+      "kararlilik": 65,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 59,
+      "caliskanlik": 67,
+      "onsezi": 63
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 4,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 64,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 62,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 53,
+    "uyum": 72,
+    "baski_direnci": 50,
+    "sadakat": 61,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14622611-fode-doucoure"
+}

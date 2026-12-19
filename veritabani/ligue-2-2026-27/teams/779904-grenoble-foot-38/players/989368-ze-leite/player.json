@@ -1,0 +1,188 @@
+{
+  "id": 989368,
+  "transfermarkt_id": null,
+  "name": "Zé Leite",
+  "slug": "ze-leite",
+  "jersey_number": 34,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "01.09.1999",
+  "birth_date_iso": "1999-09-01",
+  "age": 27,
+  "height_cm": null,
+  "birthplace": "Portekiz",
+  "nationality": "Portekiz",
+  "nationalities": [
+    "Portekiz"
+  ],
+  "foot": null,
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "FC Penafiel",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 63,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 58,
+      "uzun_pas": 46,
+      "ara_pas": 55,
+      "sut": 63,
+      "bitiricilik": 64,
+      "kafa_vurusu": 67,
+      "vole": 64,
+      "dripling": 57,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "calim": 54,
+      "top_kapma": 48,
+      "markaj": 46,
+      "ortalar": 52,
+      "duran_top": 61,
+      "korner": 48,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 69,
+      "patlayici_guc": 68,
+      "dayaniklilik": 58,
+      "guc": 59,
+      "ziplama": 60,
+      "ceviklik": 62,
+      "denge": 64,
+      "reaksiyon": 65,
+      "esneklik": 59,
+      "koordinasyon": 65,
+      "hava_topu_gucu": 66,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 62,
+      "mucadele_gucu": 64,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 50,
+      "oyun_gorusu": 52,
+      "karar_alma": 60,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 58,
+      "agresiflik": 61,
+      "liderlik": 57,
+      "calisma_azmi": 57,
+      "cesaret": 65,
+      "takim_oyunu": 53,
+      "tutarlilik": 57,
+      "saha_okuma": 52,
+      "kararlilik": 56,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 61,
+      "caliskanlik": 57,
+      "onsezi": 54
+    }
+  },
+  "potential": 63,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 60,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 72,
+    "baski_direnci": 50,
+    "sadakat": 47,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "989368-ze-leite"
+}

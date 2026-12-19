@@ -1,0 +1,201 @@
+{
+  "id": 14777787,
+  "transfermarkt_id": null,
+  "name": "Lionel Mpasi",
+  "slug": "lionel-mpasi",
+  "jersey_number": 77,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "01.08.1994",
+  "birth_date_iso": "1994-08-01",
+  "age": 32,
+  "height_cm": 182,
+  "birthplace": "République Démocratique du Congo",
+  "nationality": "République Démocratique du Congo",
+  "nationalities": [
+    "République Démocratique du Congo"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Havre AC",
+  "joined": null,
+  "joined_from": "Rodez AF",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2980000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p223150.png?padding=0.7",
+  "photo_file": "players/14777787-lionel-mpasi/photo.webp",
+  "photo_path": "teams/528-le-havre-ac/players/14777787-lionel-mpasi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Lionel_Mpasi",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 73,
+      "uzun_degaj": 71,
+      "oyun_kurma": 71,
+      "top_tutma": 72,
+      "kurtaris": 77,
+      "yumruklama": 72,
+      "refleks_kurtaris": 80,
+      "cizgi_kurtarisi": 74,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "top_kapma": 74,
+      "markaj": 76,
+      "ortalar_hakimiyeti": 72,
+      "duran_top_kurtarma": 76,
+      "degaj_isabeti": 71,
+      "penalti_kurtarma": 77
+    },
+    "fiziksel": {
+      "hiz": 43,
+      "hizlanma": 44,
+      "patlayici_guc": 70,
+      "dayaniklilik": 67,
+      "guc": 68,
+      "ziplama": 72,
+      "ceviklik": 68,
+      "denge": 68,
+      "reaksiyon": 71,
+      "esneklik": 71,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 70,
+      "toparlanma": 67,
+      "sprint_dayanikliligi": 71,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "oyun_gorusu": 73,
+      "karar_alma": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 76,
+      "agresiflik": 48,
+      "liderlik": 75,
+      "calisma_azmi": 72,
+      "cesaret": 51,
+      "defans_orgutleme": 72,
+      "tutarlilik": 75,
+      "saha_okuma": 77,
+      "kararlilik": 72,
+      "cikis_zamanlamasi": 72,
+      "baski_yonetimi": 73,
+      "caliskanlik": 72,
+      "onsezi": 76
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Atış",
+        "ea_playstyle": "Far Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kedi Refleksi",
+        "ea_playstyle": "Deflector",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 73,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 73,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 60,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 71,
+    "uyum": 72,
+    "baski_direnci": 62,
+    "sadakat": 51,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14777787-lionel-mpasi"
+}

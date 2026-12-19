@@ -1,0 +1,98 @@
+{
+  "id": 707785,
+  "transfermarkt_id": 707785,
+  "name": "Guglielmo Mignani",
+  "slug": "guglielmo-mignani",
+  "jersey_number": 32,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "15.08.2002",
+  "birth_date_iso": "2002-08-15",
+  "age": 24,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 450000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/707785-guglielmo-mignani/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/707785-guglielmo-mignani/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 65,
+      "uzun_pas": 64,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 70,
+      "dripling": 69,
+      "calim": 57,
+      "sut": 71,
+      "bitiricilik": 76,
+      "ortalar": 64,
+      "kafa_vurusu": 79,
+      "top_kapma": 59,
+      "markaj": 50,
+      "duran_top": 64,
+      "korner": 64,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 74,
+      "dayaniklilik": 74,
+      "guc": 67,
+      "mucadele_gucu": 63,
+      "denge": 63,
+      "esneklik": 65,
+      "ceviklik": 73,
+      "ziplama": 67,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 70,
+      "oyun_gorusu": 59,
+      "karar_alma": 72,
+      "kararlilik": 67,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 62,
+      "liderlik": 66,
+      "caliskanlik": 72,
+      "agresiflik": 67,
+      "cesaret": 63,
+      "onsezi": 68,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 68
+    }
+  }
+}

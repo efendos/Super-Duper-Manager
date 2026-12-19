@@ -1,0 +1,98 @@
+{
+  "id": 278531,
+  "transfermarkt_id": 278531,
+  "name": "Sebastiano Luperto",
+  "slug": "sebastiano-luperto",
+  "jersey_number": 5,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "06.09.1996",
+  "birth_date_iso": "1996-09-06",
+  "age": 30,
+  "height_cm": 191,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/278531-sebastiano-luperto/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/278531-sebastiano-luperto/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 56,
+      "uzun_pas": 72,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 70,
+      "dripling": 60,
+      "calim": 55,
+      "sut": 56,
+      "bitiricilik": 54,
+      "ortalar": 52,
+      "kafa_vurusu": 68,
+      "top_kapma": 81,
+      "markaj": 81,
+      "duran_top": 69,
+      "korner": 63,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 67,
+      "dayaniklilik": 67,
+      "guc": 79,
+      "mucadele_gucu": 68,
+      "denge": 62,
+      "esneklik": 70,
+      "ceviklik": 66,
+      "ziplama": 67,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 73,
+      "oyun_gorusu": 63,
+      "karar_alma": 61,
+      "kararlilik": 68,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 74,
+      "liderlik": 64,
+      "caliskanlik": 64,
+      "agresiflik": 75,
+      "cesaret": 64,
+      "onsezi": 76,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 61
+    }
+  }
+}

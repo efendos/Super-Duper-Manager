@@ -1,0 +1,98 @@
+{
+  "id": 216872,
+  "transfermarkt_id": 216872,
+  "name": "Francesco Zampano",
+  "slug": "francesco-zampano",
+  "jersey_number": 7,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "30.09.1993",
+  "birth_date_iso": "1993-09-30",
+  "age": 33,
+  "height_cm": 177,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/216872-francesco-zampano/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/216872-francesco-zampano/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 70,
+      "uzun_pas": 72,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 65,
+      "dripling": 69,
+      "calim": 68,
+      "sut": 66,
+      "bitiricilik": 62,
+      "ortalar": 63,
+      "kafa_vurusu": 59,
+      "top_kapma": 58,
+      "markaj": 60,
+      "duran_top": 58,
+      "korner": 60,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 62,
+      "dayaniklilik": 66,
+      "guc": 64,
+      "mucadele_gucu": 70,
+      "denge": 62,
+      "esneklik": 74,
+      "ceviklik": 69,
+      "ziplama": 71,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 66,
+      "oyun_gorusu": 77,
+      "karar_alma": 76,
+      "kararlilik": 65,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 74,
+      "liderlik": 55,
+      "caliskanlik": 78,
+      "agresiflik": 64,
+      "cesaret": 69,
+      "onsezi": 61,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 71
+    }
+  }
+}

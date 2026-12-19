@@ -1,0 +1,198 @@
+{
+  "id": 13698762,
+  "transfermarkt_id": null,
+  "name": "Sinaly Diomandé",
+  "slug": "sinaly-diomande",
+  "jersey_number": 20,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "09.04.2001",
+  "birth_date_iso": "2001-04-09",
+  "age": 25,
+  "height_cm": 184,
+  "birthplace": "Fildişi Sahili",
+  "nationality": "Fildişi Sahili",
+  "nationalities": [
+    "Fildişi Sahili"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AJ Auxerre",
+  "joined": null,
+  "joined_from": "Olympique lyonnais",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p257204.png?padding=0.7",
+  "photo_file": "players/13698762-sinaly-diomande/photo.webp",
+  "photo_path": "teams/343-aj-auxerre/players/13698762-sinaly-diomande/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Sinaly_Diomandé",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 73,
+      "uzun_pas": 63,
+      "ara_pas": 67,
+      "sut": 60,
+      "bitiricilik": 41,
+      "kafa_vurusu": 78,
+      "vole": 36,
+      "dripling": 54,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 56,
+      "top_kapma": 78,
+      "markaj": 74,
+      "ortalar": 51,
+      "duran_top": 55,
+      "korner": 52,
+      "penalti": 47
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 54,
+      "patlayici_guc": 64,
+      "dayaniklilik": 70,
+      "guc": 80,
+      "ziplama": 81,
+      "ceviklik": 59,
+      "denge": 56,
+      "reaksiyon": 72,
+      "esneklik": 58,
+      "koordinasyon": 56,
+      "hava_topu_gucu": 80,
+      "toparlanma": 70,
+      "sprint_dayanikliligi": 70,
+      "mucadele_gucu": 80,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 56
+    },
+    "mental": {
+      "pozisyon_alma": 41,
+      "oyun_gorusu": 61,
+      "karar_alma": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 75,
+      "agresiflik": 80,
+      "liderlik": 54,
+      "calisma_azmi": 70,
+      "cesaret": 66,
+      "takim_oyunu": 67,
+      "tutarlilik": 75,
+      "saha_okuma": 68,
+      "kararlilik": 72,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 75,
+      "caliskanlik": 70,
+      "onsezi": 56
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 74 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 65,
+    "uyum": 72,
+    "baski_direnci": 43,
+    "sadakat": 45,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13698762-sinaly-diomande"
+}

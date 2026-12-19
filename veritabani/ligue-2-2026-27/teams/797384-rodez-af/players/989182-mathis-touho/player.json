@@ -1,0 +1,191 @@
+{
+  "id": 989182,
+  "transfermarkt_id": null,
+  "name": "Mathis Touho",
+  "slug": "mathis-touho",
+  "jersey_number": 11,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "24.11.2004",
+  "birth_date_iso": "2004-11-24",
+  "age": 22,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Rodez AF",
+  "joined": null,
+  "joined_from": "FC Villefranche",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 610000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p277502.png?padding=0.7",
+  "photo_file": "players/989182-mathis-touho/photo.webp",
+  "photo_path": "teams/797384-rodez-af/players/989182-mathis-touho/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 50,
+      "ara_pas": 62,
+      "sut": 72,
+      "bitiricilik": 70,
+      "kafa_vurusu": 47,
+      "vole": 61,
+      "dripling": 68,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 66,
+      "top_kapma": 42,
+      "markaj": 32,
+      "ortalar": 58,
+      "duran_top": 57,
+      "korner": 58,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 76,
+      "patlayici_guc": 76,
+      "dayaniklilik": 64,
+      "guc": 57,
+      "ziplama": 61,
+      "ceviklik": 63,
+      "denge": 66,
+      "reaksiyon": 61,
+      "esneklik": 64,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 59,
+      "toparlanma": 64,
+      "sprint_dayanikliligi": 64,
+      "mucadele_gucu": 50,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 61,
+      "karar_alma": 62,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 62,
+      "agresiflik": 42,
+      "liderlik": 50,
+      "calisma_azmi": 64,
+      "cesaret": 59,
+      "takim_oyunu": 62,
+      "tutarlilik": 62,
+      "saha_okuma": 46,
+      "kararlilik": 61,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 62,
+      "caliskanlik": 64,
+      "onsezi": 65
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 65,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 56,
+    "baski_direnci": 46,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "989182-mathis-touho"
+}

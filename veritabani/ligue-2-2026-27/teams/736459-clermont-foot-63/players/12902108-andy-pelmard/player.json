@@ -1,0 +1,190 @@
+{
+  "id": 12902108,
+  "transfermarkt_id": null,
+  "name": "Andy Pelmard",
+  "slug": "andy-pelmard",
+  "jersey_number": 3,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "12.03.2000",
+  "birth_date_iso": "2000-03-12",
+  "age": 26,
+  "height_cm": 180,
+  "birthplace": "Madagaskar",
+  "nationality": "Madagaskar",
+  "nationalities": [
+    "Madagaskar"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Clermont Foot 63",
+  "joined": null,
+  "joined_from": "Jagiellonia Białystok",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1310000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p247412.png?padding=0.7",
+  "photo_file": "players/12902108-andy-pelmard/photo.webp",
+  "photo_path": "teams/736459-clermont-foot-63/players/12902108-andy-pelmard/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Andy_Pelmard",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 68,
+      "ara_pas": 60,
+      "sut": 42,
+      "bitiricilik": 28,
+      "kafa_vurusu": 65,
+      "vole": 35,
+      "dripling": 60,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "calim": 69,
+      "top_kapma": 72,
+      "markaj": 69,
+      "ortalar": 59,
+      "duran_top": 29,
+      "korner": 54,
+      "penalti": 47
+    },
+    "fiziksel": {
+      "hiz": 84,
+      "hizlanma": 81,
+      "patlayici_guc": 82,
+      "dayaniklilik": 85,
+      "guc": 77,
+      "ziplama": 82,
+      "ceviklik": 78,
+      "denge": 79,
+      "reaksiyon": 65,
+      "esneklik": 78,
+      "koordinasyon": 72,
+      "hava_topu_gucu": 80,
+      "toparlanma": 85,
+      "sprint_dayanikliligi": 85,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 82,
+      "vucut_kontrolu": 79
+    },
+    "mental": {
+      "pozisyon_alma": 47,
+      "oyun_gorusu": 51,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 74,
+      "liderlik": 60,
+      "calisma_azmi": 85,
+      "cesaret": 56,
+      "takim_oyunu": 60,
+      "tutarlilik": 68,
+      "saha_okuma": 60,
+      "kararlilik": 65,
+      "bos_alan_bulma": 68,
+      "baski_yonetimi": 68,
+      "caliskanlik": 85,
+      "onsezi": 56
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Markajcı",
+        "ea_playstyle": "Jockey",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 77,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 58,
+    "uyum": 72,
+    "baski_direnci": 49,
+    "sadakat": 79,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12902108-andy-pelmard"
+}

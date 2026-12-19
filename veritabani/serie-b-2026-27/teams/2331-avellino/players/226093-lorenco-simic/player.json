@@ -1,0 +1,98 @@
+{
+  "id": 226093,
+  "transfermarkt_id": 226093,
+  "name": "Lorenco Simic",
+  "slug": "lorenco-simic",
+  "jersey_number": 44,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "15.07.1996",
+  "birth_date_iso": "1996-07-15",
+  "age": 30,
+  "height_cm": 195,
+  "nationality": "Hırvatistan",
+  "nationalities": [
+    "Hırvatistan"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/226093-lorenco-simic/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/226093-lorenco-simic/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 65,
+      "uzun_pas": 71,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 60,
+      "dripling": 53,
+      "calim": 57,
+      "sut": 55,
+      "bitiricilik": 48,
+      "ortalar": 50,
+      "kafa_vurusu": 65,
+      "top_kapma": 66,
+      "markaj": 67,
+      "duran_top": 56,
+      "korner": 66,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 66,
+      "dayaniklilik": 71,
+      "guc": 76,
+      "mucadele_gucu": 70,
+      "denge": 66,
+      "esneklik": 71,
+      "ceviklik": 57,
+      "ziplama": 69,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 73,
+      "oyun_gorusu": 55,
+      "karar_alma": 70,
+      "kararlilik": 60,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "liderlik": 55,
+      "caliskanlik": 66,
+      "agresiflik": 65,
+      "cesaret": 62,
+      "onsezi": 71,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 63
+    }
+  }
+}

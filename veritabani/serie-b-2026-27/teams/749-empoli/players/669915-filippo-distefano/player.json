@@ -1,0 +1,98 @@
+{
+  "id": 669915,
+  "transfermarkt_id": 669915,
+  "name": "Filippo Distefano",
+  "slug": "filippo-distefano",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "28.08.2003",
+  "birth_date_iso": "2003-08-28",
+  "age": 23,
+  "height_cm": 176,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/669915-filippo-distefano/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/669915-filippo-distefano/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 78,
+      "uzun_pas": 67,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 62,
+      "dripling": 67,
+      "calim": 67,
+      "sut": 75,
+      "bitiricilik": 71,
+      "ortalar": 63,
+      "kafa_vurusu": 59,
+      "top_kapma": 59,
+      "markaj": 59,
+      "duran_top": 64,
+      "korner": 63,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 71,
+      "dayaniklilik": 73,
+      "guc": 70,
+      "mucadele_gucu": 67,
+      "denge": 68,
+      "esneklik": 74,
+      "ceviklik": 70,
+      "ziplama": 72,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 74,
+      "oyun_gorusu": 68,
+      "karar_alma": 65,
+      "kararlilik": 65,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 64,
+      "liderlik": 60,
+      "caliskanlik": 77,
+      "agresiflik": 58,
+      "cesaret": 72,
+      "onsezi": 66,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 69
+    }
+  }
+}

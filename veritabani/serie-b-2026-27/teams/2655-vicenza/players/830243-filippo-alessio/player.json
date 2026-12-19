@@ -1,0 +1,98 @@
+{
+  "id": 830243,
+  "transfermarkt_id": 830243,
+  "name": "Filippo Alessio",
+  "slug": "filippo-alessio",
+  "jersey_number": 24,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "24.12.2004",
+  "birth_date_iso": "2004-12-24",
+  "age": 21,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/830243-filippo-alessio/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/830243-filippo-alessio/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 66,
+      "uzun_pas": 71,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 72,
+      "dripling": 71,
+      "calim": 69,
+      "sut": 74,
+      "bitiricilik": 67,
+      "ortalar": 62,
+      "kafa_vurusu": 62,
+      "top_kapma": 49,
+      "markaj": 53,
+      "duran_top": 64,
+      "korner": 71,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 65,
+      "dayaniklilik": 68,
+      "guc": 63,
+      "mucadele_gucu": 71,
+      "denge": 65,
+      "esneklik": 65,
+      "ceviklik": 64,
+      "ziplama": 65,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 62,
+      "oyun_gorusu": 75,
+      "karar_alma": 69,
+      "kararlilik": 67,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 73,
+      "liderlik": 61,
+      "caliskanlik": 77,
+      "agresiflik": 68,
+      "cesaret": 68,
+      "onsezi": 61,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 73
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "id": 8687229,
+  "transfermarkt_id": null,
+  "name": "Jonathan Gradit",
+  "slug": "jonathan-gradit",
+  "jersey_number": 24,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "24.11.1992",
+  "birth_date_iso": "1992-11-24",
+  "age": 34,
+  "height_cm": 180,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Racing Club de Lens",
+  "joined": null,
+  "joined_from": "SM Caen",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 6850000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p221284.png?padding=0.7",
+  "photo_file": "players/8687229-jonathan-gradit/photo.webp",
+  "photo_path": "teams/196-rc-lens/players/8687229-jonathan-gradit/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jonathan_Gradit",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 78,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 75,
+      "uzun_pas": 60,
+      "ara_pas": 68,
+      "sut": 35,
+      "bitiricilik": 25,
+      "kafa_vurusu": 75,
+      "vole": 26,
+      "dripling": 69,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 65,
+      "top_kapma": 80,
+      "markaj": 78,
+      "ortalar": 64,
+      "duran_top": 29,
+      "korner": 55,
+      "penalti": 37
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 67,
+      "patlayici_guc": 65,
+      "dayaniklilik": 69,
+      "guc": 80,
+      "ziplama": 82,
+      "ceviklik": 60,
+      "denge": 69,
+      "reaksiyon": 78,
+      "esneklik": 65,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 81,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 81,
+      "hava_mucadelesi": 82,
+      "vucut_kontrolu": 69
+    },
+    "mental": {
+      "pozisyon_alma": 55,
+      "oyun_gorusu": 61,
+      "karar_alma": 76,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 76,
+      "agresiflik": 81,
+      "liderlik": 70,
+      "calisma_azmi": 69,
+      "cesaret": 64,
+      "takim_oyunu": 68,
+      "tutarlilik": 76,
+      "saha_okuma": 69,
+      "kararlilik": 78,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 76,
+      "caliskanlik": 69,
+      "onsezi": 67
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 77 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 78,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 83,
+    "uyum": 59,
+    "baski_direnci": 49,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "8687229-jonathan-gradit"
+}

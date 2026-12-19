@@ -1,0 +1,76 @@
+{
+  "id": 1069495,
+  "transfermarkt_id": 1069495,
+  "name": "Rok Vadjunec",
+  "slug": "rok-vadjunec",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "20.09.2006",
+  "birth_date_iso": "2006-09-20",
+  "age": 20,
+  "height_cm": 190,
+  "nationality": "Slovenya",
+  "nationalities": [
+    "Slovenya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1069495-rok-vadjunec/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/1069495-rok-vadjunec/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 69,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 92,
+      "top_tutma": 88,
+      "refleks_kurtaris": 78,
+      "cizgi_kurtarisi": 82,
+      "ortalar_hakimiyeti": 78,
+      "pas": 70,
+      "top_kontrolu": 63,
+      "uzun_pas": 75
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "dayaniklilik": 75,
+      "guc": 74,
+      "mucadele_gucu": 76,
+      "esneklik": 89,
+      "ceviklik": 85,
+      "ziplama": 84,
+      "hava_topu_gucu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "konsantrasyon": 89,
+      "karar_alma": 84,
+      "sogukkanlilik": 77,
+      "liderlik": 55,
+      "cesaret": 63
+    }
+  }
+}

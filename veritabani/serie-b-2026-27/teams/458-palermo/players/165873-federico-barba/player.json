@@ -1,0 +1,98 @@
+{
+  "id": 165873,
+  "transfermarkt_id": 165873,
+  "name": "Federico Barba",
+  "slug": "federico-barba",
+  "jersey_number": 93,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "01.09.1993",
+  "birth_date_iso": "1993-09-01",
+  "age": 33,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/165873-federico-barba/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/165873-federico-barba/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 59,
+      "uzun_pas": 61,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 61,
+      "dripling": 62,
+      "calim": 59,
+      "sut": 58,
+      "bitiricilik": 58,
+      "ortalar": 57,
+      "kafa_vurusu": 63,
+      "top_kapma": 65,
+      "markaj": 67,
+      "duran_top": 62,
+      "korner": 55,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 60,
+      "dayaniklilik": 65,
+      "guc": 71,
+      "mucadele_gucu": 75,
+      "denge": 67,
+      "esneklik": 62,
+      "ceviklik": 66,
+      "ziplama": 70,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 68,
+      "oyun_gorusu": 57,
+      "karar_alma": 71,
+      "kararlilik": 67,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 65,
+      "liderlik": 59,
+      "caliskanlik": 67,
+      "agresiflik": 72,
+      "cesaret": 65,
+      "onsezi": 69,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 58
+    }
+  }
+}

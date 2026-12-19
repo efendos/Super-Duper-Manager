@@ -1,0 +1,204 @@
+{
+  "id": 3122016,
+  "transfermarkt_id": null,
+  "name": "Pierre Lemonnier (football, 1993)",
+  "slug": "pierre-lemonnier-football-1993",
+  "jersey_number": 24,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "06.07.1993",
+  "birth_date_iso": "1993-07-06",
+  "age": 33,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Red Star FC",
+  "joined": null,
+  "joined_from": "EA Guingamp",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1990000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p223880.png?padding=0.7",
+  "photo_file": "players/3122016-pierre-lemonnier-football-1993/photo.webp",
+  "photo_path": "teams/764449-red-star-fc/players/3122016-pierre-lemonnier-football-1993/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Pierre_Lemonnier_(football,_1993)",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 67,
+      "ara_pas": 54,
+      "sut": 34,
+      "bitiricilik": 27,
+      "kafa_vurusu": 75,
+      "vole": 28,
+      "dripling": 58,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 58,
+      "top_kapma": 76,
+      "markaj": 76,
+      "ortalar": 32,
+      "duran_top": 25,
+      "korner": 32,
+      "penalti": 43
+    },
+    "fiziksel": {
+      "hiz": 50,
+      "hizlanma": 47,
+      "patlayici_guc": 48,
+      "dayaniklilik": 79,
+      "guc": 86,
+      "ziplama": 79,
+      "ceviklik": 57,
+      "denge": 56,
+      "reaksiyon": 65,
+      "esneklik": 56,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 82,
+      "toparlanma": 79,
+      "sprint_dayanikliligi": 79,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 56
+    },
+    "mental": {
+      "pozisyon_alma": 27,
+      "oyun_gorusu": 40,
+      "karar_alma": 73,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 73,
+      "agresiflik": 66,
+      "liderlik": 70,
+      "calisma_azmi": 79,
+      "cesaret": 62,
+      "takim_oyunu": 54,
+      "tutarlilik": 73,
+      "saha_okuma": 58,
+      "kararlilik": 65,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 73,
+      "caliskanlik": 79,
+      "onsezi": 46
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 67,
+    "uyum": 52,
+    "baski_direnci": 54,
+    "sadakat": 41,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "3122016-pierre-lemonnier-football-1993"
+}

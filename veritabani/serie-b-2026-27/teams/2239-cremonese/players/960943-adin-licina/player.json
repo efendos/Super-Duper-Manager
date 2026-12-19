@@ -1,0 +1,100 @@
+{
+  "id": 960943,
+  "transfermarkt_id": 960943,
+  "name": "Adin Licina",
+  "slug": "adin-licina",
+  "jersey_number": 10,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "06.01.2007",
+  "birth_date_iso": "2007-01-06",
+  "age": 19,
+  "height_cm": 185,
+  "nationality": "Almanya",
+  "nationalities": [
+    "Almanya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 10000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Juventus B",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/960943-adin-licina/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/960943-adin-licina/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 76,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 73,
+      "uzun_pas": 75,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 78,
+      "dripling": 80,
+      "calim": 72,
+      "sut": 80,
+      "bitiricilik": 76,
+      "ortalar": 71,
+      "kafa_vurusu": 63,
+      "top_kapma": 61,
+      "markaj": 54,
+      "duran_top": 69,
+      "korner": 70,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 83,
+      "hizlanma": 80,
+      "dayaniklilik": 73,
+      "guc": 65,
+      "mucadele_gucu": 71,
+      "denge": 69,
+      "esneklik": 75,
+      "ceviklik": 76,
+      "ziplama": 70,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 76,
+      "oyun_gorusu": 63,
+      "karar_alma": 71,
+      "kararlilik": 80,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 78,
+      "liderlik": 67,
+      "caliskanlik": 69,
+      "agresiflik": 61,
+      "cesaret": 76,
+      "onsezi": 78,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 74
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 660735,
+  "transfermarkt_id": 660735,
+  "name": "Federico Gattoni",
+  "slug": "federico-gattoni",
+  "jersey_number": 32,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "16.02.1999",
+  "birth_date_iso": "1999-02-16",
+  "age": 27,
+  "height_cm": 183,
+  "nationality": "Arjantin",
+  "nationalities": [
+    "Arjantin"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/660735-federico-gattoni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/660735-federico-gattoni/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 55,
+      "uzun_pas": 70,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 70,
+      "dripling": 64,
+      "calim": 53,
+      "sut": 50,
+      "bitiricilik": 50,
+      "ortalar": 63,
+      "kafa_vurusu": 69,
+      "top_kapma": 70,
+      "markaj": 80,
+      "duran_top": 70,
+      "korner": 60,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 66,
+      "dayaniklilik": 68,
+      "guc": 77,
+      "mucadele_gucu": 71,
+      "denge": 73,
+      "esneklik": 61,
+      "ceviklik": 67,
+      "ziplama": 76,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 66,
+      "oyun_gorusu": 62,
+      "karar_alma": 64,
+      "kararlilik": 70,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 72,
+      "liderlik": 69,
+      "caliskanlik": 73,
+      "agresiflik": 64,
+      "cesaret": 68,
+      "onsezi": 73,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 60
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 536452,
+  "transfermarkt_id": 536452,
+  "name": "Luca Chierico",
+  "slug": "luca-chierico",
+  "jersey_number": 24,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "26.09.2001",
+  "birth_date_iso": "2001-09-26",
+  "age": 25,
+  "height_cm": 176,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/536452-luca-chierico/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/536452-luca-chierico/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 65,
+      "uzun_pas": 68,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 64,
+      "dripling": 56,
+      "calim": 58,
+      "sut": 63,
+      "bitiricilik": 60,
+      "ortalar": 63,
+      "kafa_vurusu": 63,
+      "top_kapma": 53,
+      "markaj": 47,
+      "duran_top": 69,
+      "korner": 57,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 68,
+      "dayaniklilik": 71,
+      "guc": 70,
+      "mucadele_gucu": 71,
+      "denge": 71,
+      "esneklik": 70,
+      "ceviklik": 58,
+      "ziplama": 64,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 76,
+      "oyun_gorusu": 66,
+      "karar_alma": 73,
+      "kararlilik": 62,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 73,
+      "liderlik": 63,
+      "caliskanlik": 67,
+      "agresiflik": 63,
+      "cesaret": 64,
+      "onsezi": 61,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 71
+    }
+  }
+}

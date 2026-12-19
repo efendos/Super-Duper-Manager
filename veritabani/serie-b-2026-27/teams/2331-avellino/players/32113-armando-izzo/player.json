@@ -1,0 +1,98 @@
+{
+  "id": 32113,
+  "transfermarkt_id": 32113,
+  "name": "Armando Izzo",
+  "slug": "armando-izzo",
+  "jersey_number": 4,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "02.03.1992",
+  "birth_date_iso": "1992-03-02",
+  "age": 34,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/32113-armando-izzo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/32113-armando-izzo/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 69,
+      "uzun_pas": 61,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 71,
+      "dripling": 61,
+      "calim": 62,
+      "sut": 64,
+      "bitiricilik": 57,
+      "ortalar": 56,
+      "kafa_vurusu": 66,
+      "top_kapma": 76,
+      "markaj": 73,
+      "duran_top": 61,
+      "korner": 64,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 65,
+      "dayaniklilik": 70,
+      "guc": 76,
+      "mucadele_gucu": 75,
+      "denge": 67,
+      "esneklik": 63,
+      "ceviklik": 71,
+      "ziplama": 65,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 76,
+      "oyun_gorusu": 59,
+      "karar_alma": 73,
+      "kararlilik": 71,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 61,
+      "liderlik": 66,
+      "caliskanlik": 70,
+      "agresiflik": 61,
+      "cesaret": 61,
+      "onsezi": 76,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 61
+    }
+  }
+}

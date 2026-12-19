@@ -1,0 +1,98 @@
+{
+  "id": 240190,
+  "transfermarkt_id": 240190,
+  "name": "Niccolò Belloni",
+  "slug": "niccolo-belloni",
+  "jersey_number": 7,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "10.07.1994",
+  "birth_date_iso": "1994-07-10",
+  "age": 32,
+  "height_cm": 176,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/240190-niccolo-belloni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/240190-niccolo-belloni/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 60,
+      "uzun_pas": 67,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 64,
+      "dripling": 58,
+      "calim": 52,
+      "sut": 53,
+      "bitiricilik": 49,
+      "ortalar": 48,
+      "kafa_vurusu": 53,
+      "top_kapma": 48,
+      "markaj": 56,
+      "duran_top": 60,
+      "korner": 52,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 72,
+      "dayaniklilik": 74,
+      "guc": 66,
+      "mucadele_gucu": 62,
+      "denge": 72,
+      "esneklik": 66,
+      "ceviklik": 69,
+      "ziplama": 68,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 71,
+      "oyun_gorusu": 68,
+      "karar_alma": 72,
+      "kararlilik": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 63,
+      "liderlik": 58,
+      "caliskanlik": 72,
+      "agresiflik": 52,
+      "cesaret": 61,
+      "onsezi": 67,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 58
+    }
+  }
+}

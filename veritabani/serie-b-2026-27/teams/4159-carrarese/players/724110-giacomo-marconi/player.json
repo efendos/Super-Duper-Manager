@@ -1,0 +1,100 @@
+{
+  "id": 724110,
+  "transfermarkt_id": 724110,
+  "name": "Giacomo Marconi",
+  "slug": "giacomo-marconi",
+  "jersey_number": 91,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "01.08.2005",
+  "birth_date_iso": "2005-08-01",
+  "age": 21,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Parma Calcio U20",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/724110-giacomo-marconi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/724110-giacomo-marconi/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 54,
+      "uzun_pas": 68,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 66,
+      "dripling": 72,
+      "calim": 59,
+      "sut": 68,
+      "bitiricilik": 73,
+      "ortalar": 51,
+      "kafa_vurusu": 75,
+      "top_kapma": 54,
+      "markaj": 49,
+      "duran_top": 67,
+      "korner": 65,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 68,
+      "dayaniklilik": 61,
+      "guc": 78,
+      "mucadele_gucu": 58,
+      "denge": 73,
+      "esneklik": 60,
+      "ceviklik": 57,
+      "ziplama": 66,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 66,
+      "oyun_gorusu": 65,
+      "karar_alma": 61,
+      "kararlilik": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 66,
+      "liderlik": 66,
+      "caliskanlik": 68,
+      "agresiflik": 53,
+      "cesaret": 67,
+      "onsezi": 61,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 69
+    }
+  }
+}

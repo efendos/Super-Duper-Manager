@@ -1,0 +1,76 @@
+{
+  "id": 502475,
+  "transfermarkt_id": 502475,
+  "name": "Samuele Vitale",
+  "slug": "samuele-vitale",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "10.08.2002",
+  "birth_date_iso": "2002-08-10",
+  "age": 24,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/502475-samuele-vitale/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/502475-samuele-vitale/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 98,
+      "top_tutma": 92,
+      "refleks_kurtaris": 99,
+      "cizgi_kurtarisi": 91,
+      "ortalar_hakimiyeti": 82,
+      "pas": 71,
+      "top_kontrolu": 80,
+      "uzun_pas": 88
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "dayaniklilik": 77,
+      "guc": 94,
+      "mucadele_gucu": 87,
+      "esneklik": 91,
+      "ceviklik": 82,
+      "ziplama": 84,
+      "hava_topu_gucu": 86
+    },
+    "mental": {
+      "pozisyon_alma": 91,
+      "konsantrasyon": 87,
+      "karar_alma": 89,
+      "sogukkanlilik": 94,
+      "liderlik": 65,
+      "cesaret": 68
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "id": 15959513,
+  "transfermarkt_id": null,
+  "name": "Yoan Koré",
+  "slug": "yoan-kore",
+  "jersey_number": 25,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "16.11.2004",
+  "birth_date_iso": "2004-11-16",
+  "age": 22,
+  "height_cm": 187,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris FC",
+  "joined": null,
+  "joined_from": "Amiens SC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p266205.png?padding=0.7",
+  "photo_file": "players/15959513-yoan-kore/photo.webp",
+  "photo_path": "teams/7949-paris-fc/players/15959513-yoan-kore/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Yoan_Koré",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 57,
+      "ara_pas": 59,
+      "sut": 40,
+      "bitiricilik": 35,
+      "kafa_vurusu": 66,
+      "vole": 30,
+      "dripling": 56,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "calim": 60,
+      "top_kapma": 67,
+      "markaj": 65,
+      "ortalar": 62,
+      "duran_top": 32,
+      "korner": 56,
+      "penalti": 43
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 48,
+      "patlayici_guc": 58,
+      "dayaniklilik": 51,
+      "guc": 81,
+      "ziplama": 72,
+      "ceviklik": 63,
+      "denge": 53,
+      "reaksiyon": 62,
+      "esneklik": 58,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 76,
+      "toparlanma": 51,
+      "sprint_dayanikliligi": 51,
+      "mucadele_gucu": 74,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 53
+    },
+    "mental": {
+      "pozisyon_alma": 48,
+      "oyun_gorusu": 53,
+      "karar_alma": 59,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "agresiflik": 67,
+      "liderlik": 49,
+      "calisma_azmi": 51,
+      "cesaret": 65,
+      "takim_oyunu": 59,
+      "tutarlilik": 59,
+      "saha_okuma": 59,
+      "kararlilik": 62,
+      "bos_alan_bulma": 44,
+      "baski_yonetimi": 59,
+      "caliskanlik": 51,
+      "onsezi": 55
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 52,
+    "uyum": 59,
+    "baski_direnci": 62,
+    "sadakat": 80,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15959513-yoan-kore"
+}

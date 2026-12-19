@@ -1,0 +1,98 @@
+{
+  "id": 619327,
+  "transfermarkt_id": 619327,
+  "name": "Filippo Vesentini",
+  "slug": "filippo-vesentini",
+  "jersey_number": 77,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "30.09.2002",
+  "birth_date_iso": "2002-09-30",
+  "age": 24,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/619327-filippo-vesentini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/619327-filippo-vesentini/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 73,
+      "uzun_pas": 70,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "dripling": 52,
+      "calim": 63,
+      "sut": 52,
+      "bitiricilik": 56,
+      "ortalar": 62,
+      "kafa_vurusu": 66,
+      "top_kapma": 52,
+      "markaj": 42,
+      "duran_top": 65,
+      "korner": 60,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 58,
+      "dayaniklilik": 72,
+      "guc": 54,
+      "mucadele_gucu": 62,
+      "denge": 68,
+      "esneklik": 63,
+      "ceviklik": 69,
+      "ziplama": 56,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 63,
+      "oyun_gorusu": 73,
+      "karar_alma": 68,
+      "kararlilik": 70,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 61,
+      "liderlik": 55,
+      "caliskanlik": 69,
+      "agresiflik": 50,
+      "cesaret": 67,
+      "onsezi": 56,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 59
+    }
+  }
+}

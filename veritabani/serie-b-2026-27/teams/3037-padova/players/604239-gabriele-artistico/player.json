@@ -1,0 +1,98 @@
+{
+  "id": 604239,
+  "transfermarkt_id": 604239,
+  "name": "Gabriele Artistico",
+  "slug": "gabriele-artistico",
+  "jersey_number": 90,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "14.07.2002",
+  "birth_date_iso": "2002-07-14",
+  "age": 24,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 3000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/604239-gabriele-artistico/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/604239-gabriele-artistico/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 68,
+      "uzun_pas": 71,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 75,
+      "dripling": 72,
+      "calim": 66,
+      "sut": 77,
+      "bitiricilik": 76,
+      "ortalar": 57,
+      "kafa_vurusu": 71,
+      "top_kapma": 58,
+      "markaj": 56,
+      "duran_top": 72,
+      "korner": 66,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 73,
+      "dayaniklilik": 68,
+      "guc": 72,
+      "mucadele_gucu": 63,
+      "denge": 66,
+      "esneklik": 70,
+      "ceviklik": 73,
+      "ziplama": 78,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 72,
+      "oyun_gorusu": 59,
+      "karar_alma": 77,
+      "kararlilik": 68,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 70,
+      "liderlik": 70,
+      "caliskanlik": 67,
+      "agresiflik": 59,
+      "cesaret": 66,
+      "onsezi": 65,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 77
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "id": 17523420,
+  "transfermarkt_id": null,
+  "name": "Sōta Nakamura",
+  "slug": "s-ta-nakamura",
+  "jersey_number": 30,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "15.10.2002",
+  "birth_date_iso": "2002-10-15",
+  "age": 24,
+  "height_cm": 168,
+  "birthplace": "Japonya",
+  "nationality": "Japonya",
+  "nationalities": [
+    "Japonya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Havre AC",
+  "joined": null,
+  "joined_from": "Sanfrecce Hiroshima",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 900000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Sanfrecce Hiroshima",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Sōta_Nakamura",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 69,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 57,
+      "ara_pas": 62,
+      "sut": 68,
+      "bitiricilik": 71,
+      "kafa_vurusu": 61,
+      "vole": 57,
+      "dripling": 74,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 79,
+      "top_kapma": 25,
+      "markaj": 25,
+      "ortalar": 50,
+      "duran_top": 54,
+      "korner": 54,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 77,
+      "patlayici_guc": 79,
+      "dayaniklilik": 59,
+      "guc": 60,
+      "ziplama": 70,
+      "ceviklik": 84,
+      "denge": 89,
+      "reaksiyon": 61,
+      "esneklik": 86,
+      "koordinasyon": 82,
+      "hava_topu_gucu": 65,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 59,
+      "mucadele_gucu": 50,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 89
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "oyun_gorusu": 54,
+      "karar_alma": 59,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "agresiflik": 40,
+      "liderlik": 57,
+      "calisma_azmi": 59,
+      "cesaret": 63,
+      "takim_oyunu": 62,
+      "tutarlilik": 59,
+      "saha_okuma": 36,
+      "kararlilik": 61,
+      "bos_alan_bulma": 68,
+      "baski_yonetimi": 59,
+      "caliskanlik": 59,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 67 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 71,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 72,
+    "baski_direnci": 49,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "17523420-s-ta-nakamura"
+}

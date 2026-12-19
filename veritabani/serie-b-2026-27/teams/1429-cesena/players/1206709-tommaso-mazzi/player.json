@@ -1,0 +1,76 @@
+{
+  "id": 1206709,
+  "transfermarkt_id": 1206709,
+  "name": "Tommaso Mazzi",
+  "slug": "tommaso-mazzi",
+  "jersey_number": 90,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "27.05.2009",
+  "birth_date_iso": "2009-05-27",
+  "age": 17,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1206709-tommaso-mazzi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/1206709-tommaso-mazzi/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 70,
+      "top_tutma": 75,
+      "refleks_kurtaris": 71,
+      "cizgi_kurtarisi": 77,
+      "ortalar_hakimiyeti": 72,
+      "pas": 66,
+      "top_kontrolu": 56,
+      "uzun_pas": 72
+    },
+    "fiziksel": {
+      "hiz": 53,
+      "dayaniklilik": 73,
+      "guc": 75,
+      "mucadele_gucu": 74,
+      "esneklik": 77,
+      "ceviklik": 67,
+      "ziplama": 69,
+      "hava_topu_gucu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "konsantrasyon": 69,
+      "karar_alma": 78,
+      "sogukkanlilik": 74,
+      "liderlik": 59,
+      "cesaret": 55
+    }
+  }
+}

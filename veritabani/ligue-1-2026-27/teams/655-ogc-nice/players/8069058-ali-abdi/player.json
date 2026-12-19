@@ -1,0 +1,208 @@
+{
+  "id": 8069058,
+  "transfermarkt_id": null,
+  "name": "Ali Abdi",
+  "slug": "ali-abdi",
+  "jersey_number": 2,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "20.12.1993",
+  "birth_date_iso": "1993-12-20",
+  "age": 32,
+  "height_cm": 177,
+  "birthplace": "Tunus",
+  "nationality": "Tunus",
+  "nationalities": [
+    "Tunus"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "OGC Nice",
+  "joined": null,
+  "joined_from": "SM Caen",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4560000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p252711.png?padding=0.7",
+  "photo_file": "players/8069058-ali-abdi/photo.webp",
+  "photo_path": "teams/655-ogc-nice/players/8069058-ali-abdi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ali_Abdi",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 66,
+      "ara_pas": 71,
+      "sut": 66,
+      "bitiricilik": 64,
+      "kafa_vurusu": 70,
+      "vole": 50,
+      "dripling": 73,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 75,
+      "top_kapma": 71,
+      "markaj": 68,
+      "ortalar": 74,
+      "duran_top": 45,
+      "korner": 72,
+      "penalti": 42
+    },
+    "fiziksel": {
+      "hiz": 88,
+      "hizlanma": 84,
+      "patlayici_guc": 86,
+      "dayaniklilik": 89,
+      "guc": 72,
+      "ziplama": 83,
+      "ceviklik": 77,
+      "denge": 69,
+      "reaksiyon": 71,
+      "esneklik": 73,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 77,
+      "toparlanma": 89,
+      "sprint_dayanikliligi": 89,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 83,
+      "vucut_kontrolu": 69
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "oyun_gorusu": 67,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "agresiflik": 68,
+      "liderlik": 64,
+      "calisma_azmi": 89,
+      "cesaret": 61,
+      "takim_oyunu": 71,
+      "tutarlilik": 72,
+      "saha_okuma": 67,
+      "kararlilik": 71,
+      "bos_alan_bulma": 75,
+      "baski_yonetimi": 72,
+      "caliskanlik": 89,
+      "onsezi": 71
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Fırçalı Orta",
+        "ea_playstyle": "Whipped Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Uzun Taç",
+        "ea_playstyle": "Long Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 83,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 80,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 75,
+    "uyum": 72,
+    "baski_direnci": 47,
+    "sadakat": 51,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "8069058-ali-abdi"
+}

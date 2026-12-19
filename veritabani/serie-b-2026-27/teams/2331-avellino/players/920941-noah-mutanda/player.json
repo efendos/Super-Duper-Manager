@@ -1,0 +1,98 @@
+{
+  "id": 920941,
+  "transfermarkt_id": 920941,
+  "name": "Noah Mutanda",
+  "slug": "noah-mutanda",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "21.06.2005",
+  "birth_date_iso": "2005-06-21",
+  "age": 21,
+  "height_cm": 183,
+  "nationality": "Almanya",
+  "nationalities": [
+    "Almanya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 25000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/920941-noah-mutanda/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/920941-noah-mutanda/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 58,
+      "ara_pas": 71,
+      "uzun_pas": 55,
+      "top_kontrolu": 55,
+      "ilk_dokunus": 64,
+      "dripling": 56,
+      "calim": 55,
+      "sut": 60,
+      "bitiricilik": 53,
+      "ortalar": 56,
+      "kafa_vurusu": 51,
+      "top_kapma": 43,
+      "markaj": 53,
+      "duran_top": 66,
+      "korner": 58,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 61,
+      "dayaniklilik": 67,
+      "guc": 57,
+      "mucadele_gucu": 62,
+      "denge": 68,
+      "esneklik": 58,
+      "ceviklik": 61,
+      "ziplama": 55,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 63,
+      "oyun_gorusu": 61,
+      "karar_alma": 71,
+      "kararlilik": 60,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 66,
+      "liderlik": 53,
+      "caliskanlik": 66,
+      "agresiflik": 50,
+      "cesaret": 62,
+      "onsezi": 60,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 63
+    }
+  }
+}

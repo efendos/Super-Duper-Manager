@@ -1,0 +1,195 @@
+{
+  "id": 10878102,
+  "transfermarkt_id": null,
+  "name": "Arnaud Nordin",
+  "slug": "arnaud-nordin",
+  "jersey_number": 70,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "17.06.1998",
+  "birth_date_iso": "1998-06-17",
+  "age": 28,
+  "height_cm": 170,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Rennais FC",
+  "joined": null,
+  "joined_from": "FSV Mayence",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2970000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p236518.png?padding=0.7",
+  "photo_file": "players/10878102-arnaud-nordin/photo.webp",
+  "photo_path": "teams/245-stade-rennais/players/10878102-arnaud-nordin/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Arnaud_Nordin",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 71,
+      "ara_pas": 73,
+      "sut": 74,
+      "bitiricilik": 73,
+      "kafa_vurusu": 70,
+      "vole": 62,
+      "dripling": 76,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 77,
+      "top_kapma": 34,
+      "markaj": 39,
+      "ortalar": 72,
+      "duran_top": 52,
+      "korner": 72,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 80,
+      "patlayici_guc": 78,
+      "dayaniklilik": 69,
+      "guc": 69,
+      "ziplama": 79,
+      "ceviklik": 78,
+      "denge": 84,
+      "reaksiyon": 72,
+      "esneklik": 81,
+      "koordinasyon": 79,
+      "hava_topu_gucu": 74,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 56,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 84
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "oyun_gorusu": 72,
+      "karar_alma": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 70,
+      "agresiflik": 43,
+      "liderlik": 61,
+      "calisma_azmi": 69,
+      "cesaret": 57,
+      "takim_oyunu": 73,
+      "tutarlilik": 70,
+      "saha_okuma": 56,
+      "kararlilik": 72,
+      "bos_alan_bulma": 72,
+      "baski_yonetimi": 70,
+      "caliskanlik": 69,
+      "onsezi": 72
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 66,
+    "uyum": 56,
+    "baski_direnci": 67,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10878102-arnaud-nordin"
+}

@@ -1,0 +1,192 @@
+{
+  "id": 920056,
+  "transfermarkt_id": null,
+  "name": "Adam Yahi",
+  "slug": "adam-yahi",
+  "jersey_number": 20,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "16.10.2004",
+  "birth_date_iso": "2004-10-16",
+  "age": 22,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "FC Annecy",
+  "joined": null,
+  "joined_from": "''Formé au club''",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 100000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 60,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 57,
+      "uzun_pas": 40,
+      "ara_pas": 57,
+      "sut": 63,
+      "bitiricilik": 64,
+      "kafa_vurusu": 60,
+      "vole": 52,
+      "dripling": 56,
+      "top_kontrolu": 55,
+      "ilk_dokunus": 55,
+      "calim": 64,
+      "top_kapma": 25,
+      "markaj": 25,
+      "ortalar": 32,
+      "duran_top": 32,
+      "korner": 33,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 70,
+      "patlayici_guc": 65,
+      "dayaniklilik": 63,
+      "guc": 62,
+      "ziplama": 66,
+      "ceviklik": 72,
+      "denge": 81,
+      "reaksiyon": 51,
+      "esneklik": 77,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 64,
+      "toparlanma": 63,
+      "sprint_dayanikliligi": 63,
+      "mucadele_gucu": 53,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 81
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 56,
+      "karar_alma": 51,
+      "konsantrasyon": 51,
+      "sogukkanlilik": 51,
+      "agresiflik": 45,
+      "liderlik": 50,
+      "calisma_azmi": 63,
+      "cesaret": 67,
+      "takim_oyunu": 57,
+      "tutarlilik": 51,
+      "saha_okuma": 38,
+      "kararlilik": 51,
+      "bos_alan_bulma": 54,
+      "baski_yonetimi": 51,
+      "caliskanlik": 63,
+      "onsezi": 55
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 57 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 60,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 55,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 54,
+    "uyum": 70,
+    "baski_direnci": 56,
+    "sadakat": 73,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "920056-adam-yahi"
+}

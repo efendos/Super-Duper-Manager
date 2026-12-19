@@ -1,0 +1,201 @@
+{
+  "id": 7241663,
+  "transfermarkt_id": null,
+  "name": "Pierre-Emile Højbjerg",
+  "slug": "pierre-emile-hojbjerg",
+  "jersey_number": 23,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "05.08.1995",
+  "birth_date_iso": "1995-08-05",
+  "age": 31,
+  "height_cm": 185,
+  "birthplace": "Danimarka",
+  "nationality": "Danimarka",
+  "nationalities": [
+    "Danimarka"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique de Marseille",
+  "joined": null,
+  "joined_from": "Tottenham Hotspur",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 12690000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p213648.png?padding=0.7",
+  "photo_file": "players/7241663-pierre-emile-hojbjerg/photo.webp",
+  "photo_path": "teams/242-olympique-marseille/players/7241663-pierre-emile-hojbjerg/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Pierre-Emile_Højbjerg",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 81,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 81,
+      "uzun_pas": 79,
+      "ara_pas": 78,
+      "sut": 76,
+      "bitiricilik": 69,
+      "kafa_vurusu": 66,
+      "vole": 65,
+      "dripling": 76,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 79,
+      "calim": 67,
+      "top_kapma": 80,
+      "markaj": 76,
+      "ortalar": 69,
+      "duran_top": 75,
+      "korner": 70,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 48,
+      "hizlanma": 53,
+      "patlayici_guc": 51,
+      "dayaniklilik": 89,
+      "guc": 79,
+      "ziplama": 72,
+      "ceviklik": 59,
+      "denge": 62,
+      "reaksiyon": 78,
+      "esneklik": 61,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 75,
+      "toparlanma": 89,
+      "sprint_dayanikliligi": 89,
+      "mucadele_gucu": 83,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 62
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 75,
+      "karar_alma": 80,
+      "konsantrasyon": 80,
+      "sogukkanlilik": 80,
+      "agresiflik": 87,
+      "liderlik": 59,
+      "calisma_azmi": 89,
+      "cesaret": 56,
+      "takim_oyunu": 78,
+      "tutarlilik": 80,
+      "saha_okuma": 75,
+      "kararlilik": 78,
+      "bos_alan_bulma": 77,
+      "baski_yonetimi": 80,
+      "caliskanlik": 89,
+      "onsezi": 74
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 80 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 81,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 79,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Regista",
+      "fm_role": "Regista",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Regista rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 81,
+    "uyum": 72,
+    "baski_direnci": 68,
+    "sadakat": 62,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "7241663-pierre-emile-hojbjerg"
+}

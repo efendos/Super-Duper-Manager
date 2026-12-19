@@ -1,0 +1,98 @@
+{
+  "id": 820620,
+  "transfermarkt_id": 820620,
+  "name": "Tommaso Del Lungo",
+  "slug": "tommaso-del-lungo",
+  "jersey_number": 58,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "21.11.2003",
+  "birth_date_iso": "2003-11-21",
+  "age": 23,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/820620-tommaso-del-lungo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/820620-tommaso-del-lungo/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 68,
+      "uzun_pas": 59,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 68,
+      "dripling": 63,
+      "calim": 59,
+      "sut": 56,
+      "bitiricilik": 49,
+      "ortalar": 56,
+      "kafa_vurusu": 68,
+      "top_kapma": 72,
+      "markaj": 74,
+      "duran_top": 63,
+      "korner": 63,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 68,
+      "dayaniklilik": 73,
+      "guc": 74,
+      "mucadele_gucu": 77,
+      "denge": 69,
+      "esneklik": 68,
+      "ceviklik": 70,
+      "ziplama": 69,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 68,
+      "oyun_gorusu": 59,
+      "karar_alma": 66,
+      "kararlilik": 70,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 62,
+      "liderlik": 65,
+      "caliskanlik": 68,
+      "agresiflik": 73,
+      "cesaret": 67,
+      "onsezi": 72,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 70
+    }
+  }
+}

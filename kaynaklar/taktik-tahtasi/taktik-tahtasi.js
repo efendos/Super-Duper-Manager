@@ -130,7 +130,7 @@
     '        </div>',
     '      </div>',
     '      <div class="tac-bar">',
-    '        <button id="tacGearBtn" class="tac-gear" aria-label="Diziliş Düzenle" data-tip="DİZİLİŞ DÜZENLE\nSahadaki oyuncuları 9×5 hücrelere sürükle, KAYDET ile onayla — dizilişin adı yerleşimden çıkar (örn. 2-5-3).">',
+    '        <button id="tacGearBtn" class="tac-gear" aria-label="Diziliş Düzenle" data-tip="DİZİLİŞ DÜZENLE\nSahadaki oyuncuları 9×7 hücrelere sürükle, KAYDET ile onayla — dizilişin adı yerleşimden çıkar (örn. 2-5-3).">',
     '          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">',
     '            <circle cx="12" cy="12" r="3"></circle>',
     '            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>',
@@ -145,12 +145,11 @@
     '            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>',
     '          </button>',
     '        </div>',
-    '        <div id="tacEditHint" class="tac-edit-hint" style="display:none">Oyuncuları sürükleyip kendi dizilişini kur</div>',
     '        <div id="tacEditActions" class="tac-edit-actions" style="display:none">',
     '          <button id="tacEditSave" class="tac-edit-btn save">KAYDET</button>',
     '          <button id="tacEditCancel" class="tac-edit-btn cancel">İPTAL</button>',
     '        </div>',
-    '        <button id="tacTemplateBtn" class="tac-tpl-btn" data-tip="TAKTİK ŞABLONU\n6 oyun stili × 11 ayar; TOP BİZDEYKEN\'de hücum ayarları, TOP RAKİPTEYKEN\'de savunma talimatları ayrı saklanır.">TIKI TAKA',
+    '        <button id="tacTemplateBtn" class="tac-tpl-btn" data-tip="TAKTİK ŞABLONU\n8 oyun stili × 11 ayar; TOP BİZDEYKEN\'de hücum ayarları, TOP RAKİPTEYKEN\'de savunma talimatları ayrı saklanır.">TIKI TAKA',
     '          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>',
     '        </button>',
     '      </div>',
@@ -158,13 +157,15 @@
     '        <div class="tac-tpl-head">',
     '          <span class="tac-tpl-title">TAKTİK ŞABLONU</span>',
     '          <div class="tac-pos-toggle" role="group" aria-label="Top durumu">',
-    '            <button type="button" id="tacCapBtn" class="tac-armband-btn cap" aria-label="Kaptan seç" data-tip="KAPTAN SEÇ\nSarı pazu bandını takmak istediğin oyuncuya dokun."><span class="tac-armband-icon">K</span><span class="tac-armband-txt">KAPTAN</span></button>',
+    '            <span id="tacAuthBadge" class="tac-auth-badge" data-tip="OTORİTE SEVİYESİ\\nKaptanlık kararlarında soyunma odası otoriteni gösterir.">Otorite Lv 3/8</span>',
+'            <button type="button" id="tacCapBtn" class="tac-armband-btn cap" aria-label="Kaptan seç" data-tip="KAPTAN SEÇ\nSarı pazu bandını takmak istediğin oyuncuya dokun."><span class="tac-armband-icon">K</span><span class="tac-armband-txt">KAPTAN</span></button>',
     '            <button type="button" id="tacViceBtn" class="tac-armband-btn vice" aria-label="2. kaptan seç" data-tip="2. KAPTAN SEÇ\nMavi pazu bandını takmak istediğin oyuncuya dokun."><span class="tac-armband-icon">2</span><span class="tac-armband-txt">2. KAPTAN</span></button>',
     '            <button type="button" id="tacPosBizde" class="tac-pos-btn bizde on" data-tip="TOP BİZDEYKEN\nDiziliş ve ilk 11 iki fazda ortaktır; burada yalnız hücum talimatları ayrı saklanır.">TOP BİZDEYKEN</button>',
     '            <button type="button" id="tacPosRakip" class="tac-pos-btn rakip" data-tip="TOP RAKİPTEYKEN\nDiziliş ve ilk 11 ortaktır; burada yalnız savunma talimatları ayrı saklanır.">TOP RAKİPTEYKEN</button>',
     '            <button type="button" id="tacPosIki" class="tac-pos-btn iki" data-tip="HER İKİSİNDE\nİki durumun ortalaması gösterilir — salt görüntüleme; düzenlemek için bir durum seç.">HER İKİSİNDE</button>',
     '          </div>',
     '        </div>',
+    '        <div id="tacMentalityBar" class="tac-ment-bar" role="group" aria-label="Ofansiflik Düzeyi"></div>',
     '        <div id="tacTplList" class="tac-tpl-list"></div>',
     '        <div id="tacSettingsScroll" class="scroll-view tac-settings-scroll">',
     '          <div id="tacSettings" class="scroll-content tac-settings"></div>',
@@ -173,14 +174,14 @@
     '      </div>',
     '    </div>',
     '    <div class="tac-right">',
-    '      <div class="tac-bench-head" data-tip="YEDEKLER\nİlk 10 yedek; gerisi REZERVLER\'de — kaydırınca açılır. Tıkla: profil · Sürükle: ilk 11\'e al.">',
+    '      <div class="tac-bench-head" data-tip="YEDEKLER\nİlk 10 yedek; gerisi REZERVLER\'de.">',
     '        <span>YEDEKLER</span>',
     '        <span id="tacBenchCount" class="tac-bench-count"></span>',
     '      </div>',
     '      <div id="tacBenchScroll" class="scroll-view tac-bench-scroll">',
     '        <div class="scroll-content tac-bench-content">',
     '          <div id="tacBenchList" class="tac-bench-list"></div>',
-    '          <div id="tacReserveHead" class="tac-res-head" style="display:none">REZERVLER <span class="tac-res-sub">kaydırınca açılır</span></div>',
+    '          <div id="tacReserveHead" class="tac-res-head" style="display:none">REZERVLER</div>',
     '          <div id="tacReserveList" class="tac-reserve-list"></div>',
     '        </div>',
     '        <div class="scrollbar"><div id="tacBenchThumb" class="scrollbar-thumb"></div></div>',
@@ -201,7 +202,7 @@
       done();
       return;
     }
-    fetch("kaynaklar/taktik-tahtasi/taktik-tahtasi.html?v=7")
+    fetch("kaynaklar/taktik-tahtasi/taktik-tahtasi.html?v=9")
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
       .then(function (html) {
         var i = html.indexOf("<section");
@@ -259,14 +260,14 @@
     { name: "4-3-3", slots: [
       { k: "gk", x: 50, y: 92.86 },
       { k: "df", x: 16.67, y: 78.57 }, { k: "df", x: 38.89, y: 78.57 }, { k: "df", x: 61.11, y: 78.57 }, { k: "df", x: 83.33, y: 78.57 },
-      { k: "mf", x: 27.78, y: 50 }, { k: "mf", x: 50, y: 50 }, { k: "mf", x: 72.22, y: 50 },
+      { k: "mf", pk: "CM", x: 27.78, y: 50 }, { k: "mf", pk: "CDM", x: 50, y: 50 }, { k: "mf", pk: "CM", x: 72.22, y: 50 },
       { k: "w", x: 16.67, y: 35.71 }, { k: "fw", x: 50, y: 7.14 }, { k: "w", x: 83.33, y: 35.71 }
     ] },
     { name: "4-2-3-1", slots: [
       { k: "gk", x: 50, y: 92.86 },
       { k: "df", x: 16.67, y: 78.57 }, { k: "df", x: 38.89, y: 78.57 }, { k: "df", x: 61.11, y: 78.57 }, { k: "df", x: 83.33, y: 78.57 },
       { k: "mf", x: 38.89, y: 50 }, { k: "mf", x: 61.11, y: 50 },
-      { k: "w", x: 16.67, y: 35.71 }, { k: "mf", x: 50, y: 35.71 }, { k: "w", x: 83.33, y: 35.71 },
+      { k: "w", x: 16.67, y: 35.71 }, { k: "mf", pk: "CAM", x: 50, y: 35.71 }, { k: "w", x: 83.33, y: 35.71 },
       { k: "fw", x: 50, y: 7.14 }
     ] },
     { name: "4-4-2", slots: [
@@ -304,7 +305,7 @@
       { k: "gk", x: 50, y: 92.86 },
       { k: "df", x: 16.67, y: 78.57 }, { k: "df", x: 38.89, y: 78.57 }, { k: "df", x: 61.11, y: 78.57 }, { k: "df", x: 83.33, y: 78.57 },
       { k: "w", x: 16.67, y: 50 }, { k: "mf", x: 38.89, y: 50 }, { k: "mf", x: 61.11, y: 50 }, { k: "w", x: 83.33, y: 50 },
-      { k: "mf", x: 50, y: 35.71 }, { k: "fw", x: 50, y: 7.14 }
+      { k: "mf", pk: "CAM", x: 50, y: 35.71 }, { k: "fw", x: 50, y: 7.14 }
     ] },
     { name: "4-1-2-1-2", slots: [
       { k: "gk", x: 50, y: 92.86 },
@@ -347,10 +348,18 @@
   /* Y koordinatına göre mevki türü (özel diziliş kaydedilirken)
      Task 50: bantlar 7 satırlı ızgaranın SATIR ORTALARI ARASI çizgileridir —
      92.86=GK · 78.57=DF · 64.29+50=MF (DOM/OS) · 35.71=MF(OOS) · 21.43=W · 7.14=FW */
-  function tacKindFromY(y) {
+  function tacKindFromY(y, x) {
     if (y >= 85.7) return "gk";
     if (y >= 71.4) return "df";
     if (y >= 42.8) return "mf";
+    /* 35.71 = forvetin arkasındaki OOS satırı. MERKEZ mf (CAM) olmalı —
+       eski kod burayı yalnız Y'ye bakarak W yapıyor, düzenleme modunda
+       CAM rolünü siliyordu (kullanıcı: "mevkiyi düzenlerken rolünü
+       değiştiremiyoruz"). Kanatlar yine W kalır. */
+    if (y >= 28.5) {
+      if (x != null && (x <= 22 || x >= 78)) return "w";
+      return "mf";
+    }
     if (y >= 14.2) return "w";
     return "fw";
   }
@@ -385,7 +394,7 @@
   function tacSlotsMatch(a, b) {
     if (!a || !b || a.length !== b.length) return false;
     for (var i = 0; i < a.length; i++) {
-      if (tacKindFromY(a[i].y) !== tacKindFromY(b[i].y)) return false;
+      if (tacKindFromY(a[i].y, a[i].x) !== tacKindFromY(b[i].y, b[i].x)) return false;
       if (Math.abs(a[i].x - b[i].x) > 1.5) return false;
       if (Math.abs(a[i].y - b[i].y) > 1.5) return false;
     }
@@ -429,7 +438,7 @@
   }
 
   /* ============================================================
-     3) ŞABLONLAR — 6 şablon; İKİ FAZ (Task 40 — kullanıcı: "top rakipteyken
+     3) ŞABLONLAR — 8 şablon; İKİ FAZ (Task 40 — kullanıcı: "top rakipteyken
         farklı olsun bazı talimatlar"):
         TOP BİZDEYKEN → 11 hücum ayarı (TAC_SETTING_DEFS.bizde)
         TOP RAKİPTEYKEN → 11 SAVUNMA talimatı (TAC_SETTING_DEFS.rakipte)
@@ -489,6 +498,16 @@
       descDef: "Kayıp sonrası rakip kendi sahasında kapanır; hat çok yüksek, geri dönüş çok hızlı.",
       vals: { pas: 2, tempo: 5, baski: 5, hat: 5, genislik: 3, kurma: 3, markaj: 4, risk: 3, orta: 3, sut: 3, zaman: 1 },
       defVals: { hat: 5, baski: 5, blok: 3, markaj: 4, kontra: 3, faul: 3, zaman: 1, kaleci: 4, donus: 5, derinlik: 2, degaj: 2 } },
+    { key: "rolanti", name: "Rölanti",
+      desc: "4-3-3'ün sakin hali: düşük tempo, orta hat ve top tutma. Skoru korurken enerji harcamaz.",
+      descDef: "Orta blokta bekler, acele etmez; zaman geçirir ve fırsat bulunca kontraya çıkar.",
+      vals: { pas: 3, tempo: 1, baski: 2, hat: 2, genislik: 3, kurma: 4, markaj: 3, risk: 1, orta: 2, sut: 2, zaman: 4 },
+      defVals: { hat: 2, baski: 2, blok: 4, markaj: 4, kontra: 3, faul: 2, zaman: 4, kaleci: 2, donus: 3, derinlik: 4, degaj: 3 } },
+    { key: "ofansif", name: "Ofansif",
+      desc: "4-3-3'ün öne yüklenen hali: yüksek tempo, genişlik ve risk. Kanatlar ve forvet sürekli beslenir.",
+      descDef: "Yüksek hat ve baskı; kayıpta hızlı geri kazanım. Riskli ama agresif.",
+      vals: { pas: 3, tempo: 5, baski: 4, hat: 5, genislik: 5, kurma: 3, markaj: 2, risk: 5, orta: 3, sut: 5, zaman: 1 },
+      defVals: { hat: 5, baski: 4, blok: 2, markaj: 2, kontra: 3, faul: 3, zaman: 1, kaleci: 4, donus: 4, derinlik: 2, degaj: 2 } },
     { key: "kontra", name: "Kontra Atak",
       desc: "Düşük blokta bekler, topu alınca hızlı kanat oyuncularıyla ileri patlar.",
       descDef: "Derin blok + sıkı markaj; top kapıldığında her fırsatta kanatlardan çıkılır.",
@@ -617,30 +636,59 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
 
   /* İKİ FAZDA ORTAK 11 OYUNCU — formasyonlar faza özel kalır.
      Kaynak fazın oyuncu setini diğer fazın formasyonuna uygun yuvalara dağıtır. */
-  function tacFillXIFromSet(team, formation, players) {
+  function tacFillXIFromSet(team, formation, players, bonusOf) {
     if (!formation || !formation.slots) return null;
     var pool = (players || []).slice();
     var used = {};
+    var slots = formation.slots;
     var xi = [];
-    for (var s = 0; s < formation.slots.length; s++) {
-      var slot = formation.slots[s];
-      var pk = tacPosKeyOfSlot(slot);
-      var pick = -1, best = -1e9;
-      for (var i = 0; i < pool.length; i++) {
-        if (!pool[i] || used[i]) continue;
-        if (tacSlotKindOf(pool[i]) !== slot.k) continue;
-        var v = calculateOVRLAtPos(pool[i], pk) + tacRoleFit(pool[i], pk) + tacSideFit(pool[i], slot, pk);
-        if (v > best) { best = v; pick = i; }
-      }
-      if (pick < 0) {
-        for (var j = 0; j < pool.length; j++) {
-          if (!pool[j] || used[j]) continue;
-          var v2 = calculateOVRLAtPos(pool[j], pk) + tacRoleFit(pool[j], pk) + tacSideFit(pool[j], slot, pk);
-          if (v2 > best) { best = v2; pick = j; }
+    for (var z = 0; z < slots.length; z++) xi.push(null);
+
+    /* GLOBAL EŞLEŞTİRME — eski kod yuvaları SIRAYLA dolduruyordu. 4-2-3-1'de
+       iki CM yuvası önce dolunca CAM yuvasına elde kalan defansif orta saha
+       düşüyordu (kullanıcı: "forvetin arkasındaki orta 3'lü ofansif orta saha
+       olsun"). Artık her turda TÜM boş yuvalar × TÜM uygun oyuncular içinden
+       en yüksek puanlı eşleşme seçilir; CAM/CDM gibi özel yuvalara öncelik
+       verilir. Böylece gerçek 10 numara 10 numara yuvasına oturur. */
+    var filled = 0;
+    while (filled < slots.length) {
+      var bestSlot = -1, bestPlayer = -1, bestScore = -1e9;
+      for (var s = 0; s < slots.length; s++) {
+        if (xi[s]) continue;
+        var slot = slots[s];
+        var pk = tacPosKeyOfSlot(slot);
+        /* Özel yuva önceliği: CAM en önce, sonra CDM; kanat/forvet yuvaları
+           orta saha yuvasından önce dolar. */
+        var prio = pk === "CAM" ? 4.5 : (pk === "CDM" ? 2 : (pk === "W" || pk === "ST" ? 1 : (pk === "CB" || pk === "FB" ? 1 : 0)));
+        for (var i = 0; i < pool.length; i++) {
+          if (!pool[i] || used[i]) continue;
+          if (tacSlotKindOf(pool[i]) !== slot.k) continue;
+          var v = calculateOVRLAtPos(pool[i], pk) + tacRoleFit(pool[i], pk) + tacSideFit(pool[i], slot, pk) + prio;
+          if (bonusOf) v += (bonusOf(pool[i]) || 0);
+          if (v > bestScore) { bestScore = v; bestSlot = s; bestPlayer = i; }
         }
       }
-      if (pick >= 0) { xi.push(pool[pick]); used[pick] = true; }
-      else xi.push(null);
+      if (bestSlot < 0) break; /* uygun türde oyuncu kalmadı → aşağıdaki yedek */
+      xi[bestSlot] = pool[bestPlayer];
+      used[bestPlayer] = true;
+      filled++;
+    }
+
+    /* YEDEK: aynı türde oyuncu kalmayan yuvaları eldeki en iyi oyuncuyla doldur
+       (eski davranış korunur; kadro eksikse yuva boş kalmaz). */
+    for (var s2 = 0; s2 < slots.length; s2++) {
+      if (xi[s2]) continue;
+      var slot2 = slots[s2];
+      var pk2 = tacPosKeyOfSlot(slot2);
+      var pick = -1, best2 = -1e9;
+      for (var j = 0; j < pool.length; j++) {
+        if (!pool[j] || used[j]) continue;
+        if (slot2.k === "gk" && tacSlotKindOf(pool[j]) !== "gk") continue;
+        var v2 = calculateOVRLAtPos(pool[j], pk2) + tacRoleFit(pool[j], pk2) + tacSideFit(pool[j], slot2, pk2);
+        if (bonusOf) v2 += (bonusOf(pool[j]) || 0);
+        if (v2 > best2) { best2 = v2; pick = j; }
+      }
+      if (pick >= 0) { xi[s2] = pool[pick]; used[pick] = true; }
     }
     return xi;
   }
@@ -915,6 +963,38 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     if (!nat) return 0;
     if (pk === "FB") return nat === "FB" ? 5 : (nat === "CB" ? -2 : 0);
     if (pk === "CB") return nat === "CB" ? 5 : (nat === "FB" ? -2 : 0);
+    /* ORTA SAHA ROL AYRIMI — 4-2-3-1'in forvet arkasındaki CAM yuvasına
+       defansif orta saha düşmesini engeller; doğal 10 numara +6 alır,
+       CM +0, CDM ise cezalıdır. 4-3-3'ün CM yuvalarında da doğal CM öne
+       çıkar; böylece "rölanti/ofansif" dizilişlerde roller karışmaz. */
+    if (pk === "CAM") {
+      if (nat === "CAM") return 6;
+      if (nat === "CM") return -1;
+      if (nat === "CDM") return -4;
+      return -2;
+    }
+    if (pk === "CDM") {
+      if (nat === "CDM") return 4;
+      if (nat === "CM") return 0;
+      return -2;
+    }
+    if (pk === "CM") {
+      if (nat === "CM") return 2;
+      if (nat === "CDM") return 1;
+      if (nat === "CAM") return 0;
+      return -2;
+    }
+    if (pk === "W") {
+      if (nat === "W") return 4;
+      if (nat === "ST") return 1;
+      if (nat === "CAM") return 0;
+      return -2;
+    }
+    if (pk === "ST") {
+      if (nat === "ST") return 5;
+      if (nat === "W") return 1;
+      return -2;
+    }
     return 0;
   }
   /* Bek/kanat-bek yuvasında taraf uyumu: doğal taraf +4, ters taraf −6.
@@ -1028,34 +1108,10 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
   function tacSelectable(p) { return !!p && !tacInjuryBlocked(p) && !tacSuspended(p) && !p.reserveOnly; }
 
   function tacAutoPickXI(team, formation) {
-    var pool = (team.players || []).filter(tacSelectable);
-    var used = {};
-    var xi = [];
-    for (var s = 0; s < formation.slots.length; s++) {
-      var slot = formation.slots[s];
-      var pk = tacPosKeyOfSlot(slot);
-      var best = null, bestScore = -1e9;
-      /* Kaleci yuvasına yalnız kaleci; yedek kaleci yoksa yuva boş kalır. */
-      var mustGk = slot.k === "gk";
-      for (var i = 0; i < pool.length; i++) {
-        var p = pool[i];
-        if (used[p.name + "#" + i]) continue;
-        if (mustGk && tacSlotKindOf(p) !== "gk") continue;
-        var score = calculateOVRLAtPos(p, pk) + tacRoleFit(p, pk) + tacSideFit(p, slot, pk);
-        if (tacSlotKindOf(p) === slot.k && score > bestScore) { best = { p: p, idx: i }; bestScore = score; }
-      }
-      if (!best && !mustGk) {
-        for (var j = 0; j < pool.length; j++) {
-          var p2 = pool[j];
-          if (used[p2.name + "#" + j] || tacSlotKindOf(p2) === "gk") continue;
-          var score2 = calculateOVRLAtPos(p2, pk) + tacRoleFit(p2, pk) + tacSideFit(p2, slot, pk);
-          if (score2 > bestScore) { best = { p: p2, idx: j }; bestScore = score2; }
-        }
-      }
-      if (best) { used[best.p.name + "#" + best.idx] = true; xi.push(best.p); }
-      else xi.push(null);
-    }
-    return xi;
+    /* Global eşleştirme: önce CAM/CDM gibi özel yuvalar doğru profille dolar,
+       sonra kalan yuvalar. Eski sıralı açgözlü seçim 4-2-3-1'de CAM'a defansif
+       orta saha bırakıyordu. */
+    return tacFillXIFromSet(team, formation, (team.players || []).filter(tacSelectable));
   }
 
   /* DİZİLİŞ DEĞİŞİNCE: eski ilk 11'i KORUYARAK yeni yuvalara yerleştir.
@@ -1068,30 +1124,13 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     var pool = (team.players || []).filter(tacSelectable);
     var inOld = {};
     oldXI.forEach(function (p) { if (p) inOld[p.name] = true; });
-    var taken = {};
-    function takeFrom(list, kindFn, pk, slot) {
-      var best = null, bestOvr = -1e9;
-      for (var i = 0; i < list.length; i++) {
-        var p = list[i];
-        if (!p || taken[p.name]) continue;
-        var ok = !kindFn || kindFn(p) === true;
-        if (!ok) continue;
-        var ovr = calculateOVRLAtPos(p, pk) + tacRoleFit(p, pk) + tacSideFit(p, slot, pk);
-        var score = (inOld[p.name] ? 1000 : 0) + ovr;
-        if (score > bestOvr) { best = p; bestOvr = score; }
-      }
-      if (best) taken[best.name] = true;
-      return best;
-    }
-    var xi = [];
-    for (var s = 0; s < formation.slots.length; s++) {
-      var slot = formation.slots[s];
-      var pk = tacPosKeyOfSlot(slot);
-      var pick = takeFrom(pool, function (p) { return tacSlotKindOf(p) === slot.k; }, pk, slot);
-      if (!pick) pick = takeFrom(pool, null, pk, slot);
-      xi.push(pick || null);
-    }
-    return xi;
+    /* Eski 11'i koruma bonusu KÜÇÜK: rol uyumu her zaman önce gelir. 1000'lik
+       eski bonus, 4-3-3'ten 4-2-3-1'e geçerken defansif orta sahayı CAM'da
+       tutuyordu. +3 aynı oyuncuları korur, ama yanlış roldeki oyuncuyu gerçek
+       10 numaranın önüne geçirmez. */
+    return tacFillXIFromSet(team, formation, pool, function (p) {
+      return p && inOld[p.name] ? 3 : 0;
+    });
   }
 
   function tacAutoSelectBestXI() {
@@ -1249,19 +1288,36 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       if (raw.length > cap) raw.length = cap;
     }
     var slots = [];
+    var used = {};
     for (var i = 0; i < cap; i++) {
       var ref = raw[i];
       var id = ref && typeof ref === "object" ? ref.id : ref;
       var p = id == null || id === "" ? null : (byId[String(id)] || null);
-      /* Görünmeyen yuvada oyuncu tutma: normal modda 11-15 boşaltılır. */
-      if (i >= visible) p = null;
-      slots.push(p);
+      if (p && used[String(p.id)]) p = null;
+      if (p) used[String(p.id)] = true;
+      slots.push(i < visible ? p : null);
     }
-    var used = {};
-    slots.forEach(function (p) { if (p) used[String(p.id)] = true; });
-    /* Kısa/eski dizileri 15 yuvaya tamamla ve kimlikleri normalize et:
-       aksi halde putBenchSlot seyrek bir diziye yazar, yuva sayısı kayar. */
-    team.benchSlots = slots.map(function (p) { return p ? String(p.id) : null; });
+    /* Görünen yedek yuvaları tamamen boş kaldıysa (ör. sakat/ceza dönüşü),
+       rezerv olmayan uygun oyuncuları otomatik yerleştir; 11-15 yuvalarını silme. */
+    if (!tacMatchMode) {
+      var filledVis = slots.slice(0, visible).filter(Boolean).length;
+      if (filledVis === 0) {
+        var elig = all.filter(function (q) { return q && !q.reserveOnly && !used[String(q.id)]; });
+        var ei = 0;
+        for (var vi = 0; vi < visible && ei < elig.length; vi++) {
+          if (!slots[vi]) {
+            slots[vi] = elig[ei];
+            used[String(elig[ei].id)] = true;
+            raw[vi] = String(elig[ei].id);
+            ei++;
+          }
+        }
+      }
+      team.benchSlots = raw.map(function (r, idx) {
+        if (idx < visible) return slots[idx] ? String(slots[idx].id) : null;
+        return r != null && r !== "" ? String(typeof r === "object" ? r.id : r) : null;
+      });
+    }
     var rest = all.filter(function (p) { return p && !used[String(p.id)]; });
     return { slots: slots, rest: rest, all: all };
   }
@@ -1381,6 +1437,8 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     var clone = {};
     for (var k in team) if (Object.prototype.hasOwnProperty.call(team, k)) clone[k] = team[k];
     clone.players = (team.players || []).slice();
+    if (Array.isArray(team.benchSlots)) clone.benchSlots = team.benchSlots.slice();
+    if (Array.isArray(team.benchOrder)) clone.benchOrder = team.benchOrder.slice();
     clone.tactics = JSON.parse(JSON.stringify(override || team.tactics || {}));
     ["bizde", "rakipte"].forEach(function (ph) {
       var st = clone.tactics.states && clone.tactics.states[ph];
@@ -1410,11 +1468,14 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     if (titleEl) titleEl.textContent = on ? "MAÇ TAKTİK TAHTASI" : "TAKTİK TAHTASI";
     var subN = (tacMatchCtx && tacMatchCtx.maxSub) || 10;
     var hint = $("tacDragHint");
-    if (hint) hint.textContent = on
-      ? (tacMatchCtx && tacMatchCtx.live
-        ? "MAÇ MODU · Sahadaki 11 + " + subN + " yedek. Oyuna girenler kilitli — çıkarılamaz. Değişiklikler maç bitince silinir."
-        : "MAÇ MODU · Ana tahtanın kopyası — değişiklikler ana oyuna yazılmaz. Sürükle: yer değiştir.")
-      : "Sürükle: yer değiştir · Tıkla: oyuncunun profili açılır";
+    if (hint) {
+      hint.textContent = on
+        ? (tacMatchCtx && tacMatchCtx.live
+          ? "MAÇ MODU · Sahadaki 11 + " + subN + " yedek. Oyuna girenler kilitli — çıkarılamaz. Değişiklikler maç bitince silinir."
+          : "MAÇ MODU · Ana tahtanın kopyası — değişiklikler ana oyuna yazılmaz.")
+        : "";
+      hint.style.display = on ? "" : "none";
+    }
   }
 
   function openForMatch(opts) {
@@ -1429,7 +1490,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     tacMatchMode = true;
     /* maxSub: maç köprüsünden gelir — ligde 10, hazırlık turnuvasında 15
        (kullanıcı: "10 yedek alabilelim artık 7 yerine hazırlık turnuvalarında 15"). */
-    tacMatchCtx = { live: !!opts.live, maxSub: opts.maxSub || 10, lockedIds: (opts.lockedIds || []).slice(), unavailableIds: (opts.unavailableIds || []).slice(), injuredIds: (opts.injuredIds || []).slice(), onClose: opts.onClose || null };
+    tacMatchCtx = { live: !!opts.live, maxSub: opts.maxSub || 10, subLimit: opts.subLimit || 0, subCount: 0, extraTimeSub: !!opts.extraTimeSub, lockedIds: (opts.lockedIds || []).slice(), unavailableIds: (opts.unavailableIds || []).slice(), injuredIds: (opts.injuredIds || []).slice(), onClose: opts.onClose || null };
     initTactics(clone);
     tacSyncShared(clone, "bizde");
 
@@ -1599,6 +1660,34 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       '</span>';
   }
 
+  /* MORAL YÜZÜ — 20 faktörlü değerin 5 kademesi; token ve yedek satırında. */
+  function tacMoraleFaceHtml(p, compact) {
+    if (!p || !B.moraleInfo) return "";
+    var info = B.moraleInfo(p, tacTeam);
+    if (!info) return "";
+    var tip = B.moraleTip ? B.moraleTip(p, tacTeam) : ("MORAL: " + info.value + "/100 · " + info.label);
+    var art = info.moodSvg || ('<img src="' + tacEscAttr(info.mood) + '" alt="' + tacEscAttr(info.label) + '" draggable="false">');
+    return '<span class="tac-morale' + (compact ? " tac-morale-sm" : "") + '" style="border-color:' + tacEscAttr(info.color || "#f4d35e") + '" data-tip="' + tacEscAttr(tip) + '">' +
+      art + '</span>';
+  }
+
+  function tacEnergyVal(p) {
+    if (!p) return 100;
+    if (tacMatchMode && tacMatchCtx && typeof tacMatchCtx.energyOf === "function") {
+      var me = tacMatchCtx.energyOf(p);
+      if (typeof me === "number") return Math.max(0, Math.min(100, Math.round(me)));
+    }
+    var v = (B && typeof B.conditionOf === "function") ? B.conditionOf(p) : (typeof p.condition === "number" ? p.condition : 100);
+    return Math.max(0, Math.min(100, Math.round(v)));
+  }
+  function tacEnergyColor(v) {
+    return v >= 75 ? "#2ee07f" : (v >= 50 ? "#fbbf24" : "#ff5a5a");
+  }
+  function tacEnergyBarHtml(p, compact) {
+    var v = tacEnergyVal(p);
+    var col = tacEnergyColor(v);
+    return '<span class="' + (compact ? "tac-b-energy" : "tac-energy-bar") + '" data-tip="ENERJİ: %' + v + '"><i style="width:' + v + '%;background:' + col + '"></i></span>';
+  }
   function tacTokenHtml(p, posKey, tplKey, tplName, editMode, locked) {
     var ovr = tacShownPosOvr(p, posKey);
     /* Task 44: düzenleme modunda rozet MEVKİYİ anlatır — tıkla → döngü */
@@ -1606,6 +1695,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       ? 'data-tip="MEVKİ: ' + (TAC_POS_TR[posKey] || posKey) + ' (' + posKey + ')\nTıkla: mevkii değiştir — bu satırda döner\nOVR bu mevkideki ratingdir" '
       : 'data-tip="POZİSYON OVR' + '\nOyuncunun BU mevkideki ratingi — kendi doğal mevkisinde kadro OVR\'ıyla aynı görünür." ';
     return playerPhotoImg(p, "tac-photo") +
+      tacMoraleFaceHtml(p) +
       (locked ? '<span class="tac-lock" data-tip="Oyuna girdi — maç içinde çıkarılamaz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>' : "") +
       '<span class="tac-nmrow">' +
       (B.armbandHtml ? B.armbandHtml(tacTeam, p, true) : "") +
@@ -1613,7 +1703,10 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       (B.isLicensed && !B.isLicensed(tacTeam, p) ? '<span class="tac-armband lic" data-tip="Turnuva lisansı yok — lig maçında oynayamaz">L</span>' : "") +
       '<span class="tac-ovr ' + ovrBadgeCls(ovr) +
       '" ' + posTip + '>' + ovr + '</span></span>' +
-      '<span class="tac-botrow"><span class="tac-num">' + (p.jersey_number || "-") + '</span>' +
+      '<span class="tac-botrow">' +
+      (editMode ? '<span class="tac-role-tag" data-tip="Mevki: ' + (TAC_POS_TR[posKey] || posKey) + ' — tıkla ve değiştir">' + posKey + '</span>' : '') +
+      '<span class="tac-num">' + (p.jersey_number || "-") + '</span>' +
+      tacEnergyBarHtml(p, false) +
       tacSynRingHtml(p, posKey, tplKey, tplName) + '</span>';
   }
 
@@ -1660,10 +1753,10 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     var offTag = susTag || (isSakat
       ? '<span class="tac-b-tag out" title="' + tacInjuryTip(p).replace(/"/g, "") + '">SAKAT' + (p.injury && p.injury.daysLeft > 0 ? ' · ' + p.injury.daysLeft + 'G' : '') + '</span>'
       : '<span class="tac-b-tag out">ÇIKTI</span>');
-    return playerPhotoImg(p, "tac-photo-sm") +
+    return '<span class="tac-b-photo-wrap">' + playerPhotoImg(p, "tac-photo-sm") + tacMoraleFaceHtml(p, true) + '</span>' +
       '<span class="tac-b-info"><span class="tac-b-name">' +
       (B.armbandHtml ? B.armbandHtml(tacTeam, p, true) : "") + '<span class="tac-b-name-txt">' + p.name + '</span></span>' +
-      '<span class="tac-b-meta">' + (p.position_detail || p.position || "-") + ' · ' + (p.age || "-") + ' yaş</span></span>' +
+      '<span class="tac-b-meta">' + (p.position_detail || p.position || "-") + ' · ' + (p.age || "-") + ' yaş</span>' + tacEnergyBarHtml(p, true) + '</span>' +
       licTag +
       (unavailable ? offTag : (susTag || injTag || newTag)) +
       '<span class="tac-b-ovr ' + ovrBadgeCls(ovr) + '">' + ovr + '</span>' +
@@ -1719,7 +1812,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
          hesaplanır; oyuncu başka banda sürüklenince rozet HEMEN düşer/yükselir
          (kullanıcı: "özel diziliş yaparken ovr'lar oyuncuların anlık düşmüyor") */
       if (tacEditMode) {
-        slot.k = tacKindFromY(slot.y);
+        slot.k = tacKindFromY(slot.y, slot.x);
         tacNormalizeSlotPk(slot); /* Task 44: bant değiştiyse pk yerleşim varsayılanına döner */
       }
       var hint = tacHints[s];
@@ -1754,7 +1847,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
            içerik tazelenir — sinerji dairesi şablon değişiminde de canlı kalır */
         var bandKey = (p.id === tacTeam.captainId ? "c" : (p.id === tacTeam.viceCaptainId ? "v" : ""));
         var licKey = (B.isLicensed && !B.isLicensed(tacTeam, p)) ? "u" : "";
-        var sk = p.name + "|" + pk + "|" + tplKey + (tacEditMode ? "|e" : "") + (locked ? "|l" : "") + "|" + bandKey + "|" + licKey;
+        var sk = p.name + "|" + pk + "|" + tplKey + (tacEditMode ? "|e" : "") + (locked ? "|l" : "") + "|" + bandKey + "|" + licKey + "|" + tacEnergyVal(p);
         if (tk.getAttribute("data-pid") !== p.name || tk.getAttribute("data-pk") !== pk || tk.getAttribute("data-sk") !== sk) {
           tk.setAttribute("data-pid", p.name);
           tk.setAttribute("data-pk", pk);
@@ -1819,8 +1912,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       if (!p) {
         row.className = "tac-bench-row tac-empty";
         row.setAttribute("data-bi", i2);
-        row.innerHTML = '<span class="tac-empty-label">BOŞ</span>' +
-          '<span class="tac-empty-hint">rezerv oyuncuyu buraya bırak</span>';
+        row.innerHTML = '<span class="tac-empty-label">BOŞ</span>';
         benchList.appendChild(row);
         continue;
       }
@@ -1844,7 +1936,8 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       tacBenchRefs.push(rest[i2]);
     }
     $("tacReserveHead").style.display = rest.length ? "" : "none";
-    $("tacBenchCount").textContent = filled + "/" + maxSub + " · " + rest.length + " rezerv";
+    var etNote = (tacMatchMode && tacMatchCtx && tacMatchCtx.live && tacMatchCtx.extraTimeSub) ? " · Uzatma +1 hak" : "";
+    $("tacBenchCount").textContent = filled + "/" + maxSub + " · " + rest.length + " rezerv" + etNote;
   }
 
   /* ============================================================
@@ -2076,7 +2169,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
 
   /* ============================================================
      6) ŞABLON PANELİ — sağ üstte TOP BİZDEYKEN / TOP RAKİPTEYKEN /
-        HER İKİSİNDE butonları (Task 39+40), altında 6 şablon çipi +
+        HER İKİSİNDE butonları (Task 39+40), altında 8 şablon çipi +
         seçili şablonun ayarları. TOP BİZDEYKEN'de hücum ayarları,
         TOP RAKİPTEYKEN'de SAVUNMA TALİMATLARI çizilir (Task 40).
         Her şey AKTİF DURUMA göre çizilir; ayarlar scroll.js ile kayar.
@@ -2091,6 +2184,28 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     if (bBtn) bBtn.classList.toggle("on", tac.active !== "rakipte" && !tacAvgView);
     if (rBtn) rBtn.classList.toggle("on", tac.active === "rakipte" && !tacAvgView);
     if (iBtn) iBtn.classList.toggle("on", tacAvgView);
+    var MENTS = [
+      { k: "cok_savunmaci", l: "Çok Sav." },
+      { k: "savunmaci", l: "Savunmacı" },
+      { k: "temkinli", l: "Temkinli" },
+      { k: "dengeli", l: "Dengeli" },
+      { k: "pozitif", l: "Pozitif" },
+      { k: "ofansif", l: "Ofansif" },
+      { k: "cok_ofansif", l: "Çok Ofansif" }
+    ];
+    var mBar = $("tacMentalityBar");
+    if (mBar) {
+      var curM = (tacTeam.tactics && tacTeam.tactics.mentality) || "dengeli";
+      mBar.innerHTML = MENTS.map(function (m, idx) {
+        return '<button type="button" class="tac-ment-btn m' + idx + (curM === m.k ? " on" : "") + '" data-ment="' + m.k + '" title="Ofansiflik Düzeyi: ' + m.l + '">' + m.l + '</button>';
+      }).join("");
+      mBar.onclick = function (ev) {
+        var b = ev.target.closest ? ev.target.closest("[data-ment]") : null;
+        if (!b || !tacTeam || !tacTeam.tactics) return;
+        tacTeam.tactics.mentality = b.getAttribute("data-ment") || "dengeli";
+        renderTplPanel();
+      };
+    }
     var list = $("tacTplList");
     var setBox = $("tacSettings");
     var tpl = tacTemplateOf(st.template);
@@ -2303,7 +2418,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
   }
 
   function tacDropSelector() {
-    return tacEditMode ? ".tac-token, .tac-cell" : ".tac-token, .tac-bench-row";
+    return tacEditMode ? ".tac-token, .tac-cell" : ".tac-token, .tac-bench-row, #tacReserveList, #tacReserveHead";
   }
 
   function tacClearDropTargets() {
@@ -2319,6 +2434,8 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       tacDrag = {
         from: from, el: el,
         startX: e.clientX, startY: e.clientY,
+        startT: Date.now(),
+        isTouch: e.pointerType === "touch",
         pid: e.pointerId, ghost: null, engaged: false
       };
       /* TELEFON: UZUN BASINCA OYUNCUNUN ÜZERİNDE MENÜ (kullanıcı:
@@ -2339,7 +2456,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       window.addEventListener("pointermove", tacDragMove, true);
       window.addEventListener("pointerup", tacDragEnd, true);
       window.addEventListener("pointercancel", tacDragEnd, true);
-      e.stopPropagation(); /* scroll.js pointerdown pending'i kurmasın */
+      if (!(e.pointerType === "touch" && from.type === "bench")) e.stopPropagation(); /* mobilde yedek listesi kaydırılabilsin */
     });
   }
 
@@ -2350,7 +2467,20 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     var dx = e.clientX - tacDrag.startX;
     var dy = e.clientY - tacDrag.startY;
     if (!tacDrag.engaged) {
-      if (Math.hypot(dx, dy) < 6) return;
+      if (tacDrag.isTouch && tacDrag.from.type === "bench") {
+        if (Math.abs(dy) > 8 && Math.abs(dy) > Math.abs(dx) * 1.15 && (Date.now() - tacDrag.startT) < 260) {
+          /* Dikey dokunma kaydırması: sürüklemeyi iptal et, liste kaysın */
+          window.removeEventListener("pointermove", tacDragMove, true);
+          window.removeEventListener("pointerup", tacDragEnd, true);
+          window.removeEventListener("pointercancel", tacDragEnd, true);
+          tacClearLongPress();
+          tacDrag = null;
+          return;
+        }
+        if (Math.hypot(dx, dy) < 10) return;
+      } else {
+        if (Math.hypot(dx, dy) < 6) return;
+      }
       tacClearLongPress(); /* hareket başladı → uzun basma iptal */
       tacDrag.engaged = true;
       var g = tacDrag.el.cloneNode(true);
@@ -2404,7 +2534,9 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     if (!t) t = d.target;
     if (!t || t === d.el) return;
     var to;
-    if (t.classList.contains("tac-cell")) {
+    if (t.id === "tacReserveList" || t.id === "tacReserveHead") {
+      to = { type: "reserveEmpty" };
+    } else if (t.classList.contains("tac-cell")) {
       to = { type: "cell", x: parseFloat(t.getAttribute("data-cx")), y: parseFloat(t.getAttribute("data-cy")) };
     } else if (t.classList.contains("tac-token")) {
       to = { type: "slot", idx: parseInt(t.getAttribute("data-si"), 10) };
@@ -2524,6 +2656,15 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
           showToast(incoming.name + " oyundan çıktı — tekrar giremez");
           return;
         }
+        if (tacMatchCtx.subLimit > 0) {
+          var usedNow = (tacMatchCtx.lockedIds || []).length;
+          if (usedNow >= tacMatchCtx.subLimit) {
+            showToast(tacMatchCtx.extraTimeSub
+              ? "Uzatma +1 dahil toplam " + tacMatchCtx.subLimit + " oyuncu değişikliği hakkı doldu"
+              : "Oyuncu değişikliği hakkı (" + tacMatchCtx.subLimit + ") doldu");
+            return;
+          }
+        }
       }
     }
     function benchSlotArr() {
@@ -2608,9 +2749,40 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
         putBenchSlot(to.idx, outXi);
         showToast(outXi ? (targetP ? outXi.name + " yedeğe geçti — " + targetP.name + " ilk 11'e girdi" : outXi.name + " yedeğe geçti") : "Yuva boşaltıldı");
       } else {
+        if (targetP && from.type === "slot") {
+          if (slotIsGk(from.idx) && tacSlotKindOf(targetP) !== "gk") {
+            showToast("Kaleci yuvasına yalnız kaleci girebilir — " + targetP.name + " kaleci değil");
+            return;
+          }
+          st.xi[from.idx] = targetP;
+          delete targetP.reserveOnly;
+          if (outXi) { outXi.reserveOnly = true; pushBenchOrderEnd(outXi); }
+          showToast(outXi ? (outXi.name + " ile " + targetP.name + " yer değiştirdi") : (targetP.name + " ilk 11'e girdi"));
+        } else {
+          st.xi[from.idx] = null;
+          if (outXi) { outXi.reserveOnly = true; pushBenchOrderEnd(outXi); }
+          showToast(outXi ? outXi.name + " rezerve geçti" : "Yuva boşaltıldı");
+        }
+      }
+    } else if (to.type === "reserveEmpty") {
+      if (from.type === "slot") {
+        if (slotIsGk(from.idx)) {
+          showToast("Kaleci yuvasını boşaltamazsın — önce başka kaleciyle değiştir");
+          return;
+        }
+        var outR = st.xi[from.idx];
         st.xi[from.idx] = null;
-        if (outXi) { outXi.reserveOnly = true; pushBenchOrderEnd(outXi); }
-        showToast(outXi ? outXi.name + " rezerve geçti" : "Yuva boşaltıldı");
+        if (outR) { outR.reserveOnly = true; pushBenchOrderEnd(outR); }
+        showToast(outR ? outR.name + " rezerve geçti" : "Yuva boşaltıldı");
+      } else if (from.type === "bench") {
+        var draggedR = refOf(from);
+        var fromBR = from.idx < TAC_BENCH_CAP ? from.idx : -1;
+        if (draggedR && fromBR >= 0) {
+          putBenchSlot(fromBR, null);
+          draggedR.reserveOnly = true;
+          pushBenchOrderEnd(draggedR);
+          showToast(draggedR.name + " rezerve geçti");
+        }
       }
     } else {
       /* bench → bench (veya REZERV → yedek yuvası / yedek → REZERV).
@@ -2631,10 +2803,19 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
         delete dragged.reserveOnly;
         showToast(dragged.name + " yedeğe alındı" + (targetB && fromB >= 0 ? " — " + targetB.name + " onun yuvasına geçti" : ""));
       } else {
-        if (fromB >= 0) putBenchSlot(fromB, null);
-        dragged.reserveOnly = true;
-        pushBenchOrderEnd(dragged);
-        showToast(dragged.name + " rezerve geçti — yedek yuvası BOŞ kaldı");
+        var targetRes = tacBenchRefs[to.idx] || null;
+        if (fromB >= 0 && targetRes && targetRes !== dragged) {
+          putBenchSlot(fromB, targetRes);
+          delete targetRes.reserveOnly;
+          dragged.reserveOnly = true;
+          pushBenchOrderEnd(dragged);
+          showToast(dragged.name + " ile " + targetRes.name + " yer değiştirdi");
+        } else {
+          if (fromB >= 0) putBenchSlot(fromB, null);
+          dragged.reserveOnly = true;
+          pushBenchOrderEnd(dragged);
+          showToast(dragged.name + " rezerve geçti — yedek yuvası BOŞ kaldı");
+        }
       }
     }
     renderTactics();
@@ -2663,7 +2844,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     if (!tacEditSlots) return;
     for (var i = 0; i < tacEditSlots.length; i++) {
       var slot = tacEditSlots[i];
-      var yeniK = tacKindFromY(slot.y);
+      var yeniK = tacKindFromY(slot.y, slot.x);
       var yeniDef = tacPosKeyOfSlot({ k: yeniK, x: slot.x, y: slot.y });
       /* Mevki KİLİDİ: yuva başka banda/kanada taşındıysa eski pk taşınmaz.
          Aynı bant içinde kullanıcı seçimi (CDM/CAM gibi) korunur. */
@@ -2730,7 +2911,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       var sp = tacSnapToCell(s.x, s.y);
       /* Task 44: pk — özel dizilişte KAYITLI mevki korunur; şablon dizilişinde
          yerleşimden türetilir. Tıklayarak bant içinde dönüştürülür. */
-      var slot = { k: tacKindFromY(sp.y), x: sp.x, y: sp.y };
+      var slot = { k: tacKindFromY(sp.y, sp.x), x: sp.x, y: sp.y };
       slot.pk = (s.pk && tacCycleListOf(slot).indexOf(s.pk) > -1) ? s.pk
         : tacPosKeyOfSlot({ k: slot.k, x: slot.x, y: slot.y });
       slot._defPk = tacDefaultPkOfSlot(slot);
@@ -2742,7 +2923,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     tacBuildCells();
     $("tacFormChanger").style.display = "none";
     $("tacTemplateBtn").style.display = "none";
-    $("tacEditHint").style.display = "";
+    if ($("tacEditHint")) $("tacEditHint").style.display = "";
     $("tacEditActions").style.display = "flex";
     $("tacGearBtn").classList.add("on");
     renderTactics();
@@ -2756,13 +2937,13 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
     $("tacPitch").classList.remove("editing");
     $("tacFormChanger").style.display = "";
     $("tacTemplateBtn").style.display = "";
-    $("tacEditHint").style.display = "none";
+    if ($("tacEditHint")) $("tacEditHint").style.display = "none";
     $("tacEditActions").style.display = "none";
     $("tacGearBtn").classList.remove("on");
     if (save && tacEditSlots) {
       /* Task 39 — ad yerleşimden: "nereye koyduysak ona göre dizilişe bakıp onu yazsın" */
       var newSlots = tacEditSlots.map(function (s) {
-        var out = { k: tacKindFromY(s.y), x: Math.round(s.x * 100) / 100, y: Math.round(s.y * 100) / 100 };
+        var out = { k: tacKindFromY(s.y, s.x), x: Math.round(s.x * 100) / 100, y: Math.round(s.y * 100) / 100 };
         /* Task 44: seçilen mevki kaydedilir — CM/CDM/CAM ayrımı özel dizilişte yaşar */
         tacNormalizeSlotPk(s);
         if (tacCycleListOf(out).length > 1 || out.k === "gk") out.pk = s.pk;
@@ -2956,6 +3137,12 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
 
   /* ---------- PAZU BANDI SEÇİMİ ---------- */
   function tacArmbandSync() {
+    var ab = document.getElementById("tacAuthBadge");
+    if (ab && window.OTORITE && window.OTORITE.ensureAuthority) {
+      var au = window.OTORITE.ensureAuthority();
+      ab.textContent = "Otorite Lv " + au.level + "/8";
+      ab.setAttribute("data-tip", "OTORİTE: LV " + au.level + "/8 (" + au.name + ")\nKaptanlık seçimlerinde soyunma odası ağırlığını belirler.");
+    }
     var cap = $("tacCapBtn"), vice = $("tacViceBtn"), pitch = $("tacPitch");
     if (cap) cap.classList.toggle("on", tacArmbandMode === "cap");
     if (vice) vice.classList.toggle("on", tacArmbandMode === "vice");
@@ -3286,7 +3473,7 @@ var tacArmbandMode = null; /* "cap" | "vice": pazu bandı seçim modu (tıkla �
       if (ea) ea.style.display = "none";
       if (gear) gear.classList.remove("on");
       var hint = $("tacDragHint");
-      if (hint) hint.textContent = "Sürükle: yer değiştir · Tıkla: oyuncunun profili açılır";
+      if (hint) { hint.textContent = ""; hint.style.display = "none"; }
     },
     /* Task 43 — profilden TAHTAYA dönüş: ekranın son hali korunur (ortalama
        görünüm dahil), yalnız kaydırma çubukları tazelenir */

@@ -1,0 +1,100 @@
+{
+  "id": 346562,
+  "transfermarkt_id": 346562,
+  "name": "Marco Olivieri",
+  "slug": "marco-olivieri",
+  "jersey_number": 99,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "30.06.1999",
+  "birth_date_iso": "1999-06-30",
+  "age": 27,
+  "height_cm": 177,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Cesena FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/346562-marco-olivieri/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/346562-marco-olivieri/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 56,
+      "uzun_pas": 65,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 73,
+      "dripling": 66,
+      "calim": 53,
+      "sut": 75,
+      "bitiricilik": 72,
+      "ortalar": 57,
+      "kafa_vurusu": 73,
+      "top_kapma": 53,
+      "markaj": 57,
+      "duran_top": 69,
+      "korner": 59,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 67,
+      "dayaniklilik": 65,
+      "guc": 65,
+      "mucadele_gucu": 64,
+      "denge": 64,
+      "esneklik": 63,
+      "ceviklik": 61,
+      "ziplama": 77,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 71,
+      "oyun_gorusu": 56,
+      "karar_alma": 62,
+      "kararlilik": 71,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 67,
+      "liderlik": 60,
+      "caliskanlik": 76,
+      "agresiflik": 66,
+      "cesaret": 71,
+      "onsezi": 61,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 72
+    }
+  }
+}

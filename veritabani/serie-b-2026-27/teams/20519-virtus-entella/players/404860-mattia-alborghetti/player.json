@@ -1,0 +1,98 @@
+{
+  "id": 404860,
+  "transfermarkt_id": 404860,
+  "name": "Mattia Alborghetti",
+  "slug": "mattia-alborghetti",
+  "jersey_number": 27,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "01.10.1998",
+  "birth_date_iso": "1998-10-01",
+  "age": 28,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/404860-mattia-alborghetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/404860-mattia-alborghetti/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 70,
+      "uzun_pas": 64,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "dripling": 79,
+      "calim": 65,
+      "sut": 56,
+      "bitiricilik": 50,
+      "ortalar": 80,
+      "kafa_vurusu": 60,
+      "top_kapma": 81,
+      "markaj": 70,
+      "duran_top": 67,
+      "korner": 63,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 74,
+      "dayaniklilik": 76,
+      "guc": 68,
+      "mucadele_gucu": 72,
+      "denge": 74,
+      "esneklik": 72,
+      "ceviklik": 68,
+      "ziplama": 61,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 60,
+      "oyun_gorusu": 60,
+      "karar_alma": 67,
+      "kararlilik": 74,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 70,
+      "liderlik": 57,
+      "caliskanlik": 66,
+      "agresiflik": 66,
+      "cesaret": 62,
+      "onsezi": 75,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 65
+    }
+  }
+}

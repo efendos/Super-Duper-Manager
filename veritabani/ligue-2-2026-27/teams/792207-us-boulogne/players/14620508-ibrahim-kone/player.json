@@ -1,0 +1,176 @@
+{
+  "id": 14620508,
+  "transfermarkt_id": null,
+  "name": "Ibrahim Koné",
+  "slug": "ibrahim-kone",
+  "jersey_number": 23,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "05.12.1989",
+  "birth_date_iso": "1989-12-05",
+  "age": 36,
+  "height_cm": 190,
+  "birthplace": "Gine",
+  "nationality": "Gine",
+  "nationalities": [
+    "Gine"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "US Boulogne",
+  "joined": null,
+  "joined_from": "USL Dunkerque",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p190700.png?padding=0.7",
+  "photo_file": "players/14620508-ibrahim-kone/photo.webp",
+  "photo_path": "teams/792207-us-boulogne/players/14620508-ibrahim-kone/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ibrahim_Koné",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 64,
+      "uzun_degaj": 63,
+      "oyun_kurma": 63,
+      "top_tutma": 65,
+      "kurtaris": 66,
+      "yumruklama": 65,
+      "refleks_kurtaris": 65,
+      "cizgi_kurtarisi": 66,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "top_kapma": 66,
+      "markaj": 67,
+      "ortalar_hakimiyeti": 68,
+      "duran_top_kurtarma": 66,
+      "degaj_isabeti": 63,
+      "penalti_kurtarma": 66
+    },
+    "fiziksel": {
+      "hiz": 38,
+      "hizlanma": 38,
+      "patlayici_guc": 58,
+      "dayaniklilik": 56,
+      "guc": 57,
+      "ziplama": 59,
+      "ceviklik": 58,
+      "denge": 55,
+      "reaksiyon": 61,
+      "esneklik": 60,
+      "koordinasyon": 58,
+      "hava_topu_gucu": 57,
+      "toparlanma": 55,
+      "sprint_dayanikliligi": 58,
+      "mucadele_gucu": 56,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 57
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "oyun_gorusu": 65,
+      "karar_alma": 67,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 67,
+      "agresiflik": 50,
+      "liderlik": 76,
+      "calisma_azmi": 63,
+      "cesaret": 52,
+      "defans_orgutleme": 68,
+      "tutarlilik": 66,
+      "saha_okuma": 68,
+      "kararlilik": 65,
+      "cikis_zamanlamasi": 68,
+      "baski_yonetimi": 64,
+      "caliskanlik": 64,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 64 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 63,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 63,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 82,
+    "uyum": 72,
+    "baski_direnci": 53,
+    "sadakat": 55,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14620508-ibrahim-kone"
+}

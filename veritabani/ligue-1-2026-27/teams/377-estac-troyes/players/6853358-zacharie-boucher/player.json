@@ -1,0 +1,186 @@
+{
+  "id": 6853358,
+  "transfermarkt_id": null,
+  "name": "Zacharie Boucher",
+  "slug": "zacharie-boucher",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "07.02.1992",
+  "birth_date_iso": "1992-02-07",
+  "age": 34,
+  "height_cm": 181,
+  "birthplace": "Madagaskar",
+  "nationality": "Madagaskar",
+  "nationalities": [
+    "Madagaskar"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "ESTAC Troyes",
+  "joined": null,
+  "joined_from": "SC Bastia",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p201138.png?padding=0.7",
+  "photo_file": "players/6853358-zacharie-boucher/photo.webp",
+  "photo_path": "teams/377-estac-troyes/players/6853358-zacharie-boucher/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Zacharie_Boucher",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 66,
+      "uzun_degaj": 65,
+      "oyun_kurma": 65,
+      "top_tutma": 61,
+      "kurtaris": 68,
+      "yumruklama": 61,
+      "refleks_kurtaris": 69,
+      "cizgi_kurtarisi": 68,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "top_kapma": 68,
+      "markaj": 68,
+      "ortalar_hakimiyeti": 66,
+      "duran_top_kurtarma": 68,
+      "degaj_isabeti": 65,
+      "penalti_kurtarma": 68
+    },
+    "fiziksel": {
+      "hiz": 39,
+      "hizlanma": 37,
+      "patlayici_guc": 59,
+      "dayaniklilik": 56,
+      "guc": 57,
+      "ziplama": 61,
+      "ceviklik": 57,
+      "denge": 56,
+      "reaksiyon": 61,
+      "esneklik": 61,
+      "koordinasyon": 59,
+      "hava_topu_gucu": 59,
+      "toparlanma": 56,
+      "sprint_dayanikliligi": 58,
+      "mucadele_gucu": 58,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 59
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "oyun_gorusu": 66,
+      "karar_alma": 68,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 49,
+      "liderlik": 74,
+      "calisma_azmi": 65,
+      "cesaret": 53,
+      "defans_orgutleme": 66,
+      "tutarlilik": 66,
+      "saha_okuma": 68,
+      "kararlilik": 65,
+      "cikis_zamanlamasi": 66,
+      "baski_yonetimi": 64,
+      "caliskanlik": 66,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 64,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 64,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 55,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 82,
+    "uyum": 72,
+    "baski_direnci": 75,
+    "sadakat": 61,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "6853358-zacharie-boucher"
+}

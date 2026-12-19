@@ -1,0 +1,76 @@
+{
+  "id": 537548,
+  "transfermarkt_id": 537548,
+  "name": "Fabrizio Bagheria",
+  "slug": "fabrizio-bagheria",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "05.04.2001",
+  "birth_date_iso": "2001-04-05",
+  "age": 25,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 50000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/537548-fabrizio-bagheria/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/537548-fabrizio-bagheria/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 61,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 71,
+      "top_tutma": 75,
+      "refleks_kurtaris": 74,
+      "cizgi_kurtarisi": 73,
+      "ortalar_hakimiyeti": 66,
+      "pas": 54,
+      "top_kontrolu": 58,
+      "uzun_pas": 59
+    },
+    "fiziksel": {
+      "hiz": 43,
+      "dayaniklilik": 61,
+      "guc": 76,
+      "mucadele_gucu": 68,
+      "esneklik": 73,
+      "ceviklik": 72,
+      "ziplama": 75,
+      "hava_topu_gucu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "konsantrasyon": 70,
+      "karar_alma": 75,
+      "sogukkanlilik": 78,
+      "liderlik": 49,
+      "cesaret": 62
+    }
+  }
+}

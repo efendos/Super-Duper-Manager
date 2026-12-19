@@ -1,0 +1,196 @@
+{
+  "id": 6190345,
+  "transfermarkt_id": null,
+  "name": "Djibril Sidibé",
+  "slug": "djibril-sidibe",
+  "jersey_number": 19,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "29.07.1992",
+  "birth_date_iso": "1992-07-29",
+  "age": 34,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Mans FC",
+  "joined": null,
+  "joined_from": "Toulouse FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 5550000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p201042.png?padding=0.7",
+  "photo_file": "players/6190345-djibril-sidibe/photo.webp",
+  "photo_path": "teams/678-le-mans-fc/players/6190345-djibril-sidibe/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Djibril_Sidibé",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 77,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 76,
+      "uzun_pas": 67,
+      "ara_pas": 71,
+      "sut": 61,
+      "bitiricilik": 57,
+      "kafa_vurusu": 71,
+      "vole": 43,
+      "dripling": 69,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 63,
+      "top_kapma": 79,
+      "markaj": 82,
+      "ortalar": 75,
+      "duran_top": 67,
+      "korner": 74,
+      "penalti": 44
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 62,
+      "patlayici_guc": 62,
+      "dayaniklilik": 71,
+      "guc": 77,
+      "ziplama": 76,
+      "ceviklik": 57,
+      "denge": 66,
+      "reaksiyon": 78,
+      "esneklik": 61,
+      "koordinasyon": 64,
+      "hava_topu_gucu": 77,
+      "toparlanma": 71,
+      "sprint_dayanikliligi": 71,
+      "mucadele_gucu": 77,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 66,
+      "karar_alma": 78,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 78,
+      "agresiflik": 76,
+      "liderlik": 66,
+      "calisma_azmi": 71,
+      "cesaret": 61,
+      "takim_oyunu": 71,
+      "tutarlilik": 78,
+      "saha_okuma": 74,
+      "kararlilik": 78,
+      "bos_alan_bulma": 76,
+      "baski_yonetimi": 78,
+      "caliskanlik": 71,
+      "onsezi": 73
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 76 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 77,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Markajcı",
+        "ea_playstyle": "Jockey",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 70,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 68,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 71,
+    "baski_direnci": 53,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "6190345-djibril-sidibe"
+}

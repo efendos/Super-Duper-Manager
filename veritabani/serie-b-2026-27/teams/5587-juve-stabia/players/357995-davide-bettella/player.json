@@ -1,0 +1,98 @@
+{
+  "id": 357995,
+  "transfermarkt_id": 357995,
+  "name": "Davide Bettella",
+  "slug": "davide-bettella",
+  "jersey_number": 87,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "07.04.2000",
+  "birth_date_iso": "2000-04-07",
+  "age": 26,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/357995-davide-bettella/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/357995-davide-bettella/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 55,
+      "uzun_pas": 64,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 61,
+      "dripling": 54,
+      "calim": 60,
+      "sut": 57,
+      "bitiricilik": 52,
+      "ortalar": 46,
+      "kafa_vurusu": 74,
+      "top_kapma": 71,
+      "markaj": 68,
+      "duran_top": 65,
+      "korner": 64,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 57,
+      "dayaniklilik": 68,
+      "guc": 71,
+      "mucadele_gucu": 69,
+      "denge": 62,
+      "esneklik": 62,
+      "ceviklik": 61,
+      "ziplama": 65,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 60
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "saha_okuma": 69,
+      "oyun_gorusu": 57,
+      "karar_alma": 56,
+      "kararlilik": 67,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 58,
+      "liderlik": 58,
+      "caliskanlik": 72,
+      "agresiflik": 62,
+      "cesaret": 65,
+      "onsezi": 59,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 65
+    }
+  }
+}

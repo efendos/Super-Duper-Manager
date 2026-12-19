@@ -1,0 +1,98 @@
+{
+  "id": 678645,
+  "transfermarkt_id": 678645,
+  "name": "Alessandro Arena",
+  "slug": "alessandro-arena",
+  "jersey_number": 30,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "03.08.2000",
+  "birth_date_iso": "2000-08-03",
+  "age": 26,
+  "height_cm": 171,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/678645-alessandro-arena/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/678645-alessandro-arena/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 64,
+      "uzun_pas": 70,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 71,
+      "dripling": 68,
+      "calim": 73,
+      "sut": 71,
+      "bitiricilik": 63,
+      "ortalar": 76,
+      "kafa_vurusu": 67,
+      "top_kapma": 54,
+      "markaj": 53,
+      "duran_top": 61,
+      "korner": 67,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 79,
+      "dayaniklilik": 72,
+      "guc": 63,
+      "mucadele_gucu": 65,
+      "denge": 74,
+      "esneklik": 66,
+      "ceviklik": 64,
+      "ziplama": 60,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 60,
+      "oyun_gorusu": 57,
+      "karar_alma": 63,
+      "kararlilik": 63,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 70,
+      "liderlik": 67,
+      "caliskanlik": 66,
+      "agresiflik": 59,
+      "cesaret": 67,
+      "onsezi": 70,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 60
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "id": 10863514,
+  "transfermarkt_id": null,
+  "name": "Gaëtan Paquiez",
+  "slug": "gaetan-paquiez",
+  "jersey_number": 29,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "15.02.1994",
+  "birth_date_iso": "1994-02-15",
+  "age": 32,
+  "height_cm": 182,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Pau FC",
+  "joined": null,
+  "joined_from": "Grenoble Foot 38",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1320000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p220030.png?padding=0.7",
+  "photo_file": "players/10863514-gaetan-paquiez/photo.webp",
+  "photo_path": "teams/706166-pau-fc/players/10863514-gaetan-paquiez/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Gaëtan_Paquiez",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 70,
+      "ara_pas": 62,
+      "sut": 57,
+      "bitiricilik": 42,
+      "kafa_vurusu": 68,
+      "vole": 67,
+      "dripling": 63,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 61,
+      "calim": 69,
+      "top_kapma": 69,
+      "markaj": 73,
+      "ortalar": 58,
+      "duran_top": 50,
+      "korner": 56,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 61,
+      "patlayici_guc": 65,
+      "dayaniklilik": 84,
+      "guc": 77,
+      "ziplama": 75,
+      "ceviklik": 75,
+      "denge": 70,
+      "reaksiyon": 67,
+      "esneklik": 72,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 76,
+      "toparlanma": 84,
+      "sprint_dayanikliligi": 84,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 56,
+      "oyun_gorusu": 54,
+      "karar_alma": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "agresiflik": 76,
+      "liderlik": 64,
+      "calisma_azmi": 84,
+      "cesaret": 64,
+      "takim_oyunu": 62,
+      "tutarlilik": 66,
+      "saha_okuma": 64,
+      "kararlilik": 67,
+      "bos_alan_bulma": 52,
+      "baski_yonetimi": 66,
+      "caliskanlik": 84,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Markajcı",
+        "ea_playstyle": "Jockey",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Blok",
+        "ea_playstyle": "Block",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 56,
+    "baski_direnci": 70,
+    "sadakat": 62,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10863514-gaetan-paquiez"
+}

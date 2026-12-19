@@ -1,0 +1,98 @@
+{
+  "id": 248732,
+  "transfermarkt_id": 248732,
+  "name": "Paweł Dawidowicz",
+  "slug": "pawel-dawidowicz",
+  "jersey_number": 27,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "20.05.1995",
+  "birth_date_iso": "1995-05-20",
+  "age": 31,
+  "height_cm": 189,
+  "nationality": "Polonya",
+  "nationalities": [
+    "Polonya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/248732-pawel-dawidowicz/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/248732-pawel-dawidowicz/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 64,
+      "uzun_pas": 69,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 68,
+      "dripling": 61,
+      "calim": 63,
+      "sut": 54,
+      "bitiricilik": 54,
+      "ortalar": 55,
+      "kafa_vurusu": 63,
+      "top_kapma": 71,
+      "markaj": 73,
+      "duran_top": 62,
+      "korner": 63,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 63,
+      "dayaniklilik": 63,
+      "guc": 68,
+      "mucadele_gucu": 70,
+      "denge": 72,
+      "esneklik": 58,
+      "ceviklik": 69,
+      "ziplama": 76,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 66,
+      "oyun_gorusu": 68,
+      "karar_alma": 58,
+      "kararlilik": 65,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 60,
+      "liderlik": 60,
+      "caliskanlik": 63,
+      "agresiflik": 61,
+      "cesaret": 70,
+      "onsezi": 73,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 59
+    }
+  }
+}

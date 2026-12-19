@@ -1,0 +1,194 @@
+{
+  "id": 972770,
+  "transfermarkt_id": null,
+  "name": "Martin Rossignol",
+  "slug": "martin-rossignol",
+  "jersey_number": 27,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "03.11.2003",
+  "birth_date_iso": "2003-11-03",
+  "age": 23,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Mans FC",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2026",
+  "market_value_eur": 500000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 73,
+      "ara_pas": 71,
+      "sut": 65,
+      "bitiricilik": 56,
+      "kafa_vurusu": 38,
+      "vole": 79,
+      "dripling": 71,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 69,
+      "top_kapma": 56,
+      "markaj": 39,
+      "ortalar": 47,
+      "duran_top": 53,
+      "korner": 59,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 59,
+      "patlayici_guc": 61,
+      "dayaniklilik": 40,
+      "guc": 49,
+      "ziplama": 42,
+      "ceviklik": 66,
+      "denge": 87,
+      "reaksiyon": 56,
+      "esneklik": 77,
+      "koordinasyon": 75,
+      "hava_topu_gucu": 45,
+      "toparlanma": 40,
+      "sprint_dayanikliligi": 40,
+      "mucadele_gucu": 49,
+      "hava_mucadelesi": 42,
+      "vucut_kontrolu": 87
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "oyun_gorusu": 69,
+      "karar_alma": 69,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 69,
+      "agresiflik": 49,
+      "liderlik": 54,
+      "calisma_azmi": 40,
+      "cesaret": 57,
+      "takim_oyunu": 71,
+      "tutarlilik": 69,
+      "saha_okuma": 54,
+      "kararlilik": 56,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 69,
+      "caliskanlik": 40,
+      "onsezi": 61
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 64 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 53,
+    "uyum": 66,
+    "baski_direnci": 45,
+    "sadakat": 69,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "972770-martin-rossignol"
+}

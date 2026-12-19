@@ -1,0 +1,119 @@
+{
+  "id": 798314,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Laval",
+  "tm_full_name": "Stade Lavallois",
+  "slug": "stade-lavallois",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": null,
+  "logo_url": null,
+  "squad_size": 25,
+  "squad_summary": {
+    "kaleci": 2,
+    "stoper": 8,
+    "bek": 1,
+    "orta_saha": 8,
+    "kanat": 1,
+    "forvet": 5,
+    "kiralik_oyuncu": 2,
+    "yabanci_uyruklu": 6
+  },
+  "ovr_summary": {
+    "average": 65.2,
+    "top_players": [
+      {
+        "name": "Francis Coquelin",
+        "ovr": 73,
+        "position": "Ön Libero"
+      },
+      {
+        "name": "Mamadou Samassa",
+        "ovr": 73,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Cyril Mandouki",
+        "ovr": 70,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Sam Sanna",
+        "ovr": 70,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Jules Gaudin",
+        "ovr": 70,
+        "position": "Stoper"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 65.7,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Alpha Diallo",
+        "ovr": 58,
+        "potential": 64,
+        "growth": 6
+      },
+      {
+        "name": "Yanis Court",
+        "ovr": 58,
+        "potential": 64,
+        "growth": 6
+      }
+    ]
+  },
+  "budget_million_eur": 7,
+  "loaned_out_players": [
+    {
+      "name": "Enzo Montet",
+      "player_id": 921779,
+      "to_club": "US Thionville Lusitanos",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Loïs Martins",
+      "player_id": 966940,
+      "to_club": "US Avranches MSM",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Stade_lavallois_Mayenne_Football_Club",
+  "player_ids": [
+    16686314,
+    3969368,
+    14777802,
+    984104,
+    16570779,
+    15667097,
+    989141,
+    987969,
+    6680408,
+    17013514,
+    15411105,
+    14814653,
+    994289,
+    17492460,
+    3210996,
+    12749239,
+    998319,
+    928450,
+    7997912,
+    958095,
+    17492068,
+    923611,
+    17597665,
+    982658,
+    940308
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "798314-stade-lavallois"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 823560,
+  "transfermarkt_id": 823560,
+  "name": "Francesco Conti",
+  "slug": "francesco-conti",
+  "jersey_number": 33,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "23.10.2004",
+  "birth_date_iso": "2004-10-23",
+  "age": 22,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/823560-francesco-conti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/823560-francesco-conti/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 67,
+      "uzun_pas": 69,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 67,
+      "dripling": 68,
+      "calim": 58,
+      "sut": 67,
+      "bitiricilik": 62,
+      "ortalar": 61,
+      "kafa_vurusu": 71,
+      "top_kapma": 63,
+      "markaj": 55,
+      "duran_top": 74,
+      "korner": 70,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 77,
+      "dayaniklilik": 81,
+      "guc": 65,
+      "mucadele_gucu": 75,
+      "denge": 68,
+      "esneklik": 65,
+      "ceviklik": 66,
+      "ziplama": 68,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 80,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 75,
+      "oyun_gorusu": 68,
+      "karar_alma": 66,
+      "kararlilik": 72,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 75,
+      "liderlik": 60,
+      "caliskanlik": 67,
+      "agresiflik": 58,
+      "cesaret": 70,
+      "onsezi": 77,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 72
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "id": 11678627,
+  "transfermarkt_id": null,
+  "name": "Gautier Larsonneur",
+  "slug": "gautier-larsonneur",
+  "jersey_number": 30,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "23.02.1997",
+  "birth_date_iso": "1997-02-23",
+  "age": 29,
+  "height_cm": 181,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AS Saint-Étienne",
+  "joined": null,
+  "joined_from": "Stade Brestois 29|",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3000000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p230727.png?padding=0.7",
+  "photo_file": "players/11678627-gautier-larsonneur/photo.webp",
+  "photo_path": "teams/763433-as-saint-etienne/players/11678627-gautier-larsonneur/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Gautier_Larsonneur",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 71,
+      "uzun_degaj": 73,
+      "oyun_kurma": 73,
+      "top_tutma": 73,
+      "kurtaris": 74,
+      "yumruklama": 73,
+      "refleks_kurtaris": 76,
+      "cizgi_kurtarisi": 72,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 68,
+      "top_kapma": 72,
+      "markaj": 75,
+      "ortalar_hakimiyeti": 74,
+      "duran_top_kurtarma": 75,
+      "degaj_isabeti": 73,
+      "penalti_kurtarma": 74
+    },
+    "fiziksel": {
+      "hiz": 38,
+      "hizlanma": 40,
+      "patlayici_guc": 72,
+      "dayaniklilik": 73,
+      "guc": 71,
+      "ziplama": 73,
+      "ceviklik": 70,
+      "denge": 71,
+      "reaksiyon": 74,
+      "esneklik": 74,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 72,
+      "toparlanma": 68,
+      "sprint_dayanikliligi": 73,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "oyun_gorusu": 70,
+      "karar_alma": 72,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 73,
+      "agresiflik": 49,
+      "liderlik": 67,
+      "calisma_azmi": 70,
+      "cesaret": 55,
+      "defans_orgutleme": 74,
+      "tutarlilik": 71,
+      "saha_okuma": 73,
+      "kararlilik": 72,
+      "cikis_zamanlamasi": 74,
+      "baski_yonetimi": 71,
+      "caliskanlik": 70,
+      "onsezi": 73
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Ayak Oyunu",
+        "ea_playstyle": "Footwork",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Gelen Top Ustası",
+        "ea_playstyle": "Cross Claimer",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 73,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 73,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 61,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 60,
+    "uyum": 57,
+    "baski_direnci": 70,
+    "sadakat": 49,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "11678627-gautier-larsonneur"
+}

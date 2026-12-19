@@ -1,0 +1,179 @@
+{
+  "id": 13493794,
+  "transfermarkt_id": null,
+  "name": "Yvann Maçon",
+  "slug": "yvann-macon",
+  "jersey_number": 97,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "01.10.1998",
+  "birth_date_iso": "1998-10-01",
+  "age": 28,
+  "height_cm": 176,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "AS Saint-Étienne",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/qfsjcn1609236881.jpg",
+  "photo_file": "players/13493794-yvann-macon/photo.webp",
+  "photo_path": "teams/779904-grenoble-foot-38/players/13493794-yvann-macon/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Yvann_Maçon",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 56,
+      "ara_pas": 59,
+      "sut": 46,
+      "bitiricilik": 44,
+      "kafa_vurusu": 53,
+      "vole": 51,
+      "dripling": 56,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 62,
+      "calim": 50,
+      "top_kapma": 60,
+      "markaj": 65,
+      "ortalar": 67,
+      "duran_top": 54,
+      "korner": 49,
+      "penalti": 42
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 63,
+      "patlayici_guc": 64,
+      "dayaniklilik": 65,
+      "guc": 56,
+      "ziplama": 56,
+      "ceviklik": 63,
+      "denge": 63,
+      "reaksiyon": 63,
+      "esneklik": 56,
+      "koordinasyon": 60,
+      "hava_topu_gucu": 56,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 54,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "oyun_gorusu": 56,
+      "karar_alma": 59,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 58,
+      "agresiflik": 57,
+      "liderlik": 63,
+      "calisma_azmi": 63,
+      "cesaret": 60,
+      "takim_oyunu": 62,
+      "tutarlilik": 53,
+      "saha_okuma": 62,
+      "kararlilik": 61,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 58,
+      "caliskanlik": 65,
+      "onsezi": 61
+    }
+  },
+  "potential": 63,
+  "potential_detail": {
+    "growth": 1,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 61,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 58,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 52,
+    "baski_direnci": 68,
+    "sadakat": 53,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13493794-yvann-macon"
+}

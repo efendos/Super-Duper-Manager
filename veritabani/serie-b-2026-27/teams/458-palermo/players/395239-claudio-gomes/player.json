@@ -1,0 +1,98 @@
+{
+  "id": 395239,
+  "transfermarkt_id": 395239,
+  "name": "Claudio Gomes",
+  "slug": "claudio-gomes",
+  "jersey_number": 6,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "23.07.2000",
+  "birth_date_iso": "2000-07-23",
+  "age": 26,
+  "height_cm": 171,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/395239-claudio-gomes/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/395239-claudio-gomes/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 67,
+      "uzun_pas": 74,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 74,
+      "dripling": 58,
+      "calim": 59,
+      "sut": 54,
+      "bitiricilik": 64,
+      "ortalar": 57,
+      "kafa_vurusu": 71,
+      "top_kapma": 78,
+      "markaj": 78,
+      "duran_top": 65,
+      "korner": 72,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 71,
+      "dayaniklilik": 74,
+      "guc": 77,
+      "mucadele_gucu": 72,
+      "denge": 75,
+      "esneklik": 65,
+      "ceviklik": 66,
+      "ziplama": 72,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 68,
+      "oyun_gorusu": 64,
+      "karar_alma": 64,
+      "kararlilik": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 76,
+      "liderlik": 66,
+      "caliskanlik": 66,
+      "agresiflik": 75,
+      "cesaret": 70,
+      "onsezi": 67,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 78
+    }
+  }
+}

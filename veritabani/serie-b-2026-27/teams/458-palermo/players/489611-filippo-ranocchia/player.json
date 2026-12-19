@@ -1,0 +1,98 @@
+{
+  "id": 489611,
+  "transfermarkt_id": 489611,
+  "name": "Filippo Ranocchia",
+  "slug": "filippo-ranocchia",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "14.05.2001",
+  "birth_date_iso": "2001-05-14",
+  "age": 25,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 4000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/489611-filippo-ranocchia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/489611-filippo-ranocchia/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 77,
+      "uzun_pas": 71,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 75,
+      "dripling": 72,
+      "calim": 73,
+      "sut": 62,
+      "bitiricilik": 55,
+      "ortalar": 65,
+      "kafa_vurusu": 70,
+      "top_kapma": 56,
+      "markaj": 58,
+      "duran_top": 71,
+      "korner": 71,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 68,
+      "dayaniklilik": 78,
+      "guc": 65,
+      "mucadele_gucu": 68,
+      "denge": 74,
+      "esneklik": 72,
+      "ceviklik": 66,
+      "ziplama": 71,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 81,
+      "patlayici_guc": 83,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 81
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 74,
+      "oyun_gorusu": 85,
+      "karar_alma": 74,
+      "kararlilik": 81,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 68,
+      "liderlik": 59,
+      "caliskanlik": 80,
+      "agresiflik": 66,
+      "cesaret": 65,
+      "onsezi": 74,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 74
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 1099949,
+  "transfermarkt_id": 1099949,
+  "name": "Aleandro Manes",
+  "slug": "aleandro-manes",
+  "jersey_number": 47,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "15.05.2006",
+  "birth_date_iso": "2006-05-15",
+  "age": 20,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 75000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/1099949-aleandro-manes/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/1099949-aleandro-manes/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 72,
+      "uzun_pas": 62,
+      "top_kontrolu": 57,
+      "ilk_dokunus": 61,
+      "dripling": 68,
+      "calim": 62,
+      "sut": 64,
+      "bitiricilik": 64,
+      "ortalar": 48,
+      "kafa_vurusu": 55,
+      "top_kapma": 52,
+      "markaj": 45,
+      "duran_top": 64,
+      "korner": 62,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 59,
+      "dayaniklilik": 69,
+      "guc": 57,
+      "mucadele_gucu": 67,
+      "denge": 65,
+      "esneklik": 57,
+      "ceviklik": 53,
+      "ziplama": 57,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 54,
+      "oyun_gorusu": 72,
+      "karar_alma": 68,
+      "kararlilik": 63,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 61,
+      "liderlik": 49,
+      "caliskanlik": 69,
+      "agresiflik": 52,
+      "cesaret": 65,
+      "onsezi": 64,
+      "takim_oyunu": 59,
+      "baski_yonetimi": 56
+    }
+  }
+}

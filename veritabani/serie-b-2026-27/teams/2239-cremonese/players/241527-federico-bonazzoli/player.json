@@ -1,0 +1,98 @@
+{
+  "id": 241527,
+  "transfermarkt_id": 241527,
+  "name": "Federico Bonazzoli",
+  "slug": "federico-bonazzoli",
+  "jersey_number": 90,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "21.05.1997",
+  "birth_date_iso": "1997-05-21",
+  "age": 29,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/241527-federico-bonazzoli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/241527-federico-bonazzoli/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 75,
+      "uzun_pas": 67,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 78,
+      "dripling": 77,
+      "calim": 64,
+      "sut": 73,
+      "bitiricilik": 82,
+      "ortalar": 61,
+      "kafa_vurusu": 74,
+      "top_kapma": 67,
+      "markaj": 53,
+      "duran_top": 68,
+      "korner": 73,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 71,
+      "dayaniklilik": 83,
+      "guc": 73,
+      "mucadele_gucu": 67,
+      "denge": 79,
+      "esneklik": 80,
+      "ceviklik": 65,
+      "ziplama": 84,
+      "hava_mucadelesi": 82,
+      "vucut_kontrolu": 78,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 77,
+      "oyun_gorusu": 73,
+      "karar_alma": 72,
+      "kararlilik": 69,
+      "konsantrasyon": 79,
+      "sogukkanlilik": 72,
+      "liderlik": 69,
+      "caliskanlik": 71,
+      "agresiflik": 73,
+      "cesaret": 68,
+      "onsezi": 73,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 75
+    }
+  }
+}

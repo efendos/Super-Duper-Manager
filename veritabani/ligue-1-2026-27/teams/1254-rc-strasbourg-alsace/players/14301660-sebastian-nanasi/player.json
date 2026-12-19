@@ -1,0 +1,211 @@
+{
+  "id": 14301660,
+  "transfermarkt_id": null,
+  "name": "Sebastian Nanasi",
+  "slug": "sebastian-nanasi",
+  "jersey_number": 11,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "16.05.2002",
+  "birth_date_iso": "2002-05-16",
+  "age": 24,
+  "height_cm": 178,
+  "birthplace": "İsveç",
+  "nationality": "İsveç",
+  "nationalities": [
+    "İsveç"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "RC Strasbourg Alsace",
+  "joined": null,
+  "joined_from": "Malmö FF",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 4540000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p256782.png?padding=0.7",
+  "photo_file": "players/14301660-sebastian-nanasi/photo.webp",
+  "photo_path": "teams/1254-rc-strasbourg-alsace/players/14301660-sebastian-nanasi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Sebastian_Nanasi",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 79,
+      "uzun_pas": 76,
+      "ara_pas": 79,
+      "sut": 65,
+      "bitiricilik": 67,
+      "kafa_vurusu": 38,
+      "vole": 61,
+      "dripling": 80,
+      "top_kontrolu": 80,
+      "ilk_dokunus": 80,
+      "calim": 83,
+      "top_kapma": 26,
+      "markaj": 39,
+      "ortalar": 64,
+      "duran_top": 66,
+      "korner": 67,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 78,
+      "patlayici_guc": 69,
+      "dayaniklilik": 79,
+      "guc": 59,
+      "ziplama": 60,
+      "ceviklik": 86,
+      "denge": 86,
+      "reaksiyon": 73,
+      "esneklik": 86,
+      "koordinasyon": 84,
+      "hava_topu_gucu": 59,
+      "toparlanma": 79,
+      "sprint_dayanikliligi": 79,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 86
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "oyun_gorusu": 78,
+      "karar_alma": 76,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 76,
+      "agresiflik": 59,
+      "liderlik": 52,
+      "calisma_azmi": 79,
+      "cesaret": 60,
+      "takim_oyunu": 79,
+      "tutarlilik": 76,
+      "saha_okuma": 59,
+      "kararlilik": 73,
+      "bos_alan_bulma": 75,
+      "baski_yonetimi": 76,
+      "caliskanlik": 79,
+      "onsezi": 73
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Sert Yerden Şut",
+        "ea_playstyle": "Low Driven Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yaratıcı",
+        "ea_playstyle": "Inventive",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 76,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 65,
+    "uyum": 72,
+    "baski_direnci": 43,
+    "sadakat": 46,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14301660-sebastian-nanasi"
+}

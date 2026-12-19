@@ -1,0 +1,184 @@
+{
+  "id": 196,
+  "transfermarkt_id": 196,
+  "name": "Lens",
+  "tm_full_name": "Racing Club de Lens",
+  "slug": "rc-lens",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/b/b4/Logo_RC_Lens_2024.svg/60px-Logo_RC_Lens_2024.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 29,
+  "squad_summary": {
+    "kaleci": 4,
+    "stoper": 7,
+    "bek": 5,
+    "orta_saha": 6,
+    "kanat": 4,
+    "forvet": 3,
+    "kiralik_oyuncu": 10,
+    "yabanci_uyruklu": 15
+  },
+  "ovr_summary": {
+    "average": 74.2,
+    "top_players": [
+      {
+        "name": "Florian Thauvin",
+        "ovr": 83,
+        "position": "Sağ Kanat"
+      },
+      {
+        "name": "Matthieu Udol",
+        "ovr": 82,
+        "position": "Sol Bek"
+      },
+      {
+        "name": "Robin Risser",
+        "ovr": 82,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Samson Baidoo",
+        "ovr": 79,
+        "position": "Stoper"
+      },
+      {
+        "name": "Odsonne Édouard",
+        "ovr": 79,
+        "position": "Santrafor"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 75.1,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Mezian Mesloub",
+        "ovr": 54,
+        "potential": 68,
+        "growth": 14
+      },
+      {
+        "name": "Junior Kadile",
+        "ovr": 62,
+        "potential": 72,
+        "growth": 10
+      },
+      {
+        "name": "Jean-Clair Todibo",
+        "ovr": 70,
+        "potential": 74,
+        "growth": 4
+      }
+    ]
+  },
+  "budget_million_eur": 100,
+  "loaned_out_players": [
+    {
+      "name": "Hervé Koffi",
+      "player_id": 926592,
+      "to_club": "Union Saint-Gilloise",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Mattia Fortin",
+      "player_id": 906928,
+      "to_club": "Palermo FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Anthony Bermont",
+      "player_id": 16984902,
+      "to_club": "Angers SCO",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Ilan Ducourtioux",
+      "player_id": 999364,
+      "to_club": "Le Puy-en-Velay FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Rayan Fofana",
+      "player_id": 17098717,
+      "to_club": "Le Havre AC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Goduine Koyalipou",
+      "player_id": 929830,
+      "to_club": "KV Courtrai",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Jeremy Agbonifo",
+      "player_id": 951133,
+      "to_club": "Jagiellonia Białystok",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Rémy Labeau-Lascary",
+      "player_id": 15628299,
+      "to_club": "AJ Auxerre",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Samuel Dié",
+      "player_id": 981796,
+      "to_club": "AS Cannes",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Gabin Capuano",
+      "player_id": 995649,
+      "to_club": "Quevilly RM",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Racing_Club_de_Lens",
+  "player_ids": [
+    6312365,
+    5673883,
+    16602184,
+    16864506,
+    8356833,
+    14487298,
+    17005257,
+    15657489,
+    12984676,
+    12285155,
+    15232473,
+    8687229,
+    17063366,
+    17606798,
+    16864491,
+    15291517,
+    16889601,
+    15050600,
+    11536755,
+    13970091,
+    11458352,
+    12505192,
+    6819870,
+    6273686,
+    9145160,
+    14032557,
+    15986326,
+    16527170,
+    17606944
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "196-rc-lens"
+}

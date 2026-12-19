@@ -1,0 +1,147 @@
+{
+  "id": 778079,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Nantes",
+  "tm_full_name": "FC Nantes",
+  "slug": "fc-nantes",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/mla9x61678808018.png",
+  "squad_size": 33,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 7,
+    "bek": 4,
+    "orta_saha": 13,
+    "kanat": 0,
+    "forvet": 6,
+    "kiralik_oyuncu": 4,
+    "yabanci_uyruklu": 10
+  },
+  "ovr_summary": {
+    "average": 69.1,
+    "top_players": [
+      {
+        "name": "Ibrahima Sissoko",
+        "ovr": 75,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Maxime Dupé",
+        "ovr": 75,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Johann Lepenant",
+        "ovr": 74,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Frédéric Guilbert",
+        "ovr": 74,
+        "position": "Sağ Bek"
+      },
+      {
+        "name": "Kelvin Amian",
+        "ovr": 73,
+        "position": "Sağ Bek"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 69.7,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Yanel Zézé",
+        "ovr": 62,
+        "potential": 68,
+        "growth": 6
+      },
+      {
+        "name": "Balthazar Pierret",
+        "ovr": 60,
+        "potential": 66,
+        "growth": 6
+      },
+      {
+        "name": "Fodé Doucouré",
+        "ovr": 62,
+        "potential": 66,
+        "growth": 4
+      }
+    ]
+  },
+  "budget_million_eur": 45,
+  "loaned_out_players": [
+    {
+      "name": "Hugo Lamy",
+      "player_id": 950766,
+      "to_club": "VFC La Roche-sur-Yon",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Bahmed Deuff",
+      "player_id": 956381,
+      "to_club": "Royal Antwerp FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Sacha Ziani",
+      "player_id": 910101,
+      "to_club": "UF Touraine",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Emmanuel Kiah",
+      "player_id": 964707,
+      "to_club": "UF Touraine",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Football_Club_de_Nantes",
+  "player_ids": [
+    7265825,
+    16430418,
+    9699741,
+    900992,
+    13634097,
+    14077877,
+    14622611,
+    10063150,
+    9565387,
+    906649,
+    937969,
+    16086465,
+    17111315,
+    10634433,
+    14379519,
+    1796619,
+    964237,
+    16753204,
+    15580758,
+    16996110,
+    12208928,
+    15886563,
+    964411,
+    981075,
+    958303,
+    15411741,
+    15568938,
+    11978838,
+    10774770,
+    11697317,
+    908121,
+    912854,
+    934618
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "778079-fc-nantes"
+}

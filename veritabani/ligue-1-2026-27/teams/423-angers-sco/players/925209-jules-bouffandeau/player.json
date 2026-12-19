@@ -1,0 +1,166 @@
+{
+  "id": 925209,
+  "transfermarkt_id": null,
+  "name": "Jules Bouffandeau",
+  "slug": "jules-bouffandeau",
+  "jersey_number": 37,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "27.06.2008",
+  "birth_date_iso": "2008-06-27",
+  "age": 18,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 980000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 58,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 60,
+      "uzun_pas": 54,
+      "ara_pas": 56,
+      "sut": 44,
+      "bitiricilik": 43,
+      "kafa_vurusu": 50,
+      "vole": 48,
+      "dripling": 53,
+      "top_kontrolu": 57,
+      "ilk_dokunus": 59,
+      "calim": 39,
+      "top_kapma": 55,
+      "markaj": 56,
+      "ortalar": 49,
+      "duran_top": 50,
+      "korner": 42,
+      "penalti": 44
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 58,
+      "patlayici_guc": 61,
+      "dayaniklilik": 67,
+      "guc": 58,
+      "ziplama": 55,
+      "ceviklik": 61,
+      "denge": 63,
+      "reaksiyon": 61,
+      "esneklik": 55,
+      "koordinasyon": 60,
+      "hava_topu_gucu": 56,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 62,
+      "mucadele_gucu": 57,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 62
+    },
+    "mental": {
+      "pozisyon_alma": 54,
+      "oyun_gorusu": 55,
+      "karar_alma": 57,
+      "konsantrasyon": 53,
+      "sogukkanlilik": 54,
+      "agresiflik": 55,
+      "liderlik": 50,
+      "calisma_azmi": 53,
+      "cesaret": 58,
+      "takim_oyunu": 54,
+      "tutarlilik": 50,
+      "saha_okuma": 56,
+      "kararlilik": 52,
+      "bos_alan_bulma": 49,
+      "baski_yonetimi": 51,
+      "caliskanlik": 53,
+      "onsezi": 56
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 12,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 55,
+    "uyum": 57,
+    "baski_direnci": 60,
+    "sadakat": 43,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "925209-jules-bouffandeau"
+}

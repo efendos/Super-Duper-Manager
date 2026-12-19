@@ -1,0 +1,100 @@
+{
+  "id": 717885,
+  "transfermarkt_id": 717885,
+  "name": "Marwane Kritta",
+  "slug": "marwane-kritta",
+  "jersey_number": 70,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "08.02.2002",
+  "birth_date_iso": "2002-02-08",
+  "age": 24,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 450000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Calcio Lecco 1912",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/717885-marwane-kritta/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/717885-marwane-kritta/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 70,
+      "uzun_pas": 63,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 75,
+      "dripling": 62,
+      "calim": 63,
+      "sut": 58,
+      "bitiricilik": 60,
+      "ortalar": 51,
+      "kafa_vurusu": 61,
+      "top_kapma": 59,
+      "markaj": 52,
+      "duran_top": 63,
+      "korner": 58,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 71,
+      "dayaniklilik": 64,
+      "guc": 57,
+      "mucadele_gucu": 66,
+      "denge": 64,
+      "esneklik": 71,
+      "ceviklik": 61,
+      "ziplama": 60,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 67,
+      "oyun_gorusu": 67,
+      "karar_alma": 66,
+      "kararlilik": 72,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 63,
+      "liderlik": 60,
+      "caliskanlik": 67,
+      "agresiflik": 52,
+      "cesaret": 64,
+      "onsezi": 67,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 64
+    }
+  }
+}

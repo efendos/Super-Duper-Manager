@@ -1,0 +1,98 @@
+{
+  "id": 600936,
+  "transfermarkt_id": 600936,
+  "name": "Luca Moro",
+  "slug": "luca-moro",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "25.01.2001",
+  "birth_date_iso": "2001-01-25",
+  "age": 25,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/600936-luca-moro/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/600936-luca-moro/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 69,
+      "uzun_pas": 72,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 69,
+      "dripling": 67,
+      "calim": 63,
+      "sut": 81,
+      "bitiricilik": 79,
+      "ortalar": 66,
+      "kafa_vurusu": 81,
+      "top_kapma": 54,
+      "markaj": 46,
+      "duran_top": 63,
+      "korner": 62,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 69,
+      "dayaniklilik": 65,
+      "guc": 72,
+      "mucadele_gucu": 66,
+      "denge": 68,
+      "esneklik": 76,
+      "ceviklik": 62,
+      "ziplama": 76,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 67,
+      "oyun_gorusu": 67,
+      "karar_alma": 68,
+      "kararlilik": 77,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 70,
+      "liderlik": 64,
+      "caliskanlik": 77,
+      "agresiflik": 67,
+      "cesaret": 63,
+      "onsezi": 70,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 69
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 699585,
+  "transfermarkt_id": 699585,
+  "name": "Kacper Sezonienko",
+  "slug": "kacper-sezonienko",
+  "jersey_number": 79,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "23.03.2003",
+  "birth_date_iso": "2003-03-23",
+  "age": 23,
+  "height_cm": 193,
+  "nationality": "Polonya",
+  "nationalities": [
+    "Polonya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/699585-kacper-sezonienko/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/699585-kacper-sezonienko/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 56,
+      "uzun_pas": 67,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 64,
+      "dripling": 65,
+      "calim": 77,
+      "sut": 68,
+      "bitiricilik": 77,
+      "ortalar": 74,
+      "kafa_vurusu": 69,
+      "top_kapma": 47,
+      "markaj": 52,
+      "duran_top": 59,
+      "korner": 68,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 70,
+      "dayaniklilik": 70,
+      "guc": 59,
+      "mucadele_gucu": 65,
+      "denge": 63,
+      "esneklik": 73,
+      "ceviklik": 67,
+      "ziplama": 60,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 68,
+      "oyun_gorusu": 66,
+      "karar_alma": 65,
+      "kararlilik": 70,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 61,
+      "liderlik": 58,
+      "caliskanlik": 70,
+      "agresiflik": 59,
+      "cesaret": 65,
+      "onsezi": 60,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 70
+    }
+  }
+}

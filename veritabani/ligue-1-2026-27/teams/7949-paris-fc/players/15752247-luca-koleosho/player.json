@@ -1,0 +1,208 @@
+{
+  "id": 15752247,
+  "transfermarkt_id": null,
+  "name": "Luca Koleosho",
+  "slug": "luca-koleosho",
+  "jersey_number": 15,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "15.09.2004",
+  "birth_date_iso": "2004-09-15",
+  "age": 22,
+  "height_cm": 175,
+  "birthplace": "İtalya",
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris FC",
+  "joined": null,
+  "joined_from": "Burnley FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 2430000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p266041.png?padding=0.7",
+  "photo_file": "players/15752247-luca-koleosho/photo.webp",
+  "photo_path": "teams/7949-paris-fc/players/15752247-luca-koleosho/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Luca_Koleosho",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 67,
+      "uzun_pas": 58,
+      "ara_pas": 68,
+      "sut": 68,
+      "bitiricilik": 66,
+      "kafa_vurusu": 51,
+      "vole": 58,
+      "dripling": 77,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 82,
+      "top_kapma": 32,
+      "markaj": 31,
+      "ortalar": 68,
+      "duran_top": 49,
+      "korner": 68,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 92,
+      "hizlanma": 91,
+      "patlayici_guc": 92,
+      "dayaniklilik": 69,
+      "guc": 42,
+      "ziplama": 60,
+      "ceviklik": 88,
+      "denge": 81,
+      "reaksiyon": 68,
+      "esneklik": 84,
+      "koordinasyon": 82,
+      "hava_topu_gucu": 51,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 50,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 81
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "oyun_gorusu": 69,
+      "karar_alma": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "agresiflik": 58,
+      "liderlik": 55,
+      "calisma_azmi": 69,
+      "cesaret": 60,
+      "takim_oyunu": 68,
+      "tutarlilik": 66,
+      "saha_okuma": 50,
+      "kararlilik": 68,
+      "bos_alan_bulma": 67,
+      "baski_yonetimi": 66,
+      "caliskanlik": 69,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 72 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Adım",
+        "ea_playstyle": "Quick Step",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 77,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 65,
+    "uyum": 72,
+    "baski_direnci": 43,
+    "sadakat": 73,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15752247-luca-koleosho"
+}

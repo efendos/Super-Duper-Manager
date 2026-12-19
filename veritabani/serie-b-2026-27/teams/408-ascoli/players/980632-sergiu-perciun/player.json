@@ -1,0 +1,100 @@
+{
+  "id": 980632,
+  "transfermarkt_id": 980632,
+  "name": "Sergiu Perciun",
+  "slug": "sergiu-perciun",
+  "jersey_number": 11,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "23.04.2006",
+  "birth_date_iso": "2006-04-23",
+  "age": 20,
+  "height_cm": 185,
+  "nationality": "Moldova",
+  "nationalities": [
+    "Moldova"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Torino FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/980632-sergiu-perciun/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/980632-sergiu-perciun/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 67,
+      "uzun_pas": 61,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 77,
+      "dripling": 78,
+      "calim": 58,
+      "sut": 77,
+      "bitiricilik": 78,
+      "ortalar": 64,
+      "kafa_vurusu": 59,
+      "top_kapma": 55,
+      "markaj": 49,
+      "duran_top": 62,
+      "korner": 58,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 68,
+      "dayaniklilik": 69,
+      "guc": 72,
+      "mucadele_gucu": 72,
+      "denge": 64,
+      "esneklik": 68,
+      "ceviklik": 73,
+      "ziplama": 66,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 70,
+      "oyun_gorusu": 67,
+      "karar_alma": 67,
+      "kararlilik": 75,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 75,
+      "liderlik": 62,
+      "caliskanlik": 78,
+      "agresiflik": 63,
+      "cesaret": 66,
+      "onsezi": 70,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 69
+    }
+  }
+}

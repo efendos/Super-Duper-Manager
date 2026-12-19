@@ -1,0 +1,192 @@
+{
+  "id": 17536574,
+  "transfermarkt_id": null,
+  "name": "Elijah Odede",
+  "slug": "elijah-odede",
+  "jersey_number": 12,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "12.01.2007",
+  "birth_date_iso": "2007-01-12",
+  "age": 19,
+  "height_cm": 175,
+  "birthplace": "Nijerya",
+  "nationality": "Nijerya",
+  "nationalities": [
+    "Nijerya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "ESTAC Troyes",
+  "joined": null,
+  "joined_from": "FC Sheriff",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Elijah_Odede",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 54,
+      "uzun_pas": 49,
+      "ara_pas": 57,
+      "sut": 61,
+      "bitiricilik": 64,
+      "kafa_vurusu": 39,
+      "vole": 47,
+      "dripling": 69,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 71,
+      "calim": 71,
+      "top_kapma": 39,
+      "markaj": 25,
+      "ortalar": 68,
+      "duran_top": 44,
+      "korner": 59,
+      "penalti": 43
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 75,
+      "patlayici_guc": 75,
+      "dayaniklilik": 44,
+      "guc": 59,
+      "ziplama": 56,
+      "ceviklik": 73,
+      "denge": 81,
+      "reaksiyon": 44,
+      "esneklik": 77,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 57,
+      "toparlanma": 44,
+      "sprint_dayanikliligi": 44,
+      "mucadele_gucu": 55,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 81
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 59,
+      "karar_alma": 56,
+      "konsantrasyon": 56,
+      "sogukkanlilik": 56,
+      "agresiflik": 52,
+      "liderlik": 49,
+      "calisma_azmi": 44,
+      "cesaret": 64,
+      "takim_oyunu": 57,
+      "tutarlilik": 56,
+      "saha_okuma": 42,
+      "kararlilik": 44,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 56,
+      "caliskanlik": 44,
+      "onsezi": 51
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 61 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 64,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 58,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 72,
+    "baski_direnci": 56,
+    "sadakat": 74,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "17536574-elijah-odede"
+}

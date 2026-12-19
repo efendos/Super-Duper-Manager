@@ -1,0 +1,98 @@
+{
+  "id": 1406884,
+  "transfermarkt_id": 1406884,
+  "name": "Gabriel Herzuah",
+  "slug": "gabriel-herzuah",
+  "jersey_number": 26,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "29.02.2008",
+  "birth_date_iso": "2008-02-29",
+  "age": 18,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1406884-gabriel-herzuah/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/1406884-gabriel-herzuah/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 68,
+      "uzun_pas": 69,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 66,
+      "dripling": 64,
+      "calim": 51,
+      "sut": 67,
+      "bitiricilik": 68,
+      "ortalar": 60,
+      "kafa_vurusu": 58,
+      "top_kapma": 55,
+      "markaj": 45,
+      "duran_top": 63,
+      "korner": 53,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 59,
+      "dayaniklilik": 64,
+      "guc": 69,
+      "mucadele_gucu": 60,
+      "denge": 72,
+      "esneklik": 63,
+      "ceviklik": 60,
+      "ziplama": 70,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 66,
+      "oyun_gorusu": 63,
+      "karar_alma": 73,
+      "kararlilik": 74,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 68,
+      "liderlik": 56,
+      "caliskanlik": 68,
+      "agresiflik": 52,
+      "cesaret": 59,
+      "onsezi": 67,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 72
+    }
+  }
+}

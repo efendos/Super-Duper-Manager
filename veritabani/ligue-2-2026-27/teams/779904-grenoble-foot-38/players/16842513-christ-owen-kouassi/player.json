@@ -1,0 +1,177 @@
+{
+  "id": 16842513,
+  "transfermarkt_id": null,
+  "name": "Christ-Owen Kouassi",
+  "slug": "christ-owen-kouassi",
+  "jersey_number": 21,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "15.04.2003",
+  "birth_date_iso": "2003-04-15",
+  "age": 23,
+  "height_cm": 187,
+  "birthplace": "Fildişi Sahili",
+  "nationality": "Fildişi Sahili",
+  "nationalities": [
+    "Fildişi Sahili"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "US Lecce",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "US Lecce",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/d4bqdo1759692359.jpg",
+  "photo_file": "players/16842513-christ-owen-kouassi/photo.webp",
+  "photo_path": "teams/779904-grenoble-foot-38/players/16842513-christ-owen-kouassi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Christ-Owen_Kouassi",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 63,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 51,
+      "uzun_pas": 60,
+      "ara_pas": 44,
+      "sut": 31,
+      "bitiricilik": 31,
+      "kafa_vurusu": 66,
+      "vole": 37,
+      "dripling": 38,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 60,
+      "calim": 31,
+      "top_kapma": 66,
+      "markaj": 66,
+      "ortalar": 45,
+      "duran_top": 50,
+      "korner": 41,
+      "penalti": 44
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 55,
+      "patlayici_guc": 62,
+      "dayaniklilik": 65,
+      "guc": 66,
+      "ziplama": 66,
+      "ceviklik": 52,
+      "denge": 59,
+      "reaksiyon": 63,
+      "esneklik": 54,
+      "koordinasyon": 58,
+      "hava_topu_gucu": 63,
+      "toparlanma": 57,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 65,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 55
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 48,
+      "karar_alma": 57,
+      "konsantrasyon": 55,
+      "sogukkanlilik": 55,
+      "agresiflik": 69,
+      "liderlik": 53,
+      "calisma_azmi": 59,
+      "cesaret": 65,
+      "takim_oyunu": 58,
+      "tutarlilik": 53,
+      "saha_okuma": 60,
+      "kararlilik": 61,
+      "bos_alan_bulma": 39,
+      "baski_yonetimi": 53,
+      "caliskanlik": 57,
+      "onsezi": 61
+    }
+  },
+  "potential": 63,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 72,
+    "baski_direnci": 57,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16842513-christ-owen-kouassi"
+}

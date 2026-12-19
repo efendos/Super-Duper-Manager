@@ -1,0 +1,192 @@
+{
+  "id": 984658,
+  "transfermarkt_id": null,
+  "name": "Arthur Lallias",
+  "slug": "arthur-lallias",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "21.06.2003",
+  "birth_date_iso": "2003-06-21",
+  "age": 23,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "US Orléans",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 57,
+      "uzun_pas": 45,
+      "ara_pas": 55,
+      "sut": 61,
+      "bitiricilik": 67,
+      "kafa_vurusu": 63,
+      "vole": 50,
+      "dripling": 70,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "calim": 67,
+      "top_kapma": 25,
+      "markaj": 29,
+      "ortalar": 41,
+      "duran_top": 43,
+      "korner": 44,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 70,
+      "patlayici_guc": 66,
+      "dayaniklilik": 71,
+      "guc": 72,
+      "ziplama": 73,
+      "ceviklik": 64,
+      "denge": 66,
+      "reaksiyon": 67,
+      "esneklik": 65,
+      "koordinasyon": 67,
+      "hava_topu_gucu": 72,
+      "toparlanma": 71,
+      "sprint_dayanikliligi": 71,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "oyun_gorusu": 53,
+      "karar_alma": 56,
+      "konsantrasyon": 56,
+      "sogukkanlilik": 56,
+      "agresiflik": 46,
+      "liderlik": 55,
+      "calisma_azmi": 71,
+      "cesaret": 62,
+      "takim_oyunu": 55,
+      "tutarlilik": 56,
+      "saha_okuma": 41,
+      "kararlilik": 67,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 56,
+      "caliskanlik": 71,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 62 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 64,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 59,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 55,
+    "uyum": 66,
+    "baski_direnci": 49,
+    "sadakat": 43,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "984658-arthur-lallias"
+}

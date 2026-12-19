@@ -1,0 +1,100 @@
+{
+  "id": 704122,
+  "transfermarkt_id": 704122,
+  "name": "Alessandro Pietrelli",
+  "slug": "alessandro-pietrelli",
+  "jersey_number": 99,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "05.01.2003",
+  "birth_date_iso": "2003-01-05",
+  "age": 23,
+  "height_cm": 194,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Juventus B",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/704122-alessandro-pietrelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/704122-alessandro-pietrelli/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 65,
+      "uzun_pas": 66,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 71,
+      "dripling": 60,
+      "calim": 69,
+      "sut": 64,
+      "bitiricilik": 55,
+      "ortalar": 62,
+      "kafa_vurusu": 63,
+      "top_kapma": 60,
+      "markaj": 58,
+      "duran_top": 63,
+      "korner": 67,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 69,
+      "dayaniklilik": 66,
+      "guc": 65,
+      "mucadele_gucu": 73,
+      "denge": 68,
+      "esneklik": 68,
+      "ceviklik": 66,
+      "ziplama": 65,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 73,
+      "oyun_gorusu": 73,
+      "karar_alma": 64,
+      "kararlilik": 78,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 67,
+      "liderlik": 63,
+      "caliskanlik": 70,
+      "agresiflik": 54,
+      "cesaret": 63,
+      "onsezi": 75,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 70
+    }
+  }
+}

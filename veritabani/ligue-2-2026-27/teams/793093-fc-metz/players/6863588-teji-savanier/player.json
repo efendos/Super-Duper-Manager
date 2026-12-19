@@ -1,0 +1,229 @@
+{
+  "id": 6863588,
+  "transfermarkt_id": null,
+  "name": "Téji Savanier",
+  "slug": "teji-savanier",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": 172,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Metz",
+  "joined": null,
+  "joined_from": "Montpellier HSC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3000000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p205686.png?padding=0.7",
+  "photo_file": "players/6863588-teji-savanier/photo.webp",
+  "photo_path": "teams/793093-fc-metz/players/6863588-teji-savanier/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Téji_Savanier",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 78,
+      "uzun_pas": 75,
+      "ara_pas": 77,
+      "sut": 73,
+      "bitiricilik": 71,
+      "kafa_vurusu": 48,
+      "vole": 68,
+      "dripling": 76,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 78,
+      "calim": 79,
+      "top_kapma": 67,
+      "markaj": 63,
+      "ortalar": 76,
+      "duran_top": 79,
+      "korner": 79,
+      "penalti": 83
+    },
+    "fiziksel": {
+      "hiz": 52,
+      "hizlanma": 66,
+      "patlayici_guc": 59,
+      "dayaniklilik": 69,
+      "guc": 68,
+      "ziplama": 62,
+      "ceviklik": 81,
+      "denge": 88,
+      "reaksiyon": 66,
+      "esneklik": 85,
+      "koordinasyon": 82,
+      "hava_topu_gucu": 65,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 73,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 88
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "oyun_gorusu": 76,
+      "karar_alma": 73,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 73,
+      "agresiflik": 78,
+      "liderlik": 51,
+      "calisma_azmi": 69,
+      "cesaret": 57,
+      "takim_oyunu": 77,
+      "tutarlilik": 73,
+      "saha_okuma": 69,
+      "kararlilik": 66,
+      "bos_alan_bulma": 71,
+      "baski_yonetimi": 73,
+      "caliskanlik": 69,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Duran Top Ustası",
+        "ea_playstyle": "Dead Ball",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Delici Pas",
+        "ea_playstyle": "Incisive Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yaratıcı",
+        "ea_playstyle": "Inventive",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "İlk Dokunuş",
+        "ea_playstyle": "First Touch",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 5,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 75,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 76,
+    "baski_direnci": 64,
+    "sadakat": 46,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "6863588-teji-savanier"
+}

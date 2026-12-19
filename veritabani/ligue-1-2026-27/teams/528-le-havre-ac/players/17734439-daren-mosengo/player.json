@@ -1,0 +1,193 @@
+{
+  "id": 17734439,
+  "transfermarkt_id": null,
+  "name": "Daren Mosengo",
+  "slug": "daren-mosengo",
+  "jersey_number": 78,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "11.08.2006",
+  "birth_date_iso": "2006-08-11",
+  "age": 20,
+  "height_cm": 188,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Havre AC",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p73624.png?padding=0.7",
+  "photo_file": "players/17734439-daren-mosengo/photo.webp",
+  "photo_path": "teams/528-le-havre-ac/players/17734439-daren-mosengo/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Daren_Mosengo",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 71,
+      "uzun_pas": 69,
+      "ara_pas": 68,
+      "sut": 60,
+      "bitiricilik": 55,
+      "kafa_vurusu": 57,
+      "vole": 50,
+      "dripling": 66,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 63,
+      "top_kapma": 66,
+      "markaj": 59,
+      "ortalar": 54,
+      "duran_top": 51,
+      "korner": 55,
+      "penalti": 50
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "hizlanma": 56,
+      "patlayici_guc": 55,
+      "dayaniklilik": 51,
+      "guc": 62,
+      "ziplama": 59,
+      "ceviklik": 61,
+      "denge": 65,
+      "reaksiyon": 67,
+      "esneklik": 63,
+      "koordinasyon": 64,
+      "hava_topu_gucu": 61,
+      "toparlanma": 51,
+      "sprint_dayanikliligi": 51,
+      "mucadele_gucu": 63,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 65,
+      "karar_alma": 63,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 63,
+      "agresiflik": 63,
+      "liderlik": 48,
+      "calisma_azmi": 51,
+      "cesaret": 58,
+      "takim_oyunu": 68,
+      "tutarlilik": 63,
+      "saha_okuma": 62,
+      "kararlilik": 67,
+      "bos_alan_bulma": 57,
+      "baski_yonetimi": 63,
+      "caliskanlik": 51,
+      "onsezi": 63
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 63 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 76,
+    "baski_direnci": 48,
+    "sadakat": 70,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17734439-daren-mosengo"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 1016904,
+  "transfermarkt_id": 1016904,
+  "name": "David Vujevic",
+  "slug": "david-vujevic",
+  "jersey_number": 4,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "20.10.2006",
+  "birth_date_iso": "2006-10-20",
+  "age": 20,
+  "height_cm": 193,
+  "nationality": "Hırvatistan",
+  "nationalities": [
+    "Hırvatistan"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/1016904-david-vujevic/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/1016904-david-vujevic/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 61,
+      "uzun_pas": 64,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "dripling": 66,
+      "calim": 57,
+      "sut": 49,
+      "bitiricilik": 56,
+      "ortalar": 48,
+      "kafa_vurusu": 73,
+      "top_kapma": 69,
+      "markaj": 73,
+      "duran_top": 58,
+      "korner": 53,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 63,
+      "dayaniklilik": 60,
+      "guc": 71,
+      "mucadele_gucu": 67,
+      "denge": 64,
+      "esneklik": 72,
+      "ceviklik": 63,
+      "ziplama": 70,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 65,
+      "oyun_gorusu": 54,
+      "karar_alma": 63,
+      "kararlilik": 68,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 71,
+      "liderlik": 60,
+      "caliskanlik": 68,
+      "agresiflik": 61,
+      "cesaret": 63,
+      "onsezi": 74,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 63
+    }
+  }
+}

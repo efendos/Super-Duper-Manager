@@ -1,0 +1,98 @@
+{
+  "id": 239099,
+  "transfermarkt_id": 239099,
+  "name": "Pietro Ceccaroni",
+  "slug": "pietro-ceccaroni",
+  "jersey_number": 32,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "21.12.1995",
+  "birth_date_iso": "1995-12-21",
+  "age": 30,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/239099-pietro-ceccaroni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/239099-pietro-ceccaroni/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 59,
+      "uzun_pas": 70,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 62,
+      "dripling": 58,
+      "calim": 64,
+      "sut": 61,
+      "bitiricilik": 45,
+      "ortalar": 63,
+      "kafa_vurusu": 71,
+      "top_kapma": 72,
+      "markaj": 71,
+      "duran_top": 64,
+      "korner": 67,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 58,
+      "dayaniklilik": 72,
+      "guc": 73,
+      "mucadele_gucu": 70,
+      "denge": 73,
+      "esneklik": 61,
+      "ceviklik": 68,
+      "ziplama": 65,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 61,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 73,
+      "oyun_gorusu": 69,
+      "karar_alma": 67,
+      "kararlilik": 74,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 70,
+      "liderlik": 58,
+      "caliskanlik": 67,
+      "agresiflik": 75,
+      "cesaret": 61,
+      "onsezi": 67,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 73
+    }
+  }
+}

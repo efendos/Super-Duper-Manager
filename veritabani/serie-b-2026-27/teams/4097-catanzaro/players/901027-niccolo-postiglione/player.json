@@ -1,0 +1,98 @@
+{
+  "id": 901027,
+  "transfermarkt_id": 901027,
+  "name": "Niccolò Postiglione",
+  "slug": "niccolo-postiglione",
+  "jersey_number": 6,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "16.04.2005",
+  "birth_date_iso": "2005-04-16",
+  "age": 21,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/901027-niccolo-postiglione/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/901027-niccolo-postiglione/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 58,
+      "uzun_pas": 66,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 66,
+      "dripling": 54,
+      "calim": 52,
+      "sut": 64,
+      "bitiricilik": 55,
+      "ortalar": 55,
+      "kafa_vurusu": 74,
+      "top_kapma": 67,
+      "markaj": 80,
+      "duran_top": 67,
+      "korner": 64,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 68,
+      "dayaniklilik": 68,
+      "guc": 70,
+      "mucadele_gucu": 66,
+      "denge": 67,
+      "esneklik": 69,
+      "ceviklik": 57,
+      "ziplama": 69,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 73,
+      "oyun_gorusu": 60,
+      "karar_alma": 67,
+      "kararlilik": 62,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 62,
+      "liderlik": 57,
+      "caliskanlik": 75,
+      "agresiflik": 67,
+      "cesaret": 60,
+      "onsezi": 68,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 60
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 149525,
+  "transfermarkt_id": 149525,
+  "name": "Antonio Caracciolo",
+  "slug": "antonio-caracciolo",
+  "jersey_number": 4,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "30.06.1990",
+  "birth_date_iso": "1990-06-30",
+  "age": 36,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/149525-antonio-caracciolo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/149525-antonio-caracciolo/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 60,
+      "uzun_pas": 61,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 61,
+      "dripling": 63,
+      "calim": 55,
+      "sut": 59,
+      "bitiricilik": 54,
+      "ortalar": 55,
+      "kafa_vurusu": 65,
+      "top_kapma": 65,
+      "markaj": 74,
+      "duran_top": 62,
+      "korner": 52,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 55,
+      "dayaniklilik": 63,
+      "guc": 70,
+      "mucadele_gucu": 72,
+      "denge": 72,
+      "esneklik": 71,
+      "ceviklik": 61,
+      "ziplama": 63,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 65,
+      "oyun_gorusu": 67,
+      "karar_alma": 58,
+      "kararlilik": 66,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 63,
+      "liderlik": 65,
+      "caliskanlik": 61,
+      "agresiflik": 61,
+      "cesaret": 71,
+      "onsezi": 61,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 62
+    }
+  }
+}

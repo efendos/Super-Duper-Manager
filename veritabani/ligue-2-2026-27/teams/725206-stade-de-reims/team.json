@@ -1,0 +1,120 @@
+{
+  "id": 725206,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Reims",
+  "tm_full_name": "Stade de Reims",
+  "slug": "stade-de-reims",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/l5rr1n1637315636.png",
+  "squad_size": 25,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 6,
+    "bek": 2,
+    "orta_saha": 6,
+    "kanat": 2,
+    "forvet": 6,
+    "kiralik_oyuncu": 4,
+    "yabanci_uyruklu": 23
+  },
+  "ovr_summary": {
+    "average": 67.7,
+    "top_players": [
+      {
+        "name": "Daouda Guindo",
+        "ovr": 74,
+        "position": "Sol Bek"
+      },
+      {
+        "name": "Théo Leoni",
+        "ovr": 74,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Joseph Okumu",
+        "ovr": 73,
+        "position": "Stoper"
+      },
+      {
+        "name": "Sambou Soumano",
+        "ovr": 73,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Sergio Akieme",
+        "ovr": 73,
+        "position": "Sol Bek"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 67.8,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 25,
+  "loaned_out_players": [
+    {
+      "name": "Malcolm Jeng",
+      "player_id": 952724,
+      "to_club": "FC Groningue",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Hiroki Sekine",
+      "player_id": 965936,
+      "to_club": "Holstein Kiel",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Adama Bojang",
+      "player_id": 922609,
+      "to_club": "Sporting de Charleroi",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Oumar Diakité",
+      "player_id": 949007,
+      "to_club": "SK Sturm Graz",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Stade_de_Reims",
+  "player_ids": [
+    17484058,
+    959483,
+    984635,
+    17729852,
+    13780679,
+    16387247,
+    934296,
+    15978904,
+    14416144,
+    17771420,
+    17198989,
+    965205,
+    17772744,
+    16149501,
+    16565527,
+    15927777,
+    13728461,
+    16855434,
+    945642,
+    12775619,
+    17743190,
+    15253611,
+    965918,
+    16833192,
+    14687464
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "725206-stade-de-reims"
+}

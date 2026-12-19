@@ -1,0 +1,98 @@
+{
+  "id": 386755,
+  "transfermarkt_id": 386755,
+  "name": "Gianluca Frabotta",
+  "slug": "gianluca-frabotta",
+  "jersey_number": 7,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "24.06.1999",
+  "birth_date_iso": "1999-06-24",
+  "age": 27,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/386755-gianluca-frabotta/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/386755-gianluca-frabotta/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 61,
+      "uzun_pas": 74,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 64,
+      "dripling": 73,
+      "calim": 72,
+      "sut": 57,
+      "bitiricilik": 58,
+      "ortalar": 76,
+      "kafa_vurusu": 65,
+      "top_kapma": 79,
+      "markaj": 70,
+      "duran_top": 64,
+      "korner": 65,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 81,
+      "dayaniklilik": 73,
+      "guc": 69,
+      "mucadele_gucu": 78,
+      "denge": 63,
+      "esneklik": 75,
+      "ceviklik": 68,
+      "ziplama": 73,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 74,
+      "oyun_gorusu": 59,
+      "karar_alma": 70,
+      "kararlilik": 65,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 76,
+      "liderlik": 63,
+      "caliskanlik": 68,
+      "agresiflik": 74,
+      "cesaret": 63,
+      "onsezi": 74,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 73
+    }
+  }
+}

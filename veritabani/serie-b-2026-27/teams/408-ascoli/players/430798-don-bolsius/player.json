@@ -1,0 +1,98 @@
+{
+  "id": 430798,
+  "transfermarkt_id": 430798,
+  "name": "Don Bolsius",
+  "slug": "don-bolsius",
+  "jersey_number": 77,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "29.11.1998",
+  "birth_date_iso": "1998-11-29",
+  "age": 28,
+  "height_cm": 180,
+  "nationality": "Hollanda",
+  "nationalities": [
+    "Hollanda"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/430798-don-bolsius/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/430798-don-bolsius/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 57,
+      "uzun_pas": 56,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 58,
+      "dripling": 70,
+      "calim": 68,
+      "sut": 73,
+      "bitiricilik": 66,
+      "ortalar": 71,
+      "kafa_vurusu": 57,
+      "top_kapma": 57,
+      "markaj": 51,
+      "duran_top": 58,
+      "korner": 54,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 65,
+      "dayaniklilik": 67,
+      "guc": 61,
+      "mucadele_gucu": 57,
+      "denge": 61,
+      "esneklik": 71,
+      "ceviklik": 71,
+      "ziplama": 57,
+      "hava_mucadelesi": 57,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 65,
+      "oyun_gorusu": 65,
+      "karar_alma": 71,
+      "kararlilik": 68,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 62,
+      "liderlik": 56,
+      "caliskanlik": 68,
+      "agresiflik": 52,
+      "cesaret": 58,
+      "onsezi": 69,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 69
+    }
+  }
+}

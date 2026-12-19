@@ -1,0 +1,76 @@
+{
+  "id": 650256,
+  "transfermarkt_id": 650256,
+  "name": "Paolo Vismara",
+  "slug": "paolo-vismara",
+  "jersey_number": 95,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "28.03.2003",
+  "birth_date_iso": "2003-03-28",
+  "age": 23,
+  "height_cm": 195,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 900000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/650256-paolo-vismara/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/650256-paolo-vismara/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 88,
+      "top_tutma": 75,
+      "refleks_kurtaris": 82,
+      "cizgi_kurtarisi": 84,
+      "ortalar_hakimiyeti": 86,
+      "pas": 68,
+      "top_kontrolu": 58,
+      "uzun_pas": 77
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "dayaniklilik": 80,
+      "guc": 72,
+      "mucadele_gucu": 73,
+      "esneklik": 89,
+      "ceviklik": 82,
+      "ziplama": 81,
+      "hava_topu_gucu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 84,
+      "konsantrasyon": 79,
+      "karar_alma": 79,
+      "sogukkanlilik": 86,
+      "liderlik": 60,
+      "cesaret": 64
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 358003,
+  "transfermarkt_id": 358003,
+  "name": "Simone Canestrelli",
+  "slug": "simone-canestrelli",
+  "jersey_number": 5,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "11.09.2000",
+  "birth_date_iso": "2000-09-11",
+  "age": 26,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 4500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/358003-simone-canestrelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/358003-simone-canestrelli/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 63,
+      "uzun_pas": 70,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "dripling": 67,
+      "calim": 71,
+      "sut": 67,
+      "bitiricilik": 54,
+      "ortalar": 69,
+      "kafa_vurusu": 77,
+      "top_kapma": 77,
+      "markaj": 77,
+      "duran_top": 67,
+      "korner": 67,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 65,
+      "dayaniklilik": 70,
+      "guc": 85,
+      "mucadele_gucu": 78,
+      "denge": 70,
+      "esneklik": 80,
+      "ceviklik": 66,
+      "ziplama": 73,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 81,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 69,
+      "oyun_gorusu": 75,
+      "karar_alma": 69,
+      "kararlilik": 68,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 76,
+      "liderlik": 72,
+      "caliskanlik": 79,
+      "agresiflik": 80,
+      "cesaret": 69,
+      "onsezi": 82,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 72
+    }
+  }
+}

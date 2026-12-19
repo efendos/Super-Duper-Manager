@@ -1,0 +1,98 @@
+{
+  "id": 1191068,
+  "transfermarkt_id": 1191068,
+  "name": "Brando Bettazzi",
+  "slug": "brando-bettazzi",
+  "jersey_number": 92,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "15.11.2007",
+  "birth_date_iso": "2007-11-15",
+  "age": 19,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/1191068-brando-bettazzi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/1191068-brando-bettazzi/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 74,
+      "uzun_pas": 63,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 66,
+      "dripling": 55,
+      "calim": 61,
+      "sut": 56,
+      "bitiricilik": 56,
+      "ortalar": 58,
+      "kafa_vurusu": 55,
+      "top_kapma": 51,
+      "markaj": 44,
+      "duran_top": 54,
+      "korner": 64,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 63,
+      "dayaniklilik": 73,
+      "guc": 60,
+      "mucadele_gucu": 55,
+      "denge": 67,
+      "esneklik": 65,
+      "ceviklik": 63,
+      "ziplama": 66,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 62,
+      "oyun_gorusu": 68,
+      "karar_alma": 60,
+      "kararlilik": 59,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 60,
+      "liderlik": 49,
+      "caliskanlik": 67,
+      "agresiflik": 50,
+      "cesaret": 55,
+      "onsezi": 56,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 64
+    }
+  }
+}

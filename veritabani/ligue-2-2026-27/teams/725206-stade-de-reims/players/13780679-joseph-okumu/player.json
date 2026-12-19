@@ -1,0 +1,204 @@
+{
+  "id": 13780679,
+  "transfermarkt_id": null,
+  "name": "Joseph Okumu",
+  "slug": "joseph-okumu",
+  "jersey_number": 2,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "26.05.1997",
+  "birth_date_iso": "1997-05-26",
+  "age": 29,
+  "height_cm": 193,
+  "birthplace": "Kenya",
+  "nationality": "Kenya",
+  "nationalities": [
+    "Kenya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade de Reims",
+  "joined": null,
+  "joined_from": "KAA Gent",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2010000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p253073.png?padding=0.7",
+  "photo_file": "players/13780679-joseph-okumu/photo.webp",
+  "photo_path": "teams/725206-stade-de-reims/players/13780679-joseph-okumu/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Joseph_Okumu",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 63,
+      "uzun_pas": 62,
+      "ara_pas": 56,
+      "sut": 44,
+      "bitiricilik": 39,
+      "kafa_vurusu": 78,
+      "vole": 44,
+      "dripling": 60,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 70,
+      "calim": 64,
+      "top_kapma": 70,
+      "markaj": 70,
+      "ortalar": 61,
+      "duran_top": 41,
+      "korner": 54,
+      "penalti": 47
+    },
+    "fiziksel": {
+      "hiz": 91,
+      "hizlanma": 66,
+      "patlayici_guc": 78,
+      "dayaniklilik": 72,
+      "guc": 87,
+      "ziplama": 89,
+      "ceviklik": 67,
+      "denge": 40,
+      "reaksiyon": 70,
+      "esneklik": 54,
+      "koordinasyon": 56,
+      "hava_topu_gucu": 88,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 72,
+      "mucadele_gucu": 80,
+      "hava_mucadelesi": 89,
+      "vucut_kontrolu": 40
+    },
+    "mental": {
+      "pozisyon_alma": 48,
+      "oyun_gorusu": 50,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 72,
+      "liderlik": 64,
+      "calisma_azmi": 72,
+      "cesaret": 62,
+      "takim_oyunu": 56,
+      "tutarlilik": 68,
+      "saha_okuma": 60,
+      "kararlilik": 70,
+      "bos_alan_bulma": 52,
+      "baski_yonetimi": 68,
+      "caliskanlik": 72,
+      "onsezi": 59
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Blok",
+        "ea_playstyle": "Block",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 65,
+    "uyum": 72,
+    "baski_direnci": 53,
+    "sadakat": 72,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13780679-joseph-okumu"
+}

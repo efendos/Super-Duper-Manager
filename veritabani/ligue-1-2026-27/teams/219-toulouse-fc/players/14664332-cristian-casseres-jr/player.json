@@ -1,0 +1,199 @@
+{
+  "id": 14664332,
+  "transfermarkt_id": null,
+  "name": "Cristian Cásseres Jr.",
+  "slug": "cristian-casseres-jr",
+  "jersey_number": 23,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "20.01.2000",
+  "birth_date_iso": "2000-01-20",
+  "age": 26,
+  "height_cm": 174,
+  "birthplace": "Venezuela",
+  "nationality": "Venezuela",
+  "nationalities": [
+    "Venezuela"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Toulouse FC",
+  "joined": null,
+  "joined_from": "New York Red Bulls",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 5420000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p242534.png?padding=0.7",
+  "photo_file": "players/14664332-cristian-casseres-jr/photo.webp",
+  "photo_path": "teams/219-toulouse-fc/players/14664332-cristian-casseres-jr/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Cristian_Cásseres_Jr.",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 77,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 76,
+      "uzun_pas": 70,
+      "ara_pas": 71,
+      "sut": 67,
+      "bitiricilik": 65,
+      "kafa_vurusu": 65,
+      "vole": 48,
+      "dripling": 71,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 73,
+      "top_kapma": 80,
+      "markaj": 78,
+      "ortalar": 63,
+      "duran_top": 70,
+      "korner": 68,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 79,
+      "patlayici_guc": 78,
+      "dayaniklilik": 87,
+      "guc": 72,
+      "ziplama": 79,
+      "ceviklik": 75,
+      "denge": 81,
+      "reaksiyon": 75,
+      "esneklik": 78,
+      "koordinasyon": 76,
+      "hava_topu_gucu": 75,
+      "toparlanma": 87,
+      "sprint_dayanikliligi": 87,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 81
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "oyun_gorusu": 67,
+      "karar_alma": 77,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 77,
+      "agresiflik": 80,
+      "liderlik": 56,
+      "calisma_azmi": 87,
+      "cesaret": 56,
+      "takim_oyunu": 71,
+      "tutarlilik": 77,
+      "saha_okuma": 73,
+      "kararlilik": 75,
+      "bos_alan_bulma": 72,
+      "baski_yonetimi": 77,
+      "caliskanlik": 87,
+      "onsezi": 71
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 76 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 77,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 79,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 75,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 72,
+    "baski_direnci": 47,
+    "sadakat": 55,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14664332-cristian-casseres-jr"
+}

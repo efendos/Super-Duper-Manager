@@ -1,0 +1,76 @@
+{
+  "id": 902633,
+  "transfermarkt_id": 902633,
+  "name": "Edoardo Borrelli",
+  "slug": "edoardo-borrelli",
+  "jersey_number": 99,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "23.07.2004",
+  "birth_date_iso": "2004-07-23",
+  "age": 22,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 50000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/902633-edoardo-borrelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/902633-edoardo-borrelli/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 61,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 71,
+      "top_tutma": 76,
+      "refleks_kurtaris": 77,
+      "cizgi_kurtarisi": 71,
+      "ortalar_hakimiyeti": 68,
+      "pas": 54,
+      "top_kontrolu": 58,
+      "uzun_pas": 60
+    },
+    "fiziksel": {
+      "hiz": 55,
+      "dayaniklilik": 63,
+      "guc": 71,
+      "mucadele_gucu": 69,
+      "esneklik": 77,
+      "ceviklik": 75,
+      "ziplama": 75,
+      "hava_topu_gucu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "konsantrasyon": 72,
+      "karar_alma": 72,
+      "sogukkanlilik": 77,
+      "liderlik": 60,
+      "cesaret": 56
+    }
+  }
+}

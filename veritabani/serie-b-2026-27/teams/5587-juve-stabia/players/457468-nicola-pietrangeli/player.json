@@ -1,0 +1,98 @@
+{
+  "id": 457468,
+  "transfermarkt_id": 457468,
+  "name": "Nicola Pietrangeli",
+  "slug": "nicola-pietrangeli",
+  "jersey_number": 19,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "19.07.2000",
+  "birth_date_iso": "2000-07-19",
+  "age": 26,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/457468-nicola-pietrangeli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/457468-nicola-pietrangeli/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 54,
+      "uzun_pas": 68,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 68,
+      "dripling": 62,
+      "calim": 52,
+      "sut": 63,
+      "bitiricilik": 55,
+      "ortalar": 60,
+      "kafa_vurusu": 68,
+      "top_kapma": 72,
+      "markaj": 75,
+      "duran_top": 55,
+      "korner": 59,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 68,
+      "dayaniklilik": 69,
+      "guc": 69,
+      "mucadele_gucu": 68,
+      "denge": 69,
+      "esneklik": 66,
+      "ceviklik": 61,
+      "ziplama": 64,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 61,
+      "oyun_gorusu": 65,
+      "karar_alma": 63,
+      "kararlilik": 71,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 71,
+      "liderlik": 56,
+      "caliskanlik": 71,
+      "agresiflik": 63,
+      "cesaret": 70,
+      "onsezi": 69,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 61
+    }
+  }
+}

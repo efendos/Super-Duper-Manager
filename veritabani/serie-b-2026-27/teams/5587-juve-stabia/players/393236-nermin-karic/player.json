@@ -1,0 +1,98 @@
+{
+  "id": 393236,
+  "transfermarkt_id": 393236,
+  "name": "Nermin Karić",
+  "slug": "nermin-karic",
+  "jersey_number": 17,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "23.07.1999",
+  "birth_date_iso": "1999-07-23",
+  "age": 27,
+  "height_cm": 183,
+  "nationality": "İsveç",
+  "nationalities": [
+    "İsveç"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/393236-nermin-karic/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/393236-nermin-karic/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 73,
+      "uzun_pas": 67,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 77,
+      "dripling": 66,
+      "calim": 67,
+      "sut": 56,
+      "bitiricilik": 57,
+      "ortalar": 63,
+      "kafa_vurusu": 69,
+      "top_kapma": 59,
+      "markaj": 55,
+      "duran_top": 69,
+      "korner": 71,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 63,
+      "dayaniklilik": 72,
+      "guc": 64,
+      "mucadele_gucu": 67,
+      "denge": 67,
+      "esneklik": 68,
+      "ceviklik": 72,
+      "ziplama": 63,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 77,
+      "oyun_gorusu": 69,
+      "karar_alma": 77,
+      "kararlilik": 70,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 72,
+      "liderlik": 57,
+      "caliskanlik": 71,
+      "agresiflik": 62,
+      "cesaret": 68,
+      "onsezi": 69,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 68
+    }
+  }
+}

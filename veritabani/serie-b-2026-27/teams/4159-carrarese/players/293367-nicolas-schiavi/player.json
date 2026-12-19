@@ -1,0 +1,98 @@
+{
+  "id": 293367,
+  "transfermarkt_id": 293367,
+  "name": "Nicolás Schiavi",
+  "slug": "nicolas-schiavi",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "01.02.1995",
+  "birth_date_iso": "1995-02-01",
+  "age": 31,
+  "height_cm": 173,
+  "nationality": "Arjantin",
+  "nationalities": [
+    "Arjantin"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 450000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/293367-nicolas-schiavi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/293367-nicolas-schiavi/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 56,
+      "uzun_pas": 63,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 57,
+      "dripling": 51,
+      "calim": 55,
+      "sut": 50,
+      "bitiricilik": 43,
+      "ortalar": 56,
+      "kafa_vurusu": 52,
+      "top_kapma": 76,
+      "markaj": 67,
+      "duran_top": 63,
+      "korner": 54,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 64,
+      "dayaniklilik": 70,
+      "guc": 62,
+      "mucadele_gucu": 72,
+      "denge": 67,
+      "esneklik": 61,
+      "ceviklik": 55,
+      "ziplama": 57,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 59
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 64,
+      "oyun_gorusu": 54,
+      "karar_alma": 58,
+      "kararlilik": 60,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 71,
+      "liderlik": 50,
+      "caliskanlik": 59,
+      "agresiflik": 68,
+      "cesaret": 59,
+      "onsezi": 65,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 69
+    }
+  }
+}

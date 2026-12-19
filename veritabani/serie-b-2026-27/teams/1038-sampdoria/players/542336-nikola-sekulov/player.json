@@ -1,0 +1,98 @@
+{
+  "id": 542336,
+  "transfermarkt_id": 542336,
+  "name": "Nikola Sekulov",
+  "slug": "nikola-sekulov",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "18.02.2002",
+  "birth_date_iso": "2002-02-18",
+  "age": 24,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/542336-nikola-sekulov/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/542336-nikola-sekulov/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 72,
+      "uzun_pas": 70,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 59,
+      "dripling": 65,
+      "calim": 52,
+      "sut": 74,
+      "bitiricilik": 73,
+      "ortalar": 56,
+      "kafa_vurusu": 64,
+      "top_kapma": 52,
+      "markaj": 48,
+      "duran_top": 55,
+      "korner": 64,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 65,
+      "dayaniklilik": 66,
+      "guc": 68,
+      "mucadele_gucu": 58,
+      "denge": 65,
+      "esneklik": 70,
+      "ceviklik": 59,
+      "ziplama": 65,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 59,
+      "oyun_gorusu": 62,
+      "karar_alma": 69,
+      "kararlilik": 70,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 67,
+      "liderlik": 61,
+      "caliskanlik": 74,
+      "agresiflik": 64,
+      "cesaret": 60,
+      "onsezi": 60,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 72
+    }
+  }
+}

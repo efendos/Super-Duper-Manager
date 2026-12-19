@@ -1,0 +1,195 @@
+{
+  "id": 16304115,
+  "transfermarkt_id": null,
+  "name": "Obed Nkambadio",
+  "slug": "obed-nkambadio",
+  "jersey_number": 16,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "07.02.2003",
+  "birth_date_iso": "2003-02-07",
+  "age": 23,
+  "height_cm": 190,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris FC",
+  "joined": null,
+  "joined_from": "''Formé au club''",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3550000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p255266.png?padding=0.7",
+  "photo_file": "players/16304115-obed-nkambadio/photo.webp",
+  "photo_path": "teams/7949-paris-fc/players/16304115-obed-nkambadio/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Obed_Nkambadio",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 69,
+      "uzun_degaj": 69,
+      "oyun_kurma": 69,
+      "top_tutma": 73,
+      "kurtaris": 78,
+      "yumruklama": 73,
+      "refleks_kurtaris": 81,
+      "cizgi_kurtarisi": 76,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 69,
+      "top_kapma": 76,
+      "markaj": 73,
+      "ortalar_hakimiyeti": 74,
+      "duran_top_kurtarma": 78,
+      "degaj_isabeti": 69,
+      "penalti_kurtarma": 78
+    },
+    "fiziksel": {
+      "hiz": 43,
+      "hizlanma": 40,
+      "patlayici_guc": 76,
+      "dayaniklilik": 75,
+      "guc": 73,
+      "ziplama": 76,
+      "ceviklik": 73,
+      "denge": 72,
+      "reaksiyon": 77,
+      "esneklik": 77,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 73,
+      "toparlanma": 71,
+      "sprint_dayanikliligi": 75,
+      "mucadele_gucu": 73,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 74
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "oyun_gorusu": 70,
+      "karar_alma": 73,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 73,
+      "agresiflik": 52,
+      "liderlik": 59,
+      "calisma_azmi": 70,
+      "cesaret": 57,
+      "defans_orgutleme": 74,
+      "tutarlilik": 72,
+      "saha_okuma": 73,
+      "kararlilik": 75,
+      "cikis_zamanlamasi": 74,
+      "baski_yonetimi": 69,
+      "caliskanlik": 70,
+      "onsezi": 72
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 74 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Ayak Oyunu",
+        "ea_playstyle": "Footwork",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 75,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 75,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 61,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 73,
+    "uyum": 56,
+    "baski_direnci": 53,
+    "sadakat": 40,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16304115-obed-nkambadio"
+}

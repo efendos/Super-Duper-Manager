@@ -1,0 +1,204 @@
+{
+  "id": 14487298,
+  "transfermarkt_id": null,
+  "name": "Maik Nawrocki",
+  "slug": "maik-nawrocki",
+  "jersey_number": 3,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "07.02.2001",
+  "birth_date_iso": "2001-02-07",
+  "age": 25,
+  "height_cm": 191,
+  "birthplace": "Polonya",
+  "nationality": "Polonya",
+  "nationalities": [
+    "Polonya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Racing Club de Lens",
+  "joined": null,
+  "joined_from": "Celtic FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 1600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p255838.png?padding=0.7",
+  "photo_file": "players/14487298-maik-nawrocki/photo.webp",
+  "photo_path": "teams/196-rc-lens/players/14487298-maik-nawrocki/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Maik_Nawrocki",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 72,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 73,
+      "ara_pas": 66,
+      "sut": 56,
+      "bitiricilik": 51,
+      "kafa_vurusu": 70,
+      "vole": 46,
+      "dripling": 59,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "calim": 64,
+      "top_kapma": 74,
+      "markaj": 72,
+      "ortalar": 42,
+      "duran_top": 37,
+      "korner": 42,
+      "penalti": 42
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 72,
+      "patlayici_guc": 72,
+      "dayaniklilik": 58,
+      "guc": 74,
+      "ziplama": 78,
+      "ceviklik": 70,
+      "denge": 59,
+      "reaksiyon": 67,
+      "esneklik": 64,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 76,
+      "toparlanma": 58,
+      "sprint_dayanikliligi": 58,
+      "mucadele_gucu": 75,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 59
+    },
+    "mental": {
+      "pozisyon_alma": 54,
+      "oyun_gorusu": 61,
+      "karar_alma": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 76,
+      "liderlik": 60,
+      "calisma_azmi": 58,
+      "cesaret": 63,
+      "takim_oyunu": 66,
+      "tutarlilik": 67,
+      "saha_okuma": 66,
+      "kararlilik": 67,
+      "bos_alan_bulma": 50,
+      "baski_yonetimi": 67,
+      "caliskanlik": 58,
+      "onsezi": 60
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 70 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 72,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Markajcı",
+        "ea_playstyle": "Jockey",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Blok",
+        "ea_playstyle": "Block",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 72,
+    "baski_direnci": 51,
+    "sadakat": 59,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14487298-maik-nawrocki"
+}

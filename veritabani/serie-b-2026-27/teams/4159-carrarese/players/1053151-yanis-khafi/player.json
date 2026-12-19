@@ -1,0 +1,98 @@
+{
+  "id": 1053151,
+  "transfermarkt_id": 1053151,
+  "name": "Yanis Khafi",
+  "slug": "yanis-khafi",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "23.04.2006",
+  "birth_date_iso": "2006-04-23",
+  "age": 20,
+  "height_cm": 180,
+  "nationality": "Fas",
+  "nationalities": [
+    "Fas"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1053151-yanis-khafi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/1053151-yanis-khafi/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 72,
+      "uzun_pas": 64,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 68,
+      "dripling": 64,
+      "calim": 57,
+      "sut": 66,
+      "bitiricilik": 61,
+      "ortalar": 62,
+      "kafa_vurusu": 59,
+      "top_kapma": 62,
+      "markaj": 60,
+      "duran_top": 67,
+      "korner": 60,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 67,
+      "dayaniklilik": 71,
+      "guc": 72,
+      "mucadele_gucu": 72,
+      "denge": 70,
+      "esneklik": 76,
+      "ceviklik": 65,
+      "ziplama": 74,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 73,
+      "oyun_gorusu": 71,
+      "karar_alma": 66,
+      "kararlilik": 72,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 77,
+      "liderlik": 64,
+      "caliskanlik": 79,
+      "agresiflik": 64,
+      "cesaret": 74,
+      "onsezi": 64,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 78
+    }
+  }
+}

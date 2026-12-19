@@ -1,0 +1,187 @@
+{
+  "id": 5790530,
+  "transfermarkt_id": null,
+  "name": "Mbwana Samatta",
+  "slug": "mbwana-samatta",
+  "jersey_number": 25,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "23.12.1992",
+  "birth_date_iso": "1992-12-23",
+  "age": 33,
+  "height_cm": 183,
+  "birthplace": "Tanzanie",
+  "nationality": "Tanzanie",
+  "nationalities": [
+    "Tanzanie"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Havre AC",
+  "joined": null,
+  "joined_from": "PAOK Salonique",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1990000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/ofp3rr1579632096.jpg",
+  "photo_file": "players/5790530-mbwana-samatta/photo.webp",
+  "photo_path": "teams/528-le-havre-ac/players/5790530-mbwana-samatta/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mbwana_Samatta",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 63,
+      "uzun_pas": 52,
+      "ara_pas": 61,
+      "sut": 68,
+      "bitiricilik": 70,
+      "kafa_vurusu": 71,
+      "vole": 70,
+      "dripling": 63,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 72,
+      "calim": 60,
+      "top_kapma": 52,
+      "markaj": 52,
+      "ortalar": 58,
+      "duran_top": 67,
+      "korner": 54,
+      "penalti": 75
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 67,
+      "patlayici_guc": 67,
+      "dayaniklilik": 51,
+      "guc": 57,
+      "ziplama": 59,
+      "ceviklik": 58,
+      "denge": 62,
+      "reaksiyon": 62,
+      "esneklik": 56,
+      "koordinasyon": 62,
+      "hava_topu_gucu": 63,
+      "toparlanma": 60,
+      "sprint_dayanikliligi": 60,
+      "mucadele_gucu": 61,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 64
+    },
+    "mental": {
+      "pozisyon_alma": 56,
+      "oyun_gorusu": 58,
+      "karar_alma": 66,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 65,
+      "agresiflik": 65,
+      "liderlik": 67,
+      "calisma_azmi": 61,
+      "cesaret": 66,
+      "takim_oyunu": 58,
+      "tutarlilik": 64,
+      "saha_okuma": 59,
+      "kararlilik": 62,
+      "bos_alan_bulma": 62,
+      "baski_yonetimi": 68,
+      "caliskanlik": 62,
+      "onsezi": 62
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 65,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 72,
+    "baski_direnci": 47,
+    "sadakat": 65,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "5790530-mbwana-samatta"
+}

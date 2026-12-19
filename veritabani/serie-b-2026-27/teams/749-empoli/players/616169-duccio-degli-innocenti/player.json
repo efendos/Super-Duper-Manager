@@ -1,0 +1,98 @@
+{
+  "id": 616169,
+  "transfermarkt_id": 616169,
+  "name": "Duccio Degli Innocenti",
+  "slug": "duccio-degli-innocenti",
+  "jersey_number": 5,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "28.04.2003",
+  "birth_date_iso": "2003-04-28",
+  "age": 23,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/616169-duccio-degli-innocenti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/616169-duccio-degli-innocenti/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 58,
+      "uzun_pas": 63,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 74,
+      "dripling": 56,
+      "calim": 66,
+      "sut": 60,
+      "bitiricilik": 50,
+      "ortalar": 58,
+      "kafa_vurusu": 57,
+      "top_kapma": 81,
+      "markaj": 82,
+      "duran_top": 62,
+      "korner": 63,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 72,
+      "dayaniklilik": 72,
+      "guc": 74,
+      "mucadele_gucu": 70,
+      "denge": 65,
+      "esneklik": 72,
+      "ceviklik": 69,
+      "ziplama": 69,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 65,
+      "oyun_gorusu": 59,
+      "karar_alma": 68,
+      "kararlilik": 68,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 68,
+      "liderlik": 62,
+      "caliskanlik": 68,
+      "agresiflik": 72,
+      "cesaret": 64,
+      "onsezi": 66,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 65
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "id": 16605624,
+  "transfermarkt_id": null,
+  "name": "Bryan Okoh",
+  "slug": "bryan-okoh",
+  "jersey_number": 24,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "16.05.2003",
+  "birth_date_iso": "2003-05-16",
+  "age": 23,
+  "height_cm": 188,
+  "birthplace": "İsviçre",
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "AJ Auxerre",
+  "joined": null,
+  "joined_from": "FC Lausanne-Sport",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2970000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p263028.png?padding=0.7",
+  "photo_file": "players/16605624-bryan-okoh/photo.webp",
+  "photo_path": "teams/343-aj-auxerre/players/16605624-bryan-okoh/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Bryan_Okoh",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 67,
+      "uzun_pas": 63,
+      "ara_pas": 58,
+      "sut": 40,
+      "bitiricilik": 26,
+      "kafa_vurusu": 77,
+      "vole": 25,
+      "dripling": 62,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "calim": 58,
+      "top_kapma": 76,
+      "markaj": 72,
+      "ortalar": 48,
+      "duran_top": 43,
+      "korner": 38,
+      "penalti": 38
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 64,
+      "patlayici_guc": 72,
+      "dayaniklilik": 68,
+      "guc": 86,
+      "ziplama": 85,
+      "ceviklik": 55,
+      "denge": 55,
+      "reaksiyon": 70,
+      "esneklik": 55,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 86,
+      "toparlanma": 68,
+      "sprint_dayanikliligi": 68,
+      "mucadele_gucu": 81,
+      "hava_mucadelesi": 85,
+      "vucut_kontrolu": 55
+    },
+    "mental": {
+      "pozisyon_alma": 40,
+      "oyun_gorusu": 48,
+      "karar_alma": 69,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 69,
+      "agresiflik": 76,
+      "liderlik": 56,
+      "calisma_azmi": 68,
+      "cesaret": 62,
+      "takim_oyunu": 58,
+      "tutarlilik": 69,
+      "saha_okuma": 60,
+      "kararlilik": 70,
+      "bos_alan_bulma": 51,
+      "baski_yonetimi": 69,
+      "caliskanlik": 68,
+      "onsezi": 55
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 72,
+    "baski_direnci": 60,
+    "sadakat": 62,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16605624-bryan-okoh"
+}

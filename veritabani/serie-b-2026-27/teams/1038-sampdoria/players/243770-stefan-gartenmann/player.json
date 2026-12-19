@@ -1,0 +1,98 @@
+{
+  "id": 243770,
+  "transfermarkt_id": 243770,
+  "name": "Stefan Gartenmann",
+  "slug": "stefan-gartenmann",
+  "jersey_number": 3,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "02.02.1997",
+  "birth_date_iso": "1997-02-02",
+  "age": 29,
+  "height_cm": 187,
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/243770-stefan-gartenmann/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/243770-stefan-gartenmann/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 60,
+      "uzun_pas": 68,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 79,
+      "dripling": 71,
+      "calim": 64,
+      "sut": 60,
+      "bitiricilik": 56,
+      "ortalar": 57,
+      "kafa_vurusu": 79,
+      "top_kapma": 79,
+      "markaj": 77,
+      "duran_top": 75,
+      "korner": 66,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 72,
+      "dayaniklilik": 71,
+      "guc": 74,
+      "mucadele_gucu": 82,
+      "denge": 66,
+      "esneklik": 68,
+      "ceviklik": 65,
+      "ziplama": 72,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 77,
+      "oyun_gorusu": 70,
+      "karar_alma": 72,
+      "kararlilik": 73,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 72,
+      "liderlik": 72,
+      "caliskanlik": 74,
+      "agresiflik": 67,
+      "cesaret": 72,
+      "onsezi": 69,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 67
+    }
+  }
+}

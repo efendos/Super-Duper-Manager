@@ -1,0 +1,98 @@
+{
+  "id": 412649,
+  "transfermarkt_id": 412649,
+  "name": "Tommaso Cassandro",
+  "slug": "tommaso-cassandro",
+  "jersey_number": 84,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "09.01.2000",
+  "birth_date_iso": "2000-01-09",
+  "age": 26,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/412649-tommaso-cassandro/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/412649-tommaso-cassandro/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 66,
+      "uzun_pas": 60,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 73,
+      "dripling": 70,
+      "calim": 55,
+      "sut": 59,
+      "bitiricilik": 57,
+      "ortalar": 57,
+      "kafa_vurusu": 69,
+      "top_kapma": 77,
+      "markaj": 69,
+      "duran_top": 69,
+      "korner": 58,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 71,
+      "dayaniklilik": 71,
+      "guc": 77,
+      "mucadele_gucu": 67,
+      "denge": 75,
+      "esneklik": 66,
+      "ceviklik": 68,
+      "ziplama": 76,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 75,
+      "oyun_gorusu": 58,
+      "karar_alma": 76,
+      "kararlilik": 67,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 62,
+      "liderlik": 63,
+      "caliskanlik": 69,
+      "agresiflik": 71,
+      "cesaret": 63,
+      "onsezi": 75,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 76
+    }
+  }
+}

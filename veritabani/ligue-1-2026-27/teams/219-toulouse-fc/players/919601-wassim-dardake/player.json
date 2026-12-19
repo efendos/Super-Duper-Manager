@@ -1,0 +1,196 @@
+{
+  "id": 919601,
+  "transfermarkt_id": null,
+  "name": "Wassim Dardake",
+  "slug": "wassim-dardake",
+  "jersey_number": 47,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "12.02.2008",
+  "birth_date_iso": "2008-02-12",
+  "age": 18,
+  "height_cm": null,
+  "birthplace": "Marokko",
+  "nationality": "Marokko",
+  "nationalities": [
+    "Marokko"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Toulouse FC",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 60,
+      "ara_pas": 60,
+      "sut": 55,
+      "bitiricilik": 54,
+      "kafa_vurusu": 47,
+      "vole": 48,
+      "dripling": 74,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 81,
+      "top_kapma": 41,
+      "markaj": 26,
+      "ortalar": 53,
+      "duran_top": 52,
+      "korner": 57,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 79,
+      "patlayici_guc": 77,
+      "dayaniklilik": 56,
+      "guc": 48,
+      "ziplama": 53,
+      "ceviklik": 88,
+      "denge": 83,
+      "reaksiyon": 49,
+      "esneklik": 85,
+      "koordinasyon": 82,
+      "hava_topu_gucu": 51,
+      "toparlanma": 56,
+      "sprint_dayanikliligi": 56,
+      "mucadele_gucu": 43,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 83
+    },
+    "mental": {
+      "pozisyon_alma": 54,
+      "oyun_gorusu": 56,
+      "karar_alma": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 71,
+      "agresiflik": 39,
+      "liderlik": 55,
+      "calisma_azmi": 56,
+      "cesaret": 57,
+      "takim_oyunu": 60,
+      "tutarlilik": 71,
+      "saha_okuma": 41,
+      "kararlilik": 49,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 71,
+      "caliskanlik": 56,
+      "onsezi": 51
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 61 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 64,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 69,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 63,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 72,
+    "baski_direnci": 70,
+    "sadakat": 80,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "919601-wassim-dardake"
+}

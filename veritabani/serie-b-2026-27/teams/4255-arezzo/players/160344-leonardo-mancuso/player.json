@@ -1,0 +1,98 @@
+{
+  "id": 160344,
+  "transfermarkt_id": 160344,
+  "name": "Leonardo Mancuso",
+  "slug": "leonardo-mancuso",
+  "jersey_number": 11,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "26.05.1992",
+  "birth_date_iso": "1992-05-26",
+  "age": 34,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/160344-leonardo-mancuso/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/160344-leonardo-mancuso/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 59,
+      "uzun_pas": 63,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 61,
+      "dripling": 71,
+      "calim": 52,
+      "sut": 65,
+      "bitiricilik": 67,
+      "ortalar": 55,
+      "kafa_vurusu": 76,
+      "top_kapma": 59,
+      "markaj": 43,
+      "duran_top": 65,
+      "korner": 64,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 61,
+      "dayaniklilik": 61,
+      "guc": 68,
+      "mucadele_gucu": 57,
+      "denge": 73,
+      "esneklik": 72,
+      "ceviklik": 58,
+      "ziplama": 65,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 63,
+      "oyun_gorusu": 59,
+      "karar_alma": 60,
+      "kararlilik": 67,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 69,
+      "liderlik": 59,
+      "caliskanlik": 63,
+      "agresiflik": 56,
+      "cesaret": 57,
+      "onsezi": 64,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 63
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 406042,
+  "transfermarkt_id": 406042,
+  "name": "Dennis Johnsen",
+  "slug": "dennis-johnsen",
+  "jersey_number": 17,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "17.02.1998",
+  "birth_date_iso": "1998-02-17",
+  "age": 28,
+  "height_cm": 185,
+  "nationality": "Norveç",
+  "nationalities": [
+    "Norveç"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/406042-dennis-johnsen/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/406042-dennis-johnsen/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 71,
+      "uzun_pas": 67,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 69,
+      "dripling": 72,
+      "calim": 79,
+      "sut": 73,
+      "bitiricilik": 66,
+      "ortalar": 73,
+      "kafa_vurusu": 70,
+      "top_kapma": 62,
+      "markaj": 60,
+      "duran_top": 62,
+      "korner": 59,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 82,
+      "hizlanma": 74,
+      "dayaniklilik": 77,
+      "guc": 71,
+      "mucadele_gucu": 69,
+      "denge": 74,
+      "esneklik": 74,
+      "ceviklik": 74,
+      "ziplama": 65,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 79
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 66,
+      "oyun_gorusu": 70,
+      "karar_alma": 67,
+      "kararlilik": 67,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 65,
+      "liderlik": 70,
+      "caliskanlik": 75,
+      "agresiflik": 61,
+      "cesaret": 64,
+      "onsezi": 75,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 75
+    }
+  }
+}

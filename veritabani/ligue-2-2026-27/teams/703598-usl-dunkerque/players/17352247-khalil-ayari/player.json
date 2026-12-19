@@ -1,0 +1,195 @@
+{
+  "id": 17352247,
+  "transfermarkt_id": null,
+  "name": "Khalil Ayari",
+  "slug": "khalil-ayari",
+  "jersey_number": 7,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": 174,
+  "birthplace": "Tunus",
+  "nationality": "Tunus",
+  "nationalities": [
+    "Tunus"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "USL Dunkerque",
+  "joined": null,
+  "joined_from": "Paris Saint-Germain",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 590000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Paris Saint-Germain",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p84604.png?padding=0.7",
+  "photo_file": "players/17352247-khalil-ayari/photo.webp",
+  "photo_path": "teams/703598-usl-dunkerque/players/17352247-khalil-ayari/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Khalil_Ayari",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 50,
+      "ara_pas": 68,
+      "sut": 66,
+      "bitiricilik": 65,
+      "kafa_vurusu": 40,
+      "vole": 53,
+      "dripling": 74,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 70,
+      "calim": 73,
+      "top_kapma": 34,
+      "markaj": 27,
+      "ortalar": 63,
+      "duran_top": 60,
+      "korner": 64,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 75,
+      "patlayici_guc": 76,
+      "dayaniklilik": 58,
+      "guc": 53,
+      "ziplama": 53,
+      "ceviklik": 72,
+      "denge": 76,
+      "reaksiyon": 54,
+      "esneklik": 74,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 53,
+      "toparlanma": 58,
+      "sprint_dayanikliligi": 58,
+      "mucadele_gucu": 44,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 76
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 67,
+      "karar_alma": 64,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 64,
+      "agresiflik": 36,
+      "liderlik": 54,
+      "calisma_azmi": 58,
+      "cesaret": 55,
+      "takim_oyunu": 68,
+      "tutarlilik": 64,
+      "saha_okuma": 47,
+      "kararlilik": 54,
+      "bos_alan_bulma": 63,
+      "baski_yonetimi": 64,
+      "caliskanlik": 58,
+      "onsezi": 57
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 69,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 68,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 59,
+    "uyum": 72,
+    "baski_direnci": 61,
+    "sadakat": 72,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17352247-khalil-ayari"
+}

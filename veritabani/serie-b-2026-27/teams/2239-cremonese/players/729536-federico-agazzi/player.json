@@ -1,0 +1,76 @@
+{
+  "id": 729536,
+  "transfermarkt_id": 729536,
+  "name": "Federico Agazzi",
+  "slug": "federico-agazzi",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "13.11.2004",
+  "birth_date_iso": "2004-11-13",
+  "age": 22,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/729536-federico-agazzi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/729536-federico-agazzi/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 86,
+      "top_tutma": 79,
+      "refleks_kurtaris": 78,
+      "cizgi_kurtarisi": 78,
+      "ortalar_hakimiyeti": 80,
+      "pas": 67,
+      "top_kontrolu": 59,
+      "uzun_pas": 73
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "dayaniklilik": 73,
+      "guc": 79,
+      "mucadele_gucu": 75,
+      "esneklik": 85,
+      "ceviklik": 82,
+      "ziplama": 84,
+      "hava_topu_gucu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 83,
+      "konsantrasyon": 76,
+      "karar_alma": 81,
+      "sogukkanlilik": 79,
+      "liderlik": 60,
+      "cesaret": 58
+    }
+  }
+}

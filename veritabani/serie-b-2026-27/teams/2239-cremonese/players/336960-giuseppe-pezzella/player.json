@@ -1,0 +1,98 @@
+{
+  "id": 336960,
+  "transfermarkt_id": 336960,
+  "name": "Giuseppe Pezzella",
+  "slug": "giuseppe-pezzella",
+  "jersey_number": 3,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "29.11.1997",
+  "birth_date_iso": "1997-11-29",
+  "age": 29,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/336960-giuseppe-pezzella/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/336960-giuseppe-pezzella/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 67,
+      "uzun_pas": 72,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 70,
+      "dripling": 78,
+      "calim": 77,
+      "sut": 59,
+      "bitiricilik": 62,
+      "ortalar": 82,
+      "kafa_vurusu": 70,
+      "top_kapma": 87,
+      "markaj": 78,
+      "duran_top": 76,
+      "korner": 67,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 84,
+      "dayaniklilik": 69,
+      "guc": 71,
+      "mucadele_gucu": 71,
+      "denge": 67,
+      "esneklik": 80,
+      "ceviklik": 77,
+      "ziplama": 73,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 66,
+      "oyun_gorusu": 71,
+      "karar_alma": 71,
+      "kararlilik": 70,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 80,
+      "liderlik": 65,
+      "caliskanlik": 74,
+      "agresiflik": 66,
+      "cesaret": 74,
+      "onsezi": 74,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 74
+    }
+  }
+}

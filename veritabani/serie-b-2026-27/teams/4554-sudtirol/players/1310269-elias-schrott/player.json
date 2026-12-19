@@ -1,0 +1,98 @@
+{
+  "id": 1310269,
+  "transfermarkt_id": 1310269,
+  "name": "Elias Schrott",
+  "slug": "elias-schrott",
+  "jersey_number": 80,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "21.05.2009",
+  "birth_date_iso": "2009-05-21",
+  "age": 17,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/1310269-elias-schrott/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/1310269-elias-schrott/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 62,
+      "uzun_pas": 66,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 59,
+      "dripling": 53,
+      "calim": 55,
+      "sut": 47,
+      "bitiricilik": 44,
+      "ortalar": 48,
+      "kafa_vurusu": 58,
+      "top_kapma": 77,
+      "markaj": 75,
+      "duran_top": 53,
+      "korner": 52,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 70,
+      "dayaniklilik": 66,
+      "guc": 72,
+      "mucadele_gucu": 69,
+      "denge": 69,
+      "esneklik": 60,
+      "ceviklik": 54,
+      "ziplama": 57,
+      "hava_mucadelesi": 52,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 61,
+      "oyun_gorusu": 57,
+      "karar_alma": 69,
+      "kararlilik": 66,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 68,
+      "liderlik": 56,
+      "caliskanlik": 66,
+      "agresiflik": 63,
+      "cesaret": 57,
+      "onsezi": 65,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 71
+    }
+  }
+}

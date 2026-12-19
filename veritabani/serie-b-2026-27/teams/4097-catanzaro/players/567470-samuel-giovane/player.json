@@ -1,0 +1,98 @@
+{
+  "id": 567470,
+  "transfermarkt_id": 567470,
+  "name": "Samuel Giovane",
+  "slug": "samuel-giovane",
+  "jersey_number": 14,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.03.2003",
+  "birth_date_iso": "2003-03-28",
+  "age": 23,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/567470-samuel-giovane/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/567470-samuel-giovane/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 77,
+      "uzun_pas": 68,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 64,
+      "dripling": 70,
+      "calim": 67,
+      "sut": 60,
+      "bitiricilik": 52,
+      "ortalar": 61,
+      "kafa_vurusu": 58,
+      "top_kapma": 56,
+      "markaj": 49,
+      "duran_top": 68,
+      "korner": 63,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 74,
+      "dayaniklilik": 68,
+      "guc": 65,
+      "mucadele_gucu": 62,
+      "denge": 71,
+      "esneklik": 63,
+      "ceviklik": 71,
+      "ziplama": 67,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 76,
+      "oyun_gorusu": 78,
+      "karar_alma": 77,
+      "kararlilik": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 64,
+      "liderlik": 68,
+      "caliskanlik": 71,
+      "agresiflik": 65,
+      "cesaret": 72,
+      "onsezi": 66,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 74
+    }
+  }
+}

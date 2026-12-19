@@ -1,0 +1,98 @@
+{
+  "id": 698082,
+  "transfermarkt_id": 698082,
+  "name": "Bryant Nieling",
+  "slug": "bryant-nieling",
+  "jersey_number": 20,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "31.10.2002",
+  "birth_date_iso": "2002-10-31",
+  "age": 24,
+  "height_cm": 193,
+  "nationality": "Hollanda",
+  "nationalities": [
+    "Hollanda"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/698082-bryant-nieling/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/698082-bryant-nieling/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 61,
+      "uzun_pas": 71,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 69,
+      "dripling": 67,
+      "calim": 69,
+      "sut": 67,
+      "bitiricilik": 52,
+      "ortalar": 53,
+      "kafa_vurusu": 75,
+      "top_kapma": 82,
+      "markaj": 70,
+      "duran_top": 67,
+      "korner": 62,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 73,
+      "dayaniklilik": 73,
+      "guc": 71,
+      "mucadele_gucu": 81,
+      "denge": 71,
+      "esneklik": 72,
+      "ceviklik": 63,
+      "ziplama": 69,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 70,
+      "oyun_gorusu": 59,
+      "karar_alma": 68,
+      "kararlilik": 64,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 73,
+      "liderlik": 66,
+      "caliskanlik": 71,
+      "agresiflik": 76,
+      "cesaret": 63,
+      "onsezi": 66,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 69
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": 617808,
+  "transfermarkt_id": 617808,
+  "name": "Jacopo Sassi",
+  "slug": "jacopo-sassi",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "24.07.2003",
+  "birth_date_iso": "2003-07-24",
+  "age": 23,
+  "height_cm": 194,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/617808-jacopo-sassi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/617808-jacopo-sassi/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 84,
+      "top_tutma": 86,
+      "refleks_kurtaris": 86,
+      "cizgi_kurtarisi": 86,
+      "ortalar_hakimiyeti": 79,
+      "pas": 72,
+      "top_kontrolu": 68,
+      "uzun_pas": 77
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "dayaniklilik": 83,
+      "guc": 79,
+      "mucadele_gucu": 80,
+      "esneklik": 84,
+      "ceviklik": 86,
+      "ziplama": 86,
+      "hava_topu_gucu": 82
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "konsantrasyon": 80,
+      "karar_alma": 79,
+      "sogukkanlilik": 81,
+      "liderlik": 58,
+      "cesaret": 61
+    }
+  }
+}

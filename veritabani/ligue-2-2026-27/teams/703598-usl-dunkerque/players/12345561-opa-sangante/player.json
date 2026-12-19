@@ -1,0 +1,214 @@
+{
+  "id": 12345561,
+  "transfermarkt_id": null,
+  "name": "Opa Sanganté",
+  "slug": "opa-sangante",
+  "jersey_number": 26,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "01.02.1991",
+  "birth_date_iso": "1991-02-01",
+  "age": 35,
+  "height_cm": 188,
+  "birthplace": "Gine-Bissau",
+  "nationality": "Gine-Bissau",
+  "nationalities": [
+    "Gine-Bissau"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "USL Dunkerque",
+  "joined": null,
+  "joined_from": "LB Châteauroux",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1290000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p240258.png?padding=0.7",
+  "photo_file": "players/12345561-opa-sangante/photo.webp",
+  "photo_path": "teams/703598-usl-dunkerque/players/12345561-opa-sangante/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Opa_Sanganté",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 67,
+      "uzun_pas": 66,
+      "ara_pas": 62,
+      "sut": 59,
+      "bitiricilik": 48,
+      "kafa_vurusu": 63,
+      "vole": 36,
+      "dripling": 59,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "calim": 58,
+      "top_kapma": 71,
+      "markaj": 76,
+      "ortalar": 53,
+      "duran_top": 41,
+      "korner": 48,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 39,
+      "hizlanma": 58,
+      "patlayici_guc": 48,
+      "dayaniklilik": 71,
+      "guc": 93,
+      "ziplama": 79,
+      "ceviklik": 56,
+      "denge": 52,
+      "reaksiyon": 65,
+      "esneklik": 54,
+      "koordinasyon": 56,
+      "hava_topu_gucu": 86,
+      "toparlanma": 71,
+      "sprint_dayanikliligi": 71,
+      "mucadele_gucu": 81,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 52
+    },
+    "mental": {
+      "pozisyon_alma": 49,
+      "oyun_gorusu": 57,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 69,
+      "liderlik": 80,
+      "calisma_azmi": 71,
+      "cesaret": 60,
+      "takim_oyunu": 62,
+      "tutarlilik": 68,
+      "saha_okuma": 66,
+      "kararlilik": 65,
+      "bos_alan_bulma": 68,
+      "baski_yonetimi": 68,
+      "caliskanlik": 71,
+      "onsezi": 57
+    },
+    "meta": {
+      "analist_duzeltmesi": "kaptan: liderlik +11 (analist paketi)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hassas Kafa",
+        "ea_playstyle": "Precision Header",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 65,
+    "uyum": 72,
+    "baski_direnci": 63,
+    "sadakat": 78,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12345561-opa-sangante"
+}

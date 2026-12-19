@@ -19,14 +19,11 @@
   </header>
 
   <div class="fx-wrap">
-    <div class="fx-country-row" id="fxCountryRow">
-      <img class="fx-country-flag" src="kaynaklar/bayraklar/tr.svg" alt="TR" draggable="false">
-      <span class="fx-country-name">TÜRKİYE</span>
-    </div>
 
     <div class="fx-tabs" role="tablist" aria-label="Fikstür bölümleri">
       <button type="button" id="fxTabMac" class="fx-tab on" data-tip="MAÇLARIMIZ\nKulübünün lig fikstürü — hafta hafta tarih ve saatlerle.">MAÇLARIMIZ</button>
       <button type="button" id="fxTabTablo" class="fx-tab" data-tip="LİG TABLOSU\nPuan durumu — sezon 0 puandan başlar, henüz hiçbir maç oynanmadı.">LİG TABLOSU</button>
+      <button type="button" id="fxTabZiraat" class="fx-tab fx-tab-cup" style="display:none" data-tip="ZİRAAT TÜRKİYE KUPASI\nKupa başlayınca açılır — 5. Ön Eleme, 8 grup, son 16, çeyrek, yarı final ve final.">ZİRAAT KUPASI</button>
       <button type="button" id="fxTabKupa" class="fx-tab" style="display:none" data-tip="HAZIRLIK KUPASI\nSezon önü turnuvası — puan durumu ve 5 maç günü. Turnuva bitince kaybolur.">HAZIRLIK KUPASI</button>
     </div>
 
@@ -43,6 +40,7 @@
         <div id="fxMacList" class="fx-mac-list"></div>
         <div id="fxTabloList" class="fx-tablo-list" style="display:none"></div>
         <div id="fxKupaList" class="fx-kupa-list" style="display:none"></div>
+        <div id="fxZiraatList" class="fx-zk-list" style="display:none"></div>
       </div>
       <div class="scrollbar"><div id="fxThumb" class="scrollbar-thumb"></div></div>
     </div>
@@ -54,6 +52,23 @@
       <div class="fx-nav-center">
         <img id="fxNavLogo" src="" alt="" draggable="false">
         <span id="fxNavName">—</span>
+      </div>
+      <div class="fx-country-drawer" id="fxCountryDrawer">
+        <div class="fx-country-menu" id="fxCountryMenu" hidden>
+          <div class="fx-country-menu-head"><span>ÜLKE SEÇ</span><b>FİKSTÜR</b></div>
+          <button type="button" class="fx-country-item on" data-country="TR" role="option" aria-selected="true">
+            <img src="kaynaklar/bayraklar/tr.svg" alt="TR" draggable="false"><span>TÜRKİYE</span><i>AKTİF</i>
+          </button>
+          <button type="button" class="fx-country-item" data-country="IT" role="option" aria-selected="false">
+            <img src="kaynaklar/bayraklar/it.svg" alt="IT" draggable="false"><span>İTALYA</span><i>AÇIK</i>
+          </button>
+          <p class="fx-country-note">Türkiye ve İtalya ligleri arasında geçiş yapabilirsin.</p>
+        </div>
+        <button type="button" id="fxCountryToggle" class="fx-country-toggle" aria-expanded="false" data-tip="ÜLKE\nFikstür ülkesini değiştir. Türkiye veya İtalya arasında geçiş yap.">
+          <img class="fx-country-flag" id="fxCountryFlag" src="kaynaklar/bayraklar/tr.svg" alt="TR" draggable="false">
+          <b id="fxCountryCurrent">TÜRKİYE</b>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
       </div>
       <button type="button" id="fxNavNext" class="fx-nav-btn" aria-label="Aşağı lig" data-tip="AŞAĞI LİG\nSağa bas: bir alt lige (kademede aşağı) veya sonraki gruba geçer.">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>

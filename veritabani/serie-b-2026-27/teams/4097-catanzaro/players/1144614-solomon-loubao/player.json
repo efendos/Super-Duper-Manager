@@ -1,0 +1,100 @@
+{
+  "id": 1144614,
+  "transfermarkt_id": 1144614,
+  "name": "Solomon Loubao",
+  "slug": "solomon-loubao",
+  "jersey_number": 44,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "03.12.2005",
+  "birth_date_iso": "2005-12-03",
+  "age": 21,
+  "height_cm": 181,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AC Monza",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/1144614-solomon-loubao/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/1144614-solomon-loubao/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 67,
+      "uzun_pas": 70,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 68,
+      "dripling": 67,
+      "calim": 59,
+      "sut": 68,
+      "bitiricilik": 77,
+      "ortalar": 56,
+      "kafa_vurusu": 69,
+      "top_kapma": 53,
+      "markaj": 49,
+      "duran_top": 60,
+      "korner": 54,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 62,
+      "dayaniklilik": 63,
+      "guc": 72,
+      "mucadele_gucu": 57,
+      "denge": 61,
+      "esneklik": 71,
+      "ceviklik": 60,
+      "ziplama": 70,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 71,
+      "oyun_gorusu": 60,
+      "karar_alma": 68,
+      "kararlilik": 72,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 59,
+      "liderlik": 55,
+      "caliskanlik": 67,
+      "agresiflik": 61,
+      "cesaret": 70,
+      "onsezi": 66,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 71
+    }
+  }
+}

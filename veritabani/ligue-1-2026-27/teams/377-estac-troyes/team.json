@@ -1,0 +1,98 @@
+{
+  "id": 377,
+  "transfermarkt_id": 377,
+  "name": "Troyes",
+  "tm_full_name": "ESTAC Troyes",
+  "slug": "estac-troyes",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/ESTAC_Troyes_Logo.svg/60px-ESTAC_Troyes_Logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 26,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 6,
+    "bek": 2,
+    "orta_saha": 9,
+    "kanat": 2,
+    "forvet": 4,
+    "kiralik_oyuncu": 0,
+    "yabanci_uyruklu": 10
+  },
+  "ovr_summary": {
+    "average": 68.6,
+    "top_players": [
+      {
+        "name": "Junior Diaz",
+        "ovr": 76,
+        "position": "Stoper"
+      },
+      {
+        "name": "Antoine Mille",
+        "ovr": 75,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Adrien-Mehdi Monfray",
+        "ovr": 74,
+        "position": "Stoper"
+      },
+      {
+        "name": "Ismaël Boura",
+        "ovr": 73,
+        "position": "Sol Bek"
+      },
+      {
+        "name": "Karim Dermane",
+        "ovr": 73,
+        "position": "Merkez Orta Saha"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 68.9,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Timothé Nkada",
+        "ovr": 59,
+        "potential": 63,
+        "growth": 4
+      }
+    ]
+  },
+  "budget_million_eur": 40,
+  "loaned_out_players": [],
+  "source_url": "https://fr.wikipedia.org/wiki/Espérance_sportive_Troyes_Aube_Champagne",
+  "player_ids": [
+    6853358,
+    17470833,
+    16067571,
+    16889986,
+    17536271,
+    3058393,
+    12686347,
+    944771,
+    13775648,
+    933631,
+    16004864,
+    16906268,
+    14323943,
+    16366202,
+    15912396,
+    16123707,
+    15200685,
+    17537531,
+    16205320,
+    13695391,
+    16886261,
+    17536574,
+    9765705,
+    16698102,
+    15210574,
+    900989
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "377-estac-troyes"
+}

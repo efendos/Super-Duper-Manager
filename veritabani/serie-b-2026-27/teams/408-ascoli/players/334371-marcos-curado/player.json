@@ -1,0 +1,98 @@
+{
+  "id": 334371,
+  "transfermarkt_id": 334371,
+  "name": "Marcos Curado",
+  "slug": "marcos-curado",
+  "jersey_number": 30,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "09.05.1995",
+  "birth_date_iso": "1995-05-09",
+  "age": 31,
+  "height_cm": 187,
+  "nationality": "Arjantin",
+  "nationalities": [
+    "Arjantin"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/334371-marcos-curado/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/334371-marcos-curado/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 65,
+      "uzun_pas": 62,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 60,
+      "dripling": 54,
+      "calim": 57,
+      "sut": 54,
+      "bitiricilik": 53,
+      "ortalar": 52,
+      "kafa_vurusu": 72,
+      "top_kapma": 78,
+      "markaj": 79,
+      "duran_top": 59,
+      "korner": 63,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 68,
+      "dayaniklilik": 69,
+      "guc": 68,
+      "mucadele_gucu": 73,
+      "denge": 59,
+      "esneklik": 59,
+      "ceviklik": 56,
+      "ziplama": 74,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 65,
+      "oyun_gorusu": 57,
+      "karar_alma": 65,
+      "kararlilik": 66,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 62,
+      "liderlik": 57,
+      "caliskanlik": 63,
+      "agresiflik": 63,
+      "cesaret": 68,
+      "onsezi": 73,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 63
+    }
+  }
+}

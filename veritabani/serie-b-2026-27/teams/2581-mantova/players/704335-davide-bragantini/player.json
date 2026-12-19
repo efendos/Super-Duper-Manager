@@ -1,0 +1,98 @@
+{
+  "id": 704335,
+  "transfermarkt_id": 704335,
+  "name": "Davide Bragantini",
+  "slug": "davide-bragantini",
+  "jersey_number": 30,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "17.08.2003",
+  "birth_date_iso": "2003-08-17",
+  "age": 23,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/704335-davide-bragantini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/704335-davide-bragantini/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 75,
+      "uzun_pas": 70,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 66,
+      "dripling": 72,
+      "calim": 71,
+      "sut": 77,
+      "bitiricilik": 80,
+      "ortalar": 75,
+      "kafa_vurusu": 63,
+      "top_kapma": 57,
+      "markaj": 52,
+      "duran_top": 65,
+      "korner": 71,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 74,
+      "dayaniklilik": 71,
+      "guc": 69,
+      "mucadele_gucu": 71,
+      "denge": 66,
+      "esneklik": 73,
+      "ceviklik": 82,
+      "ziplama": 68,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 74,
+      "oyun_gorusu": 66,
+      "karar_alma": 70,
+      "kararlilik": 75,
+      "konsantrasyon": 79,
+      "sogukkanlilik": 71,
+      "liderlik": 65,
+      "caliskanlik": 69,
+      "agresiflik": 64,
+      "cesaret": 75,
+      "onsezi": 76,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 70
+    }
+  }
+}

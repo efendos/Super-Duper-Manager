@@ -1,0 +1,98 @@
+{
+  "id": 362981,
+  "transfermarkt_id": 362981,
+  "name": "Marco Varnier",
+  "slug": "marco-varnier",
+  "jersey_number": 13,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "08.06.1998",
+  "birth_date_iso": "1998-06-08",
+  "age": 28,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/362981-marco-varnier/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/362981-marco-varnier/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 60,
+      "uzun_pas": 56,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 61,
+      "dripling": 52,
+      "calim": 50,
+      "sut": 50,
+      "bitiricilik": 57,
+      "ortalar": 48,
+      "kafa_vurusu": 72,
+      "top_kapma": 72,
+      "markaj": 78,
+      "duran_top": 64,
+      "korner": 63,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 58,
+      "dayaniklilik": 67,
+      "guc": 75,
+      "mucadele_gucu": 64,
+      "denge": 61,
+      "esneklik": 71,
+      "ceviklik": 54,
+      "ziplama": 74,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "saha_okuma": 67,
+      "oyun_gorusu": 59,
+      "karar_alma": 62,
+      "kararlilik": 66,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 58,
+      "liderlik": 59,
+      "caliskanlik": 59,
+      "agresiflik": 61,
+      "cesaret": 60,
+      "onsezi": 59,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 68
+    }
+  }
+}

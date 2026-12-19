@@ -1,0 +1,98 @@
+{
+  "id": 346499,
+  "transfermarkt_id": 346499,
+  "name": "Danel Sinani",
+  "slug": "danel-sinani",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "05.04.1997",
+  "birth_date_iso": "1997-04-05",
+  "age": 29,
+  "height_cm": 185,
+  "nationality": "Lüksemburg",
+  "nationalities": [
+    "Lüksemburg"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/346499-danel-sinani/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/346499-danel-sinani/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 74,
+      "uzun_pas": 80,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 70,
+      "dripling": 79,
+      "calim": 69,
+      "sut": 88,
+      "bitiricilik": 78,
+      "ortalar": 64,
+      "kafa_vurusu": 74,
+      "top_kapma": 60,
+      "markaj": 68,
+      "duran_top": 76,
+      "korner": 64,
+      "penalti": 78
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 73,
+      "dayaniklilik": 73,
+      "guc": 67,
+      "mucadele_gucu": 77,
+      "denge": 81,
+      "esneklik": 70,
+      "ceviklik": 81,
+      "ziplama": 67,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 79,
+      "patlayici_guc": 82,
+      "sprint_dayanikliligi": 80,
+      "toparlanma": 82
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 79,
+      "oyun_gorusu": 74,
+      "karar_alma": 82,
+      "kararlilik": 71,
+      "konsantrasyon": 82,
+      "sogukkanlilik": 73,
+      "liderlik": 74,
+      "caliskanlik": 73,
+      "agresiflik": 73,
+      "cesaret": 78,
+      "onsezi": 74,
+      "takim_oyunu": 84,
+      "baski_yonetimi": 74
+    }
+  }
+}

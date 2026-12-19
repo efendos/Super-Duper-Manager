@@ -1,0 +1,98 @@
+{
+  "id": 665057,
+  "transfermarkt_id": 665057,
+  "name": "Daniel Tonoli",
+  "slug": "daniel-tonoli",
+  "jersey_number": 77,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "22.08.2002",
+  "birth_date_iso": "2002-08-22",
+  "age": 24,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 4000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/665057-daniel-tonoli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/665057-daniel-tonoli/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 64,
+      "uzun_pas": 61,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 75,
+      "dripling": 62,
+      "calim": 61,
+      "sut": 59,
+      "bitiricilik": 62,
+      "ortalar": 56,
+      "kafa_vurusu": 80,
+      "top_kapma": 70,
+      "markaj": 83,
+      "duran_top": 67,
+      "korner": 68,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 62,
+      "dayaniklilik": 72,
+      "guc": 81,
+      "mucadele_gucu": 72,
+      "denge": 69,
+      "esneklik": 66,
+      "ceviklik": 71,
+      "ziplama": 78,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 67,
+      "oyun_gorusu": 71,
+      "karar_alma": 68,
+      "kararlilik": 75,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 76,
+      "liderlik": 69,
+      "caliskanlik": 69,
+      "agresiflik": 69,
+      "cesaret": 67,
+      "onsezi": 71,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 63
+    }
+  }
+}

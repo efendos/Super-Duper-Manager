@@ -1,0 +1,104 @@
+{
+  "id": 736459,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Clermont",
+  "tm_full_name": "Clermont Foot 63",
+  "slug": "clermont-foot-63",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": null,
+  "logo_url": null,
+  "squad_size": 31,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 4,
+    "bek": 2,
+    "orta_saha": 18,
+    "kanat": 0,
+    "forvet": 4,
+    "kiralik_oyuncu": 0,
+    "yabanci_uyruklu": 17
+  },
+  "ovr_summary": {
+    "average": 64.7,
+    "top_players": [
+      {
+        "name": "Andy Pelmard",
+        "ovr": 71,
+        "position": "Sol Bek"
+      },
+      {
+        "name": "Junior Sambia",
+        "ovr": 70,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Yoann Salmier",
+        "ovr": 70,
+        "position": "Stoper"
+      },
+      {
+        "name": "Maïdine Douane",
+        "ovr": 69,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Théo Guivarch",
+        "ovr": 68,
+        "position": "Kaleci"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 64.9,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Joan Raynaud",
+        "ovr": 57,
+        "potential": 63,
+        "growth": 6
+      }
+    ]
+  },
+  "budget_million_eur": 12,
+  "loaned_out_players": [],
+  "source_url": "https://fr.wikipedia.org/wiki/Clermont_Foot_63",
+  "player_ids": [
+    16273685,
+    17213798,
+    975485,
+    12902108,
+    915830,
+    9956347,
+    15815235,
+    10874757,
+    17359842,
+    947692,
+    924022,
+    3380015,
+    12037122,
+    17565990,
+    974152,
+    989971,
+    971212,
+    10060427,
+    938179,
+    944879,
+    15673726,
+    956678,
+    7306496,
+    968798,
+    17579664,
+    16716518,
+    17579166,
+    938124,
+    990167,
+    919565,
+    981253
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "736459-clermont-foot-63"
+}

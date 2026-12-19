@@ -1,0 +1,191 @@
+{
+  "id": 15411741,
+  "transfermarkt_id": null,
+  "name": "Antoine Joujou",
+  "slug": "antoine-joujou",
+  "jersey_number": 7,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "12.03.2003",
+  "birth_date_iso": "2003-03-12",
+  "age": null,
+  "height_cm": 189,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "FC Nantes",
+  "joined": null,
+  "joined_from": "Parma Calcio 1913",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1090000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p274442.png?padding=0.7",
+  "photo_file": "players/15411741-antoine-joujou/photo.webp",
+  "photo_path": "teams/778079-fc-nantes/players/15411741-antoine-joujou/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Antoine_Joujou",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 56,
+      "ara_pas": 69,
+      "sut": 69,
+      "bitiricilik": 68,
+      "kafa_vurusu": 56,
+      "vole": 61,
+      "dripling": 75,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 70,
+      "top_kapma": 25,
+      "markaj": 25,
+      "ortalar": 68,
+      "duran_top": 40,
+      "korner": 63,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 68,
+      "patlayici_guc": 72,
+      "dayaniklilik": 46,
+      "guc": 62,
+      "ziplama": 64,
+      "ceviklik": 65,
+      "denge": 63,
+      "reaksiyon": 68,
+      "esneklik": 64,
+      "koordinasyon": 68,
+      "hava_topu_gucu": 63,
+      "toparlanma": 46,
+      "sprint_dayanikliligi": 46,
+      "mucadele_gucu": 53,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "oyun_gorusu": 68,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 44,
+      "liderlik": 53,
+      "calisma_azmi": 46,
+      "cesaret": 60,
+      "takim_oyunu": 69,
+      "tutarlilik": 68,
+      "saha_okuma": 45,
+      "kararlilik": 68,
+      "bos_alan_bulma": 64,
+      "baski_yonetimi": 68,
+      "caliskanlik": 46,
+      "onsezi": 70
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 66,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 55,
+    "uyum": 73,
+    "baski_direnci": 68,
+    "sadakat": 48,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15411741-antoine-joujou"
+}

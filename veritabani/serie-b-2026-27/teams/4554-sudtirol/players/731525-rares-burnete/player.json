@@ -1,0 +1,100 @@
+{
+  "id": 731525,
+  "transfermarkt_id": 731525,
+  "name": "Rareș Burnete",
+  "slug": "rares-burnete",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "31.01.2004",
+  "birth_date_iso": "2004-01-31",
+  "age": 22,
+  "height_cm": 185,
+  "nationality": "Romanya",
+  "nationalities": [
+    "Romanya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "US Lecce",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/731525-rares-burnete/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/731525-rares-burnete/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 59,
+      "uzun_pas": 63,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 66,
+      "dripling": 64,
+      "calim": 61,
+      "sut": 74,
+      "bitiricilik": 71,
+      "ortalar": 53,
+      "kafa_vurusu": 65,
+      "top_kapma": 55,
+      "markaj": 54,
+      "duran_top": 57,
+      "korner": 57,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 60,
+      "dayaniklilik": 69,
+      "guc": 73,
+      "mucadele_gucu": 58,
+      "denge": 71,
+      "esneklik": 69,
+      "ceviklik": 61,
+      "ziplama": 70,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 61,
+      "oyun_gorusu": 63,
+      "karar_alma": 74,
+      "kararlilik": 71,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 67,
+      "liderlik": 63,
+      "caliskanlik": 75,
+      "agresiflik": 53,
+      "cesaret": 59,
+      "onsezi": 63,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 61
+    }
+  }
+}

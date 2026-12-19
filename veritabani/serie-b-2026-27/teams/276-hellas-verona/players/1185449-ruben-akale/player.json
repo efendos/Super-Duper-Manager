@@ -1,0 +1,98 @@
+{
+  "id": 1185449,
+  "transfermarkt_id": 1185449,
+  "name": "Ruben Akalé",
+  "slug": "ruben-akale",
+  "jersey_number": 38,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "28.05.2007",
+  "birth_date_iso": "2007-05-28",
+  "age": 19,
+  "height_cm": 186,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/1185449-ruben-akale/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/1185449-ruben-akale/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 56,
+      "uzun_pas": 64,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 59,
+      "dripling": 63,
+      "calim": 60,
+      "sut": 72,
+      "bitiricilik": 71,
+      "ortalar": 46,
+      "kafa_vurusu": 68,
+      "top_kapma": 44,
+      "markaj": 49,
+      "duran_top": 54,
+      "korner": 50,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 66,
+      "dayaniklilik": 62,
+      "guc": 69,
+      "mucadele_gucu": 63,
+      "denge": 59,
+      "esneklik": 55,
+      "ceviklik": 66,
+      "ziplama": 66,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 56,
+      "oyun_gorusu": 52,
+      "karar_alma": 63,
+      "kararlilik": 63,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 57,
+      "liderlik": 62,
+      "caliskanlik": 66,
+      "agresiflik": 49,
+      "cesaret": 55,
+      "onsezi": 59,
+      "takim_oyunu": 57,
+      "baski_yonetimi": 62
+    }
+  }
+}

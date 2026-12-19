@@ -1,0 +1,191 @@
+{
+  "id": 17557668,
+  "transfermarkt_id": null,
+  "name": "Stanislas Kielt",
+  "slug": "stanislas-kielt",
+  "jersey_number": 18,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "27.11.2001",
+  "birth_date_iso": "2001-11-27",
+  "age": 25,
+  "height_cm": 184,
+  "birthplace": "FRA",
+  "nationality": "FRA",
+  "nationalities": [
+    "FRA"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "EA Guingamp",
+  "joined": null,
+  "joined_from": "US Concarneau",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p80884.png?padding=0.7",
+  "photo_file": "players/17557668-stanislas-kielt/photo.webp",
+  "photo_path": "teams/721361-ea-guingamp/players/17557668-stanislas-kielt/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Stanislas_Kielt",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 60,
+      "ara_pas": 56,
+      "sut": 64,
+      "bitiricilik": 70,
+      "kafa_vurusu": 64,
+      "vole": 45,
+      "dripling": 68,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 68,
+      "top_kapma": 25,
+      "markaj": 25,
+      "ortalar": 38,
+      "duran_top": 38,
+      "korner": 39,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 68,
+      "patlayici_guc": 70,
+      "dayaniklilik": 55,
+      "guc": 68,
+      "ziplama": 71,
+      "ceviklik": 67,
+      "denge": 64,
+      "reaksiyon": 58,
+      "esneklik": 66,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 70,
+      "toparlanma": 55,
+      "sprint_dayanikliligi": 55,
+      "mucadele_gucu": 64,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 64
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 46,
+      "karar_alma": 61,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 61,
+      "agresiflik": 60,
+      "liderlik": 58,
+      "calisma_azmi": 55,
+      "cesaret": 64,
+      "takim_oyunu": 56,
+      "tutarlilik": 61,
+      "saha_okuma": 32,
+      "kararlilik": 58,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 61,
+      "caliskanlik": 55,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 64 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 61,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 72,
+    "baski_direnci": 60,
+    "sadakat": 42,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17557668-stanislas-kielt"
+}

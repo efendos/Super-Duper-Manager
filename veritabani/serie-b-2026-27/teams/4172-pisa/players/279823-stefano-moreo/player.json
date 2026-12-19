@@ -1,0 +1,98 @@
+{
+  "id": 279823,
+  "transfermarkt_id": 279823,
+  "name": "Stefano Moreo",
+  "slug": "stefano-moreo",
+  "jersey_number": 32,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "30.06.1993",
+  "birth_date_iso": "1993-06-30",
+  "age": 33,
+  "height_cm": 191,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/279823-stefano-moreo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/279823-stefano-moreo/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 64,
+      "uzun_pas": 65,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 75,
+      "dripling": 81,
+      "calim": 63,
+      "sut": 82,
+      "bitiricilik": 77,
+      "ortalar": 63,
+      "kafa_vurusu": 71,
+      "top_kapma": 64,
+      "markaj": 50,
+      "duran_top": 64,
+      "korner": 62,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 73,
+      "dayaniklilik": 74,
+      "guc": 77,
+      "mucadele_gucu": 66,
+      "denge": 69,
+      "esneklik": 73,
+      "ceviklik": 63,
+      "ziplama": 74,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 69,
+      "oyun_gorusu": 70,
+      "karar_alma": 71,
+      "kararlilik": 71,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 66,
+      "liderlik": 59,
+      "caliskanlik": 80,
+      "agresiflik": 59,
+      "cesaret": 69,
+      "onsezi": 71,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 78
+    }
+  }
+}

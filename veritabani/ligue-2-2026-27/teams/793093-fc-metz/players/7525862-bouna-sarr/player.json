@@ -1,0 +1,183 @@
+{
+  "id": 7525862,
+  "transfermarkt_id": null,
+  "name": "Bouna Sarr",
+  "slug": "bouna-sarr",
+  "jersey_number": 70,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "31.01.1992",
+  "birth_date_iso": "1992-01-31",
+  "age": 34,
+  "height_cm": 177,
+  "birthplace": "Senegal",
+  "nationality": "Senegal",
+  "nationalities": [
+    "Senegal"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "FC Metz",
+  "joined": null,
+  "joined_from": "Bayern Munich",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1110000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p204472.png?padding=0.7",
+  "photo_file": "players/7525862-bouna-sarr/photo.webp",
+  "photo_path": "teams/793093-fc-metz/players/7525862-bouna-sarr/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Bouna_Sarr",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 77,
+      "uzun_pas": 65,
+      "ara_pas": 74,
+      "sut": 70,
+      "bitiricilik": 64,
+      "kafa_vurusu": 66,
+      "vole": 59,
+      "dripling": 76,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 74,
+      "calim": 72,
+      "top_kapma": 67,
+      "markaj": 65,
+      "ortalar": 77,
+      "duran_top": 45,
+      "korner": 73,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 67,
+      "patlayici_guc": 62,
+      "dayaniklilik": 55,
+      "guc": 63,
+      "ziplama": 70,
+      "ceviklik": 68,
+      "denge": 75,
+      "reaksiyon": 70,
+      "esneklik": 72,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 66,
+      "toparlanma": 55,
+      "sprint_dayanikliligi": 55,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 75
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "oyun_gorusu": 71,
+      "karar_alma": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 70,
+      "agresiflik": 75,
+      "liderlik": 66,
+      "calisma_azmi": 55,
+      "cesaret": 57,
+      "takim_oyunu": 74,
+      "tutarlilik": 70,
+      "saha_okuma": 68,
+      "kararlilik": 70,
+      "bos_alan_bulma": 68,
+      "baski_yonetimi": 70,
+      "caliskanlik": 55,
+      "onsezi": 72
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 64,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 59,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 65,
+    "uyum": 72,
+    "baski_direnci": 46,
+    "sadakat": 46,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "7525862-bouna-sarr"
+}

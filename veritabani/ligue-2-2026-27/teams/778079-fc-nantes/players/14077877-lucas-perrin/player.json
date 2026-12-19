@@ -1,0 +1,188 @@
+{
+  "id": 14077877,
+  "transfermarkt_id": null,
+  "name": "Lucas Perrin",
+  "slug": "lucas-perrin",
+  "jersey_number": 5,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "19.11.1998",
+  "birth_date_iso": "1998-11-19",
+  "age": null,
+  "height_cm": 187,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Nantes",
+  "joined": null,
+  "joined_from": "Sporting Gijón",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1580000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p243449.png?padding=0.7",
+  "photo_file": "players/14077877-lucas-perrin/photo.webp",
+  "photo_path": "teams/778079-fc-nantes/players/14077877-lucas-perrin/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Lucas_Perrin",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 72,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 63,
+      "uzun_pas": 60,
+      "ara_pas": 54,
+      "sut": 46,
+      "bitiricilik": 30,
+      "kafa_vurusu": 74,
+      "vole": 25,
+      "dripling": 59,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 61,
+      "calim": 47,
+      "top_kapma": 73,
+      "markaj": 70,
+      "ortalar": 44,
+      "duran_top": 32,
+      "korner": 44,
+      "penalti": 48
+    },
+    "fiziksel": {
+      "hiz": 35,
+      "hizlanma": 37,
+      "patlayici_guc": 36,
+      "dayaniklilik": 77,
+      "guc": 84,
+      "ziplama": 75,
+      "ceviklik": 35,
+      "denge": 42,
+      "reaksiyon": 73,
+      "esneklik": 38,
+      "koordinasyon": 45,
+      "hava_topu_gucu": 80,
+      "toparlanma": 77,
+      "sprint_dayanikliligi": 77,
+      "mucadele_gucu": 77,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 42
+    },
+    "mental": {
+      "pozisyon_alma": 25,
+      "oyun_gorusu": 45,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 70,
+      "liderlik": 78,
+      "calisma_azmi": 77,
+      "cesaret": 66,
+      "takim_oyunu": 54,
+      "tutarlilik": 65,
+      "saha_okuma": 58,
+      "kararlilik": 73,
+      "bos_alan_bulma": 51,
+      "baski_yonetimi": 65,
+      "caliskanlik": 77,
+      "onsezi": 49
+    },
+    "meta": {
+      "analist_duzeltmesi": "kaptan: liderlik +14 (analist paketi)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 72,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 64,
+    "uyum": 68,
+    "baski_direnci": 64,
+    "sadakat": 80,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14077877-lucas-perrin"
+}

@@ -1,0 +1,196 @@
+{
+  "id": 6145791,
+  "transfermarkt_id": null,
+  "name": "Lucas Digne",
+  "slug": "lucas-digne",
+  "jersey_number": 12,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "20.07.1993",
+  "birth_date_iso": "1993-07-20",
+  "age": 33,
+  "height_cm": 178,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Paris Saint-Germain FC",
+  "joined": null,
+  "joined_from": "Aston Villa",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 12550000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p200458.png?padding=0.7",
+  "photo_file": "players/6145791-lucas-digne/photo.webp",
+  "photo_path": "teams/583-paris-saint-germain/players/6145791-lucas-digne/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Lucas_Digne",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 81,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 80,
+      "uzun_pas": 74,
+      "ara_pas": 78,
+      "sut": 71,
+      "bitiricilik": 61,
+      "kafa_vurusu": 75,
+      "vole": 69,
+      "dripling": 77,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 78,
+      "calim": 73,
+      "top_kapma": 80,
+      "markaj": 79,
+      "ortalar": 87,
+      "duran_top": 84,
+      "korner": 85,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 66,
+      "patlayici_guc": 67,
+      "dayaniklilik": 79,
+      "guc": 70,
+      "ziplama": 76,
+      "ceviklik": 69,
+      "denge": 76,
+      "reaksiyon": 82,
+      "esneklik": 73,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 73,
+      "toparlanma": 79,
+      "sprint_dayanikliligi": 79,
+      "mucadele_gucu": 73,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 76
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "oyun_gorusu": 76,
+      "karar_alma": 80,
+      "konsantrasyon": 80,
+      "sogukkanlilik": 80,
+      "agresiflik": 77,
+      "liderlik": 65,
+      "calisma_azmi": 79,
+      "cesaret": 61,
+      "takim_oyunu": 78,
+      "tutarlilik": 80,
+      "saha_okuma": 77,
+      "kararlilik": 82,
+      "bos_alan_bulma": 79,
+      "baski_yonetimi": 80,
+      "caliskanlik": 79,
+      "onsezi": 77
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 80 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 81,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Fırçalı Orta",
+        "ea_playstyle": "Whipped Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Uzun Taç",
+        "ea_playstyle": "Long Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 76,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 76,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 83,
+    "uyum": 67,
+    "baski_direnci": 70,
+    "sadakat": 50,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "6145791-lucas-digne"
+}

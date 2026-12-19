@@ -1,0 +1,98 @@
+{
+  "id": 395512,
+  "transfermarkt_id": 395512,
+  "name": "Antoine Bernede",
+  "slug": "antoine-bernede",
+  "jersey_number": 24,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "26.05.1999",
+  "birth_date_iso": "1999-05-26",
+  "age": 27,
+  "height_cm": 178,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/395512-antoine-bernede/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/395512-antoine-bernede/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 80,
+      "ara_pas": 81,
+      "uzun_pas": 64,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 72,
+      "dripling": 62,
+      "calim": 67,
+      "sut": 68,
+      "bitiricilik": 62,
+      "ortalar": 68,
+      "kafa_vurusu": 67,
+      "top_kapma": 56,
+      "markaj": 63,
+      "duran_top": 72,
+      "korner": 69,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 67,
+      "dayaniklilik": 77,
+      "guc": 63,
+      "mucadele_gucu": 64,
+      "denge": 76,
+      "esneklik": 68,
+      "ceviklik": 73,
+      "ziplama": 63,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 81,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 77,
+      "oyun_gorusu": 71,
+      "karar_alma": 72,
+      "kararlilik": 78,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 79,
+      "liderlik": 71,
+      "caliskanlik": 68,
+      "agresiflik": 69,
+      "cesaret": 77,
+      "onsezi": 75,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 76
+    }
+  }
+}

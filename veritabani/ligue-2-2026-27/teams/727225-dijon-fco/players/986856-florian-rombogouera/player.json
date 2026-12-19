@@ -1,0 +1,192 @@
+{
+  "id": 986856,
+  "transfermarkt_id": null,
+  "name": "Florian Rombogouera",
+  "slug": "florian-rombogouera",
+  "jersey_number": 33,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "20.02.2006",
+  "birth_date_iso": "2006-02-20",
+  "age": 20,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Dijon FCO",
+  "joined": null,
+  "joined_from": "ESTAC Troyes",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 100000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 60,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 59,
+      "uzun_pas": 49,
+      "ara_pas": 59,
+      "sut": 55,
+      "bitiricilik": 55,
+      "kafa_vurusu": 39,
+      "vole": 42,
+      "dripling": 65,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 58,
+      "calim": 65,
+      "top_kapma": 28,
+      "markaj": 25,
+      "ortalar": 56,
+      "duran_top": 38,
+      "korner": 49,
+      "penalti": 51
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 75,
+      "patlayici_guc": 71,
+      "dayaniklilik": 47,
+      "guc": 58,
+      "ziplama": 55,
+      "ceviklik": 66,
+      "denge": 69,
+      "reaksiyon": 53,
+      "esneklik": 67,
+      "koordinasyon": 67,
+      "hava_topu_gucu": 57,
+      "toparlanma": 47,
+      "sprint_dayanikliligi": 47,
+      "mucadele_gucu": 45,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 69
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 60,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 31,
+      "liderlik": 51,
+      "calisma_azmi": 47,
+      "cesaret": 62,
+      "takim_oyunu": 59,
+      "tutarlilik": 65,
+      "saha_okuma": 42,
+      "kararlilik": 53,
+      "bos_alan_bulma": 54,
+      "baski_yonetimi": 65,
+      "caliskanlik": 47,
+      "onsezi": 56
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 57 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 60,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 54,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 53,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 52,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 52,
+    "baski_direnci": 55,
+    "sadakat": 45,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "986856-florian-rombogouera"
+}

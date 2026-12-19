@@ -1,0 +1,98 @@
+{
+  "id": 164534,
+  "transfermarkt_id": 164534,
+  "name": "Francesco Forte",
+  "slug": "francesco-forte",
+  "jersey_number": 32,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "01.05.1993",
+  "birth_date_iso": "1993-05-01",
+  "age": 33,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 175000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/164534-francesco-forte/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/164534-francesco-forte/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 55,
+      "ara_pas": 52,
+      "uzun_pas": 64,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 64,
+      "dripling": 72,
+      "calim": 52,
+      "sut": 65,
+      "bitiricilik": 71,
+      "ortalar": 48,
+      "kafa_vurusu": 71,
+      "top_kapma": 48,
+      "markaj": 43,
+      "duran_top": 61,
+      "korner": 53,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 59,
+      "dayaniklilik": 56,
+      "guc": 71,
+      "mucadele_gucu": 64,
+      "denge": 68,
+      "esneklik": 56,
+      "ceviklik": 58,
+      "ziplama": 67,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 56,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 55,
+      "saha_okuma": 61,
+      "oyun_gorusu": 56,
+      "karar_alma": 63,
+      "kararlilik": 66,
+      "konsantrasyon": 54,
+      "sogukkanlilik": 68,
+      "liderlik": 52,
+      "caliskanlik": 65,
+      "agresiflik": 62,
+      "cesaret": 66,
+      "onsezi": 56,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 64
+    }
+  }
+}

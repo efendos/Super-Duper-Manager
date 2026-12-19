@@ -1,0 +1,196 @@
+{
+  "id": 964022,
+  "transfermarkt_id": null,
+  "name": "Bram Lagae",
+  "slug": "bram-lagae",
+  "jersey_number": 4,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": null,
+  "birthplace": "Belçika",
+  "nationality": "Belçika",
+  "nationalities": [
+    "Belçika"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "USL Dunkerque",
+  "joined": null,
+  "joined_from": "KAA La Gantoise",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p277180.png?padding=0.7",
+  "photo_file": "players/964022-bram-lagae/photo.webp",
+  "photo_path": "teams/703598-usl-dunkerque/players/964022-bram-lagae/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 61,
+      "uzun_pas": 60,
+      "ara_pas": 50,
+      "sut": 40,
+      "bitiricilik": 33,
+      "kafa_vurusu": 61,
+      "vole": 31,
+      "dripling": 50,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "calim": 60,
+      "top_kapma": 68,
+      "markaj": 67,
+      "ortalar": 43,
+      "duran_top": 32,
+      "korner": 36,
+      "penalti": 34
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 68,
+      "patlayici_guc": 70,
+      "dayaniklilik": 69,
+      "guc": 73,
+      "ziplama": 73,
+      "ceviklik": 69,
+      "denge": 63,
+      "reaksiyon": 54,
+      "esneklik": 66,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 73,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 26,
+      "oyun_gorusu": 39,
+      "karar_alma": 48,
+      "konsantrasyon": 48,
+      "sogukkanlilik": 48,
+      "agresiflik": 64,
+      "liderlik": 59,
+      "calisma_azmi": 69,
+      "cesaret": 63,
+      "takim_oyunu": 50,
+      "tutarlilik": 48,
+      "saha_okuma": 53,
+      "kararlilik": 54,
+      "bos_alan_bulma": 63,
+      "baski_yonetimi": 48,
+      "caliskanlik": 69,
+      "onsezi": 40
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 64 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Uzun Taç",
+        "ea_playstyle": "Long Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 63,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 58,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 60,
+    "uyum": 72,
+    "baski_direnci": 45,
+    "sadakat": 63,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "964022-bram-lagae"
+}

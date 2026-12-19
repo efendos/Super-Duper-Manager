@@ -1,0 +1,76 @@
+{
+  "id": 504825,
+  "transfermarkt_id": 504825,
+  "name": "Gian Marco Crespi",
+  "slug": "gian-marco-crespi",
+  "jersey_number": 45,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "28.06.2001",
+  "birth_date_iso": "2001-06-28",
+  "age": 25,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/504825-gian-marco-crespi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/504825-gian-marco-crespi/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 87,
+      "top_tutma": 80,
+      "refleks_kurtaris": 84,
+      "cizgi_kurtarisi": 84,
+      "ortalar_hakimiyeti": 71,
+      "pas": 65,
+      "top_kontrolu": 65,
+      "uzun_pas": 75
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "dayaniklilik": 78,
+      "guc": 76,
+      "mucadele_gucu": 73,
+      "esneklik": 76,
+      "ceviklik": 73,
+      "ziplama": 82,
+      "hava_topu_gucu": 73
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "konsantrasyon": 73,
+      "karar_alma": 74,
+      "sogukkanlilik": 86,
+      "liderlik": 66,
+      "cesaret": 63
+    }
+  }
+}

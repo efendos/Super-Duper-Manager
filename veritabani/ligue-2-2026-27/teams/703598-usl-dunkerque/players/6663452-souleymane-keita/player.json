@@ -1,0 +1,191 @@
+{
+  "id": 6663452,
+  "transfermarkt_id": null,
+  "name": "Souleymane Keita",
+  "slug": "souleymane-keita",
+  "jersey_number": 19,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "23.12.2005",
+  "birth_date_iso": "2005-12-23",
+  "age": 20,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "USL Dunkerque",
+  "joined": null,
+  "joined_from": "US Boulogne",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p80066.png?padding=0.7",
+  "photo_file": "players/6663452-souleymane-keita/photo.webp",
+  "photo_path": "teams/703598-usl-dunkerque/players/6663452-souleymane-keita/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Souleymane_Keita",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 63,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 59,
+      "uzun_pas": 47,
+      "ara_pas": 57,
+      "sut": 59,
+      "bitiricilik": 61,
+      "kafa_vurusu": 55,
+      "vole": 44,
+      "dripling": 67,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "calim": 74,
+      "top_kapma": 35,
+      "markaj": 29,
+      "ortalar": 56,
+      "duran_top": 47,
+      "korner": 55,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 85,
+      "hizlanma": 79,
+      "patlayici_guc": 82,
+      "dayaniklilik": 44,
+      "guc": 73,
+      "ziplama": 74,
+      "ceviklik": 81,
+      "denge": 71,
+      "reaksiyon": 57,
+      "esneklik": 76,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 73,
+      "toparlanma": 44,
+      "sprint_dayanikliligi": 44,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 55,
+      "oyun_gorusu": 56,
+      "karar_alma": 59,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "agresiflik": 45,
+      "liderlik": 55,
+      "calisma_azmi": 44,
+      "cesaret": 63,
+      "takim_oyunu": 57,
+      "tutarlilik": 59,
+      "saha_okuma": 43,
+      "kararlilik": 57,
+      "bos_alan_bulma": 57,
+      "baski_yonetimi": 59,
+      "caliskanlik": 44,
+      "onsezi": 56
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 60 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 63,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 57,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 58,
+    "uyum": 56,
+    "baski_direnci": 57,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "6663452-souleymane-keita"
+}

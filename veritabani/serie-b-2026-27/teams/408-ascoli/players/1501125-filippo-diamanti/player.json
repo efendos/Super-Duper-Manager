@@ -1,0 +1,98 @@
+{
+  "id": 1501125,
+  "transfermarkt_id": 1501125,
+  "name": "Filippo Diamanti",
+  "slug": "filippo-diamanti",
+  "jersey_number": 17,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "22.06.2009",
+  "birth_date_iso": "2009-06-22",
+  "age": 17,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1501125-filippo-diamanti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/1501125-filippo-diamanti/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 56,
+      "uzun_pas": 57,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 58,
+      "dripling": 50,
+      "calim": 45,
+      "sut": 49,
+      "bitiricilik": 41,
+      "ortalar": 47,
+      "kafa_vurusu": 61,
+      "top_kapma": 68,
+      "markaj": 62,
+      "duran_top": 58,
+      "korner": 58,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 56,
+      "dayaniklilik": 62,
+      "guc": 63,
+      "mucadele_gucu": 61,
+      "denge": 62,
+      "esneklik": 53,
+      "ceviklik": 59,
+      "ziplama": 63,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 54,
+      "patlayici_guc": 55,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 59
+    },
+    "mental": {
+      "pozisyon_alma": 56,
+      "saha_okuma": 55,
+      "oyun_gorusu": 52,
+      "karar_alma": 62,
+      "kararlilik": 62,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 59,
+      "liderlik": 50,
+      "caliskanlik": 57,
+      "agresiflik": 60,
+      "cesaret": 55,
+      "onsezi": 59,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 67
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": 392881,
+  "transfermarkt_id": 392881,
+  "name": "Antonio Candela",
+  "slug": "antonio-candela",
+  "jersey_number": 27,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "27.04.2000",
+  "birth_date_iso": "2000-04-27",
+  "age": 26,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Spezia Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/392881-antonio-candela/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/392881-antonio-candela/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 62,
+      "uzun_pas": 59,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 64,
+      "dripling": 72,
+      "calim": 72,
+      "sut": 59,
+      "bitiricilik": 54,
+      "ortalar": 67,
+      "kafa_vurusu": 65,
+      "top_kapma": 79,
+      "markaj": 69,
+      "duran_top": 67,
+      "korner": 67,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 71,
+      "dayaniklilik": 71,
+      "guc": 56,
+      "mucadele_gucu": 72,
+      "denge": 69,
+      "esneklik": 73,
+      "ceviklik": 65,
+      "ziplama": 63,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 57,
+      "oyun_gorusu": 68,
+      "karar_alma": 60,
+      "kararlilik": 71,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 64,
+      "liderlik": 59,
+      "caliskanlik": 72,
+      "agresiflik": 71,
+      "cesaret": 61,
+      "onsezi": 70,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 63
+    }
+  }
+}

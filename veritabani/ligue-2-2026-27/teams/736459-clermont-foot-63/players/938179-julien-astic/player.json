@@ -1,0 +1,194 @@
+{
+  "id": 938179,
+  "transfermarkt_id": null,
+  "name": "Julien Astic",
+  "slug": "julien-astic",
+  "jersey_number": 13,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "20.03.2005",
+  "birth_date_iso": "2005-03-20",
+  "age": 21,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Clermont Foot 63",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 64,
+      "ara_pas": 65,
+      "sut": 43,
+      "bitiricilik": 35,
+      "kafa_vurusu": 54,
+      "vole": 30,
+      "dripling": 55,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 60,
+      "calim": 55,
+      "top_kapma": 65,
+      "markaj": 61,
+      "ortalar": 42,
+      "duran_top": 38,
+      "korner": 41,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 48,
+      "hizlanma": 56,
+      "patlayici_guc": 52,
+      "dayaniklilik": 66,
+      "guc": 55,
+      "ziplama": 53,
+      "ceviklik": 54,
+      "denge": 63,
+      "reaksiyon": 51,
+      "esneklik": 59,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 54,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 57,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 35,
+      "oyun_gorusu": 64,
+      "karar_alma": 51,
+      "konsantrasyon": 51,
+      "sogukkanlilik": 51,
+      "agresiflik": 60,
+      "liderlik": 53,
+      "calisma_azmi": 66,
+      "cesaret": 62,
+      "takim_oyunu": 65,
+      "tutarlilik": 51,
+      "saha_okuma": 63,
+      "kararlilik": 51,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 51,
+      "caliskanlik": 66,
+      "onsezi": 43
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 59 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 54,
+    "uyum": 73,
+    "baski_direnci": 60,
+    "sadakat": 74,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "938179-julien-astic"
+}

@@ -1,0 +1,100 @@
+{
+  "id": 1204163,
+  "transfermarkt_id": 1204163,
+  "name": "Andréa Le Borgne",
+  "slug": "andrea-le-borgne",
+  "jersey_number": 17,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "27.07.2006",
+  "birth_date_iso": "2006-07-27",
+  "age": 20,
+  "height_cm": 189,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Como 1907",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/1204163-andrea-le-borgne/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/1204163-andrea-le-borgne/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 77,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 76,
+      "uzun_pas": 77,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 78,
+      "dripling": 66,
+      "calim": 60,
+      "sut": 60,
+      "bitiricilik": 66,
+      "ortalar": 64,
+      "kafa_vurusu": 62,
+      "top_kapma": 88,
+      "markaj": 84,
+      "duran_top": 68,
+      "korner": 74,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 80,
+      "dayaniklilik": 72,
+      "guc": 85,
+      "mucadele_gucu": 73,
+      "denge": 73,
+      "esneklik": 79,
+      "ceviklik": 67,
+      "ziplama": 72,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 77,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 81
+    },
+    "mental": {
+      "pozisyon_alma": 81,
+      "saha_okuma": 73,
+      "oyun_gorusu": 63,
+      "karar_alma": 67,
+      "kararlilik": 73,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 73,
+      "liderlik": 66,
+      "caliskanlik": 75,
+      "agresiflik": 76,
+      "cesaret": 79,
+      "onsezi": 78,
+      "takim_oyunu": 82,
+      "baski_yonetimi": 71
+    }
+  }
+}

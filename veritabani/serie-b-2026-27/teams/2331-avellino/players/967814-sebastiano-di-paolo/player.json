@@ -1,0 +1,100 @@
+{
+  "id": 967814,
+  "transfermarkt_id": 967814,
+  "name": "Sebastiano Di Paolo",
+  "slug": "sebastiano-di-paolo",
+  "jersey_number": 77,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "09.10.2006",
+  "birth_date_iso": "2006-10-09",
+  "age": 20,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Cagliari Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/967814-sebastiano-di-paolo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/967814-sebastiano-di-paolo/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 63,
+      "uzun_pas": 55,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 70,
+      "dripling": 71,
+      "calim": 72,
+      "sut": 63,
+      "bitiricilik": 63,
+      "ortalar": 63,
+      "kafa_vurusu": 62,
+      "top_kapma": 45,
+      "markaj": 51,
+      "duran_top": 56,
+      "korner": 52,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 69,
+      "dayaniklilik": 68,
+      "guc": 54,
+      "mucadele_gucu": 55,
+      "denge": 63,
+      "esneklik": 70,
+      "ceviklik": 62,
+      "ziplama": 60,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 59,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 67,
+      "oyun_gorusu": 56,
+      "karar_alma": 61,
+      "kararlilik": 71,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 62,
+      "liderlik": 59,
+      "caliskanlik": 67,
+      "agresiflik": 57,
+      "cesaret": 62,
+      "onsezi": 64,
+      "takim_oyunu": 59,
+      "baski_yonetimi": 63
+    }
+  }
+}

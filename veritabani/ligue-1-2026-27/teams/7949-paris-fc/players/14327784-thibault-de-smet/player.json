@@ -1,0 +1,190 @@
+{
+  "id": 14327784,
+  "transfermarkt_id": null,
+  "name": "Thibault De Smet",
+  "slug": "thibault-de-smet",
+  "jersey_number": 28,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "05.06.1998",
+  "birth_date_iso": "1998-06-05",
+  "age": 28,
+  "height_cm": 183,
+  "birthplace": "Belçika",
+  "nationality": "Belçika",
+  "nationalities": [
+    "Belçika"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Paris FC",
+  "joined": null,
+  "joined_from": "Stade de Reims",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1990000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p237331.png?padding=0.7",
+  "photo_file": "players/14327784-thibault-de-smet/photo.webp",
+  "photo_path": "teams/7949-paris-fc/players/14327784-thibault-de-smet/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Thibault_De_Smet",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 64,
+      "ara_pas": 64,
+      "sut": 59,
+      "bitiricilik": 48,
+      "kafa_vurusu": 71,
+      "vole": 28,
+      "dripling": 65,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 73,
+      "calim": 64,
+      "top_kapma": 73,
+      "markaj": 64,
+      "ortalar": 74,
+      "duran_top": 35,
+      "korner": 68,
+      "penalti": 39
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 65,
+      "patlayici_guc": 66,
+      "dayaniklilik": 76,
+      "guc": 70,
+      "ziplama": 73,
+      "ceviklik": 63,
+      "denge": 71,
+      "reaksiyon": 69,
+      "esneklik": 67,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 72,
+      "toparlanma": 76,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 72,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 57,
+      "oyun_gorusu": 55,
+      "karar_alma": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 75,
+      "liderlik": 60,
+      "calisma_azmi": 76,
+      "cesaret": 58,
+      "takim_oyunu": 64,
+      "tutarlilik": 67,
+      "saha_okuma": 60,
+      "kararlilik": 69,
+      "bos_alan_bulma": 69,
+      "baski_yonetimi": 67,
+      "caliskanlik": 76,
+      "onsezi": 63
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kaba Kuvvet",
+        "ea_playstyle": "Bruiser",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 71,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 69,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 78,
+    "uyum": 72,
+    "baski_direnci": 56,
+    "sadakat": 57,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14327784-thibault-de-smet"
+}

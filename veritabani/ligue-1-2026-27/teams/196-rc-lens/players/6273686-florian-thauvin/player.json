@@ -1,0 +1,226 @@
+{
+  "id": 6273686,
+  "transfermarkt_id": null,
+  "name": "Florian Thauvin",
+  "slug": "florian-thauvin",
+  "jersey_number": 10,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "26.01.1993",
+  "birth_date_iso": "1993-01-26",
+  "age": 33,
+  "height_cm": 181,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Racing Club de Lens",
+  "joined": null,
+  "joined_from": "Udinese Calcio",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 19440000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p204970.png?padding=0.7",
+  "photo_file": "players/6273686-florian-thauvin/photo.webp",
+  "photo_path": "teams/196-rc-lens/players/6273686-florian-thauvin/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Florian_Thauvin",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 83,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 86,
+      "uzun_pas": 80,
+      "ara_pas": 87,
+      "sut": 80,
+      "bitiricilik": 78,
+      "kafa_vurusu": 69,
+      "vole": 77,
+      "dripling": 85,
+      "top_kontrolu": 87,
+      "ilk_dokunus": 87,
+      "calim": 82,
+      "top_kapma": 43,
+      "markaj": 44,
+      "ortalar": 85,
+      "duran_top": 75,
+      "korner": 85,
+      "penalti": 79
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 71,
+      "patlayici_guc": 71,
+      "dayaniklilik": 85,
+      "guc": 63,
+      "ziplama": 72,
+      "ceviklik": 79,
+      "denge": 76,
+      "reaksiyon": 84,
+      "esneklik": 77,
+      "koordinasyon": 80,
+      "hava_topu_gucu": 67,
+      "toparlanma": 85,
+      "sprint_dayanikliligi": 85,
+      "mucadele_gucu": 63,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 76
+    },
+    "mental": {
+      "pozisyon_alma": 83,
+      "oyun_gorusu": 87,
+      "karar_alma": 83,
+      "konsantrasyon": 83,
+      "sogukkanlilik": 83,
+      "agresiflik": 62,
+      "liderlik": 69,
+      "calisma_azmi": 85,
+      "cesaret": 55,
+      "takim_oyunu": 87,
+      "tutarlilik": 83,
+      "saha_okuma": 65,
+      "kararlilik": 84,
+      "bos_alan_bulma": 82,
+      "baski_yonetimi": 83,
+      "caliskanlik": 85,
+      "onsezi": 83
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 82 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 83,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Duran Top Ustası",
+        "ea_playstyle": "Dead Ball",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Fırçalı Orta",
+        "ea_playstyle": "Whipped Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yaratıcı",
+        "ea_playstyle": "Inventive",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 82,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 80,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 67,
+    "baski_direnci": 43,
+    "sadakat": 70,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "6273686-florian-thauvin"
+}

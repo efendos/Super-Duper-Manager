@@ -1,0 +1,100 @@
+{
+  "id": 704680,
+  "transfermarkt_id": 704680,
+  "name": "Antonio Fiori",
+  "slug": "antonio-fiori",
+  "jersey_number": 80,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "21.02.2003",
+  "birth_date_iso": "2003-02-21",
+  "age": 23,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Mantova 1911",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/704680-antonio-fiori/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/704680-antonio-fiori/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 60,
+      "uzun_pas": 68,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 64,
+      "dripling": 76,
+      "calim": 75,
+      "sut": 72,
+      "bitiricilik": 66,
+      "ortalar": 72,
+      "kafa_vurusu": 60,
+      "top_kapma": 46,
+      "markaj": 50,
+      "duran_top": 64,
+      "korner": 58,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 75,
+      "dayaniklilik": 62,
+      "guc": 63,
+      "mucadele_gucu": 57,
+      "denge": 60,
+      "esneklik": 70,
+      "ceviklik": 72,
+      "ziplama": 69,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 59,
+      "oyun_gorusu": 64,
+      "karar_alma": 72,
+      "kararlilik": 66,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 70,
+      "liderlik": 66,
+      "caliskanlik": 67,
+      "agresiflik": 57,
+      "cesaret": 67,
+      "onsezi": 64,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 69
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 297444,
+  "transfermarkt_id": 297444,
+  "name": "Luca Magnino",
+  "slug": "luca-magnino",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "13.08.1997",
+  "birth_date_iso": "1997-08-13",
+  "age": 29,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/297444-luca-magnino/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/297444-luca-magnino/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 68,
+      "uzun_pas": 64,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 64,
+      "dripling": 65,
+      "calim": 64,
+      "sut": 65,
+      "bitiricilik": 61,
+      "ortalar": 59,
+      "kafa_vurusu": 71,
+      "top_kapma": 62,
+      "markaj": 47,
+      "duran_top": 69,
+      "korner": 71,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 73,
+      "dayaniklilik": 66,
+      "guc": 70,
+      "mucadele_gucu": 63,
+      "denge": 67,
+      "esneklik": 68,
+      "ceviklik": 67,
+      "ziplama": 65,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 73,
+      "oyun_gorusu": 79,
+      "karar_alma": 67,
+      "kararlilik": 65,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 66,
+      "liderlik": 59,
+      "caliskanlik": 68,
+      "agresiflik": 62,
+      "cesaret": 59,
+      "onsezi": 74,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 75
+    }
+  }
+}

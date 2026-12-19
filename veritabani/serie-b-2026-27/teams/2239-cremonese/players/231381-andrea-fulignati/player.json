@@ -1,0 +1,76 @@
+{
+  "id": 231381,
+  "transfermarkt_id": 231381,
+  "name": "Andrea Fulignati",
+  "slug": "andrea-fulignati",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "31.10.1994",
+  "birth_date_iso": "1994-10-31",
+  "age": 32,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/231381-andrea-fulignati/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/231381-andrea-fulignati/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 91,
+      "top_tutma": 80,
+      "refleks_kurtaris": 82,
+      "cizgi_kurtarisi": 85,
+      "ortalar_hakimiyeti": 76,
+      "pas": 63,
+      "top_kontrolu": 67,
+      "uzun_pas": 72
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "dayaniklilik": 77,
+      "guc": 74,
+      "mucadele_gucu": 81,
+      "esneklik": 78,
+      "ceviklik": 77,
+      "ziplama": 88,
+      "hava_topu_gucu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "konsantrasyon": 79,
+      "karar_alma": 83,
+      "sogukkanlilik": 75,
+      "liderlik": 64,
+      "cesaret": 62
+    }
+  }
+}

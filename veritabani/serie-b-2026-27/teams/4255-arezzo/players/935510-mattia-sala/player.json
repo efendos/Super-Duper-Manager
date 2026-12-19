@@ -1,0 +1,98 @@
+{
+  "id": 935510,
+  "transfermarkt_id": 935510,
+  "name": "Mattia Sala",
+  "slug": "mattia-sala",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "25.03.2005",
+  "birth_date_iso": "2005-03-25",
+  "age": 21,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/935510-mattia-sala/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/935510-mattia-sala/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 72,
+      "uzun_pas": 64,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 71,
+      "dripling": 60,
+      "calim": 56,
+      "sut": 66,
+      "bitiricilik": 54,
+      "ortalar": 64,
+      "kafa_vurusu": 67,
+      "top_kapma": 62,
+      "markaj": 50,
+      "duran_top": 71,
+      "korner": 68,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 71,
+      "dayaniklilik": 69,
+      "guc": 60,
+      "mucadele_gucu": 65,
+      "denge": 77,
+      "esneklik": 76,
+      "ceviklik": 64,
+      "ziplama": 74,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 73,
+      "oyun_gorusu": 68,
+      "karar_alma": 64,
+      "kararlilik": 75,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 71,
+      "liderlik": 61,
+      "caliskanlik": 76,
+      "agresiflik": 63,
+      "cesaret": 67,
+      "onsezi": 69,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 76
+    }
+  }
+}

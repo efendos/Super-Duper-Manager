@@ -1,0 +1,98 @@
+{
+  "id": 1300468,
+  "transfermarkt_id": 1300468,
+  "name": "Treasure Egharevba",
+  "slug": "treasure-egharevba",
+  "jersey_number": 37,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "23.06.2008",
+  "birth_date_iso": "2008-06-23",
+  "age": 18,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/1300468-treasure-egharevba/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/1300468-treasure-egharevba/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 61,
+      "uzun_pas": 61,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 72,
+      "dripling": 55,
+      "calim": 55,
+      "sut": 52,
+      "bitiricilik": 47,
+      "ortalar": 51,
+      "kafa_vurusu": 67,
+      "top_kapma": 47,
+      "markaj": 47,
+      "duran_top": 63,
+      "korner": 58,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 72,
+      "dayaniklilik": 70,
+      "guc": 68,
+      "mucadele_gucu": 56,
+      "denge": 67,
+      "esneklik": 66,
+      "ceviklik": 65,
+      "ziplama": 59,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 62,
+      "oyun_gorusu": 70,
+      "karar_alma": 65,
+      "kararlilik": 63,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 59,
+      "liderlik": 64,
+      "caliskanlik": 61,
+      "agresiflik": 57,
+      "cesaret": 56,
+      "onsezi": 71,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 66
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": 1130,
+  "transfermarkt_id": 1130,
+  "name": "Lorient",
+  "tm_full_name": "FC Lorient",
+  "slug": "fc-lorient",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/1/1d/Logo_FC_Lorient_Bretagne-Sud.svg/60px-Logo_FC_Lorient_Bretagne-Sud.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 26,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 6,
+    "bek": 2,
+    "orta_saha": 8,
+    "kanat": 2,
+    "forvet": 5,
+    "kiralik_oyuncu": 3,
+    "yabanci_uyruklu": 17
+  },
+  "ovr_summary": {
+    "average": 71.0,
+    "top_players": [
+      {
+        "name": "Arsène Kouassi",
+        "ovr": 78,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Yvon Mvogo",
+        "ovr": 78,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Montassar Talbi",
+        "ovr": 76,
+        "position": "Stoper"
+      },
+      {
+        "name": "Théo Le Bris",
+        "ovr": 76,
+        "position": "Sağ Kanat"
+      },
+      {
+        "name": "Arthur Avom",
+        "ovr": 76,
+        "position": "Merkez Orta Saha"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 72.9,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Mamadou Koné",
+        "ovr": 60,
+        "potential": 71,
+        "growth": 11
+      },
+      {
+        "name": "Nosa Obaretin",
+        "ovr": 61,
+        "potential": 71,
+        "growth": 10
+      },
+      {
+        "name": "Isak Jensen",
+        "ovr": 62,
+        "potential": 72,
+        "growth": 10
+      }
+    ]
+  },
+  "budget_million_eur": 60,
+  "loaned_out_players": [
+    {
+      "name": "Enzo Genton",
+      "player_id": 947934,
+      "to_club": "Amiens SC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Isaac Monnier",
+      "player_id": 934223,
+      "to_club": "SC Bastia",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Jérémy Hatchi",
+      "player_id": 968832,
+      "to_club": "Montpellier HSC",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Football_Club_de_Lorient",
+  "player_ids": [
+    6203890,
+    9365800,
+    8504208,
+    9263037,
+    10875693,
+    12771138,
+    15553179,
+    16269677,
+    16111300,
+    16871673,
+    17582495,
+    15443432,
+    14079979,
+    16568164,
+    15172912,
+    9360125,
+    16979252,
+    16508847,
+    14151957,
+    16105372,
+    11597297,
+    15743080,
+    13828051,
+    2696594,
+    16084130,
+    10413823
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "1130-fc-lorient"
+}

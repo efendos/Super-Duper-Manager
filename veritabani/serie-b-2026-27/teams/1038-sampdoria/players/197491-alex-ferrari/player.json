@@ -1,0 +1,98 @@
+{
+  "id": 197491,
+  "transfermarkt_id": 197491,
+  "name": "Alex Ferrari",
+  "slug": "alex-ferrari",
+  "jersey_number": 25,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "01.07.1994",
+  "birth_date_iso": "1994-07-01",
+  "age": 32,
+  "height_cm": 191,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/197491-alex-ferrari/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/197491-alex-ferrari/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 67,
+      "uzun_pas": 67,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 66,
+      "dripling": 57,
+      "calim": 53,
+      "sut": 57,
+      "bitiricilik": 47,
+      "ortalar": 60,
+      "kafa_vurusu": 73,
+      "top_kapma": 75,
+      "markaj": 69,
+      "duran_top": 54,
+      "korner": 52,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 58,
+      "dayaniklilik": 74,
+      "guc": 64,
+      "mucadele_gucu": 71,
+      "denge": 69,
+      "esneklik": 66,
+      "ceviklik": 69,
+      "ziplama": 71,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 64,
+      "oyun_gorusu": 61,
+      "karar_alma": 66,
+      "kararlilik": 71,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 69,
+      "liderlik": 63,
+      "caliskanlik": 62,
+      "agresiflik": 65,
+      "cesaret": 63,
+      "onsezi": 73,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 60
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 272206,
+  "transfermarkt_id": 272206,
+  "name": "Tobias Lauritsen",
+  "slug": "tobias-lauritsen",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "30.08.1997",
+  "birth_date_iso": "1997-08-30",
+  "age": 29,
+  "height_cm": 196,
+  "nationality": "Norveç",
+  "nationalities": [
+    "Norveç"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/272206-tobias-lauritsen/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/272206-tobias-lauritsen/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 68,
+      "uzun_pas": 66,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 78,
+      "dripling": 76,
+      "calim": 72,
+      "sut": 81,
+      "bitiricilik": 86,
+      "ortalar": 59,
+      "kafa_vurusu": 79,
+      "top_kapma": 53,
+      "markaj": 56,
+      "duran_top": 75,
+      "korner": 68,
+      "penalti": 75
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 73,
+      "dayaniklilik": 78,
+      "guc": 86,
+      "mucadele_gucu": 69,
+      "denge": 73,
+      "esneklik": 79,
+      "ceviklik": 75,
+      "ziplama": 72,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 78,
+      "patlayici_guc": 79,
+      "sprint_dayanikliligi": 82,
+      "toparlanma": 82
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 71,
+      "oyun_gorusu": 64,
+      "karar_alma": 78,
+      "kararlilik": 73,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 69,
+      "liderlik": 70,
+      "caliskanlik": 74,
+      "agresiflik": 67,
+      "cesaret": 68,
+      "onsezi": 66,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 73
+    }
+  }
+}

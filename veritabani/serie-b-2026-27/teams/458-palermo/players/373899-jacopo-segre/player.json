@@ -1,0 +1,98 @@
+{
+  "id": 373899,
+  "transfermarkt_id": 373899,
+  "name": "Jacopo Segre",
+  "slug": "jacopo-segre",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "17.02.1997",
+  "birth_date_iso": "1997-02-17",
+  "age": 29,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/373899-jacopo-segre/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/373899-jacopo-segre/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 82,
+      "ara_pas": 81,
+      "uzun_pas": 69,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 73,
+      "dripling": 70,
+      "calim": 73,
+      "sut": 66,
+      "bitiricilik": 62,
+      "ortalar": 61,
+      "kafa_vurusu": 71,
+      "top_kapma": 63,
+      "markaj": 61,
+      "duran_top": 76,
+      "korner": 72,
+      "penalti": 74
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 69,
+      "dayaniklilik": 80,
+      "guc": 70,
+      "mucadele_gucu": 65,
+      "denge": 73,
+      "esneklik": 72,
+      "ceviklik": 67,
+      "ziplama": 77,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 82,
+      "patlayici_guc": 80,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 71,
+      "oyun_gorusu": 76,
+      "karar_alma": 82,
+      "kararlilik": 80,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 75,
+      "liderlik": 64,
+      "caliskanlik": 77,
+      "agresiflik": 70,
+      "cesaret": 64,
+      "onsezi": 73,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 81
+    }
+  }
+}

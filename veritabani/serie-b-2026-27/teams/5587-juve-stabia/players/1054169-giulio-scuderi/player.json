@@ -1,0 +1,100 @@
+{
+  "id": 1054169,
+  "transfermarkt_id": 1054169,
+  "name": "Giulio Scuderi",
+  "slug": "giulio-scuderi",
+  "jersey_number": 73,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "09.12.2005",
+  "birth_date_iso": "2005-12-09",
+  "age": 20,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "ACF Fiorentina",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1054169-giulio-scuderi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/1054169-giulio-scuderi/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 60,
+      "uzun_pas": 59,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 69,
+      "dripling": 73,
+      "calim": 77,
+      "sut": 58,
+      "bitiricilik": 54,
+      "ortalar": 71,
+      "kafa_vurusu": 65,
+      "top_kapma": 76,
+      "markaj": 75,
+      "duran_top": 69,
+      "korner": 67,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 77,
+      "dayaniklilik": 67,
+      "guc": 58,
+      "mucadele_gucu": 70,
+      "denge": 69,
+      "esneklik": 71,
+      "ceviklik": 68,
+      "ziplama": 59,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 61,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 59,
+      "oyun_gorusu": 65,
+      "karar_alma": 68,
+      "kararlilik": 65,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "liderlik": 58,
+      "caliskanlik": 76,
+      "agresiflik": 65,
+      "cesaret": 68,
+      "onsezi": 67,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 66
+    }
+  }
+}

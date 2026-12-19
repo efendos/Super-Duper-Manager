@@ -1,0 +1,98 @@
+{
+  "id": 795496,
+  "transfermarkt_id": 795496,
+  "name": "Federico Davi",
+  "slug": "federico-davi",
+  "jersey_number": 23,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "02.04.2002",
+  "birth_date_iso": "2002-04-02",
+  "age": 24,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/795496-federico-davi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/795496-federico-davi/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 57,
+      "uzun_pas": 57,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "dripling": 73,
+      "calim": 68,
+      "sut": 49,
+      "bitiricilik": 56,
+      "ortalar": 75,
+      "kafa_vurusu": 64,
+      "top_kapma": 73,
+      "markaj": 74,
+      "duran_top": 57,
+      "korner": 63,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 69,
+      "dayaniklilik": 73,
+      "guc": 60,
+      "mucadele_gucu": 65,
+      "denge": 67,
+      "esneklik": 59,
+      "ceviklik": 70,
+      "ziplama": 63,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 58,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 60
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 58,
+      "oyun_gorusu": 58,
+      "karar_alma": 68,
+      "kararlilik": 60,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "liderlik": 55,
+      "caliskanlik": 64,
+      "agresiflik": 70,
+      "cesaret": 68,
+      "onsezi": 61,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 65
+    }
+  }
+}

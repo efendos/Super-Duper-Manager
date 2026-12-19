@@ -1,0 +1,201 @@
+{
+  "id": 1414964,
+  "transfermarkt_id": null,
+  "name": "Axel Witsel",
+  "slug": "axel-witsel",
+  "jersey_number": 28,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "12.01.1989",
+  "birth_date_iso": "1989-01-12",
+  "age": 37,
+  "height_cm": 186,
+  "birthplace": "Belçika",
+  "nationality": "Belçika",
+  "nationalities": [
+    "Belçika"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "OGC Nice",
+  "joined": null,
+  "joined_from": "Girona FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 5580000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p177413.png?padding=0.7",
+  "photo_file": "players/1414964-axel-witsel/photo.webp",
+  "photo_path": "teams/655-ogc-nice/players/1414964-axel-witsel/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Axel_Witsel",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 77,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 81,
+      "uzun_pas": 75,
+      "ara_pas": 79,
+      "sut": 64,
+      "bitiricilik": 63,
+      "kafa_vurusu": 79,
+      "vole": 76,
+      "dripling": 75,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 78,
+      "calim": 63,
+      "top_kapma": 75,
+      "markaj": 77,
+      "ortalar": 69,
+      "duran_top": 65,
+      "korner": 71,
+      "penalti": 77
+    },
+    "fiziksel": {
+      "hiz": 35,
+      "hizlanma": 35,
+      "patlayici_guc": 35,
+      "dayaniklilik": 59,
+      "guc": 81,
+      "ziplama": 75,
+      "ceviklik": 52,
+      "denge": 68,
+      "reaksiyon": 78,
+      "esneklik": 60,
+      "koordinasyon": 65,
+      "hava_topu_gucu": 78,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 59,
+      "mucadele_gucu": 78,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 68
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 76,
+      "karar_alma": 82,
+      "konsantrasyon": 82,
+      "sogukkanlilik": 82,
+      "agresiflik": 75,
+      "liderlik": 74,
+      "calisma_azmi": 59,
+      "cesaret": 59,
+      "takim_oyunu": 79,
+      "tutarlilik": 82,
+      "saha_okuma": 77,
+      "kararlilik": 78,
+      "bos_alan_bulma": 74,
+      "baski_yonetimi": 82,
+      "caliskanlik": 59,
+      "onsezi": 73
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 76 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 77,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kaba Kuvvet",
+        "ea_playstyle": "Bruiser",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Regista",
+      "fm_role": "Regista",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Regista rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 76,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 66,
+    "uyum": 72,
+    "baski_direnci": 65,
+    "sadakat": 44,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "1414964-axel-witsel"
+}

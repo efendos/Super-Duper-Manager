@@ -1,0 +1,98 @@
+{
+  "id": 504085,
+  "transfermarkt_id": 504085,
+  "name": "Tomás Esteves",
+  "slug": "tomas-esteves",
+  "jersey_number": 19,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "03.04.2002",
+  "birth_date_iso": "2002-04-03",
+  "age": 24,
+  "height_cm": 180,
+  "nationality": "Portekiz",
+  "nationalities": [
+    "Portekiz"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/504085-tomas-esteves/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/504085-tomas-esteves/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 80,
+      "uzun_pas": 71,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 71,
+      "dripling": 71,
+      "calim": 59,
+      "sut": 62,
+      "bitiricilik": 52,
+      "ortalar": 60,
+      "kafa_vurusu": 74,
+      "top_kapma": 52,
+      "markaj": 59,
+      "duran_top": 66,
+      "korner": 63,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 74,
+      "dayaniklilik": 79,
+      "guc": 67,
+      "mucadele_gucu": 64,
+      "denge": 70,
+      "esneklik": 68,
+      "ceviklik": 66,
+      "ziplama": 77,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 80,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "saha_okuma": 69,
+      "oyun_gorusu": 82,
+      "karar_alma": 68,
+      "kararlilik": 78,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 75,
+      "liderlik": 62,
+      "caliskanlik": 80,
+      "agresiflik": 66,
+      "cesaret": 69,
+      "onsezi": 73,
+      "takim_oyunu": 80,
+      "baski_yonetimi": 70
+    }
+  }
+}

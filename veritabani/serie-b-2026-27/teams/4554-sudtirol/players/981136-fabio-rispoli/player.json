@@ -1,0 +1,100 @@
+{
+  "id": 981136,
+  "transfermarkt_id": 981136,
+  "name": "Fabio Rispoli",
+  "slug": "fabio-rispoli",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.09.2006",
+  "birth_date_iso": "2006-09-28",
+  "age": 20,
+  "height_cm": 169,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 6000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Como 1907",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/981136-fabio-rispoli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/981136-fabio-rispoli/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 81,
+      "ara_pas": 78,
+      "uzun_pas": 65,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 79,
+      "dripling": 69,
+      "calim": 65,
+      "sut": 65,
+      "bitiricilik": 52,
+      "ortalar": 64,
+      "kafa_vurusu": 72,
+      "top_kapma": 60,
+      "markaj": 52,
+      "duran_top": 68,
+      "korner": 71,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 67,
+      "dayaniklilik": 76,
+      "guc": 75,
+      "mucadele_gucu": 70,
+      "denge": 76,
+      "esneklik": 79,
+      "ceviklik": 74,
+      "ziplama": 67,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 70,
+      "oyun_gorusu": 81,
+      "karar_alma": 66,
+      "kararlilik": 81,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "liderlik": 63,
+      "caliskanlik": 76,
+      "agresiflik": 63,
+      "cesaret": 71,
+      "onsezi": 64,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 70
+    }
+  }
+}

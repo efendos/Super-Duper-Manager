@@ -1,0 +1,204 @@
+{
+  "id": 14033570,
+  "transfermarkt_id": null,
+  "name": "Gautier Lloris",
+  "slug": "gautier-lloris",
+  "jersey_number": 4,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "18.07.1995",
+  "birth_date_iso": "1995-07-18",
+  "age": 31,
+  "height_cm": 191,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "Le Havre AC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 4560000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p222286.png?padding=0.7",
+  "photo_file": "players/14033570-gautier-lloris/photo.webp",
+  "photo_path": "teams/240-stade-brestois-29/players/14033570-gautier-lloris/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Gautier_Lloris",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 61,
+      "ara_pas": 58,
+      "sut": 42,
+      "bitiricilik": 30,
+      "kafa_vurusu": 82,
+      "vole": 35,
+      "dripling": 50,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "calim": 51,
+      "top_kapma": 77,
+      "markaj": 75,
+      "ortalar": 45,
+      "duran_top": 29,
+      "korner": 41,
+      "penalti": 40
+    },
+    "fiziksel": {
+      "hiz": 36,
+      "hizlanma": 35,
+      "patlayici_guc": 35,
+      "dayaniklilik": 72,
+      "guc": 85,
+      "ziplama": 79,
+      "ceviklik": 53,
+      "denge": 44,
+      "reaksiyon": 76,
+      "esneklik": 49,
+      "koordinasyon": 49,
+      "hava_topu_gucu": 82,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 72,
+      "mucadele_gucu": 79,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 44
+    },
+    "mental": {
+      "pozisyon_alma": 35,
+      "oyun_gorusu": 50,
+      "karar_alma": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 70,
+      "agresiflik": 73,
+      "liderlik": 66,
+      "calisma_azmi": 72,
+      "cesaret": 65,
+      "takim_oyunu": 58,
+      "tutarlilik": 70,
+      "saha_okuma": 63,
+      "kararlilik": 76,
+      "bos_alan_bulma": 57,
+      "baski_yonetimi": 70,
+      "caliskanlik": 72,
+      "onsezi": 55
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 80,
+    "uyum": 75,
+    "baski_direnci": 46,
+    "sadakat": 74,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14033570-gautier-lloris"
+}

@@ -1,0 +1,136 @@
+{
+  "id": 7949,
+  "transfermarkt_id": 7949,
+  "name": "Paris FC",
+  "tm_full_name": "Paris FC",
+  "slug": "paris-fc",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/e/ef/Logo_Paris_FC_2024.svg/60px-Logo_Paris_FC_2024.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 30,
+  "squad_summary": {
+    "kaleci": 4,
+    "stoper": 5,
+    "bek": 3,
+    "orta_saha": 9,
+    "kanat": 6,
+    "forvet": 3,
+    "kiralik_oyuncu": 3,
+    "yabanci_uyruklu": 16
+  },
+  "ovr_summary": {
+    "average": 72.2,
+    "top_players": [
+      {
+        "name": "Kevin Trapp",
+        "ovr": 79,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Pierre Lees-Melou",
+        "ovr": 78,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Ilan Kebbal",
+        "ovr": 78,
+        "position": "Ofansif Orta Saha"
+      },
+      {
+        "name": "Lassine Sinayoko",
+        "ovr": 78,
+        "position": "Kanat"
+      },
+      {
+        "name": "Pablo Pagis",
+        "ovr": 77,
+        "position": "Santrafor"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 74.0,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Mohamed Dao",
+        "ovr": 58,
+        "potential": 71,
+        "growth": 13
+      },
+      {
+        "name": "Ibrahim Meïté",
+        "ovr": 60,
+        "potential": 71,
+        "growth": 11
+      },
+      {
+        "name": "Isaac Doamo",
+        "ovr": 57,
+        "potential": 68,
+        "growth": 11
+      }
+    ]
+  },
+  "budget_million_eur": 130,
+  "loaned_out_players": [
+    {
+      "name": "Anis Fatahine",
+      "player_id": 985194,
+      "to_club": "Le Puy-en-Velay FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "El Hadary Raheriniaina",
+      "player_id": 917864,
+      "to_club": "AS Nancy-Lorraine",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Christ Okou",
+      "player_id": 932532,
+      "to_club": "Clermont Foot 63",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Paris_Football_Club",
+  "player_ids": [
+    5947565,
+    16304115,
+    16864441,
+    12383880,
+    16120834,
+    9357944,
+    16004925,
+    15959513,
+    14327784,
+    15861374,
+    15216624,
+    10637377,
+    17419929,
+    14331082,
+    16959471,
+    10421708,
+    16864440,
+    10402736,
+    15656137,
+    14444402,
+    13493795,
+    15752247,
+    17122881,
+    9082290,
+    9502299,
+    937635,
+    970201,
+    902809,
+    975705,
+    922173
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "7949-paris-fc"
+}

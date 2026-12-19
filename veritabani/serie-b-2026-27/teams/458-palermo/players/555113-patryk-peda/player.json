@@ -1,0 +1,98 @@
+{
+  "id": 555113,
+  "transfermarkt_id": 555113,
+  "name": "Patryk Peda",
+  "slug": "patryk-peda",
+  "jersey_number": 29,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "16.04.2002",
+  "birth_date_iso": "2002-04-16",
+  "age": 24,
+  "height_cm": 192,
+  "nationality": "Polonya",
+  "nationalities": [
+    "Polonya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/555113-patryk-peda/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/555113-patryk-peda/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 63,
+      "uzun_pas": 71,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 64,
+      "dripling": 62,
+      "calim": 64,
+      "sut": 56,
+      "bitiricilik": 49,
+      "ortalar": 60,
+      "kafa_vurusu": 73,
+      "top_kapma": 76,
+      "markaj": 68,
+      "duran_top": 65,
+      "korner": 69,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 61,
+      "dayaniklilik": 69,
+      "guc": 76,
+      "mucadele_gucu": 73,
+      "denge": 72,
+      "esneklik": 73,
+      "ceviklik": 68,
+      "ziplama": 66,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 70,
+      "oyun_gorusu": 68,
+      "karar_alma": 67,
+      "kararlilik": 70,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 69,
+      "liderlik": 58,
+      "caliskanlik": 75,
+      "agresiflik": 75,
+      "cesaret": 63,
+      "onsezi": 68,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 71
+    }
+  }
+}

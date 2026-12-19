@@ -1,0 +1,187 @@
+{
+  "id": 9168568,
+  "transfermarkt_id": null,
+  "name": "Presnel Kimpembe",
+  "slug": "presnel-kimpembe",
+  "jersey_number": 3,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "13.08.1995",
+  "birth_date_iso": "1995-08-13",
+  "age": 31,
+  "height_cm": 189,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "US Boulogne",
+  "joined": null,
+  "joined_from": "Paris Saint-Germain Football Club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 5010000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/zeblys1515932779.jpg",
+  "photo_file": "players/9168568-presnel-kimpembe/photo.webp",
+  "photo_path": "teams/792207-us-boulogne/players/9168568-presnel-kimpembe/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Presnel_Kimpembe",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 73,
+      "ara_pas": 56,
+      "sut": 41,
+      "bitiricilik": 41,
+      "kafa_vurusu": 76,
+      "vole": 48,
+      "dripling": 48,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 71,
+      "calim": 41,
+      "top_kapma": 76,
+      "markaj": 77,
+      "ortalar": 56,
+      "duran_top": 64,
+      "korner": 54,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 60,
+      "patlayici_guc": 64,
+      "dayaniklilik": 64,
+      "guc": 68,
+      "ziplama": 70,
+      "ceviklik": 55,
+      "denge": 62,
+      "reaksiyon": 66,
+      "esneklik": 58,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 67,
+      "toparlanma": 62,
+      "sprint_dayanikliligi": 65,
+      "mucadele_gucu": 65,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 60
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 58,
+      "karar_alma": 68,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 64,
+      "agresiflik": 65,
+      "liderlik": 68,
+      "calisma_azmi": 70,
+      "cesaret": 64,
+      "takim_oyunu": 69,
+      "tutarlilik": 65,
+      "saha_okuma": 74,
+      "kararlilik": 70,
+      "bos_alan_bulma": 51,
+      "baski_yonetimi": 65,
+      "caliskanlik": 71,
+      "onsezi": 73
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 67,
+    "uyum": 58,
+    "baski_direnci": 55,
+    "sadakat": 65,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "9168568-presnel-kimpembe"
+}

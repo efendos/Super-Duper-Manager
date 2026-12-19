@@ -1,0 +1,98 @@
+{
+  "id": 936184,
+  "transfermarkt_id": 936184,
+  "name": "Matteo Vescovi",
+  "slug": "matteo-vescovi",
+  "jersey_number": 30,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "30.03.2005",
+  "birth_date_iso": "2005-03-30",
+  "age": 21,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 175000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/936184-matteo-vescovi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/936184-matteo-vescovi/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 64,
+      "uzun_pas": 62,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 69,
+      "dripling": 49,
+      "calim": 54,
+      "sut": 46,
+      "bitiricilik": 50,
+      "ortalar": 51,
+      "kafa_vurusu": 68,
+      "top_kapma": 63,
+      "markaj": 70,
+      "duran_top": 59,
+      "korner": 54,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 52,
+      "dayaniklilik": 63,
+      "guc": 68,
+      "mucadele_gucu": 64,
+      "denge": 69,
+      "esneklik": 68,
+      "ceviklik": 58,
+      "ziplama": 70,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "saha_okuma": 67,
+      "oyun_gorusu": 64,
+      "karar_alma": 55,
+      "kararlilik": 62,
+      "konsantrasyon": 57,
+      "sogukkanlilik": 62,
+      "liderlik": 57,
+      "caliskanlik": 67,
+      "agresiflik": 57,
+      "cesaret": 55,
+      "onsezi": 57,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 61
+    }
+  }
+}

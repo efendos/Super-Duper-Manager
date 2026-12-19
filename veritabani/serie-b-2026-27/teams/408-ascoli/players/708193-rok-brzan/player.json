@@ -1,0 +1,76 @@
+{
+  "id": 708193,
+  "transfermarkt_id": 708193,
+  "name": "Rok Bržan",
+  "slug": "rok-brzan",
+  "jersey_number": 41,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "23.11.2003",
+  "birth_date_iso": "2003-11-23",
+  "age": 23,
+  "height_cm": 188,
+  "nationality": "Slovenya",
+  "nationalities": [
+    "Slovenya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 25000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/708193-rok-brzan/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/708193-rok-brzan/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 61,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 76,
+      "top_tutma": 74,
+      "refleks_kurtaris": 76,
+      "cizgi_kurtarisi": 70,
+      "ortalar_hakimiyeti": 74,
+      "pas": 64,
+      "top_kontrolu": 58,
+      "uzun_pas": 62
+    },
+    "fiziksel": {
+      "hiz": 49,
+      "dayaniklilik": 63,
+      "guc": 73,
+      "mucadele_gucu": 64,
+      "esneklik": 71,
+      "ceviklik": 64,
+      "ziplama": 75,
+      "hava_topu_gucu": 74
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "konsantrasyon": 65,
+      "karar_alma": 63,
+      "sogukkanlilik": 68,
+      "liderlik": 50,
+      "cesaret": 60
+    }
+  }
+}

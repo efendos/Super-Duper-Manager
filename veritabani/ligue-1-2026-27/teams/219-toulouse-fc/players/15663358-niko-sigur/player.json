@@ -1,0 +1,179 @@
+{
+  "id": 15663358,
+  "transfermarkt_id": null,
+  "name": "Niko Sigur",
+  "slug": "niko-sigur",
+  "jersey_number": 14,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "09.09.2003",
+  "birth_date_iso": "2003-09-09",
+  "age": 23,
+  "height_cm": 178,
+  "birthplace": "Canada",
+  "nationality": "Canada",
+  "nationalities": [
+    "Canada"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Toulouse FC",
+  "joined": null,
+  "joined_from": "Hajduk Split",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 6040000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/85fb395f50b7c665a56ac20fc953bcbe.jpg",
+  "photo_file": "players/15663358-niko-sigur/photo.webp",
+  "photo_path": "teams/219-toulouse-fc/players/15663358-niko-sigur/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Niko_Sigur",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 67,
+      "uzun_pas": 57,
+      "ara_pas": 61,
+      "sut": 48,
+      "bitiricilik": 45,
+      "kafa_vurusu": 54,
+      "vole": 53,
+      "dripling": 61,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 65,
+      "calim": 54,
+      "top_kapma": 64,
+      "markaj": 68,
+      "ortalar": 73,
+      "duran_top": 56,
+      "korner": 52,
+      "penalti": 45
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 68,
+      "patlayici_guc": 69,
+      "dayaniklilik": 72,
+      "guc": 61,
+      "ziplama": 60,
+      "ceviklik": 67,
+      "denge": 68,
+      "reaksiyon": 69,
+      "esneklik": 60,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 62,
+      "toparlanma": 65,
+      "sprint_dayanikliligi": 70,
+      "mucadele_gucu": 65,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 69
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 59,
+      "karar_alma": 62,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 62,
+      "agresiflik": 61,
+      "liderlik": 54,
+      "calisma_azmi": 67,
+      "cesaret": 59,
+      "takim_oyunu": 64,
+      "tutarlilik": 55,
+      "saha_okuma": 65,
+      "kararlilik": 64,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 60,
+      "caliskanlik": 69,
+      "onsezi": 64
+    }
+  },
+  "potential": 77,
+  "potential_detail": {
+    "growth": 10,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 67,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 64,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 72,
+    "baski_direnci": 60,
+    "sadakat": 77,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15663358-niko-sigur"
+}

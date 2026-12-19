@@ -1,0 +1,100 @@
+{
+  "id": 936739,
+  "transfermarkt_id": 936739,
+  "name": "Dominic Vavassori",
+  "slug": "dominic-vavassori",
+  "jersey_number": 9,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "09.12.2005",
+  "birth_date_iso": "2005-12-09",
+  "age": 20,
+  "height_cm": 173,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 7500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Atalanta Bergamo U23",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/936739-dominic-vavassori/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/936739-dominic-vavassori/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 77,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 79,
+      "ara_pas": 80,
+      "uzun_pas": 71,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 83,
+      "dripling": 78,
+      "calim": 64,
+      "sut": 74,
+      "bitiricilik": 77,
+      "ortalar": 73,
+      "kafa_vurusu": 77,
+      "top_kapma": 63,
+      "markaj": 60,
+      "duran_top": 77,
+      "korner": 67,
+      "penalti": 78
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 81,
+      "dayaniklilik": 83,
+      "guc": 76,
+      "mucadele_gucu": 77,
+      "denge": 83,
+      "esneklik": 81,
+      "ceviklik": 77,
+      "ziplama": 73,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 78,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 82
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 67,
+      "oyun_gorusu": 73,
+      "karar_alma": 74,
+      "kararlilik": 78,
+      "konsantrasyon": 80,
+      "sogukkanlilik": 74,
+      "liderlik": 69,
+      "caliskanlik": 82,
+      "agresiflik": 72,
+      "cesaret": 71,
+      "onsezi": 79,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 69
+    }
+  }
+}

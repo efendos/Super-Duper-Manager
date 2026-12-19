@@ -1,0 +1,98 @@
+{
+  "id": 167741,
+  "transfermarkt_id": 167741,
+  "name": "Mattia Valoti",
+  "slug": "mattia-valoti",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "06.09.1993",
+  "birth_date_iso": "1993-09-06",
+  "age": 33,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/167741-mattia-valoti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/167741-mattia-valoti/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 66,
+      "uzun_pas": 66,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 70,
+      "dripling": 59,
+      "calim": 54,
+      "sut": 59,
+      "bitiricilik": 51,
+      "ortalar": 56,
+      "kafa_vurusu": 66,
+      "top_kapma": 61,
+      "markaj": 51,
+      "duran_top": 65,
+      "korner": 68,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 72,
+      "dayaniklilik": 73,
+      "guc": 66,
+      "mucadele_gucu": 70,
+      "denge": 61,
+      "esneklik": 63,
+      "ceviklik": 71,
+      "ziplama": 68,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 63,
+      "oyun_gorusu": 77,
+      "karar_alma": 63,
+      "kararlilik": 67,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 72,
+      "liderlik": 62,
+      "caliskanlik": 71,
+      "agresiflik": 67,
+      "cesaret": 63,
+      "onsezi": 70,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 67
+    }
+  }
+}

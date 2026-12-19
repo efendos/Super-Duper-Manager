@@ -1,0 +1,98 @@
+{
+  "id": 1455208,
+  "transfermarkt_id": 1455208,
+  "name": "Giulio Cianti",
+  "slug": "giulio-cianti",
+  "jersey_number": 27,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "02.07.2009",
+  "birth_date_iso": "2009-07-02",
+  "age": 17,
+  "height_cm": 194,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/1455208-giulio-cianti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/1455208-giulio-cianti/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 46,
+      "uzun_pas": 52,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 61,
+      "dripling": 53,
+      "calim": 53,
+      "sut": 42,
+      "bitiricilik": 42,
+      "ortalar": 47,
+      "kafa_vurusu": 66,
+      "top_kapma": 60,
+      "markaj": 71,
+      "duran_top": 57,
+      "korner": 57,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 47,
+      "hizlanma": 56,
+      "dayaniklilik": 63,
+      "guc": 59,
+      "mucadele_gucu": 65,
+      "denge": 63,
+      "esneklik": 56,
+      "ceviklik": 62,
+      "ziplama": 69,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 66,
+      "oyun_gorusu": 52,
+      "karar_alma": 63,
+      "kararlilik": 60,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 54,
+      "liderlik": 56,
+      "caliskanlik": 60,
+      "agresiflik": 68,
+      "cesaret": 64,
+      "onsezi": 56,
+      "takim_oyunu": 55,
+      "baski_yonetimi": 57
+    }
+  }
+}

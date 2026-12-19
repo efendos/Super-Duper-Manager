@@ -1,0 +1,176 @@
+{
+  "id": 989462,
+  "transfermarkt_id": null,
+  "name": "Blondy Nna Noukeu",
+  "slug": "blondy-nna-noukeu",
+  "jersey_number": 99,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "17.09.2001",
+  "birth_date_iso": "2001-09-17",
+  "age": 25,
+  "height_cm": null,
+  "birthplace": "Kamerun",
+  "nationality": "Kamerun",
+  "nationalities": [
+    "Kamerun"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "US Boulogne",
+  "joined": null,
+  "joined_from": "Sunderland AFC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p257138.png?padding=0.7",
+  "photo_file": "players/989462-blondy-nna-noukeu/photo.webp",
+  "photo_path": "teams/792207-us-boulogne/players/989462-blondy-nna-noukeu/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 61,
+      "uzun_degaj": 62,
+      "oyun_kurma": 62,
+      "top_tutma": 64,
+      "kurtaris": 66,
+      "yumruklama": 64,
+      "refleks_kurtaris": 65,
+      "cizgi_kurtarisi": 67,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 60,
+      "top_kapma": 67,
+      "markaj": 65,
+      "ortalar_hakimiyeti": 63,
+      "duran_top_kurtarma": 64,
+      "degaj_isabeti": 62,
+      "penalti_kurtarma": 66
+    },
+    "fiziksel": {
+      "hiz": 40,
+      "hizlanma": 37,
+      "patlayici_guc": 64,
+      "dayaniklilik": 63,
+      "guc": 61,
+      "ziplama": 66,
+      "ceviklik": 62,
+      "denge": 62,
+      "reaksiyon": 65,
+      "esneklik": 66,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 63,
+      "toparlanma": 60,
+      "sprint_dayanikliligi": 64,
+      "mucadele_gucu": 61,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 62
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "oyun_gorusu": 61,
+      "karar_alma": 64,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 64,
+      "agresiflik": 49,
+      "liderlik": 62,
+      "calisma_azmi": 62,
+      "cesaret": 53,
+      "defans_orgutleme": 63,
+      "tutarlilik": 63,
+      "saha_okuma": 65,
+      "kararlilik": 61,
+      "cikis_zamanlamasi": 63,
+      "baski_yonetimi": 61,
+      "caliskanlik": 62,
+      "onsezi": 63
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 63 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 63,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 63,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 72,
+    "baski_direnci": 60,
+    "sadakat": 80,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "989462-blondy-nna-noukeu"
+}

@@ -1,0 +1,206 @@
+{
+  "id": 13917599,
+  "transfermarkt_id": null,
+  "name": "Abu Francis",
+  "slug": "abu-francis",
+  "jersey_number": 17,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "27.04.2001",
+  "birth_date_iso": "2001-04-27",
+  "age": 25,
+  "height_cm": 182,
+  "birthplace": "Gana",
+  "nationality": "Gana",
+  "nationalities": [
+    "Gana"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Toulouse FC",
+  "joined": null,
+  "joined_from": "Cercle Bruges",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1290000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p251845.png?padding=0.7",
+  "photo_file": "players/13917599-abu-francis/photo.webp",
+  "photo_path": "teams/219-toulouse-fc/players/13917599-abu-francis/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Abu_Francis",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 72,
+      "uzun_pas": 67,
+      "ara_pas": 72,
+      "sut": 71,
+      "bitiricilik": 68,
+      "kafa_vurusu": 62,
+      "vole": 62,
+      "dripling": 71,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 74,
+      "top_kapma": 72,
+      "markaj": 71,
+      "ortalar": 56,
+      "duran_top": 56,
+      "korner": 58,
+      "penalti": 50
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 74,
+      "patlayici_guc": 74,
+      "dayaniklilik": 68,
+      "guc": 73,
+      "ziplama": 77,
+      "ceviklik": 76,
+      "denge": 72,
+      "reaksiyon": 70,
+      "esneklik": 74,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 75,
+      "toparlanma": 68,
+      "sprint_dayanikliligi": 68,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "oyun_gorusu": 71,
+      "karar_alma": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 70,
+      "agresiflik": 79,
+      "liderlik": 57,
+      "calisma_azmi": 68,
+      "cesaret": 62,
+      "takim_oyunu": 72,
+      "tutarlilik": 70,
+      "saha_okuma": 71,
+      "kararlilik": 70,
+      "bos_alan_bulma": 66,
+      "baski_yonetimi": 70,
+      "caliskanlik": 68,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Güçlü Şut",
+        "ea_playstyle": "Power Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Tespitli Pas",
+        "ea_playstyle": "Pinged Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 71,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 72,
+    "baski_direnci": 48,
+    "sadakat": 62,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13917599-abu-francis"
+}

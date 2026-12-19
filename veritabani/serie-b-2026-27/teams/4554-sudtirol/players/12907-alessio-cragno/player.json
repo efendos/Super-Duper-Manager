@@ -1,0 +1,76 @@
+{
+  "id": 12907,
+  "transfermarkt_id": 12907,
+  "name": "Alessio Cragno",
+  "slug": "alessio-cragno",
+  "jersey_number": 27,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "28.06.1994",
+  "birth_date_iso": "1994-06-28",
+  "age": 32,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/12907-alessio-cragno/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/12907-alessio-cragno/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 83,
+      "top_tutma": 74,
+      "refleks_kurtaris": 83,
+      "cizgi_kurtarisi": 84,
+      "ortalar_hakimiyeti": 80,
+      "pas": 69,
+      "top_kontrolu": 70,
+      "uzun_pas": 76
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "dayaniklilik": 75,
+      "guc": 81,
+      "mucadele_gucu": 72,
+      "esneklik": 86,
+      "ceviklik": 76,
+      "ziplama": 75,
+      "hava_topu_gucu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "konsantrasyon": 86,
+      "karar_alma": 78,
+      "sogukkanlilik": 79,
+      "liderlik": 55,
+      "cesaret": 68
+    }
+  }
+}

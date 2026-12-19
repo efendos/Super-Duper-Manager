@@ -1,0 +1,98 @@
+{
+  "id": 1571727,
+  "transfermarkt_id": 1571727,
+  "name": "Franky Tchaouna",
+  "slug": "franky-tchaouna",
+  "jersey_number": 28,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "19.09.2005",
+  "birth_date_iso": "2005-09-19",
+  "age": 21,
+  "height_cm": 181,
+  "nationality": "Cad",
+  "nationalities": [
+    "Cad"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/1571727-franky-tchaouna/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/1571727-franky-tchaouna/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 61,
+      "uzun_pas": 70,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 70,
+      "dripling": 62,
+      "calim": 59,
+      "sut": 53,
+      "bitiricilik": 52,
+      "ortalar": 52,
+      "kafa_vurusu": 65,
+      "top_kapma": 55,
+      "markaj": 50,
+      "duran_top": 65,
+      "korner": 54,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 65,
+      "dayaniklilik": 72,
+      "guc": 61,
+      "mucadele_gucu": 57,
+      "denge": 69,
+      "esneklik": 71,
+      "ceviklik": 66,
+      "ziplama": 60,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 66,
+      "oyun_gorusu": 74,
+      "karar_alma": 68,
+      "kararlilik": 61,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 65,
+      "liderlik": 60,
+      "caliskanlik": 69,
+      "agresiflik": 59,
+      "cesaret": 64,
+      "onsezi": 56,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 66
+    }
+  }
+}

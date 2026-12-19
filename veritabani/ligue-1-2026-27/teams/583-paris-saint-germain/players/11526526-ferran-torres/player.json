@@ -1,0 +1,204 @@
+{
+  "id": 11526526,
+  "transfermarkt_id": null,
+  "name": "Ferran Torres",
+  "slug": "ferran-torres",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "29.02.2000",
+  "birth_date_iso": "2000-02-29",
+  "age": 26,
+  "height_cm": 182,
+  "birthplace": "İspanya",
+  "nationality": "İspanya",
+  "nationalities": [
+    "İspanya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris Saint-Germain FC",
+  "joined": null,
+  "joined_from": "FC Barcelone",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 30320000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p241461.png?padding=0.7",
+  "photo_file": "players/11526526-ferran-torres/photo.webp",
+  "photo_path": "teams/583-paris-saint-germain/players/11526526-ferran-torres/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ferran_Torres",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 84,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 82,
+      "uzun_pas": 77,
+      "ara_pas": 80,
+      "sut": 84,
+      "bitiricilik": 86,
+      "kafa_vurusu": 82,
+      "vole": 84,
+      "dripling": 81,
+      "top_kontrolu": 84,
+      "ilk_dokunus": 84,
+      "calim": 83,
+      "top_kapma": 36,
+      "markaj": 35,
+      "ortalar": 78,
+      "duran_top": 60,
+      "korner": 77,
+      "penalti": 74
+    },
+    "fiziksel": {
+      "hiz": 88,
+      "hizlanma": 87,
+      "patlayici_guc": 88,
+      "dayaniklilik": 74,
+      "guc": 76,
+      "ziplama": 91,
+      "ceviklik": 85,
+      "denge": 78,
+      "reaksiyon": 84,
+      "esneklik": 82,
+      "koordinasyon": 81,
+      "hava_topu_gucu": 84,
+      "toparlanma": 74,
+      "sprint_dayanikliligi": 74,
+      "mucadele_gucu": 72,
+      "hava_mucadelesi": 91,
+      "vucut_kontrolu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 86,
+      "oyun_gorusu": 79,
+      "karar_alma": 82,
+      "konsantrasyon": 82,
+      "sogukkanlilik": 82,
+      "agresiflik": 67,
+      "liderlik": 60,
+      "calisma_azmi": 74,
+      "cesaret": 64,
+      "takim_oyunu": 80,
+      "tutarlilik": 82,
+      "saha_okuma": 57,
+      "kararlilik": 84,
+      "bos_alan_bulma": 80,
+      "baski_yonetimi": 82,
+      "caliskanlik": 74,
+      "onsezi": 85
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 84 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 84,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 84,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 83,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 82,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 71,
+    "uyum": 72,
+    "baski_direnci": 61,
+    "sadakat": 63,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "11526526-ferran-torres"
+}

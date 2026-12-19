@@ -1,0 +1,208 @@
+{
+  "id": 13750622,
+  "transfermarkt_id": null,
+  "name": "Isak Jansson",
+  "slug": "isak-jansson",
+  "jersey_number": 21,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "31.01.2002",
+  "birth_date_iso": "2002-01-31",
+  "age": 24,
+  "height_cm": 170,
+  "birthplace": "İsveç",
+  "nationality": "İsveç",
+  "nationalities": [
+    "İsveç"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "OGC Nice",
+  "joined": null,
+  "joined_from": "Rapid Wien",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2020000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p252960.png?padding=0.7",
+  "photo_file": "players/13750622-isak-jansson/photo.webp",
+  "photo_path": "teams/655-ogc-nice/players/13750622-isak-jansson/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Isak_Jansson",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 57,
+      "ara_pas": 66,
+      "sut": 68,
+      "bitiricilik": 73,
+      "kafa_vurusu": 60,
+      "vole": 61,
+      "dripling": 77,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 74,
+      "calim": 82,
+      "top_kapma": 45,
+      "markaj": 38,
+      "ortalar": 63,
+      "duran_top": 47,
+      "korner": 51,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 85,
+      "hizlanma": 86,
+      "patlayici_guc": 86,
+      "dayaniklilik": 80,
+      "guc": 65,
+      "ziplama": 77,
+      "ceviklik": 86,
+      "denge": 86,
+      "reaksiyon": 65,
+      "esneklik": 86,
+      "koordinasyon": 83,
+      "hava_topu_gucu": 71,
+      "toparlanma": 80,
+      "sprint_dayanikliligi": 80,
+      "mucadele_gucu": 64,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 86
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 65,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 62,
+      "liderlik": 53,
+      "calisma_azmi": 80,
+      "cesaret": 58,
+      "takim_oyunu": 66,
+      "tutarlilik": 65,
+      "saha_okuma": 52,
+      "kararlilik": 65,
+      "bos_alan_bulma": 69,
+      "baski_yonetimi": 65,
+      "caliskanlik": 80,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Adım",
+        "ea_playstyle": "Quick Step",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 70,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 54,
+    "uyum": 72,
+    "baski_direnci": 53,
+    "sadakat": 51,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13750622-isak-jansson"
+}

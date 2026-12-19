@@ -1,0 +1,98 @@
+{
+  "id": 1198243,
+  "transfermarkt_id": 1198243,
+  "name": "Bogdan Popov",
+  "slug": "bogdan-popov",
+  "jersey_number": 77,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "04.04.2007",
+  "birth_date_iso": "2007-04-04",
+  "age": 19,
+  "height_cm": 193,
+  "nationality": "Ukrayna",
+  "nationalities": [
+    "Ukrayna"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/1198243-bogdan-popov/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/1198243-bogdan-popov/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 62,
+      "uzun_pas": 70,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 71,
+      "dripling": 79,
+      "calim": 60,
+      "sut": 79,
+      "bitiricilik": 77,
+      "ortalar": 57,
+      "kafa_vurusu": 72,
+      "top_kapma": 62,
+      "markaj": 54,
+      "duran_top": 63,
+      "korner": 67,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 65,
+      "dayaniklilik": 69,
+      "guc": 74,
+      "mucadele_gucu": 67,
+      "denge": 73,
+      "esneklik": 71,
+      "ceviklik": 71,
+      "ziplama": 73,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 64,
+      "oyun_gorusu": 68,
+      "karar_alma": 73,
+      "kararlilik": 70,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 75,
+      "liderlik": 69,
+      "caliskanlik": 74,
+      "agresiflik": 71,
+      "cesaret": 75,
+      "onsezi": 69,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 66
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": 15224618,
+  "transfermarkt_id": null,
+  "name": "Lucas Buades",
+  "slug": "lucas-buades",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.12.1997",
+  "birth_date_iso": "1997-12-28",
+  "age": 28,
+  "height_cm": 181,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Mans FC",
+  "joined": null,
+  "joined_from": "Valenciennes FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2020000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p241818.png?padding=0.7",
+  "photo_file": "players/15224618-lucas-buades/photo.webp",
+  "photo_path": "teams/678-le-mans-fc/players/15224618-lucas-buades/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Lucas_Buades",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 64,
+      "ara_pas": 66,
+      "sut": 66,
+      "bitiricilik": 67,
+      "kafa_vurusu": 66,
+      "vole": 60,
+      "dripling": 63,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 68,
+      "top_kapma": 74,
+      "markaj": 69,
+      "ortalar": 75,
+      "duran_top": 56,
+      "korner": 64,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 77,
+      "patlayici_guc": 76,
+      "dayaniklilik": 85,
+      "guc": 80,
+      "ziplama": 82,
+      "ceviklik": 73,
+      "denge": 65,
+      "reaksiyon": 66,
+      "esneklik": 69,
+      "koordinasyon": 67,
+      "hava_topu_gucu": 81,
+      "toparlanma": 85,
+      "sprint_dayanikliligi": 85,
+      "mucadele_gucu": 66,
+      "hava_mucadelesi": 82,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 64,
+      "karar_alma": 69,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 69,
+      "agresiflik": 51,
+      "liderlik": 58,
+      "calisma_azmi": 85,
+      "cesaret": 56,
+      "takim_oyunu": 66,
+      "tutarlilik": 69,
+      "saha_okuma": 66,
+      "kararlilik": 66,
+      "bos_alan_bulma": 67,
+      "baski_yonetimi": 69,
+      "caliskanlik": 85,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 75,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 59,
+    "baski_direnci": 51,
+    "sadakat": 40,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15224618-lucas-buades"
+}

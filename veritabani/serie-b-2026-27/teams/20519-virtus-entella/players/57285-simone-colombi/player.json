@@ -1,0 +1,76 @@
+{
+  "id": 57285,
+  "transfermarkt_id": 57285,
+  "name": "Simone Colombi",
+  "slug": "simone-colombi",
+  "jersey_number": 91,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "01.07.1991",
+  "birth_date_iso": "1991-07-01",
+  "age": 35,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/57285-simone-colombi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/57285-simone-colombi/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 82,
+      "top_tutma": 83,
+      "refleks_kurtaris": 73,
+      "cizgi_kurtarisi": 70,
+      "ortalar_hakimiyeti": 67,
+      "pas": 66,
+      "top_kontrolu": 62,
+      "uzun_pas": 67
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "dayaniklilik": 65,
+      "guc": 76,
+      "mucadele_gucu": 65,
+      "esneklik": 84,
+      "ceviklik": 77,
+      "ziplama": 73,
+      "hava_topu_gucu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "konsantrasyon": 74,
+      "karar_alma": 70,
+      "sogukkanlilik": 72,
+      "liderlik": 56,
+      "cesaret": 63
+    }
+  }
+}

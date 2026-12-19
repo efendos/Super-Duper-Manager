@@ -1,0 +1,201 @@
+{
+  "id": 12410766,
+  "transfermarkt_id": null,
+  "name": "Brice Maubleu",
+  "slug": "brice-maubleu",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "01.12.1989",
+  "birth_date_iso": "1989-12-01",
+  "age": 36,
+  "height_cm": 192,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Pau FC",
+  "joined": null,
+  "joined_from": "AS Saint-Étienne",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1310000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p196316.png?padding=0.7",
+  "photo_file": "players/12410766-brice-maubleu/photo.webp",
+  "photo_path": "teams/706166-pau-fc/players/12410766-brice-maubleu/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Brice_Maubleu",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 69,
+      "uzun_degaj": 68,
+      "oyun_kurma": 68,
+      "top_tutma": 69,
+      "kurtaris": 70,
+      "yumruklama": 69,
+      "refleks_kurtaris": 70,
+      "cizgi_kurtarisi": 71,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 67,
+      "top_kapma": 71,
+      "markaj": 73,
+      "ortalar_hakimiyeti": 72,
+      "duran_top_kurtarma": 71,
+      "degaj_isabeti": 68,
+      "penalti_kurtarma": 70
+    },
+    "fiziksel": {
+      "hiz": 38,
+      "hizlanma": 42,
+      "patlayici_guc": 63,
+      "dayaniklilik": 61,
+      "guc": 61,
+      "ziplama": 64,
+      "ceviklik": 61,
+      "denge": 60,
+      "reaksiyon": 65,
+      "esneklik": 64,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 63,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 63,
+      "mucadele_gucu": 62,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 61
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 70,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 71,
+      "agresiflik": 55,
+      "liderlik": 76,
+      "calisma_azmi": 68,
+      "cesaret": 55,
+      "defans_orgutleme": 72,
+      "tutarlilik": 71,
+      "saha_okuma": 72,
+      "kararlilik": 70,
+      "cikis_zamanlamasi": 72,
+      "baski_yonetimi": 68,
+      "caliskanlik": 68,
+      "onsezi": 71
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Atış",
+        "ea_playstyle": "Far Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Ayak Oyunu",
+        "ea_playstyle": "Footwork",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 67,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 67,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 57,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 78,
+    "uyum": 73,
+    "baski_direnci": 80,
+    "sadakat": 64,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12410766-brice-maubleu"
+}

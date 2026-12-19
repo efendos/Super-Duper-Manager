@@ -1,0 +1,93 @@
+{
+  "id": 779904,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Grenoble",
+  "tm_full_name": "Grenoble Foot 38",
+  "slug": "grenoble-foot-38",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/x2hcpg1488227785.png",
+  "squad_size": 27,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 8,
+    "bek": 1,
+    "orta_saha": 5,
+    "kanat": 1,
+    "forvet": 9,
+    "kiralik_oyuncu": 0,
+    "yabanci_uyruklu": 9
+  },
+  "ovr_summary": {
+    "average": 65.4,
+    "top_players": [
+      {
+        "name": "Clément Vidal",
+        "ovr": 71,
+        "position": "Stoper"
+      },
+      {
+        "name": "Matthéo Xantippe",
+        "ovr": 71,
+        "position": "Stoper"
+      },
+      {
+        "name": "Maël Corboz",
+        "ovr": 71,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Leonardo Cerri",
+        "ovr": 71,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Alexandre Olliero",
+        "ovr": 70,
+        "position": "Kaleci"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 65.6,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 12,
+  "loaned_out_players": [],
+  "source_url": "https://fr.wikipedia.org/wiki/Grenoble_Foot_38",
+  "player_ids": [
+    14083257,
+    12589847,
+    920785,
+    17556038,
+    15252512,
+    17688615,
+    16842513,
+    917841,
+    15257908,
+    976771,
+    912937,
+    13493794,
+    13611672,
+    17247983,
+    16173201,
+    17487878,
+    15810210,
+    967901,
+    12818823,
+    984658,
+    13945286,
+    17553800,
+    996359,
+    989368,
+    940007,
+    930053,
+    17557778
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "779904-grenoble-foot-38"
+}

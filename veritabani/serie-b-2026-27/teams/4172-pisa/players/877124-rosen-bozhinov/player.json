@@ -1,0 +1,98 @@
+{
+  "id": 877124,
+  "transfermarkt_id": 877124,
+  "name": "Rosen Bozhinov",
+  "slug": "rosen-bozhinov",
+  "jersey_number": 2,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "23.01.2005",
+  "birth_date_iso": "2005-01-23",
+  "age": 21,
+  "height_cm": 193,
+  "nationality": "Bulgaristan",
+  "nationalities": [
+    "Bulgaristan"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 4000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/877124-rosen-bozhinov/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/877124-rosen-bozhinov/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 68,
+      "uzun_pas": 67,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 67,
+      "dripling": 57,
+      "calim": 53,
+      "sut": 56,
+      "bitiricilik": 55,
+      "ortalar": 54,
+      "kafa_vurusu": 76,
+      "top_kapma": 82,
+      "markaj": 77,
+      "duran_top": 63,
+      "korner": 65,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 60,
+      "dayaniklilik": 66,
+      "guc": 73,
+      "mucadele_gucu": 67,
+      "denge": 69,
+      "esneklik": 70,
+      "ceviklik": 59,
+      "ziplama": 66,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "saha_okuma": 69,
+      "oyun_gorusu": 66,
+      "karar_alma": 68,
+      "kararlilik": 73,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 65,
+      "liderlik": 69,
+      "caliskanlik": 72,
+      "agresiflik": 71,
+      "cesaret": 72,
+      "onsezi": 72,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 72
+    }
+  }
+}

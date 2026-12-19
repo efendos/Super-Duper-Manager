@@ -1,0 +1,98 @@
+{
+  "id": 460629,
+  "transfermarkt_id": 460629,
+  "name": "Colin Dagba",
+  "slug": "colin-dagba",
+  "jersey_number": 2,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "09.09.1998",
+  "birth_date_iso": "1998-09-09",
+  "age": 28,
+  "height_cm": 170,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/460629-colin-dagba/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/460629-colin-dagba/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 66,
+      "uzun_pas": 67,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 73,
+      "dripling": 70,
+      "calim": 61,
+      "sut": 67,
+      "bitiricilik": 64,
+      "ortalar": 57,
+      "kafa_vurusu": 69,
+      "top_kapma": 55,
+      "markaj": 58,
+      "duran_top": 62,
+      "korner": 59,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 69,
+      "dayaniklilik": 67,
+      "guc": 69,
+      "mucadele_gucu": 71,
+      "denge": 68,
+      "esneklik": 65,
+      "ceviklik": 63,
+      "ziplama": 64,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 76,
+      "oyun_gorusu": 75,
+      "karar_alma": 64,
+      "kararlilik": 72,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 74,
+      "liderlik": 64,
+      "caliskanlik": 66,
+      "agresiflik": 63,
+      "cesaret": 62,
+      "onsezi": 63,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 71
+    }
+  }
+}

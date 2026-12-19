@@ -1,0 +1,76 @@
+{
+  "id": 530847,
+  "transfermarkt_id": 530847,
+  "name": "Alessandro Siano",
+  "slug": "alessandro-siano",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "28.04.2001",
+  "birth_date_iso": "2001-04-28",
+  "age": 25,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/530847-alessandro-siano/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/530847-alessandro-siano/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 78,
+      "top_tutma": 85,
+      "refleks_kurtaris": 82,
+      "cizgi_kurtarisi": 84,
+      "ortalar_hakimiyeti": 75,
+      "pas": 64,
+      "top_kontrolu": 65,
+      "uzun_pas": 79
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "dayaniklilik": 81,
+      "guc": 85,
+      "mucadele_gucu": 76,
+      "esneklik": 76,
+      "ceviklik": 75,
+      "ziplama": 77,
+      "hava_topu_gucu": 79
+    },
+    "mental": {
+      "pozisyon_alma": 83,
+      "konsantrasyon": 76,
+      "karar_alma": 87,
+      "sogukkanlilik": 81,
+      "liderlik": 62,
+      "cesaret": 69
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": 15022053,
+  "transfermarkt_id": null,
+  "name": "Cameron Archer",
+  "slug": "cameron-archer",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "09.12.2001",
+  "birth_date_iso": "2001-12-09",
+  "age": 24,
+  "height_cm": 175,
+  "birthplace": "İngiltere",
+  "nationality": "İngiltere",
+  "nationalities": [
+    "İngiltere"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AJ Auxerre",
+  "joined": null,
+  "joined_from": "Southampton FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 7900000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Southampton FC",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c0016cad7ef8.jpg",
+  "photo_file": "players/15022053-cameron-archer/photo.webp",
+  "photo_path": "teams/343-aj-auxerre/players/15022053-cameron-archer/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Cameron_Archer",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 62,
+      "uzun_pas": 51,
+      "ara_pas": 60,
+      "sut": 68,
+      "bitiricilik": 71,
+      "kafa_vurusu": 69,
+      "vole": 68,
+      "dripling": 61,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 60,
+      "top_kapma": 51,
+      "markaj": 51,
+      "ortalar": 57,
+      "duran_top": 65,
+      "korner": 52,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 74,
+      "patlayici_guc": 74,
+      "dayaniklilik": 62,
+      "guc": 66,
+      "ziplama": 65,
+      "ceviklik": 66,
+      "denge": 69,
+      "reaksiyon": 71,
+      "esneklik": 62,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 71,
+      "toparlanma": 67,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 56,
+      "oyun_gorusu": 58,
+      "karar_alma": 63,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 61,
+      "agresiflik": 59,
+      "liderlik": 58,
+      "calisma_azmi": 61,
+      "cesaret": 66,
+      "takim_oyunu": 58,
+      "tutarlilik": 61,
+      "saha_okuma": 59,
+      "kararlilik": 62,
+      "bos_alan_bulma": 62,
+      "baski_yonetimi": 67,
+      "caliskanlik": 62,
+      "onsezi": 61
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 7,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 66,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 70,
+    "uyum": 72,
+    "baski_direnci": 45,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15022053-cameron-archer"
+}

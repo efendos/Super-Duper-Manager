@@ -1,0 +1,76 @@
+{
+  "id": 935777,
+  "transfermarkt_id": 935777,
+  "name": "Jacopo Seghetti",
+  "slug": "jacopo-seghetti",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "17.02.2005",
+  "birth_date_iso": "2005-02-17",
+  "age": 21,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/935777-jacopo-seghetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/935777-jacopo-seghetti/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 70,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 82,
+      "top_tutma": 78,
+      "refleks_kurtaris": 81,
+      "cizgi_kurtarisi": 83,
+      "ortalar_hakimiyeti": 84,
+      "pas": 73,
+      "top_kontrolu": 74,
+      "uzun_pas": 79
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "dayaniklilik": 73,
+      "guc": 84,
+      "mucadele_gucu": 76,
+      "esneklik": 90,
+      "ceviklik": 80,
+      "ziplama": 81,
+      "hava_topu_gucu": 84
+    },
+    "mental": {
+      "pozisyon_alma": 86,
+      "konsantrasyon": 83,
+      "karar_alma": 89,
+      "sogukkanlilik": 83,
+      "liderlik": 60,
+      "cesaret": 72
+    }
+  }
+}

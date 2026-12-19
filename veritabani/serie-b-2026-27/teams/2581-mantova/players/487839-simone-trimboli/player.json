@@ -1,0 +1,98 @@
+{
+  "id": 487839,
+  "transfermarkt_id": 487839,
+  "name": "Simone Trimboli",
+  "slug": "simone-trimboli",
+  "jersey_number": 21,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "19.04.2002",
+  "birth_date_iso": "2002-04-19",
+  "age": 24,
+  "height_cm": 176,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/487839-simone-trimboli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/487839-simone-trimboli/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 78,
+      "ara_pas": 72,
+      "uzun_pas": 73,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 79,
+      "dripling": 68,
+      "calim": 71,
+      "sut": 65,
+      "bitiricilik": 54,
+      "ortalar": 58,
+      "kafa_vurusu": 69,
+      "top_kapma": 60,
+      "markaj": 61,
+      "duran_top": 72,
+      "korner": 65,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 76,
+      "dayaniklilik": 71,
+      "guc": 73,
+      "mucadele_gucu": 66,
+      "denge": 66,
+      "esneklik": 72,
+      "ceviklik": 68,
+      "ziplama": 75,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 79,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 74,
+      "oyun_gorusu": 83,
+      "karar_alma": 76,
+      "kararlilik": 73,
+      "konsantrasyon": 80,
+      "sogukkanlilik": 77,
+      "liderlik": 58,
+      "caliskanlik": 71,
+      "agresiflik": 69,
+      "cesaret": 69,
+      "onsezi": 73,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 70
+    }
+  }
+}

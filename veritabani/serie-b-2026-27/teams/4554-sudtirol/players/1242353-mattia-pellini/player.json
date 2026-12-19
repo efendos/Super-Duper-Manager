@@ -1,0 +1,100 @@
+{
+  "id": 1242353,
+  "transfermarkt_id": 1242353,
+  "name": "Mattia Pellini",
+  "slug": "mattia-pellini",
+  "jersey_number": 19,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "23.02.2007",
+  "birth_date_iso": "2007-02-23",
+  "age": 19,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Torino FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/1242353-mattia-pellini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/1242353-mattia-pellini/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 52,
+      "ara_pas": 49,
+      "uzun_pas": 51,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 64,
+      "dripling": 57,
+      "calim": 50,
+      "sut": 47,
+      "bitiricilik": 42,
+      "ortalar": 43,
+      "kafa_vurusu": 71,
+      "top_kapma": 73,
+      "markaj": 66,
+      "duran_top": 55,
+      "korner": 47,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "hizlanma": 52,
+      "dayaniklilik": 66,
+      "guc": 64,
+      "mucadele_gucu": 56,
+      "denge": 58,
+      "esneklik": 52,
+      "ceviklik": 55,
+      "ziplama": 68,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 58,
+      "patlayici_guc": 56,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 56
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 61,
+      "oyun_gorusu": 51,
+      "karar_alma": 63,
+      "kararlilik": 54,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 61,
+      "liderlik": 55,
+      "caliskanlik": 67,
+      "agresiflik": 60,
+      "cesaret": 54,
+      "onsezi": 66,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 53
+    }
+  }
+}

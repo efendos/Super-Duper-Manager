@@ -1,0 +1,76 @@
+{
+  "id": 895560,
+  "transfermarkt_id": 895560,
+  "name": "Manuel Esposito",
+  "slug": "manuel-esposito",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "22.02.2005",
+  "birth_date_iso": "2005-02-22",
+  "age": 21,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/895560-manuel-esposito/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/895560-manuel-esposito/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 68,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 86,
+      "top_tutma": 77,
+      "refleks_kurtaris": 80,
+      "cizgi_kurtarisi": 83,
+      "ortalar_hakimiyeti": 81,
+      "pas": 67,
+      "top_kontrolu": 67,
+      "uzun_pas": 68
+    },
+    "fiziksel": {
+      "hiz": 55,
+      "dayaniklilik": 72,
+      "guc": 80,
+      "mucadele_gucu": 75,
+      "esneklik": 81,
+      "ceviklik": 76,
+      "ziplama": 81,
+      "hava_topu_gucu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "konsantrasyon": 83,
+      "karar_alma": 79,
+      "sogukkanlilik": 82,
+      "liderlik": 58,
+      "cesaret": 67
+    }
+  }
+}

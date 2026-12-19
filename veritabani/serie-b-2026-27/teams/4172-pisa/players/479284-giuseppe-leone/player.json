@@ -1,0 +1,98 @@
+{
+  "id": 479284,
+  "transfermarkt_id": 479284,
+  "name": "Giuseppe Leone",
+  "slug": "giuseppe-leone",
+  "jersey_number": 55,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "05.05.2001",
+  "birth_date_iso": "2001-05-05",
+  "age": 25,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 2300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/479284-giuseppe-leone/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/479284-giuseppe-leone/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 68,
+      "uzun_pas": 66,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 72,
+      "dripling": 59,
+      "calim": 59,
+      "sut": 58,
+      "bitiricilik": 58,
+      "ortalar": 58,
+      "kafa_vurusu": 61,
+      "top_kapma": 78,
+      "markaj": 75,
+      "duran_top": 68,
+      "korner": 73,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 74,
+      "dayaniklilik": 71,
+      "guc": 73,
+      "mucadele_gucu": 79,
+      "denge": 74,
+      "esneklik": 75,
+      "ceviklik": 65,
+      "ziplama": 64,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 73,
+      "oyun_gorusu": 71,
+      "karar_alma": 76,
+      "kararlilik": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 67,
+      "liderlik": 67,
+      "caliskanlik": 80,
+      "agresiflik": 76,
+      "cesaret": 65,
+      "onsezi": 75,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 76
+    }
+  }
+}

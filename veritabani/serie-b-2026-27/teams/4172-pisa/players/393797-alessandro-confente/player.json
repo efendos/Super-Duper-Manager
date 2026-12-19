@@ -1,0 +1,76 @@
+{
+  "id": 393797,
+  "transfermarkt_id": 393797,
+  "name": "Alessandro Confente",
+  "slug": "alessandro-confente",
+  "jersey_number": 98,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "07.06.1998",
+  "birth_date_iso": "1998-06-07",
+  "age": 28,
+  "height_cm": 194,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/393797-alessandro-confente/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/393797-alessandro-confente/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 81,
+      "top_tutma": 86,
+      "refleks_kurtaris": 90,
+      "cizgi_kurtarisi": 79,
+      "ortalar_hakimiyeti": 86,
+      "pas": 70,
+      "top_kontrolu": 60,
+      "uzun_pas": 76
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "dayaniklilik": 78,
+      "guc": 76,
+      "mucadele_gucu": 83,
+      "esneklik": 78,
+      "ceviklik": 80,
+      "ziplama": 90,
+      "hava_topu_gucu": 90
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "konsantrasyon": 78,
+      "karar_alma": 89,
+      "sogukkanlilik": 82,
+      "liderlik": 67,
+      "cesaret": 65
+    }
+  }
+}

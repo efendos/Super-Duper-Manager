@@ -1,0 +1,98 @@
+{
+  "id": 628365,
+  "transfermarkt_id": 628365,
+  "name": "Gabriele Piccinini",
+  "slug": "gabriele-piccinini",
+  "jersey_number": 36,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "06.04.2001",
+  "birth_date_iso": "2001-04-06",
+  "age": 25,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/628365-gabriele-piccinini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/628365-gabriele-piccinini/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 73,
+      "uzun_pas": 73,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 68,
+      "dripling": 72,
+      "calim": 70,
+      "sut": 69,
+      "bitiricilik": 62,
+      "ortalar": 56,
+      "kafa_vurusu": 65,
+      "top_kapma": 59,
+      "markaj": 54,
+      "duran_top": 75,
+      "korner": 73,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 80,
+      "dayaniklilik": 69,
+      "guc": 70,
+      "mucadele_gucu": 70,
+      "denge": 76,
+      "esneklik": 68,
+      "ceviklik": 70,
+      "ziplama": 66,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 78,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 79
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 80,
+      "oyun_gorusu": 77,
+      "karar_alma": 67,
+      "kararlilik": 80,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 71,
+      "liderlik": 67,
+      "caliskanlik": 81,
+      "agresiflik": 63,
+      "cesaret": 76,
+      "onsezi": 68,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 70
+    }
+  }
+}

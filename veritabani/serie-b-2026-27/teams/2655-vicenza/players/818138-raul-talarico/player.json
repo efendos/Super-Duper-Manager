@@ -1,0 +1,98 @@
+{
+  "id": 818138,
+  "transfermarkt_id": 818138,
+  "name": "Raul Talarico",
+  "slug": "raul-talarico",
+  "jersey_number": 44,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "31.05.2002",
+  "birth_date_iso": "2002-05-31",
+  "age": 24,
+  "height_cm": 173,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 175000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/818138-raul-talarico/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/818138-raul-talarico/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 61,
+      "uzun_pas": 70,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 70,
+      "dripling": 56,
+      "calim": 64,
+      "sut": 53,
+      "bitiricilik": 46,
+      "ortalar": 60,
+      "kafa_vurusu": 53,
+      "top_kapma": 51,
+      "markaj": 48,
+      "duran_top": 63,
+      "korner": 57,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 58,
+      "dayaniklilik": 70,
+      "guc": 57,
+      "mucadele_gucu": 60,
+      "denge": 71,
+      "esneklik": 60,
+      "ceviklik": 64,
+      "ziplama": 57,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 69,
+      "oyun_gorusu": 75,
+      "karar_alma": 62,
+      "kararlilik": 68,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 68,
+      "liderlik": 53,
+      "caliskanlik": 60,
+      "agresiflik": 62,
+      "cesaret": 64,
+      "onsezi": 59,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 60
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": 764449,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Red Star",
+  "tm_full_name": "Red Star FC",
+  "slug": "red-star-fc",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": null,
+  "logo_url": null,
+  "squad_size": 25,
+  "squad_summary": {
+    "kaleci": 2,
+    "stoper": 11,
+    "bek": 0,
+    "orta_saha": 6,
+    "kanat": 1,
+    "forvet": 5,
+    "kiralik_oyuncu": 1,
+    "yabanci_uyruklu": 8
+  },
+  "ovr_summary": {
+    "average": 66.0,
+    "top_players": [
+      {
+        "name": "Gaëtan Poussin",
+        "ovr": 73,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Pierre Lemonnier (football, 1993)",
+        "ovr": 73,
+        "position": "Stoper"
+      },
+      {
+        "name": "Damien Durand",
+        "ovr": 72,
+        "position": "Sol Kanat"
+      },
+      {
+        "name": "Dylan Durivaux",
+        "ovr": 72,
+        "position": "Stoper"
+      },
+      {
+        "name": "Leonardo Buta",
+        "ovr": 71,
+        "position": "Stoper"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 66.2,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 10,
+  "loaned_out_players": [
+    {
+      "name": "Abdelsamad Hachem",
+      "player_id": 908658,
+      "to_club": "Royal Excelsior Virton",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Red_Star_Football_Club",
+  "player_ids": [
+    17057686,
+    14933071,
+    16711428,
+    13617092,
+    15011565,
+    17112561,
+    9502259,
+    986870,
+    17114563,
+    3122016,
+    981286,
+    919226,
+    16707962,
+    9829063,
+    16207489,
+    17113135,
+    933754,
+    951280,
+    15815235,
+    16778574,
+    961353,
+    16794719,
+    17557985,
+    15542784,
+    13113539
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "764449-red-star-fc"
+}

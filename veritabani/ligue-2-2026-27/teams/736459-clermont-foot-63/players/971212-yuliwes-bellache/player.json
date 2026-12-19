@@ -1,0 +1,193 @@
+{
+  "id": 971212,
+  "transfermarkt_id": null,
+  "name": "Yuliwes Bellache",
+  "slug": "yuliwes-bellache",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "29.09.2002",
+  "birth_date_iso": "2002-09-29",
+  "age": 24,
+  "height_cm": null,
+  "birthplace": "Cezayir",
+  "nationality": "Cezayir",
+  "nationalities": [
+    "Cezayir"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Clermont Foot 63",
+  "joined": null,
+  "joined_from": "JS Kabylie",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p270340.png?padding=0.7",
+  "photo_file": "players/971212-yuliwes-bellache/photo.webp",
+  "photo_path": "teams/736459-clermont-foot-63/players/971212-yuliwes-bellache/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 63,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 65,
+      "ara_pas": 62,
+      "sut": 58,
+      "bitiricilik": 62,
+      "kafa_vurusu": 32,
+      "vole": 45,
+      "dripling": 71,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 70,
+      "calim": 79,
+      "top_kapma": 25,
+      "markaj": 25,
+      "ortalar": 41,
+      "duran_top": 47,
+      "korner": 50,
+      "penalti": 44
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 73,
+      "patlayici_guc": 74,
+      "dayaniklilik": 35,
+      "guc": 38,
+      "ziplama": 37,
+      "ceviklik": 87,
+      "denge": 90,
+      "reaksiyon": 46,
+      "esneklik": 89,
+      "koordinasyon": 83,
+      "hava_topu_gucu": 37,
+      "toparlanma": 35,
+      "sprint_dayanikliligi": 35,
+      "mucadele_gucu": 35,
+      "hava_mucadelesi": 37,
+      "vucut_kontrolu": 90
+    },
+    "mental": {
+      "pozisyon_alma": 46,
+      "oyun_gorusu": 59,
+      "karar_alma": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "agresiflik": 32,
+      "liderlik": 55,
+      "calisma_azmi": 35,
+      "cesaret": 59,
+      "takim_oyunu": 62,
+      "tutarlilik": 66,
+      "saha_okuma": 40,
+      "kararlilik": 46,
+      "bos_alan_bulma": 58,
+      "baski_yonetimi": 66,
+      "caliskanlik": 35,
+      "onsezi": 46
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 60 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 63,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 71,
+    "uyum": 72,
+    "baski_direnci": 43,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "971212-yuliwes-bellache"
+}

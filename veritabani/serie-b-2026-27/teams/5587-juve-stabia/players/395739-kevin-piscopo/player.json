@@ -1,0 +1,98 @@
+{
+  "id": 395739,
+  "transfermarkt_id": 395739,
+  "name": "Kevin Piscopo",
+  "slug": "kevin-piscopo",
+  "jersey_number": 11,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "06.02.1998",
+  "birth_date_iso": "1998-02-06",
+  "age": 28,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/395739-kevin-piscopo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/395739-kevin-piscopo/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 76,
+      "uzun_pas": 70,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 74,
+      "dripling": 68,
+      "calim": 64,
+      "sut": 71,
+      "bitiricilik": 72,
+      "ortalar": 56,
+      "kafa_vurusu": 67,
+      "top_kapma": 46,
+      "markaj": 54,
+      "duran_top": 56,
+      "korner": 59,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 70,
+      "dayaniklilik": 74,
+      "guc": 63,
+      "mucadele_gucu": 64,
+      "denge": 74,
+      "esneklik": 60,
+      "ceviklik": 68,
+      "ziplama": 58,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 71,
+      "oyun_gorusu": 74,
+      "karar_alma": 72,
+      "kararlilik": 71,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 68,
+      "liderlik": 55,
+      "caliskanlik": 70,
+      "agresiflik": 56,
+      "cesaret": 64,
+      "onsezi": 60,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 69
+    }
+  }
+}

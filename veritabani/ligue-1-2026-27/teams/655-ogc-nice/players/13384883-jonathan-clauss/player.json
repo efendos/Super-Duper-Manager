@@ -1,0 +1,220 @@
+{
+  "id": 13384883,
+  "transfermarkt_id": null,
+  "name": "Jonathan Clauss",
+  "slug": "jonathan-clauss",
+  "jersey_number": 92,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "25.09.1992",
+  "birth_date_iso": "1992-09-25",
+  "age": 34,
+  "height_cm": 178,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "OGC Nice",
+  "joined": null,
+  "joined_from": "Olympique de Marseille",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 6750000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p239093.png?padding=0.7",
+  "photo_file": "players/13384883-jonathan-clauss/photo.webp",
+  "photo_path": "teams/655-ogc-nice/players/13384883-jonathan-clauss/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jonathan_Clauss",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 78,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 77,
+      "uzun_pas": 68,
+      "ara_pas": 75,
+      "sut": 73,
+      "bitiricilik": 69,
+      "kafa_vurusu": 61,
+      "vole": 57,
+      "dripling": 77,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 77,
+      "calim": 79,
+      "top_kapma": 76,
+      "markaj": 71,
+      "ortalar": 82,
+      "duran_top": 77,
+      "korner": 79,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 87,
+      "hizlanma": 81,
+      "patlayici_guc": 84,
+      "dayaniklilik": 83,
+      "guc": 64,
+      "ziplama": 75,
+      "ceviklik": 82,
+      "denge": 78,
+      "reaksiyon": 76,
+      "esneklik": 80,
+      "koordinasyon": 79,
+      "hava_topu_gucu": 69,
+      "toparlanma": 83,
+      "sprint_dayanikliligi": 83,
+      "mucadele_gucu": 66,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "oyun_gorusu": 74,
+      "karar_alma": 78,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 78,
+      "agresiflik": 68,
+      "liderlik": 83,
+      "calisma_azmi": 83,
+      "cesaret": 54,
+      "takim_oyunu": 75,
+      "tutarlilik": 78,
+      "saha_okuma": 73,
+      "kararlilik": 76,
+      "bos_alan_bulma": 77,
+      "baski_yonetimi": 78,
+      "caliskanlik": 83,
+      "onsezi": 76
+    },
+    "meta": {
+      "analist_duzeltmesi": "kaptan: liderlik +14 (analist paketi)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 78,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Duran Top Ustası",
+        "ea_playstyle": "Dead Ball",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Uzun Taç",
+        "ea_playstyle": "Long Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Fırçalı Orta",
+        "ea_playstyle": "Whipped Pass+",
+        "aciklama": "EA FC 27 resmi playstyle+",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 81,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 80,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 75,
+    "uyum": 57,
+    "baski_direnci": 46,
+    "sadakat": 46,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13384883-jonathan-clauss"
+}

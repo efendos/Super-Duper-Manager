@@ -1,0 +1,88 @@
+{
+  "id": 703598,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Dunkerque",
+  "tm_full_name": "USL Dunkerque",
+  "slug": "usl-dunkerque",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/3s4ne51750879372.png",
+  "squad_size": 22,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 6,
+    "bek": 1,
+    "orta_saha": 7,
+    "kanat": 1,
+    "forvet": 4,
+    "kiralik_oyuncu": 0,
+    "yabanci_uyruklu": 11
+  },
+  "ovr_summary": {
+    "average": 64.8,
+    "top_players": [
+      {
+        "name": "Opa Sanganté",
+        "ovr": 71,
+        "position": "Ön Libero"
+      },
+      {
+        "name": "Steven Nzonzi",
+        "ovr": 71,
+        "position": "Ön Libero"
+      },
+      {
+        "name": "Lenny Vallier",
+        "ovr": 69,
+        "position": "Stoper"
+      },
+      {
+        "name": "Maxence Prévot",
+        "ovr": 68,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Allan Linguet",
+        "ovr": 68,
+        "position": "Stoper"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 64.9,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 10,
+  "loaned_out_players": [],
+  "source_url": "https://fr.wikipedia.org/wiki/Union_sportive_du_littoral_de_Dunkerque",
+  "player_ids": [
+    10774647,
+    951180,
+    997775,
+    964022,
+    923913,
+    930512,
+    14891023,
+    12345561,
+    14936759,
+    992313,
+    958643,
+    925718,
+    3835441,
+    968727,
+    950383,
+    17352247,
+    16569681,
+    926796,
+    6663452,
+    977568,
+    969551,
+    938789
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "703598-usl-dunkerque"
+}

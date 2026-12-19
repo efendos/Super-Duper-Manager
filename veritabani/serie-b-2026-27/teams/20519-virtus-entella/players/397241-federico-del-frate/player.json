@@ -1,0 +1,76 @@
+{
+  "id": 397241,
+  "transfermarkt_id": 397241,
+  "name": "Federico Del Frate",
+  "slug": "federico-del-frate",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "21.12.1995",
+  "birth_date_iso": "1995-12-21",
+  "age": 30,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/397241-federico-del-frate/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/397241-federico-del-frate/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 83,
+      "top_tutma": 87,
+      "refleks_kurtaris": 82,
+      "cizgi_kurtarisi": 81,
+      "ortalar_hakimiyeti": 86,
+      "pas": 69,
+      "top_kontrolu": 72,
+      "uzun_pas": 82
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "dayaniklilik": 74,
+      "guc": 82,
+      "mucadele_gucu": 84,
+      "esneklik": 89,
+      "ceviklik": 87,
+      "ziplama": 83,
+      "hava_topu_gucu": 88
+    },
+    "mental": {
+      "pozisyon_alma": 81,
+      "konsantrasyon": 82,
+      "karar_alma": 85,
+      "sogukkanlilik": 85,
+      "liderlik": 65,
+      "cesaret": 67
+    }
+  }
+}

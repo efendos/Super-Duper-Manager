@@ -1,0 +1,98 @@
+{
+  "id": 146752,
+  "transfermarkt_id": 146752,
+  "name": "Gianluca Caprari",
+  "slug": "gianluca-caprari",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "30.07.1993",
+  "birth_date_iso": "1993-07-30",
+  "age": 33,
+  "height_cm": 171,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/146752-gianluca-caprari/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/146752-gianluca-caprari/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 73,
+      "uzun_pas": 56,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 72,
+      "dripling": 75,
+      "calim": 59,
+      "sut": 72,
+      "bitiricilik": 68,
+      "ortalar": 52,
+      "kafa_vurusu": 56,
+      "top_kapma": 48,
+      "markaj": 53,
+      "duran_top": 54,
+      "korner": 65,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 72,
+      "dayaniklilik": 68,
+      "guc": 56,
+      "mucadele_gucu": 59,
+      "denge": 71,
+      "esneklik": 59,
+      "ceviklik": 66,
+      "ziplama": 56,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 57,
+      "oyun_gorusu": 71,
+      "karar_alma": 63,
+      "kararlilik": 63,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 71,
+      "liderlik": 54,
+      "caliskanlik": 60,
+      "agresiflik": 63,
+      "cesaret": 58,
+      "onsezi": 62,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 72
+    }
+  }
+}

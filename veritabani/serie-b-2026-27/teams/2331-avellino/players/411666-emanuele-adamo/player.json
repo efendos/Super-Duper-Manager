@@ -1,0 +1,100 @@
+{
+  "id": 411666,
+  "transfermarkt_id": 411666,
+  "name": "Emanuele Adamo",
+  "slug": "emanuele-adamo",
+  "jersey_number": 30,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "19.07.1998",
+  "birth_date_iso": "1998-07-19",
+  "age": 28,
+  "height_cm": 177,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Spezia Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/411666-emanuele-adamo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/411666-emanuele-adamo/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 74,
+      "uzun_pas": 68,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 65,
+      "dripling": 62,
+      "calim": 54,
+      "sut": 56,
+      "bitiricilik": 54,
+      "ortalar": 65,
+      "kafa_vurusu": 67,
+      "top_kapma": 54,
+      "markaj": 56,
+      "duran_top": 64,
+      "korner": 63,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 68,
+      "dayaniklilik": 65,
+      "guc": 59,
+      "mucadele_gucu": 62,
+      "denge": 65,
+      "esneklik": 74,
+      "ceviklik": 67,
+      "ziplama": 61,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 68,
+      "oyun_gorusu": 64,
+      "karar_alma": 72,
+      "kararlilik": 75,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 63,
+      "liderlik": 64,
+      "caliskanlik": 65,
+      "agresiflik": 55,
+      "cesaret": 71,
+      "onsezi": 71,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 63
+    }
+  }
+}

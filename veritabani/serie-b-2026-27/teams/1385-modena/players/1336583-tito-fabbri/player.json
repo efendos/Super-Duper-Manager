@@ -1,0 +1,98 @@
+{
+  "id": 1336583,
+  "transfermarkt_id": 1336583,
+  "name": "Tito Fabbri",
+  "slug": "tito-fabbri",
+  "jersey_number": 14,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "22.09.2009",
+  "birth_date_iso": "2009-09-22",
+  "age": 17,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/1336583-tito-fabbri/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/1336583-tito-fabbri/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 79,
+      "uzun_pas": 73,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 67,
+      "dripling": 69,
+      "calim": 57,
+      "sut": 63,
+      "bitiricilik": 56,
+      "ortalar": 56,
+      "kafa_vurusu": 69,
+      "top_kapma": 63,
+      "markaj": 52,
+      "duran_top": 66,
+      "korner": 66,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 67,
+      "dayaniklilik": 65,
+      "guc": 61,
+      "mucadele_gucu": 72,
+      "denge": 69,
+      "esneklik": 73,
+      "ceviklik": 70,
+      "ziplama": 62,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 73,
+      "oyun_gorusu": 74,
+      "karar_alma": 72,
+      "kararlilik": 75,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 75,
+      "liderlik": 58,
+      "caliskanlik": 72,
+      "agresiflik": 69,
+      "cesaret": 73,
+      "onsezi": 68,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 69
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 659415,
+  "transfermarkt_id": 659415,
+  "name": "Riccardo Pagano",
+  "slug": "riccardo-pagano",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.11.2004",
+  "birth_date_iso": "2004-11-28",
+  "age": 22,
+  "height_cm": 175,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/659415-riccardo-pagano/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/659415-riccardo-pagano/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 79,
+      "uzun_pas": 73,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 83,
+      "dripling": 74,
+      "calim": 70,
+      "sut": 62,
+      "bitiricilik": 61,
+      "ortalar": 61,
+      "kafa_vurusu": 74,
+      "top_kapma": 56,
+      "markaj": 63,
+      "duran_top": 69,
+      "korner": 71,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 73,
+      "dayaniklilik": 71,
+      "guc": 76,
+      "mucadele_gucu": 72,
+      "denge": 78,
+      "esneklik": 76,
+      "ceviklik": 67,
+      "ziplama": 76,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 80,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 75,
+      "oyun_gorusu": 73,
+      "karar_alma": 82,
+      "kararlilik": 76,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 76,
+      "liderlik": 61,
+      "caliskanlik": 78,
+      "agresiflik": 61,
+      "cesaret": 70,
+      "onsezi": 73,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 75
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": 10807151,
+  "transfermarkt_id": null,
+  "name": "Axel Tuanzebe",
+  "slug": "axel-tuanzebe",
+  "jersey_number": 4,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "14.11.1997",
+  "birth_date_iso": "1997-11-14",
+  "age": 29,
+  "height_cm": 188,
+  "birthplace": "RDC",
+  "nationality": "RDC",
+  "nationalities": [
+    "RDC"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AJ Auxerre",
+  "joined": null,
+  "joined_from": "Burnley FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4010000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/749d74500941.jpg",
+  "photo_file": "players/10807151-axel-tuanzebe/photo.webp",
+  "photo_path": "teams/343-aj-auxerre/players/10807151-axel-tuanzebe/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Axel_Tuanzebe",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 58,
+      "uzun_pas": 66,
+      "ara_pas": 51,
+      "sut": 35,
+      "bitiricilik": 37,
+      "kafa_vurusu": 70,
+      "vole": 44,
+      "dripling": 42,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 65,
+      "calim": 37,
+      "top_kapma": 69,
+      "markaj": 73,
+      "ortalar": 51,
+      "duran_top": 59,
+      "korner": 49,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 61,
+      "patlayici_guc": 65,
+      "dayaniklilik": 68,
+      "guc": 69,
+      "ziplama": 69,
+      "ceviklik": 54,
+      "denge": 62,
+      "reaksiyon": 66,
+      "esneklik": 58,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 68,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 63,
+      "mucadele_gucu": 67,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 59
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "oyun_gorusu": 53,
+      "karar_alma": 64,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 60,
+      "agresiflik": 66,
+      "liderlik": 62,
+      "calisma_azmi": 64,
+      "cesaret": 65,
+      "takim_oyunu": 64,
+      "tutarlilik": 59,
+      "saha_okuma": 67,
+      "kararlilik": 66,
+      "bos_alan_bulma": 47,
+      "baski_yonetimi": 59,
+      "caliskanlik": 64,
+      "onsezi": 68
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 2,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 77,
+    "uyum": 72,
+    "baski_direnci": 58,
+    "sadakat": 57,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10807151-axel-tuanzebe"
+}

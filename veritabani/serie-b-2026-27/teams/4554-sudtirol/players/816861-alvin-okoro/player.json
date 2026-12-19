@@ -1,0 +1,100 @@
+{
+  "id": 816861,
+  "transfermarkt_id": 816861,
+  "name": "Alvin Okoro",
+  "slug": "alvin-okoro",
+  "jersey_number": 90,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "26.03.2005",
+  "birth_date_iso": "2005-03-26",
+  "age": 21,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Venezia FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/816861-alvin-okoro/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/816861-alvin-okoro/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 65,
+      "uzun_pas": 65,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 70,
+      "dripling": 70,
+      "calim": 65,
+      "sut": 70,
+      "bitiricilik": 76,
+      "ortalar": 62,
+      "kafa_vurusu": 71,
+      "top_kapma": 54,
+      "markaj": 58,
+      "duran_top": 63,
+      "korner": 71,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 68,
+      "dayaniklilik": 72,
+      "guc": 74,
+      "mucadele_gucu": 75,
+      "denge": 67,
+      "esneklik": 76,
+      "ceviklik": 65,
+      "ziplama": 72,
+      "hava_mucadelesi": 83,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 80
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 65,
+      "oyun_gorusu": 61,
+      "karar_alma": 69,
+      "kararlilik": 78,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 78,
+      "liderlik": 67,
+      "caliskanlik": 80,
+      "agresiflik": 70,
+      "cesaret": 76,
+      "onsezi": 71,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 74
+    }
+  }
+}

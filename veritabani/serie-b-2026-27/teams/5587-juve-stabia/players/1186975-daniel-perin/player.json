@@ -1,0 +1,98 @@
+{
+  "id": 1186975,
+  "transfermarkt_id": 1186975,
+  "name": "Daniel Perin",
+  "slug": "daniel-perin",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "22.10.2007",
+  "birth_date_iso": "2007-10-22",
+  "age": 19,
+  "height_cm": 191,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/1186975-daniel-perin/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/1186975-daniel-perin/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 58,
+      "uzun_pas": 68,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 68,
+      "dripling": 58,
+      "calim": 53,
+      "sut": 60,
+      "bitiricilik": 49,
+      "ortalar": 46,
+      "kafa_vurusu": 57,
+      "top_kapma": 50,
+      "markaj": 49,
+      "duran_top": 54,
+      "korner": 50,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 61,
+      "dayaniklilik": 64,
+      "guc": 61,
+      "mucadele_gucu": 57,
+      "denge": 56,
+      "esneklik": 57,
+      "ceviklik": 58,
+      "ziplama": 62,
+      "hava_mucadelesi": 51,
+      "vucut_kontrolu": 56,
+      "patlayici_guc": 59,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 59
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 70,
+      "oyun_gorusu": 63,
+      "karar_alma": 57,
+      "kararlilik": 67,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 70,
+      "liderlik": 59,
+      "caliskanlik": 62,
+      "agresiflik": 54,
+      "cesaret": 59,
+      "onsezi": 59,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 65
+    }
+  }
+}

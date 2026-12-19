@@ -1,0 +1,98 @@
+{
+  "id": 817150,
+  "transfermarkt_id": 817150,
+  "name": "Fabio Abiuso",
+  "slug": "fabio-abiuso",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "02.02.2003",
+  "birth_date_iso": "2003-02-02",
+  "age": 23,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/817150-fabio-abiuso/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/817150-fabio-abiuso/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 62,
+      "uzun_pas": 71,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 74,
+      "dripling": 69,
+      "calim": 64,
+      "sut": 79,
+      "bitiricilik": 76,
+      "ortalar": 63,
+      "kafa_vurusu": 68,
+      "top_kapma": 48,
+      "markaj": 54,
+      "duran_top": 60,
+      "korner": 68,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 65,
+      "dayaniklilik": 74,
+      "guc": 69,
+      "mucadele_gucu": 68,
+      "denge": 71,
+      "esneklik": 74,
+      "ceviklik": 65,
+      "ziplama": 77,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 62,
+      "oyun_gorusu": 69,
+      "karar_alma": 73,
+      "kararlilik": 68,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 66,
+      "liderlik": 59,
+      "caliskanlik": 69,
+      "agresiflik": 63,
+      "cesaret": 62,
+      "onsezi": 60,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 74
+    }
+  }
+}

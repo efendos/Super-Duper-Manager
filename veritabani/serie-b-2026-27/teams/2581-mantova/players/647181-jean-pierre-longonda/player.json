@@ -1,0 +1,100 @@
+{
+  "id": 647181,
+  "transfermarkt_id": 647181,
+  "name": "Jean-Pierre Longonda",
+  "slug": "jean-pierre-longonda",
+  "jersey_number": 6,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "09.02.2002",
+  "birth_date_iso": "2002-02-09",
+  "age": 24,
+  "height_cm": 183,
+  "nationality": "Belçika",
+  "nationalities": [
+    "Belçika"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "FC Koper",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/647181-jean-pierre-longonda/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/647181-jean-pierre-longonda/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 62,
+      "uzun_pas": 61,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 71,
+      "dripling": 60,
+      "calim": 58,
+      "sut": 54,
+      "bitiricilik": 56,
+      "ortalar": 56,
+      "kafa_vurusu": 58,
+      "top_kapma": 81,
+      "markaj": 74,
+      "duran_top": 60,
+      "korner": 57,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 69,
+      "dayaniklilik": 72,
+      "guc": 75,
+      "mucadele_gucu": 79,
+      "denge": 67,
+      "esneklik": 61,
+      "ceviklik": 62,
+      "ziplama": 70,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "saha_okuma": 65,
+      "oyun_gorusu": 57,
+      "karar_alma": 68,
+      "kararlilik": 64,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 66,
+      "liderlik": 62,
+      "caliskanlik": 66,
+      "agresiflik": 69,
+      "cesaret": 66,
+      "onsezi": 66,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 71
+    }
+  }
+}

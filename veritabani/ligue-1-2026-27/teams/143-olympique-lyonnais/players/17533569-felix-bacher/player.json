@@ -1,0 +1,210 @@
+{
+  "id": 17533569,
+  "transfermarkt_id": null,
+  "name": "Felix Bacher",
+  "slug": "felix-bacher",
+  "jersey_number": 20,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "25.10.2000",
+  "birth_date_iso": "2000-10-25",
+  "age": 26,
+  "height_cm": 190,
+  "birthplace": "Avusturya",
+  "nationality": "Avusturya",
+  "nationalities": [
+    "Avusturya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique Lyonnais",
+  "joined": null,
+  "joined_from": "GD Estoril-Praia",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 2430000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p262404.png?padding=0.7",
+  "photo_file": "players/17533569-felix-bacher/photo.webp",
+  "photo_path": "teams/143-olympique-lyonnais/players/17533569-felix-bacher/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Felix_Bacher",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 67,
+      "uzun_pas": 53,
+      "ara_pas": 55,
+      "sut": 40,
+      "bitiricilik": 32,
+      "kafa_vurusu": 75,
+      "vole": 30,
+      "dripling": 55,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 62,
+      "calim": 56,
+      "top_kapma": 77,
+      "markaj": 73,
+      "ortalar": 26,
+      "duran_top": 29,
+      "korner": 33,
+      "penalti": 37
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "hizlanma": 66,
+      "patlayici_guc": 60,
+      "dayaniklilik": 77,
+      "guc": 87,
+      "ziplama": 86,
+      "ceviklik": 58,
+      "denge": 51,
+      "reaksiyon": 67,
+      "esneklik": 54,
+      "koordinasyon": 55,
+      "hava_topu_gucu": 86,
+      "toparlanma": 77,
+      "sprint_dayanikliligi": 77,
+      "mucadele_gucu": 81,
+      "hava_mucadelesi": 86,
+      "vucut_kontrolu": 51
+    },
+    "mental": {
+      "pozisyon_alma": 37,
+      "oyun_gorusu": 43,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 75,
+      "liderlik": 60,
+      "calisma_azmi": 77,
+      "cesaret": 61,
+      "takim_oyunu": 55,
+      "tutarlilik": 65,
+      "saha_okuma": 58,
+      "kararlilik": 67,
+      "bos_alan_bulma": 53,
+      "baski_yonetimi": 65,
+      "caliskanlik": 77,
+      "onsezi": 52
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 72 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 72,
+    "baski_direnci": 64,
+    "sadakat": 53,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17533569-felix-bacher"
+}

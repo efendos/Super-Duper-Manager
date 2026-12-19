@@ -1,0 +1,198 @@
+{
+  "id": 9229064,
+  "transfermarkt_id": null,
+  "name": "Quentin Bernard",
+  "slug": "quentin-bernard",
+  "jersey_number": 5,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "07.07.1989",
+  "birth_date_iso": "1989-07-07",
+  "age": 37,
+  "height_cm": 184,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Dijon FCO",
+  "joined": null,
+  "joined_from": "Chamois niortais",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 710000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p208856.png?padding=0.7",
+  "photo_file": "players/9229064-quentin-bernard/photo.webp",
+  "photo_path": "teams/727225-dijon-fco/players/9229064-quentin-bernard/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Quentin_Bernard",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 68,
+      "ara_pas": 66,
+      "sut": 64,
+      "bitiricilik": 59,
+      "kafa_vurusu": 69,
+      "vole": 34,
+      "dripling": 62,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 62,
+      "top_kapma": 67,
+      "markaj": 65,
+      "ortalar": 71,
+      "duran_top": 61,
+      "korner": 61,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 53,
+      "patlayici_guc": 56,
+      "dayaniklilik": 77,
+      "guc": 76,
+      "ziplama": 72,
+      "ceviklik": 62,
+      "denge": 66,
+      "reaksiyon": 65,
+      "esneklik": 64,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 74,
+      "toparlanma": 77,
+      "sprint_dayanikliligi": 77,
+      "mucadele_gucu": 72,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 63,
+      "karar_alma": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 67,
+      "liderlik": 72,
+      "calisma_azmi": 77,
+      "cesaret": 62,
+      "takim_oyunu": 66,
+      "tutarlilik": 67,
+      "saha_okuma": 64,
+      "kararlilik": 65,
+      "bos_alan_bulma": 49,
+      "baski_yonetimi": 67,
+      "caliskanlik": 77,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 85,
+    "uyum": 71,
+    "baski_direnci": 61,
+    "sadakat": 48,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "9229064-quentin-bernard"
+}

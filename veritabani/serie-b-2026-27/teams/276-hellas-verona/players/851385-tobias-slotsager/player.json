@@ -1,0 +1,98 @@
+{
+  "id": 851385,
+  "transfermarkt_id": 851385,
+  "name": "Tobias Slotsager",
+  "slug": "tobias-slotsager",
+  "jersey_number": 28,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "01.01.2006",
+  "birth_date_iso": "2006-01-01",
+  "age": 20,
+  "height_cm": 190,
+  "nationality": "Danimarka",
+  "nationalities": [
+    "Danimarka"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/851385-tobias-slotsager/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/851385-tobias-slotsager/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 73,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 64,
+      "uzun_pas": 70,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 68,
+      "dripling": 70,
+      "calim": 54,
+      "sut": 61,
+      "bitiricilik": 49,
+      "ortalar": 62,
+      "kafa_vurusu": 78,
+      "top_kapma": 79,
+      "markaj": 79,
+      "duran_top": 65,
+      "korner": 68,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 72,
+      "dayaniklilik": 75,
+      "guc": 74,
+      "mucadele_gucu": 70,
+      "denge": 72,
+      "esneklik": 70,
+      "ceviklik": 68,
+      "ziplama": 70,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 68,
+      "oyun_gorusu": 68,
+      "karar_alma": 73,
+      "kararlilik": 75,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 75,
+      "liderlik": 60,
+      "caliskanlik": 74,
+      "agresiflik": 78,
+      "cesaret": 65,
+      "onsezi": 76,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 62
+    }
+  }
+}

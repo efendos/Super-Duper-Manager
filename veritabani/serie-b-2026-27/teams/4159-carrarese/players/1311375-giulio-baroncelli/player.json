@@ -1,0 +1,98 @@
+{
+  "id": 1311375,
+  "transfermarkt_id": 1311375,
+  "name": "Giulio Baroncelli",
+  "slug": "giulio-baroncelli",
+  "jersey_number": 71,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "18.10.2008",
+  "birth_date_iso": "2008-10-18",
+  "age": 18,
+  "height_cm": 173,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/1311375-giulio-baroncelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/1311375-giulio-baroncelli/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 57,
+      "ara_pas": 72,
+      "uzun_pas": 65,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 61,
+      "dripling": 50,
+      "calim": 55,
+      "sut": 48,
+      "bitiricilik": 47,
+      "ortalar": 57,
+      "kafa_vurusu": 54,
+      "top_kapma": 42,
+      "markaj": 45,
+      "duran_top": 61,
+      "korner": 61,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 58,
+      "dayaniklilik": 62,
+      "guc": 55,
+      "mucadele_gucu": 59,
+      "denge": 65,
+      "esneklik": 67,
+      "ceviklik": 53,
+      "ziplama": 53,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 58,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 71,
+      "oyun_gorusu": 70,
+      "karar_alma": 68,
+      "kararlilik": 67,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 70,
+      "liderlik": 51,
+      "caliskanlik": 63,
+      "agresiflik": 58,
+      "cesaret": 57,
+      "onsezi": 54,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 62
+    }
+  }
+}

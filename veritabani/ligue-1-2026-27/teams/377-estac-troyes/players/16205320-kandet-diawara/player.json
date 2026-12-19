@@ -1,0 +1,195 @@
+{
+  "id": 16205320,
+  "transfermarkt_id": null,
+  "name": "Kandet Diawara",
+  "slug": "kandet-diawara",
+  "jersey_number": 7,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "10.02.2000",
+  "birth_date_iso": "2000-02-10",
+  "age": 26,
+  "height_cm": 180,
+  "birthplace": "Gine",
+  "nationality": "Gine",
+  "nationalities": [
+    "Gine"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "ESTAC Troyes",
+  "joined": null,
+  "joined_from": "1. FC Magdeburg",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1110000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p264079.png?padding=0.7",
+  "photo_file": "players/16205320-kandet-diawara/photo.webp",
+  "photo_path": "teams/377-estac-troyes/players/16205320-kandet-diawara/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Kandet_Diawara",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 59,
+      "uzun_pas": 53,
+      "ara_pas": 62,
+      "sut": 68,
+      "bitiricilik": 61,
+      "kafa_vurusu": 44,
+      "vole": 59,
+      "dripling": 72,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 71,
+      "calim": 77,
+      "top_kapma": 25,
+      "markaj": 25,
+      "ortalar": 68,
+      "duran_top": 39,
+      "korner": 62,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 85,
+      "hizlanma": 88,
+      "patlayici_guc": 86,
+      "dayaniklilik": 79,
+      "guc": 73,
+      "ziplama": 72,
+      "ceviklik": 82,
+      "denge": 69,
+      "reaksiyon": 63,
+      "esneklik": 76,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 72,
+      "toparlanma": 79,
+      "sprint_dayanikliligi": 79,
+      "mucadele_gucu": 56,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 69
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "oyun_gorusu": 66,
+      "karar_alma": 62,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 62,
+      "agresiflik": 39,
+      "liderlik": 61,
+      "calisma_azmi": 79,
+      "cesaret": 57,
+      "takim_oyunu": 62,
+      "tutarlilik": 62,
+      "saha_okuma": 45,
+      "kararlilik": 63,
+      "bos_alan_bulma": 66,
+      "baski_yonetimi": 62,
+      "caliskanlik": 79,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 66,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 64,
+    "uyum": 72,
+    "baski_direnci": 50,
+    "sadakat": 54,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16205320-kandet-diawara"
+}

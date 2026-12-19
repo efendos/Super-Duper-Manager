@@ -1,0 +1,98 @@
+{
+  "id": 1301529,
+  "transfermarkt_id": 1301529,
+  "name": "Pietro Arnaboldi",
+  "slug": "pietro-arnaboldi",
+  "jersey_number": 73,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "19.02.2008",
+  "birth_date_iso": "2008-02-19",
+  "age": 18,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/1301529-pietro-arnaboldi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/1301529-pietro-arnaboldi/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 62,
+      "uzun_pas": 62,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 62,
+      "dripling": 62,
+      "calim": 52,
+      "sut": 47,
+      "bitiricilik": 55,
+      "ortalar": 57,
+      "kafa_vurusu": 62,
+      "top_kapma": 67,
+      "markaj": 75,
+      "duran_top": 66,
+      "korner": 63,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 60,
+      "dayaniklilik": 73,
+      "guc": 74,
+      "mucadele_gucu": 61,
+      "denge": 64,
+      "esneklik": 69,
+      "ceviklik": 60,
+      "ziplama": 66,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 58,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 69,
+      "oyun_gorusu": 57,
+      "karar_alma": 62,
+      "kararlilik": 61,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 62,
+      "liderlik": 62,
+      "caliskanlik": 61,
+      "agresiflik": 64,
+      "cesaret": 66,
+      "onsezi": 61,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 70
+    }
+  }
+}

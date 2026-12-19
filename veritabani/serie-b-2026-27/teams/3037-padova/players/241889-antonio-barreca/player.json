@@ -1,0 +1,98 @@
+{
+  "id": 241889,
+  "transfermarkt_id": 241889,
+  "name": "Antonio Barreca",
+  "slug": "antonio-barreca",
+  "jersey_number": 3,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "18.03.1995",
+  "birth_date_iso": "1995-03-18",
+  "age": 31,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/241889-antonio-barreca/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/241889-antonio-barreca/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 61,
+      "uzun_pas": 54,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 60,
+      "dripling": 71,
+      "calim": 66,
+      "sut": 59,
+      "bitiricilik": 44,
+      "ortalar": 69,
+      "kafa_vurusu": 63,
+      "top_kapma": 69,
+      "markaj": 69,
+      "duran_top": 53,
+      "korner": 62,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 63,
+      "dayaniklilik": 72,
+      "guc": 55,
+      "mucadele_gucu": 68,
+      "denge": 58,
+      "esneklik": 70,
+      "ceviklik": 65,
+      "ziplama": 59,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 57,
+      "toparlanma": 61
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 66,
+      "oyun_gorusu": 61,
+      "karar_alma": 64,
+      "kararlilik": 57,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 67,
+      "liderlik": 56,
+      "caliskanlik": 72,
+      "agresiflik": 59,
+      "cesaret": 56,
+      "onsezi": 67,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 68
+    }
+  }
+}

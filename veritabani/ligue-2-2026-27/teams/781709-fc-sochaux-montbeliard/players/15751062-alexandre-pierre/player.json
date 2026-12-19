@@ -1,0 +1,186 @@
+{
+  "id": 15751062,
+  "transfermarkt_id": null,
+  "name": "Alexandre Pierre",
+  "slug": "alexandre-pierre",
+  "jersey_number": 30,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "25.02.2001",
+  "birth_date_iso": "2001-02-25",
+  "age": 25,
+  "height_cm": 190,
+  "birthplace": "Haiti",
+  "nationality": "Haiti",
+  "nationalities": [
+    "Haiti"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Sochaux-Montbéliard",
+  "joined": null,
+  "joined_from": "RC Strasbourg",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p259668.png?padding=0.7",
+  "photo_file": "players/15751062-alexandre-pierre/photo.webp",
+  "photo_path": "teams/781709-fc-sochaux-montbeliard/players/15751062-alexandre-pierre/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Alexandre_Pierre",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 63,
+      "uzun_degaj": 63,
+      "oyun_kurma": 63,
+      "top_tutma": 66,
+      "kurtaris": 69,
+      "yumruklama": 66,
+      "refleks_kurtaris": 70,
+      "cizgi_kurtarisi": 68,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "top_kapma": 68,
+      "markaj": 67,
+      "ortalar_hakimiyeti": 66,
+      "duran_top_kurtarma": 68,
+      "degaj_isabeti": 63,
+      "penalti_kurtarma": 69
+    },
+    "fiziksel": {
+      "hiz": 39,
+      "hizlanma": 38,
+      "patlayici_guc": 66,
+      "dayaniklilik": 66,
+      "guc": 64,
+      "ziplama": 67,
+      "ceviklik": 64,
+      "denge": 64,
+      "reaksiyon": 67,
+      "esneklik": 66,
+      "koordinasyon": 65,
+      "hava_topu_gucu": 64,
+      "toparlanma": 62,
+      "sprint_dayanikliligi": 64,
+      "mucadele_gucu": 64,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "oyun_gorusu": 64,
+      "karar_alma": 67,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 51,
+      "liderlik": 59,
+      "calisma_azmi": 62,
+      "cesaret": 55,
+      "defans_orgutleme": 66,
+      "tutarlilik": 65,
+      "saha_okuma": 67,
+      "kararlilik": 66,
+      "cikis_zamanlamasi": 66,
+      "baski_yonetimi": 63,
+      "caliskanlik": 62,
+      "onsezi": 67
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 66,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 65,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 55,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 72,
+    "baski_direnci": 67,
+    "sadakat": 76,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15751062-alexandre-pierre"
+}

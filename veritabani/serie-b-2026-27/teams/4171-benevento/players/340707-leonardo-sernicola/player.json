@@ -1,0 +1,98 @@
+{
+  "id": 340707,
+  "transfermarkt_id": 340707,
+  "name": "Leonardo Sernicola",
+  "slug": "leonardo-sernicola",
+  "jersey_number": 17,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "30.07.1997",
+  "birth_date_iso": "1997-07-30",
+  "age": 29,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/340707-leonardo-sernicola/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/340707-leonardo-sernicola/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 64,
+      "uzun_pas": 60,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 67,
+      "dripling": 69,
+      "calim": 71,
+      "sut": 54,
+      "bitiricilik": 52,
+      "ortalar": 75,
+      "kafa_vurusu": 61,
+      "top_kapma": 78,
+      "markaj": 70,
+      "duran_top": 62,
+      "korner": 60,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 77,
+      "dayaniklilik": 67,
+      "guc": 62,
+      "mucadele_gucu": 74,
+      "denge": 74,
+      "esneklik": 74,
+      "ceviklik": 63,
+      "ziplama": 71,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 64,
+      "oyun_gorusu": 66,
+      "karar_alma": 68,
+      "kararlilik": 73,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 70,
+      "liderlik": 56,
+      "caliskanlik": 65,
+      "agresiflik": 65,
+      "cesaret": 64,
+      "onsezi": 66,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 68
+    }
+  }
+}

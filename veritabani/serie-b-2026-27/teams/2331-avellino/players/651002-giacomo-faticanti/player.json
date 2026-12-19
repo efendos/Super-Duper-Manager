@@ -1,0 +1,100 @@
+{
+  "id": 651002,
+  "transfermarkt_id": 651002,
+  "name": "Giacomo Faticanti",
+  "slug": "giacomo-faticanti",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "31.07.2004",
+  "birth_date_iso": "2004-07-31",
+  "age": 22,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Juventus B",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "atesli",
+  "photo_file": "players/651002-giacomo-faticanti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/651002-giacomo-faticanti/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 71,
+      "uzun_pas": 68,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 74,
+      "dripling": 74,
+      "calim": 73,
+      "sut": 57,
+      "bitiricilik": 60,
+      "ortalar": 63,
+      "kafa_vurusu": 70,
+      "top_kapma": 87,
+      "markaj": 84,
+      "duran_top": 69,
+      "korner": 63,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 69,
+      "dayaniklilik": 70,
+      "guc": 81,
+      "mucadele_gucu": 81,
+      "denge": 67,
+      "esneklik": 77,
+      "ceviklik": 69,
+      "ziplama": 73,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 77,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 83,
+      "oyun_gorusu": 63,
+      "karar_alma": 71,
+      "kararlilik": 81,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 79,
+      "liderlik": 61,
+      "caliskanlik": 72,
+      "agresiflik": 77,
+      "cesaret": 76,
+      "onsezi": 70,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 74
+    }
+  }
+}

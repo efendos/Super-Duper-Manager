@@ -1,0 +1,100 @@
+{
+  "id": 679754,
+  "transfermarkt_id": 679754,
+  "name": "Niklas Pyyhtiä",
+  "slug": "niklas-pyyhtia",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "25.09.2003",
+  "birth_date_iso": "2003-09-25",
+  "age": 23,
+  "height_cm": 188,
+  "nationality": "Finlandiya",
+  "nationalities": [
+    "Finlandiya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Bologna FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/679754-niklas-pyyhtia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/679754-niklas-pyyhtia/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 68,
+      "uzun_pas": 70,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 65,
+      "dripling": 59,
+      "calim": 70,
+      "sut": 63,
+      "bitiricilik": 56,
+      "ortalar": 60,
+      "kafa_vurusu": 66,
+      "top_kapma": 60,
+      "markaj": 58,
+      "duran_top": 63,
+      "korner": 64,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 76,
+      "dayaniklilik": 67,
+      "guc": 70,
+      "mucadele_gucu": 63,
+      "denge": 69,
+      "esneklik": 74,
+      "ceviklik": 74,
+      "ziplama": 69,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 71,
+      "oyun_gorusu": 75,
+      "karar_alma": 65,
+      "kararlilik": 75,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 73,
+      "liderlik": 65,
+      "caliskanlik": 79,
+      "agresiflik": 70,
+      "cesaret": 63,
+      "onsezi": 74,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 75
+    }
+  }
+}

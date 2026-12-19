@@ -1,0 +1,98 @@
+{
+  "id": 226025,
+  "transfermarkt_id": 226025,
+  "name": "Luca Mazzitelli",
+  "slug": "luca-mazzitelli",
+  "jersey_number": 36,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "15.11.1995",
+  "birth_date_iso": "1995-11-15",
+  "age": 31,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/226025-luca-mazzitelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/226025-luca-mazzitelli/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 73,
+      "uzun_pas": 67,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 68,
+      "dripling": 73,
+      "calim": 66,
+      "sut": 68,
+      "bitiricilik": 62,
+      "ortalar": 57,
+      "kafa_vurusu": 72,
+      "top_kapma": 53,
+      "markaj": 59,
+      "duran_top": 62,
+      "korner": 63,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 76,
+      "dayaniklilik": 73,
+      "guc": 75,
+      "mucadele_gucu": 71,
+      "denge": 70,
+      "esneklik": 75,
+      "ceviklik": 68,
+      "ziplama": 74,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 80,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 73,
+      "oyun_gorusu": 76,
+      "karar_alma": 66,
+      "kararlilik": 78,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "liderlik": 64,
+      "caliskanlik": 80,
+      "agresiflik": 71,
+      "cesaret": 69,
+      "onsezi": 77,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 78
+    }
+  }
+}

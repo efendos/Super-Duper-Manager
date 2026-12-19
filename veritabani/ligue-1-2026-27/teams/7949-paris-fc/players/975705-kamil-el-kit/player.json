@@ -1,0 +1,189 @@
+{
+  "id": 975705,
+  "transfermarkt_id": null,
+  "name": "Kamil El Kit",
+  "slug": "kamil-el-kit",
+  "jersey_number": null,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "08.07.2004",
+  "birth_date_iso": "2004-07-08",
+  "age": 22,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris FC",
+  "joined": null,
+  "joined_from": "''Formé au club''",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 990000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 61,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 59,
+      "ara_pas": 61,
+      "sut": 50,
+      "bitiricilik": 47,
+      "kafa_vurusu": 55,
+      "vole": 51,
+      "dripling": 58,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 62,
+      "calim": 44,
+      "top_kapma": 57,
+      "markaj": 60,
+      "ortalar": 52,
+      "duran_top": 55,
+      "korner": 47,
+      "penalti": 50
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 59,
+      "patlayici_guc": 63,
+      "dayaniklilik": 65,
+      "guc": 58,
+      "ziplama": 56,
+      "ceviklik": 61,
+      "denge": 63,
+      "reaksiyon": 61,
+      "esneklik": 56,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 56,
+      "toparlanma": 60,
+      "sprint_dayanikliligi": 64,
+      "mucadele_gucu": 61,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 57,
+      "oyun_gorusu": 61,
+      "karar_alma": 59,
+      "konsantrasyon": 56,
+      "sogukkanlilik": 58,
+      "agresiflik": 60,
+      "liderlik": 53,
+      "calisma_azmi": 56,
+      "cesaret": 63,
+      "takim_oyunu": 57,
+      "tutarlilik": 55,
+      "saha_okuma": 61,
+      "kararlilik": 57,
+      "bos_alan_bulma": 54,
+      "baski_yonetimi": 56,
+      "caliskanlik": 59,
+      "onsezi": 61
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 8,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 51,
+    "uyum": 72,
+    "baski_direnci": 58,
+    "sadakat": 46,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "975705-kamil-el-kit"
+}

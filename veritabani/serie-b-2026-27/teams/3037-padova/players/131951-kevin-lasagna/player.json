@@ -1,0 +1,98 @@
+{
+  "id": 131951,
+  "transfermarkt_id": 131951,
+  "name": "Kevin Lasagna",
+  "slug": "kevin-lasagna",
+  "jersey_number": 15,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "10.08.1992",
+  "birth_date_iso": "1992-08-10",
+  "age": 34,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/131951-kevin-lasagna/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/131951-kevin-lasagna/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 65,
+      "uzun_pas": 60,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 71,
+      "dripling": 65,
+      "calim": 66,
+      "sut": 74,
+      "bitiricilik": 73,
+      "ortalar": 63,
+      "kafa_vurusu": 70,
+      "top_kapma": 57,
+      "markaj": 44,
+      "duran_top": 69,
+      "korner": 64,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 62,
+      "dayaniklilik": 69,
+      "guc": 77,
+      "mucadele_gucu": 61,
+      "denge": 72,
+      "esneklik": 74,
+      "ceviklik": 63,
+      "ziplama": 76,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 62,
+      "oyun_gorusu": 56,
+      "karar_alma": 62,
+      "kararlilik": 74,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 63,
+      "liderlik": 57,
+      "caliskanlik": 69,
+      "agresiflik": 63,
+      "cesaret": 63,
+      "onsezi": 58,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 70
+    }
+  }
+}

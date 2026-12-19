@@ -1,0 +1,98 @@
+{
+  "id": 214635,
+  "transfermarkt_id": 214635,
+  "name": "Claudio Morra",
+  "slug": "claudio-morra",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "22.01.1995",
+  "birth_date_iso": "1995-01-22",
+  "age": 31,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 450000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/214635-claudio-morra/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/214635-claudio-morra/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 65,
+      "uzun_pas": 59,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 64,
+      "dripling": 71,
+      "calim": 55,
+      "sut": 64,
+      "bitiricilik": 73,
+      "ortalar": 56,
+      "kafa_vurusu": 66,
+      "top_kapma": 58,
+      "markaj": 44,
+      "duran_top": 60,
+      "korner": 59,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 65,
+      "dayaniklilik": 69,
+      "guc": 67,
+      "mucadele_gucu": 60,
+      "denge": 62,
+      "esneklik": 69,
+      "ceviklik": 67,
+      "ziplama": 74,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 65,
+      "oyun_gorusu": 66,
+      "karar_alma": 69,
+      "kararlilik": 66,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 64,
+      "liderlik": 53,
+      "caliskanlik": 67,
+      "agresiflik": 65,
+      "cesaret": 70,
+      "onsezi": 59,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 69
+    }
+  }
+}

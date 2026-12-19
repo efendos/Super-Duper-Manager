@@ -1,0 +1,186 @@
+{
+  "id": 17057686,
+  "transfermarkt_id": null,
+  "name": "Yanis Benchaouch",
+  "slug": "yanis-benchaouch",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "10.04.2006",
+  "birth_date_iso": "2006-04-10",
+  "age": 20,
+  "height_cm": 188,
+  "birthplace": "Marokko",
+  "nationality": "Marokko",
+  "nationalities": [
+    "Marokko"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Red Star FC",
+  "joined": null,
+  "joined_from": "AS Monaco",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p87153.png?padding=0.7",
+  "photo_file": "players/17057686-yanis-benchaouch/photo.webp",
+  "photo_path": "teams/764449-red-star-fc/players/17057686-yanis-benchaouch/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Yanis_Benchaouch",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 55,
+      "uzun_degaj": 67,
+      "oyun_kurma": 67,
+      "top_tutma": 66,
+      "kurtaris": 66,
+      "yumruklama": 66,
+      "refleks_kurtaris": 68,
+      "cizgi_kurtarisi": 64,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 56,
+      "top_kapma": 64,
+      "markaj": 61,
+      "ortalar_hakimiyeti": 62,
+      "duran_top_kurtarma": 65,
+      "degaj_isabeti": 67,
+      "penalti_kurtarma": 66
+    },
+    "fiziksel": {
+      "hiz": 40,
+      "hizlanma": 41,
+      "patlayici_guc": 66,
+      "dayaniklilik": 66,
+      "guc": 63,
+      "ziplama": 66,
+      "ceviklik": 63,
+      "denge": 62,
+      "reaksiyon": 71,
+      "esneklik": 67,
+      "koordinasyon": 65,
+      "hava_topu_gucu": 65,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 63,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 56,
+      "karar_alma": 60,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 59,
+      "agresiflik": 50,
+      "liderlik": 56,
+      "calisma_azmi": 55,
+      "cesaret": 53,
+      "defans_orgutleme": 62,
+      "tutarlilik": 58,
+      "saha_okuma": 59,
+      "kararlilik": 58,
+      "cikis_zamanlamasi": 62,
+      "baski_yonetimi": 55,
+      "caliskanlik": 56,
+      "onsezi": 59
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 62 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 64,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 64,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 64,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 55,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 72,
+    "baski_direnci": 79,
+    "sadakat": 56,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17057686-yanis-benchaouch"
+}

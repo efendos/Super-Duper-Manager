@@ -1,0 +1,98 @@
+{
+  "id": 98888,
+  "transfermarkt_id": 98888,
+  "name": "Artur Ioniță",
+  "slug": "artur-ionita",
+  "jersey_number": 17,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "17.08.1990",
+  "birth_date_iso": "1990-08-17",
+  "age": 36,
+  "height_cm": 184,
+  "nationality": "Moldova",
+  "nationalities": [
+    "Moldova"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 175000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/98888-artur-ionita/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/98888-artur-ionita/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 70,
+      "uzun_pas": 69,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 62,
+      "dripling": 56,
+      "calim": 66,
+      "sut": 52,
+      "bitiricilik": 57,
+      "ortalar": 61,
+      "kafa_vurusu": 70,
+      "top_kapma": 61,
+      "markaj": 57,
+      "duran_top": 61,
+      "korner": 67,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 72,
+      "dayaniklilik": 69,
+      "guc": 64,
+      "mucadele_gucu": 68,
+      "denge": 65,
+      "esneklik": 76,
+      "ceviklik": 59,
+      "ziplama": 70,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 66,
+      "oyun_gorusu": 70,
+      "karar_alma": 62,
+      "kararlilik": 77,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 74,
+      "liderlik": 56,
+      "caliskanlik": 64,
+      "agresiflik": 58,
+      "cesaret": 65,
+      "onsezi": 67,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 63
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "id": 17373950,
+  "transfermarkt_id": null,
+  "name": "Mateo Del Blanco",
+  "slug": "mateo-del-blanco",
+  "jersey_number": 15,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "31.10.2003",
+  "birth_date_iso": "2003-10-31",
+  "age": 23,
+  "height_cm": 170,
+  "birthplace": "Arjantin",
+  "nationality": "Arjantin",
+  "nationalities": [
+    "Arjantin"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "RC Strasbourg Alsace",
+  "joined": null,
+  "joined_from": "Unión Santa Fe",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 3630000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p273028.png?padding=0.7",
+  "photo_file": "players/17373950-mateo-del-blanco/photo.webp",
+  "photo_path": "teams/1254-rc-strasbourg-alsace/players/17373950-mateo-del-blanco/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mateo_Del_Blanco",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 67,
+      "ara_pas": 68,
+      "sut": 70,
+      "bitiricilik": 64,
+      "kafa_vurusu": 63,
+      "vole": 55,
+      "dripling": 69,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 77,
+      "top_kapma": 74,
+      "markaj": 71,
+      "ortalar": 71,
+      "duran_top": 68,
+      "korner": 72,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 82,
+      "hizlanma": 93,
+      "patlayici_guc": 88,
+      "dayaniklilik": 95,
+      "guc": 83,
+      "ziplama": 89,
+      "ceviklik": 85,
+      "denge": 89,
+      "reaksiyon": 66,
+      "esneklik": 87,
+      "koordinasyon": 81,
+      "hava_topu_gucu": 86,
+      "toparlanma": 95,
+      "sprint_dayanikliligi": 95,
+      "mucadele_gucu": 72,
+      "hava_mucadelesi": 89,
+      "vucut_kontrolu": 89
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "oyun_gorusu": 66,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "agresiflik": 61,
+      "liderlik": 52,
+      "calisma_azmi": 95,
+      "cesaret": 59,
+      "takim_oyunu": 68,
+      "tutarlilik": 72,
+      "saha_okuma": 68,
+      "kararlilik": 66,
+      "bos_alan_bulma": 53,
+      "baski_yonetimi": 72,
+      "caliskanlik": 95,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 74 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 52,
+    "uyum": 72,
+    "baski_direnci": 64,
+    "sadakat": 63,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17373950-mateo-del-blanco"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 1153389,
+  "transfermarkt_id": 1153389,
+  "name": "Manfredi Nespola",
+  "slug": "manfredi-nespola",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "16.02.2005",
+  "birth_date_iso": "2005-02-16",
+  "age": 21,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 75000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/1153389-manfredi-nespola/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/1153389-manfredi-nespola/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 83,
+      "top_tutma": 75,
+      "refleks_kurtaris": 83,
+      "cizgi_kurtarisi": 69,
+      "ortalar_hakimiyeti": 69,
+      "pas": 54,
+      "top_kontrolu": 55,
+      "uzun_pas": 62
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "dayaniklilik": 70,
+      "guc": 71,
+      "mucadele_gucu": 67,
+      "esneklik": 70,
+      "ceviklik": 69,
+      "ziplama": 78,
+      "hava_topu_gucu": 76
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "konsantrasyon": 76,
+      "karar_alma": 76,
+      "sogukkanlilik": 71,
+      "liderlik": 51,
+      "cesaret": 57
+    }
+  }
+}

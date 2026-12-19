@@ -1,0 +1,181 @@
+{
+  "id": 14777802,
+  "transfermarkt_id": null,
+  "name": "William Bianda",
+  "slug": "william-bianda",
+  "jersey_number": 3,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "30.04.2000",
+  "birth_date_iso": "2000-04-30",
+  "age": 26,
+  "height_cm": 185,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade Lavallois",
+  "joined": null,
+  "joined_from": "SL16 FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 490000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p239502.png?padding=0.7",
+  "photo_file": "players/14777802-william-bianda/photo.webp",
+  "photo_path": "teams/798314-stade-lavallois/players/14777802-william-bianda/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/William_Bianda",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 59,
+      "uzun_pas": 49,
+      "ara_pas": 48,
+      "sut": 32,
+      "bitiricilik": 26,
+      "kafa_vurusu": 65,
+      "vole": 25,
+      "dripling": 49,
+      "top_kontrolu": 57,
+      "ilk_dokunus": 57,
+      "calim": 43,
+      "top_kapma": 68,
+      "markaj": 64,
+      "ortalar": 33,
+      "duran_top": 33,
+      "korner": 34,
+      "penalti": 40
+    },
+    "fiziksel": {
+      "hiz": 44,
+      "hizlanma": 45,
+      "patlayici_guc": 44,
+      "dayaniklilik": 61,
+      "guc": 84,
+      "ziplama": 72,
+      "ceviklik": 37,
+      "denge": 58,
+      "reaksiyon": 63,
+      "esneklik": 48,
+      "koordinasyon": 48,
+      "hava_topu_gucu": 78,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 78,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 58
+    },
+    "mental": {
+      "pozisyon_alma": 30,
+      "oyun_gorusu": 37,
+      "karar_alma": 56,
+      "konsantrasyon": 56,
+      "sogukkanlilik": 56,
+      "agresiflik": 71,
+      "liderlik": 78,
+      "calisma_azmi": 61,
+      "cesaret": 63,
+      "takim_oyunu": 48,
+      "tutarlilik": 56,
+      "saha_okuma": 50,
+      "kararlilik": 63,
+      "bos_alan_bulma": 45,
+      "baski_yonetimi": 56,
+      "caliskanlik": 61,
+      "onsezi": 46
+    },
+    "meta": {
+      "analist_duzeltmesi": "kaptan: liderlik +11 (analist paketi)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 55,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 75,
+    "uyum": 60,
+    "baski_direnci": 67,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14777802-william-bianda"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 310458,
+  "transfermarkt_id": 310458,
+  "name": "Giangiacomo Magnani",
+  "slug": "giangiacomo-magnani",
+  "jersey_number": 96,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "04.10.1995",
+  "birth_date_iso": "1995-10-04",
+  "age": 31,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 900000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/310458-giangiacomo-magnani/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/310458-giangiacomo-magnani/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 58,
+      "ara_pas": 55,
+      "uzun_pas": 63,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 64,
+      "dripling": 56,
+      "calim": 54,
+      "sut": 53,
+      "bitiricilik": 54,
+      "ortalar": 54,
+      "kafa_vurusu": 68,
+      "top_kapma": 79,
+      "markaj": 72,
+      "duran_top": 62,
+      "korner": 61,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 65,
+      "dayaniklilik": 60,
+      "guc": 71,
+      "mucadele_gucu": 67,
+      "denge": 61,
+      "esneklik": 64,
+      "ceviklik": 56,
+      "ziplama": 63,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 65,
+      "oyun_gorusu": 68,
+      "karar_alma": 72,
+      "kararlilik": 59,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 59,
+      "liderlik": 61,
+      "caliskanlik": 63,
+      "agresiflik": 61,
+      "cesaret": 68,
+      "onsezi": 61,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 64
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": 911117,
+  "transfermarkt_id": null,
+  "name": "Théo Eyoum",
+  "slug": "theo-eyoum",
+  "jersey_number": 21,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "07.01.2002",
+  "birth_date_iso": "2002-01-07",
+  "age": 24,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Mans FC",
+  "joined": null,
+  "joined_from": "Stade Rennais FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1090000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 62,
+      "ara_pas": 52,
+      "sut": 30,
+      "bitiricilik": 25,
+      "kafa_vurusu": 69,
+      "vole": 48,
+      "dripling": 53,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 56,
+      "calim": 50,
+      "top_kapma": 72,
+      "markaj": 67,
+      "ortalar": 50,
+      "duran_top": 40,
+      "korner": 42,
+      "penalti": 43
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 54,
+      "patlayici_guc": 58,
+      "dayaniklilik": 76,
+      "guc": 86,
+      "ziplama": 77,
+      "ceviklik": 47,
+      "denge": 58,
+      "reaksiyon": 70,
+      "esneklik": 52,
+      "koordinasyon": 53,
+      "hava_topu_gucu": 82,
+      "toparlanma": 76,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 58
+    },
+    "mental": {
+      "pozisyon_alma": 31,
+      "oyun_gorusu": 38,
+      "karar_alma": 54,
+      "konsantrasyon": 54,
+      "sogukkanlilik": 54,
+      "agresiflik": 65,
+      "liderlik": 52,
+      "calisma_azmi": 76,
+      "cesaret": 65,
+      "takim_oyunu": 52,
+      "tutarlilik": 54,
+      "saha_okuma": 52,
+      "kararlilik": 70,
+      "bos_alan_bulma": 49,
+      "baski_yonetimi": 54,
+      "caliskanlik": 76,
+      "onsezi": 50
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 68,
+    "baski_direnci": 69,
+    "sadakat": 65,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "911117-theo-eyoum"
+}

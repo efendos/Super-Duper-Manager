@@ -1,0 +1,191 @@
+{
+  "id": 12764259,
+  "transfermarkt_id": null,
+  "name": "Keito Nakamura",
+  "slug": "keito-nakamura",
+  "jersey_number": 11,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "28.07.2000",
+  "birth_date_iso": "2000-07-28",
+  "age": 26,
+  "height_cm": 180,
+  "birthplace": "Japonya",
+  "nationality": "Japonya",
+  "nationalities": [
+    "Japonya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique Lyonnais",
+  "joined": null,
+  "joined_from": "Stade de Reims",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 24620000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/eb3ed1028afa5f860fbcfce4c9dea786.jpg",
+  "photo_file": "players/12764259-keito-nakamura/photo.webp",
+  "photo_path": "teams/143-olympique-lyonnais/players/12764259-keito-nakamura/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Keito_Nakamura",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 72,
+      "uzun_pas": 60,
+      "ara_pas": 76,
+      "sut": 71,
+      "bitiricilik": 76,
+      "kafa_vurusu": 60,
+      "vole": 69,
+      "dripling": 76,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 78,
+      "calim": 75,
+      "top_kapma": 55,
+      "markaj": 56,
+      "ortalar": 73,
+      "duran_top": 69,
+      "korner": 67,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 75,
+      "patlayici_guc": 80,
+      "dayaniklilik": 70,
+      "guc": 64,
+      "ziplama": 57,
+      "ceviklik": 75,
+      "denge": 76,
+      "reaksiyon": 76,
+      "esneklik": 74,
+      "koordinasyon": 77,
+      "hava_topu_gucu": 54,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 74,
+      "mucadele_gucu": 62,
+      "hava_mucadelesi": 51,
+      "vucut_kontrolu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "oyun_gorusu": 70,
+      "karar_alma": 69,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 72,
+      "agresiflik": 57,
+      "liderlik": 60,
+      "calisma_azmi": 68,
+      "cesaret": 59,
+      "takim_oyunu": 67,
+      "tutarlilik": 69,
+      "saha_okuma": 66,
+      "kararlilik": 64,
+      "bos_alan_bulma": 71,
+      "baski_yonetimi": 68,
+      "caliskanlik": 69,
+      "onsezi": 67
+    }
+  },
+  "potential": 79,
+  "potential_detail": {
+    "growth": 4,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 73,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 78,
+    "uyum": 72,
+    "baski_direnci": 69,
+    "sadakat": 50,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12764259-keito-nakamura"
+}

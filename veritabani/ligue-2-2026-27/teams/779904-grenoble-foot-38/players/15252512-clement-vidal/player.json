@@ -1,0 +1,210 @@
+{
+  "id": 15252512,
+  "transfermarkt_id": null,
+  "name": "Clément Vidal",
+  "slug": "clement-vidal",
+  "jersey_number": 5,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "18.06.2000",
+  "birth_date_iso": "2000-06-18",
+  "age": 26,
+  "height_cm": 181,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "AC Ajaccio",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1280000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p244476.png?padding=0.7",
+  "photo_file": "players/15252512-clement-vidal/photo.webp",
+  "photo_path": "teams/779904-grenoble-foot-38/players/15252512-clement-vidal/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Clément_Vidal",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 71,
+      "uzun_pas": 59,
+      "ara_pas": 52,
+      "sut": 42,
+      "bitiricilik": 29,
+      "kafa_vurusu": 75,
+      "vole": 30,
+      "dripling": 58,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "calim": 49,
+      "top_kapma": 74,
+      "markaj": 72,
+      "ortalar": 31,
+      "duran_top": 29,
+      "korner": 36,
+      "penalti": 46
+    },
+    "fiziksel": {
+      "hiz": 43,
+      "hizlanma": 41,
+      "patlayici_guc": 42,
+      "dayaniklilik": 74,
+      "guc": 75,
+      "ziplama": 72,
+      "ceviklik": 40,
+      "denge": 63,
+      "reaksiyon": 66,
+      "esneklik": 52,
+      "koordinasyon": 54,
+      "hava_topu_gucu": 74,
+      "toparlanma": 74,
+      "sprint_dayanikliligi": 74,
+      "mucadele_gucu": 74,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 34,
+      "oyun_gorusu": 34,
+      "karar_alma": 63,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 63,
+      "agresiflik": 73,
+      "liderlik": 56,
+      "calisma_azmi": 74,
+      "cesaret": 63,
+      "takim_oyunu": 52,
+      "tutarlilik": 63,
+      "saha_okuma": 53,
+      "kararlilik": 66,
+      "bos_alan_bulma": 51,
+      "baski_yonetimi": 63,
+      "caliskanlik": 74,
+      "onsezi": 50
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Blok",
+        "ea_playstyle": "Block",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 69,
+    "baski_direnci": 53,
+    "sadakat": 58,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15252512-clement-vidal"
+}

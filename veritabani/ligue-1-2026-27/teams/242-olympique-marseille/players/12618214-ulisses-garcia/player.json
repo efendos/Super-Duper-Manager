@@ -1,0 +1,190 @@
+{
+  "id": 12618214,
+  "transfermarkt_id": null,
+  "name": "Ulisses Garcia",
+  "slug": "ulisses-garcia",
+  "jersey_number": 25,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "11.01.1996",
+  "birth_date_iso": "1996-01-11",
+  "age": 30,
+  "height_cm": 182,
+  "birthplace": "İsviçre",
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Olympique de Marseille",
+  "joined": null,
+  "joined_from": "BSC Young Boys",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3040000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p223143.png?padding=0.7",
+  "photo_file": "players/12618214-ulisses-garcia/photo.webp",
+  "photo_path": "teams/242-olympique-marseille/players/12618214-ulisses-garcia/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ulisses_Garcia",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 63,
+      "ara_pas": 66,
+      "sut": 51,
+      "bitiricilik": 47,
+      "kafa_vurusu": 59,
+      "vole": 30,
+      "dripling": 73,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 74,
+      "top_kapma": 72,
+      "markaj": 76,
+      "ortalar": 75,
+      "duran_top": 38,
+      "korner": 72,
+      "penalti": 36
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 78,
+      "patlayici_guc": 78,
+      "dayaniklilik": 69,
+      "guc": 68,
+      "ziplama": 74,
+      "ceviklik": 76,
+      "denge": 77,
+      "reaksiyon": 77,
+      "esneklik": 76,
+      "koordinasyon": 75,
+      "hava_topu_gucu": 71,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 67,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 63,
+      "karar_alma": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 70,
+      "agresiflik": 66,
+      "liderlik": 64,
+      "calisma_azmi": 69,
+      "cesaret": 58,
+      "takim_oyunu": 66,
+      "tutarlilik": 70,
+      "saha_okuma": 70,
+      "kararlilik": 77,
+      "bos_alan_bulma": 72,
+      "baski_yonetimi": 70,
+      "caliskanlik": 69,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 71,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 70,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 72,
+    "baski_direnci": 58,
+    "sadakat": 63,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12618214-ulisses-garcia"
+}

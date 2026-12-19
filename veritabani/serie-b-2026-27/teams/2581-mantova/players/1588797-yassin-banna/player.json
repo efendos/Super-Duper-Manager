@@ -1,0 +1,98 @@
+{
+  "id": 1588797,
+  "transfermarkt_id": 1588797,
+  "name": "Yassin Banna",
+  "slug": "yassin-banna",
+  "jersey_number": 44,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "10.01.2007",
+  "birth_date_iso": "2007-01-10",
+  "age": 19,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/1588797-yassin-banna/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/1588797-yassin-banna/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 68,
+      "uzun_pas": 66,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 71,
+      "dripling": 65,
+      "calim": 53,
+      "sut": 55,
+      "bitiricilik": 48,
+      "ortalar": 60,
+      "kafa_vurusu": 60,
+      "top_kapma": 53,
+      "markaj": 45,
+      "duran_top": 58,
+      "korner": 65,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 61,
+      "dayaniklilik": 61,
+      "guc": 63,
+      "mucadele_gucu": 68,
+      "denge": 66,
+      "esneklik": 69,
+      "ceviklik": 62,
+      "ziplama": 64,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "saha_okuma": 71,
+      "oyun_gorusu": 72,
+      "karar_alma": 60,
+      "kararlilik": 58,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 63,
+      "liderlik": 55,
+      "caliskanlik": 69,
+      "agresiflik": 49,
+      "cesaret": 63,
+      "onsezi": 55,
+      "takim_oyunu": 59,
+      "baski_yonetimi": 60
+    }
+  }
+}

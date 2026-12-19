@@ -1,0 +1,98 @@
+{
+  "id": 488052,
+  "transfermarkt_id": 488052,
+  "name": "Matthias Braunöder",
+  "slug": "matthias-braunoder",
+  "jersey_number": 23,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "27.03.2002",
+  "birth_date_iso": "2002-03-27",
+  "age": 24,
+  "height_cm": 174,
+  "nationality": "Avusturya",
+  "nationalities": [
+    "Avusturya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/488052-matthias-braunoder/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/488052-matthias-braunoder/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 71,
+      "uzun_pas": 73,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 64,
+      "dripling": 58,
+      "calim": 62,
+      "sut": 58,
+      "bitiricilik": 60,
+      "ortalar": 58,
+      "kafa_vurusu": 66,
+      "top_kapma": 58,
+      "markaj": 47,
+      "duran_top": 70,
+      "korner": 68,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 75,
+      "dayaniklilik": 77,
+      "guc": 73,
+      "mucadele_gucu": 62,
+      "denge": 65,
+      "esneklik": 70,
+      "ceviklik": 63,
+      "ziplama": 71,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 72,
+      "oyun_gorusu": 73,
+      "karar_alma": 68,
+      "kararlilik": 64,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 76,
+      "liderlik": 67,
+      "caliskanlik": 67,
+      "agresiflik": 67,
+      "cesaret": 61,
+      "onsezi": 62,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 72
+    }
+  }
+}

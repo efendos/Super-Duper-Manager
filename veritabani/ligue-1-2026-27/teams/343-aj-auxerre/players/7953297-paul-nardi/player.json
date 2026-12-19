@@ -1,0 +1,195 @@
+{
+  "id": 7953297,
+  "transfermarkt_id": null,
+  "name": "Paul Nardi",
+  "slug": "paul-nardi",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "18.05.1994",
+  "birth_date_iso": "1994-05-18",
+  "age": 32,
+  "height_cm": 188,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AJ Auxerre",
+  "joined": null,
+  "joined_from": "Queens Park Rangers|",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1290000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p206218.png?padding=0.7",
+  "photo_file": "players/7953297-paul-nardi/photo.webp",
+  "photo_path": "teams/343-aj-auxerre/players/7953297-paul-nardi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Paul_Nardi",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 68,
+      "uzun_degaj": 68,
+      "oyun_kurma": 68,
+      "top_tutma": 67,
+      "kurtaris": 72,
+      "yumruklama": 67,
+      "refleks_kurtaris": 72,
+      "cizgi_kurtarisi": 72,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "top_kapma": 72,
+      "markaj": 72,
+      "ortalar_hakimiyeti": 69,
+      "duran_top_kurtarma": 70,
+      "degaj_isabeti": 68,
+      "penalti_kurtarma": 72
+    },
+    "fiziksel": {
+      "hiz": 42,
+      "hizlanma": 39,
+      "patlayici_guc": 66,
+      "dayaniklilik": 62,
+      "guc": 65,
+      "ziplama": 68,
+      "ceviklik": 65,
+      "denge": 63,
+      "reaksiyon": 67,
+      "esneklik": 67,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 65,
+      "toparlanma": 63,
+      "sprint_dayanikliligi": 65,
+      "mucadele_gucu": 64,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 64
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "oyun_gorusu": 70,
+      "karar_alma": 71,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 72,
+      "agresiflik": 53,
+      "liderlik": 69,
+      "calisma_azmi": 69,
+      "cesaret": 51,
+      "defans_orgutleme": 69,
+      "tutarlilik": 71,
+      "saha_okuma": 72,
+      "kararlilik": 70,
+      "cikis_zamanlamasi": 69,
+      "baski_yonetimi": 68,
+      "caliskanlik": 70,
+      "onsezi": 72
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Ayak Oyunu",
+        "ea_playstyle": "Footwork",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 69,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 68,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 57,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 79,
+    "uyum": 75,
+    "baski_direnci": 58,
+    "sadakat": 52,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "7953297-paul-nardi"
+}

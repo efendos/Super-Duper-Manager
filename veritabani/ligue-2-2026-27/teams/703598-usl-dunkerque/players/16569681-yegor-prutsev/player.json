@@ -1,0 +1,194 @@
+{
+  "id": 16569681,
+  "transfermarkt_id": null,
+  "name": "Yegor Prutsev",
+  "slug": "yegor-prutsev",
+  "jersey_number": 11,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "23.12.2002",
+  "birth_date_iso": "2002-12-23",
+  "age": null,
+  "height_cm": 181,
+  "birthplace": "Rusya",
+  "nationality": "Rusya",
+  "nationalities": [
+    "Rusya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "USL Dunkerque",
+  "joined": null,
+  "joined_from": "Étoile rouge de Belgrade",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Yegor_Prutsev",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 67,
+      "uzun_pas": 59,
+      "ara_pas": 68,
+      "sut": 55,
+      "bitiricilik": 60,
+      "kafa_vurusu": 47,
+      "vole": 58,
+      "dripling": 63,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 64,
+      "top_kapma": 48,
+      "markaj": 40,
+      "ortalar": 56,
+      "duran_top": 57,
+      "korner": 56,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 80,
+      "patlayici_guc": 76,
+      "dayaniklilik": 56,
+      "guc": 44,
+      "ziplama": 53,
+      "ceviklik": 66,
+      "denge": 69,
+      "reaksiyon": 56,
+      "esneklik": 68,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 48,
+      "toparlanma": 56,
+      "sprint_dayanikliligi": 56,
+      "mucadele_gucu": 44,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 69
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 68,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 44,
+      "liderlik": 55,
+      "calisma_azmi": 56,
+      "cesaret": 63,
+      "takim_oyunu": 68,
+      "tutarlilik": 65,
+      "saha_okuma": 54,
+      "kararlilik": 56,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 65,
+      "caliskanlik": 56,
+      "onsezi": 60
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 63 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 76,
+    "uyum": 72,
+    "baski_direnci": 59,
+    "sadakat": 80,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "16569681-yegor-prutsev"
+}

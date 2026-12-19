@@ -1,0 +1,192 @@
+{
+  "id": 948929,
+  "transfermarkt_id": null,
+  "name": "Landry Nomel",
+  "slug": "landry-nomel",
+  "jersey_number": 77,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "03.09.1997",
+  "birth_date_iso": "1997-09-03",
+  "age": 29,
+  "height_cm": null,
+  "birthplace": "Fildişi Sahili",
+  "nationality": "Fildişi Sahili",
+  "nationalities": [
+    "Fildişi Sahili"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "FC Sochaux-Montbéliard",
+  "joined": null,
+  "joined_from": "FC Stade Lausanne Ouchy",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 61,
+      "uzun_pas": 53,
+      "ara_pas": 58,
+      "sut": 64,
+      "bitiricilik": 66,
+      "kafa_vurusu": 42,
+      "vole": 60,
+      "dripling": 68,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 65,
+      "calim": 66,
+      "top_kapma": 33,
+      "markaj": 25,
+      "ortalar": 58,
+      "duran_top": 48,
+      "korner": 50,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 74,
+      "patlayici_guc": 73,
+      "dayaniklilik": 69,
+      "guc": 66,
+      "ziplama": 60,
+      "ceviklik": 64,
+      "denge": 66,
+      "reaksiyon": 52,
+      "esneklik": 65,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 63,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 51,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 55,
+      "oyun_gorusu": 54,
+      "karar_alma": 49,
+      "konsantrasyon": 49,
+      "sogukkanlilik": 49,
+      "agresiflik": 36,
+      "liderlik": 63,
+      "calisma_azmi": 69,
+      "cesaret": 66,
+      "takim_oyunu": 58,
+      "tutarlilik": 49,
+      "saha_okuma": 39,
+      "kararlilik": 52,
+      "bos_alan_bulma": 57,
+      "baski_yonetimi": 49,
+      "caliskanlik": 69,
+      "onsezi": 54
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 62 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 64,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 60,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 72,
+    "baski_direnci": 46,
+    "sadakat": 49,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "948929-landry-nomel"
+}

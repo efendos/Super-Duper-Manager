@@ -72,13 +72,10 @@
     '    <span id="fxHeadDate" class="fx-head-date" data-tip="OYUN TARİHİ\\nFikstür bu takvime göre akar — İLERLE\'ye bastıkça maçlar yaklaşır.">-</span>',
     '  </header>',
     '  <div class="fx-wrap">',
-    '    <div class="fx-country-row" id="fxCountryRow">',
-    '      <img class="fx-country-flag" src="kaynaklar/bayraklar/tr.svg" alt="TR" draggable="false">',
-    '      <span class="fx-country-name">TÜRKİYE</span>',
-    '    </div>',
     '    <div class="fx-tabs" role="tablist" aria-label="Fikstür bölümleri">',
-    '      <button type="button" id="fxTabMac" class="fx-tab on" data-tip="MAÇLARIMIZ\\nKulübünün lig fikstürü — hafta hafta tarihlerle.">MAÇLARIMIZ</button>',
+    '      <button type="button" id="fxTabMac" class="fx-tab on" data-tip="MAÇLARIMIZ\\nKulübünün lig fikstürü — hafta hafta tarih ve saatlerle.">MAÇLARIMIZ</button>',
     '      <button type="button" id="fxTabTablo" class="fx-tab" data-tip="LİG TABLOSU\\nPuan durumu — sezon 0 puandan başlar, henüz hiçbir maç oynanmadı.">LİG TABLOSU</button>',
+    '      <button type="button" id="fxTabZiraat" class="fx-tab fx-tab-cup" style="display:none" data-tip="ZİRAAT TÜRKİYE KUPASI\\n5 Eleme Turu, Son 16, Çeyrek Final ve Final tek maç; Yarı Final çift maç · Uzatmada +1 değişiklik.">ZİRAAT KUPASI</button>',
     '      <button type="button" id="fxTabKupa" class="fx-tab" style="display:none" data-tip="HAZIRLIK KUPASI\\nSezon önü turnuvası — puan durumu ve 5 maç günü. Turnuva bitince kaybolur.">HAZIRLIK KUPASI</button>',
     '    </div>',
     '    <div class="fx-scope-row" id="fxScopeRow">',
@@ -93,6 +90,7 @@
     '        <div id="fxMacList" class="fx-mac-list"></div>',
     '        <div id="fxTabloList" class="fx-tablo-list" style="display:none"></div>',
     '        <div id="fxKupaList" class="fx-kupa-list" style="display:none"></div>',
+    '        <div id="fxZiraatList" class="fx-zk-list" style="display:none"></div>',
     '      </div>',
     '      <div class="scrollbar"><div id="fxThumb" class="scrollbar-thumb"></div></div>',
     '    </div>',
@@ -103,6 +101,26 @@
     '      <div class="fx-nav-center">',
     '        <img id="fxNavLogo" src="" alt="" draggable="false">',
     '        <span id="fxNavName">—</span>',
+    '      </div>',
+    '      <div class="fx-country-drawer" id="fxCountryDrawer">',
+    '        <div class="fx-country-menu" id="fxCountryMenu" hidden>',
+    '          <div class="fx-country-menu-head"><span>ÜLKE SEÇ</span><b>FİKSTÜR</b></div>',
+    '          <button type="button" class="fx-country-item on" data-country="TR" role="option" aria-selected="true">',
+    '            <img src="kaynaklar/bayraklar/tr.svg" alt="TR" draggable="false"><span>TÜRKİYE</span><i>AKTİF</i>',
+    '          </button>',
+    '          <button type="button" class="fx-country-item" data-country="IT" role="option" aria-selected="false">',
+'            <img src="kaynaklar/bayraklar/it.svg" alt="IT" draggable="false"><span>İTALYA</span><i>AÇIK</i>',
+'          </button>',
+'          <button type="button" class="fx-country-item" data-country="FR" role="option" aria-selected="false">',
+'            <img src="kaynaklar/bayraklar/fr.svg" alt="FR" draggable="false"><span>FRANSA</span><i>AÇIK</i>',
+'          </button>',
+'          <p class="fx-country-note">Türkiye, İtalya ve Fransa ligleri arasında geçiş yapabilirsin.</p>',
+    '        </div>',
+    '        <button type="button" id="fxCountryToggle" class="fx-country-toggle" aria-expanded="false" data-tip="ÜLKE\\nFikstür ülkesini değiştir. Türkiye veya İtalya arasında geçiş yap.">',
+    '          <img class="fx-country-flag" id="fxCountryFlag" src="kaynaklar/bayraklar/tr.svg" alt="TR" draggable="false">',
+    '          <b id="fxCountryCurrent">TÜRKİYE</b>',
+    '          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>',
+    '        </button>',
     '      </div>',
     '      <button type="button" id="fxNavNext" class="fx-nav-btn" aria-label="Aşağı lig" data-tip="AŞAĞI LİG\\nSağa bas: bir alt lige (kademede aşağı) veya sonraki gruba geçer.">',
     '        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>',
@@ -122,7 +140,7 @@
       done();
       return;
     }
-    fetch("kaynaklar/fikstur/fikstur.html?v=2")
+    fetch("kaynaklar/fikstur/fikstur.html?v=7")
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
       .then(function (html) {
         var i = html.indexOf("<section");
@@ -210,8 +228,17 @@
   function teamOfCode(kod) { return state.teamByCode[kod] || null; }
   /* İKİ LİG: eski kayıtlarda lig alanı yok — SL varsay */
   function ligOf(m) { return (m && m.lig) || "SL"; }
+  function cupLigOf(m) {
+    if (!m || !DATA || !DATA.takimlar) return "SL";
+    var e = DATA.takimlar[m.ev] || DATA.takimlar[m.dep];
+    return (e && (e.lig || "SL")) || "SL";
+  }
   function myLig() {
     var c = B.myClub();
+    if (c && c.league === "Serie A") return "SA";
+    if (c && c.league === "Serie B") return "SB";
+    if (c && c.league === "Ligue 1") return "L1";
+    if (c && c.league === "Ligue 2") return "L2";
     return c && c.league === "TFF 1. Lig" ? "1L" : "SL";
   }
   function codesOfLig(lig) {
@@ -222,9 +249,15 @@
     });
   }
   function leagueLabel(lig) {
-    return DATA && DATA.ligler && DATA.ligler[lig] ? DATA.ligler[lig] : (lig === "1L" ? "TFF 1. Lig" : "Trendyol Süper Lig");
+    if (DATA && DATA.ligler && DATA.ligler[lig]) return DATA.ligler[lig];
+    return lig === "2L" ? "TFF 2. Lig" : lig === "1L" ? "TFF 1. Lig" : lig === "SA" ? "Serie A" : lig === "SB" ? "Serie B" : lig === "L1" ? "Ligue 1" : lig === "L2" ? "Ligue 2" : "Trendyol Süper Lig";
   }
   function ligOfTeam(team) {
+    if (team && team.league === "Serie A") return "SA";
+    if (team && team.league === "Serie B") return "SB";
+    if (team && team.league === "Ligue 1") return "L1";
+    if (team && team.league === "Ligue 2") return "L2";
+    if (team && team.league === "TFF 2. Lig") return "2L";
     return team && team.league === "TFF 1. Lig" ? "1L" : "SL";
   }
 
@@ -236,12 +269,74 @@
      Ülke şeridi üstte; gezgin ekranın altında. Gruplu lig yapısı gelince
      LIG_SIRA'ya grup anahtarları eklenir — davranış otomatik uyum sağlar.
      ============================================================ */
-  var LIG_SIRA = ["SL", "1L"]; /* sola: kademede YUKARI — sağa: AŞAĞI/sonraki */
+  var LIG_SIRA = ["SL", "1L", "SA", "SB", "L1", "L2"]; /* sola: kademede YUKARI — sağa: AŞAĞI/sonraki */
+  var LIG_SIRA_BY_COUNTRY = { TR: ["SL", "1L"], IT: ["SA", "SB"], FR: ["L1", "L2"] };
+  function countryLeagueList(lig) {
+    return LIG_SIRA_BY_COUNTRY[countryOfLig(lig)] || ["SL", "1L"];
+  }
   var LIG_LOGO = {
     SL: "veritabani/trendyol-super-lig-2026-27/logo.webp?v=2027",
-    "1L": "veritabani/tff-1-lig-2026-27/logo.png"
+    "1L": "veritabani/tff-1-lig-2026-27/logo.png",
+    SA: "veritabani/serie-a-2026-27/logo.svg",
+    SB: "veritabani/serie-b-2026-27/logo.png",
+    L1: "veritabani/ligue-1-2026-27/logo.png",
+    L2: "veritabani/ligue-2-2026-27/logo.png"
   };
-  function navLig() { return state.navLig || myLig(); }
+  /* ÜLKE → LİG: fikstürde lig değişince ülke rozeti de değişir. */
+  var FX_COUNTRIES = {
+    TR: { name: "TÜRKİYE", flag: "kaynaklar/bayraklar/tr.svg" },
+    IT: { name: "İTALYA", flag: "kaynaklar/bayraklar/it.svg" },
+    FR: { name: "FRANSA", flag: "kaynaklar/bayraklar/fr.svg" }
+  };
+  function countryOfLig(lig) {
+    return (lig === "SA" || lig === "SB") ? "IT" : (lig === "L1" || lig === "L2") ? "FR" : "TR";
+  }
+  function fxLeagueCountryName(lig) {
+    var c = FX_COUNTRIES[countryOfLig(lig)];
+    return c ? c.name : "TÜRKİYE";
+  }
+  function syncCountry(lig) {
+    var code = countryOfLig(lig || navLig());
+    var info = FX_COUNTRIES[code] || FX_COUNTRIES.TR;
+    var flag = $("fxCountryFlag");
+    var name = $("fxCountryCurrent");
+    if (flag) { flag.src = info.flag; flag.alt = code; }
+    if (name) name.textContent = info.name;
+    var menu = $("fxCountryMenu");
+    if (menu) {
+      var items = menu.querySelectorAll("[data-country]");
+      for (var i = 0; i < items.length; i++) {
+        var on = items[i].getAttribute("data-country") === code;
+        items[i].classList.toggle("on", on);
+        items[i].setAttribute("aria-selected", on ? "true" : "false");
+        var mark = items[i].querySelector("i");
+        if (mark) mark.textContent = on ? "AKTİF" : "AÇIK";
+      }
+    }
+  }
+  function selectCountry(code) {
+    if (!FX_COUNTRIES[code]) return;
+    var current = countryOfLig(navLig());
+    /* KULÜBÜM kendi ülkesinde kalır; başka ülke seçilirse TÜM LİG'e geç. */
+    if (state.scope === "mine" && current !== code) state.scope = "all";
+    if (state.scope === "all") {
+      var target = current === code
+        ? navLig()
+        : (code === "FR" ? ((myLig() === "L2") ? "L2" : "L1") : (code === "IT" ? ((myLig() === "SB") ? "SB" : "SA") : ((myLig() === "SA" || myLig() === "SB" || myLig() === "L1" || myLig() === "L2") ? "SL" : myLig())));
+      state.navLig = target;
+      state.tabloLig = target;
+    }
+    syncScope();
+    syncTabs();
+    syncNavigator();
+    renderMacList();
+    renderTablo();
+    fxScrollTop();
+  }
+  /* KULÜBÜM kapsamında lig daima kulübün ligidir. Eski kod yalnız
+     syncNavigator içinde hizalıyordu; sekmeye doğrudan geçişte bayat
+     state.navLig lig tablosunu yanlış ligde açıyordu. */
+  function navLig() { return state.scope === "mine" ? myLig() : (state.navLig || myLig()); }
   function syncNavigator() {
     var prev = $("fxNavPrev"), next = $("fxNavNext"), logo = $("fxNavLogo"), name = $("fxNavName");
     /* KULÜBÜM: alt lig ayarı kilitli — yalnız kendi liginde kalır. */
@@ -251,22 +346,25 @@
       state.tabloLig = state.navLig;
     }
     var lig = locked ? myLig() : navLig();
-    var i = LIG_SIRA.indexOf(lig);
+    var list = countryLeagueList(lig);
+    var i = list.indexOf(lig);
     if (prev) prev.disabled = locked || i <= 0;
-    if (next) next.disabled = locked || i < 0 || i >= LIG_SIRA.length - 1;
+    if (next) next.disabled = locked || i < 0 || i >= list.length - 1;
     var navBox = $("fxLigNav");
     if (navBox) navBox.classList.toggle("nav-locked", locked);
     if (prev) prev.classList.toggle("locked", locked);
     if (next) next.classList.toggle("locked", locked);
     if (logo && LIG_LOGO[lig]) logo.src = LIG_LOGO[lig];
     if (name) name.textContent = leagueLabel(lig);
+    syncCountry(lig);
   }
   function navStep(dir) {
     if (state.scope === "mine") return;
-    var i = LIG_SIRA.indexOf(navLig());
+    var list = countryLeagueList(navLig());
+    var i = list.indexOf(navLig());
     var j = i + dir;
-    if (i < 0 || j < 0 || j >= LIG_SIRA.length) return;
-    state.navLig = LIG_SIRA[j];
+    if (i < 0 || j < 0 || j >= list.length) return;
+    state.navLig = list[j];
     state.tabloLig = state.navLig;
     syncNavigator();
     renderTablo();
@@ -277,6 +375,10 @@
   function logoImg(team, cls) {
     if (!team) {
       return '<span class="' + cls + ' fx-logo-ph">?</span>';
+    }
+    if (team.filler) {
+      var mark = String(team.name || "ALT").replace(/[^A-Za-zÇĞİÖŞÜçğıöşü0-9 ]/g, "").split(/\s+/).filter(Boolean).slice(0, 2).map(function (w) { return w.charAt(0); }).join("").toLocaleUpperCase("tr-TR");
+      return '<span class="' + cls + ' fx-logo-ph fx-filler-logo" title="' + esc(team.name) + '">' + esc(mark || "ALT") + '</span>';
     }
     /* oyunun geri kalanı gibi YEREL logo (logo.webp) + harici yedek */
     var src = B.localTeamLogo ? B.localTeamLogo(team) : team.logo_url;
@@ -678,7 +780,7 @@
     var ms = DATA ? DATA.maclar : [];
     for (var i = 0; i < ms.length; i++) if (ms[i].ev === code && ms[i].stadyum) return ms[i].stadyum;
     var t = teamOfCode(code);
-    return t ? t.name + " Stadyumu" : "Stadyum";
+    return t ? (t.stadium || (t.name + " Stadyumu")) : "Stadyum";
   }
   function datePatternsFrom(prevLabel) {
     var patterns = [];
@@ -739,7 +841,7 @@
     var codes = codesOfLig(lig);
     var N = codes.length;
     if (N < 10) return 0;
-    var hafta = lig === "1L" ? 38 : 34;
+    var hafta = (lig === "SL" || lig === "L1" || lig === "L2") ? 34 : 38;
     var teams = shuffleSeeded(codes, rnd);
     var fixed = teams[0], rest = teams.slice(1);
     var firstHalf = [];
@@ -758,6 +860,12 @@
       if (lig === "SL") {
         var dates = patterns[round] && patterns[round].length ? patterns[round] : [shiftISO(patterns[0] && patterns[0][0] ? patterns[0][0] : "2027-08-13", round * 7)];
         tarih = dates[0];
+      } else if (lig === "SA" || lig === "SB") {
+        /* Serie A 20 takım / 38 hafta: 34 haftalık Süper Lig desenini
+           döndürmek son 4 haftayı sezon başına sarıyordu. Serie A için
+           açılıştan itibaren 38 ayrı haftalık tarih üret. */
+        var saStart = patterns[0] && patterns[0][0] ? patterns[0][0] : "2026-07-31";
+        tarih = shiftISO(saStart, round * 7);
       } else {
         var base = patterns[round % patterns.length] && patterns[round % patterns.length][0] ? patterns[round % patterns.length][0] : "2027-08-13";
         tarih = shiftISO(base, Math.floor(round / patterns.length) * 7);
@@ -784,20 +892,33 @@
   function generateSeason(label, prevLabel) {
     if (!DATA) return 0;
     var added = 0;
-    /* İKİ LİG: Süper Lig 18 takım / 34 hafta (gerçek takvim desenleri),
-       TFF 1. Lig 20 takım / 38 hafta (haftalık üretilen takvim). */
+    /* Süper Lig 18 takım / 34 hafta (gerçek takvim desenleri),
+       TFF 1. Lig ve Serie A 20 takım / 38 hafta (haftalık üretilen takvim). */
     added += generateLeagueSeason(label, "SL", prevLabel);
     added += generateLeagueSeason(label, "1L", prevLabel);
+    added += generateLeagueSeason(label, "SA", prevLabel);
+    added += generateLeagueSeason(label, "SB", prevLabel);
+    added += generateLeagueSeason(label, "L1", prevLabel);
+    added += generateLeagueSeason(label, "L2", prevLabel);
     return added;
   }
-  /* Aktif sezonda 1. Lig fikstürü eksikse (ilk kurulum) tamamla */
-  function ensureBothLeaguesForSeason(label) {
+  /* Aktif sezonda eksik lig fikstürlerini (1. Lig, Serie A) tamamla */
+  function ensureLeagueSeasonFor(label, lig) {
     if (!DATA || !label) return 0;
     for (var qi = 0; qi < DATA.maclar.length; qi++) {
       var qm = DATA.maclar[qi];
-      if (qm && !qm.turnuva && qm.sezon === label && ligOf(qm) === "1L") return 0;
+      if (qm && !qm.turnuva && qm.sezon === label && ligOf(qm) === lig) return 0;
     }
-    return generateLeagueSeason(label, "1L", label);
+    return generateLeagueSeason(label, lig, label);
+  }
+  function ensureBothLeaguesForSeason(label) {
+    var added = 0;
+    added += ensureLeagueSeasonFor(label, "1L");
+    added += ensureLeagueSeasonFor(label, "SA");
+    added += ensureLeagueSeasonFor(label, "SB");
+    added += ensureLeagueSeasonFor(label, "L1");
+    added += ensureLeagueSeasonFor(label, "L2");
+    return added;
   }
   function ensureSeasonFixtures() {
     if (!DATA) return 0;
@@ -839,6 +960,23 @@
         if (rg && today >= rg.first) { chosen = labels[i]; break; }
       }
       state.activeSeason = chosen;
+    }
+    /* ZİRAAT TÜRKİYE KUPASI: sezon fikstürü kurulduktan sonra kura çek.
+       Kupa yeni temsilci takım eklediyse eşlemeyi tazele. */
+    if (window.ZIRAAT_KUPASI) {
+      try {
+        if (window.ZIRAAT_KUPASI.ensure(state.activeSeason)) mapTeams();
+      } catch (eZK) {}
+    }
+    if (window.COPPA_ITALIA) {
+      try {
+        if (window.COPPA_ITALIA.ensure(state.activeSeason)) mapTeams();
+      } catch (eZK) {}
+    }
+    if (window.COUPE_DE_FRANCE) {
+      try {
+        if (window.COUPE_DE_FRANCE.ensure(state.activeSeason)) mapTeams();
+      } catch (eCDF) {}
     }
     return added;
   }
@@ -894,11 +1032,50 @@
      5) DASH KARTI ÖNİZLEMESİ — SOL ÜSTTE yıl+gün (main.js renderDashCalendar
         tarih bloğunu doldurur), altında ÖNÜMÜZDEKİ 5 MAÇ
      ============================================================ */
-  function activeCupId() {
+  function activeDomesticCup() {
+    var c = countryOfLig(navLig());
+    if (c === "IT" && window.COPPA_ITALIA) return window.COPPA_ITALIA;
+    if (c === "FR" && window.COUPE_DE_FRANCE) return window.COUPE_DE_FRANCE;
+    return window.ZIRAAT_KUPASI || null;
+  }
+  function coppaStarted() {
+    try {
+      if (!window.COPPA_ITALIA || !window.COPPA_ITALIA.matches) return false;
+      var ms = window.COPPA_ITALIA.matches();
+      var today = todayISO();
+      for (var i = 0; i < ms.length; i++) {
+        if (ms[i] && ms[i].tarih && String(ms[i].tarih) <= today) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function ziraatStarted() {
+    try {
+      if (!window.ZIRAAT_KUPASI || !window.ZIRAAT_KUPASI.matches) return false;
+      var ms = window.ZIRAAT_KUPASI.matches();
+      var today = todayISO();
+      for (var i = 0; i < ms.length; i++) {
+        if (ms[i] && ms[i].tarih && String(ms[i].tarih) <= today) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  function activeCupIds() {
+    var ids = [];
+    /* Ziraat yalnız kupa başlayınca (ilk maç günü) fikstüre girer. */
+    if (ziraatStarted()) ids.push("ZK");
+    if (coppaStarted()) ids.push("CI");
     try {
       var c = window.SEZONONU && window.SEZONONU.activeCup ? window.SEZONONU.activeCup() : null;
-      return c ? c.id : null;
-    } catch (e) { return null; }
+      if (c && c.id && ids.indexOf(c.id) < 0) ids.push(c.id);
+    } catch (e) {}
+    return ids;
+  }
+  function isActiveCupId(id) { return activeCupIds().indexOf(id) >= 0; }
+  function activeCupId() {
+    var ids = activeCupIds();
+    return ids.length ? ids[0] : null;
   }
 
   function renderDashPreview() {
@@ -911,11 +1088,11 @@
       return;
     }
     var mine = [];
-    var cupId = activeCupId();
+    var cupIds = activeCupIds();
     for (var i = 0; i < DATA.maclar.length; i++) {
       var m = DATA.maclar[i];
       if (m.turnuva) {
-        if (cupId && m.turnuva === cupId && (m.ev === state.myCode || m.dep === state.myCode)) mine.push({ idx: i, m: m });
+        if (cupIds.indexOf(m.turnuva) >= 0 && (m.ev === state.myCode || m.dep === state.myCode)) mine.push({ idx: i, m: m });
         continue;
       }
       if (!isActiveLeagueMatch(m)) continue;
@@ -982,10 +1159,10 @@
   function teamCell(team, side, isMine) {
     /* ev hücresi isim>logo (merkeze bakan), dep hücresi logo>isim */
     if (side === "home") {
-      return '<span class="fxm-team home' + (isMine ? " myclub" : "") + '" data-tid="' + (team ? team.id : "") + '">' +
+      return '<span class="fxm-team home' + (isMine ? " myclub" : "") + '" data-tid="' + (team && !team.filler ? team.id : "") + '">' +
         '<span class="fxm-tname">' + esc(team ? team.name : "?") + '</span>' + logoImg(team, "") + '</span>';
     }
-    return '<span class="fxm-team away' + (isMine ? " myclub" : "") + '" data-tid="' + (team ? team.id : "") + '">' +
+    return '<span class="fxm-team away' + (isMine ? " myclub" : "") + '" data-tid="' + (team && !team.filler ? team.id : "") + '">' +
       logoImg(team, "") + '<span class="fxm-tname">' + esc(team ? team.name : "?") + '</span></span>';
   }
 
@@ -1008,8 +1185,10 @@
         var gf = mineHome ? s[0] : s[1];
         var ga = mineHome ? s[1] : s[0];
         cls = gf > ga ? "win" : (gf < ga ? "loss" : "draw");
+        if (m.penWinner) cls = m.penWinner === state.myCode ? "win" : "loss";
       }
-      mid = '<span class="fxm-mid ' + cls + ' fxm-scorelink" data-macidx="' + idx + '" title="Maç istatistikleri" style="cursor:pointer">' + s[0] + " - " + s[1] + '</span>';
+      var penHtml = m.pen ? ' <i class="fxm-pen">(' + m.pen[0] + "-" + m.pen[1] + ')</i>' : '';
+      mid = '<span class="fxm-mid ' + cls + ' fxm-scorelink" data-macidx="' + idx + '" title="Maç istatistikleri" style="cursor:pointer">' + s[0] + " - " + s[1] + penHtml + '</span>';
     } else if (mineScope && mineRow && d && d.getTime() <= gameDate().getTime()) {
       /* MAÇ MOTORU: kendi maçımız GÜNÜ GELDİ (skor yok) — dokun → maç önizlemesi
          (Maça Git → maç motoru). Takvimdeki maçlarımız sırayla buradan oynanır. */
@@ -1076,12 +1255,12 @@
     if (mineScope && state.myCode) {
       var byWeek = {};
       var cupGroups = {};
-      var cupId = activeCupId();
+      var cupIds = activeCupIds();
       DATA.maclar.forEach(function (m, i) {
         if (m.turnuva) {
-          if (cupId && m.turnuva === cupId && (m.ev === state.myCode || m.dep === state.myCode)) {
-            var ct = Number(m.tur) || 1;
-            (cupGroups[ct] = cupGroups[ct] || []).push({ idx: i, m: m });
+          if (cupIds.indexOf(m.turnuva) >= 0 && (m.ev === state.myCode || m.dep === state.myCode)) {
+            var ck = m.turnuva + "|" + (m.grup || "") + "|" + (m.turNo != null ? m.turNo : String(m.tur));
+            (cupGroups[ck] = cupGroups[ck] || []).push({ idx: i, m: m });
           }
           return;
         }
@@ -1090,12 +1269,18 @@
         var w = m.h || 0;
         (byWeek[w] = byWeek[w] || []).push({ idx: i, m: m });
       });
-      Object.keys(cupGroups).map(Number).sort(function (a, b) { return a - b; }).forEach(function (tur) {
-        var list = cupGroups[tur];
+      Object.keys(cupGroups).sort(function (a, b) {
+        var ma = cupGroups[a][0].m, mb = cupGroups[b][0].m;
+        var byRound = (Number(ma.turNo) || 0) - (Number(mb.turNo) || 0);
+        if (byRound) return byRound;
+        return String(ma.grup || "").localeCompare(String(mb.grup || ""));
+      }).forEach(function (key) {
+        var list = cupGroups[key];
         list.sort(function (a, b) { return String(a.m.tarih).localeCompare(String(b.m.tarih)); });
         var cm = list[0].m;
         var cd = parseYMD(cm.tarih);
-        html += '<div class="fx-week-head fx-cup-week"><b>' + esc(cm.kupaAdi || "HAZIRLIK KUPASI") + " · " + tur + '. MAÇ GÜNÜ</b><span>' + (cd ? fmtLong(cd) : "") + "</span></div>";
+        var roundLabel = cm.grup ? ("GRUP " + cm.grup + " · " + (cm.grupHafta || 1) + ". HAFTA") : (cm.tur || "KUPA");
+        html += '<div class="fx-week-head fx-cup-week"><b>' + esc(cm.kupaAdi || "HAZIRLIK KUPASI") + " · " + esc(roundLabel) + '</b><span>' + (cd ? fmtLong(cd) : "") + "</span></div>";
         list.forEach(function (e) { html += macRowHTML(e.idx, e.m, true); });
       });
       Object.keys(byWeek).map(Number).sort(function (a, b) { return a - b; }).forEach(function (w) {
@@ -1104,14 +1289,14 @@
         list.forEach(function (e) { html += macRowHTML(e.idx, e.m, true); });
       });
     } else {
-      var cupIdAll = activeCupId();
+      var cupIdsAll = activeCupIds();
       var cupGroupsAll = {};
       var byWeek2 = {};
       DATA.maclar.forEach(function (m, i) {
         if (m.turnuva) {
-          if (cupIdAll && m.turnuva === cupIdAll) {
-            var ct2 = Number(m.tur) || 1;
-            (cupGroupsAll[ct2] = cupGroupsAll[ct2] || []).push({ idx: i, m: m });
+          if (cupIdsAll.indexOf(m.turnuva) >= 0 && cupLigOf(m) === navLig()) {
+            var ck2 = m.turnuva + "|" + (m.grup || "") + "|" + (m.turNo != null ? m.turNo : String(m.tur));
+            (cupGroupsAll[ck2] = cupGroupsAll[ck2] || []).push({ idx: i, m: m });
           }
           return;
         }
@@ -1120,12 +1305,18 @@
         var w = m.h || 0;
         (byWeek2[w] = byWeek2[w] || []).push({ idx: i, m: m });
       });
-      Object.keys(cupGroupsAll).map(Number).sort(function (a, b) { return a - b; }).forEach(function (tur) {
-        var list = cupGroupsAll[tur];
+      Object.keys(cupGroupsAll).sort(function (a, b) {
+        var ma = cupGroupsAll[a][0].m, mb = cupGroupsAll[b][0].m;
+        var byRound = (Number(ma.turNo) || 0) - (Number(mb.turNo) || 0);
+        if (byRound) return byRound;
+        return String(ma.grup || "").localeCompare(String(mb.grup || ""));
+      }).forEach(function (key) {
+        var list = cupGroupsAll[key];
         list.sort(function (a, b) { return String(a.m.tarih).localeCompare(String(b.m.tarih)); });
         var cm = list[0].m;
         var cd = parseYMD(cm.tarih);
-        html += '<div class="fx-week-head fx-cup-week"><b>' + esc(cm.kupaAdi || "HAZIRLIK KUPASI") + " · " + tur + '. MAÇ GÜNÜ</b><span>' + (cd ? fmtLong(cd) : "") + "</span></div>";
+        var roundLabel = cm.grup ? ("GRUP " + cm.grup + " · " + (cm.grupHafta || 1) + ". HAFTA") : (cm.tur || "KUPA");
+        html += '<div class="fx-week-head fx-cup-week"><b>' + esc(cm.kupaAdi || "HAZIRLIK KUPASI") + " · " + esc(roundLabel) + '</b><span>' + (cd ? fmtLong(cd) : "") + "</span></div>";
         list.forEach(function (e) { html += macRowHTML(e.idx, e.m, false); });
       });
       Object.keys(byWeek2).map(Number).sort(function (a, b) { return a - b; }).forEach(function (w) {
@@ -1160,6 +1351,17 @@
         /* 1. Lig: 1-2 direkt yükselme (z1), 3. play-off finaline direkt + 4-7 play-off (z3) */
         if (r.rank <= 2) z = "z1";
         else if (r.rank >= 3 && r.rank <= 7) z = "z3";
+      } else if (viewLig === "SA") {
+        /* Serie A: ilk 4 Şampiyonlar Ligi, 5. Avrupa Ligi, son 3 küme düşer */
+        if (r.rank <= 4) z = "z1";
+        else if (r.rank === 5) z = "z2";
+        else if (r.rank >= lastRank - 2) z = "z5";
+      } else if (viewLig === "SB") {
+        /* Serie B: ilk 2 direkt Serie A, 3-8 play-off, 16-17 play-out, 18-20 Serie C */
+        if (r.rank <= 2) z = "z1";
+        else if (r.rank >= 3 && r.rank <= 8) z = "z3";
+        else if (r.rank === 16 || r.rank === 17) z = "z4";
+        else if (r.rank >= lastRank - 2) z = "z5";
       } else {
         /* Süper Lig: son 3 küme düşer */
         if (r.rank === 1) z = "z1";
@@ -1187,23 +1389,35 @@
       : "<b>DURUM:</b> Sezon 0 puandan başladı — henüz lig maçı oynanmadı.";
     var zoneTxt = viewLig === "1L"
       ? ' İlk 2 direkt yükselir; 3. play-off finaline direkt katılır; 4-7 play-off oynar.'
-      : ' Son 3 kulüp küme düşer.';
+      : viewLig === "SA"
+        ? ' İlk 4 Şampiyonlar Ligi\'ne, 5. Avrupa Ligi\'ne gider; son 3 kulüp küme düşer.'
+        : viewLig === "SB"
+          ? ' İlk 2 direkt Serie A\'ya yükselir; 3-8 play-off, 16-17 play-out oynar; son 3 düşer.'
+        : ' Son 3 kulüp küme düşer.';
     html += '<p class="fx-tbl-note">' + noteTxt + zoneTxt + '</p>';
     host.innerHTML = html;
   }
 
   function syncTabs() {
-    var mac = $("fxTabMac"), tablo = $("fxTabTablo"), kupa = $("fxTabKupa");
-    var hasCup = !!(window.SEZONONU && window.SEZONONU.isActive && window.SEZONONU.isActive());
+    var mac = $("fxTabMac"), tablo = $("fxTabTablo"), kupa = $("fxTabKupa"), ziraat = $("fxTabZiraat");
+    var activeCountry = countryOfLig(navLig());
+    var myCountry = countryOfLig(myLig());
+    var hasCup = !!(window.SEZONONU && window.SEZONONU.isActive && window.SEZONONU.isActive()) && (activeCountry === myCountry);
+    var cupStarted = ziraatStarted() && (activeCountry === "TR");
     if (!hasCup && state.tab === "kupa") state.tab = "mac";
+    if (!cupStarted && state.tab === "ziraat") state.tab = "mac";
     if (kupa) kupa.style.display = hasCup ? "" : "none";
+    if (ziraat) ziraat.style.display = cupStarted ? "" : "none";
     mac.classList.toggle("on", state.tab === "mac");
     tablo.classList.toggle("on", state.tab === "tablo");
     if (kupa) kupa.classList.toggle("on", state.tab === "kupa");
+    if (ziraat) ziraat.classList.toggle("on", state.tab === "ziraat");
     $("fxMacList").style.display = state.tab === "mac" ? "" : "none";
     $("fxTabloList").style.display = state.tab === "tablo" ? "" : "none";
     var kl = $("fxKupaList");
     if (kl) kl.style.display = state.tab === "kupa" ? "" : "none";
+    var zl = $("fxZiraatList");
+    if (zl) zl.style.display = state.tab === "ziraat" ? "" : "none";
     $("fxScopeRow").style.display = state.tab === "mac" ? "" : "none";
   }
 
@@ -1284,6 +1498,218 @@
     host.innerHTML = html;
   }
 
+
+  /* ---------- ZİRAAT TÜRKİYE KUPASI SEKMESİ ---------- */
+  function zkMyMatches() {
+    var Z = activeDomesticCup();
+    if (!Z) return [];
+    return Z.matches().filter(function (m) {
+      return m && (m.ev === state.myCode || m.dep === state.myCode);
+    }).sort(function (a, b) { return String(a.tarih).localeCompare(String(b.tarih)); });
+  }
+  function teamNameOf(code) {
+    var t = teamOfCode(code);
+    return t ? t.name : code;
+  }
+  function zkStatusHTML() {
+    var Z = activeDomesticCup();
+    if (!Z) return '<div class="fx-zk-banner"><b>KUPA HAZIR DEĞİL</b><span>Kariyer başladığında kura çekilir.</span></div>';
+    var champ = Z.champion ? Z.champion() : null;
+    if (champ) {
+      return '<div class="fx-zk-banner champ"><span class="fx-zk-cup">★</span><div><b>ŞAMPİYON · ' + esc(champ.name) + '</b><span>' + esc(champ.season || "") + ' sezonu Ziraat Türkiye Kupası sahibi.</span></div></div>';
+    }
+    var mine = zkMyMatches();
+    var next = null, last = null;
+    mine.forEach(function (m) {
+      if (!m.skor) { if (!next) next = m; }
+      else last = m;
+    });
+    if (next) {
+      var opp = next.ev === state.myCode ? next.dep : next.ev;
+      var ot = teamOfCode(opp);
+      var d = parseYMD(next.tarih);
+      var label = next.tur || "KUPA";
+      var aggTxt = "";
+      if (next.ikiAyak && Z.tieAggregateForMatch) {
+        var ts = Z.tieAggregateForMatch(next);
+        if (ts && ts.played1) aggTxt = " · Toplam: " + ts.aggA + "-" + ts.aggB;
+      }
+      return '<div class="fx-zk-banner next"><span class="fx-zk-cup">▸</span><div><b>SIRADAKİ · ' + esc(label) + '</b><span>' + esc(ot ? ot.name : opp) + ' · ' + (d ? fmtLong(d) : next.tarih)  + esc(aggTxt) + '</span></div></div>';
+    }
+    if (last) {
+      var tsLast = last.ikiAyak && Z.tieAggregateForMatch ? Z.tieAggregateForMatch(last) : null;
+      if (tsLast && tsLast.played1 && !tsLast.played2) {
+        return '<div class="fx-zk-banner next"><span class="fx-zk-cup">⇄</span><div><b>YARI FİNAL · RÖVANŞ BEKLENİYOR</b><span>İlk maç sonrası toplam: ' + esc(teamNameOf(tsLast.teamA)) + ' ' + tsLast.aggA + '-' + tsLast.aggB + ' ' + esc(teamNameOf(tsLast.teamB)) + '</span></div></div>';
+      }
+      var w = tsLast ? tsLast.winner : Z.winnerOf(last);
+      var won = w === state.myCode;
+      var other = last.ev === state.myCode ? last.dep : last.ev;
+      return '<div class="fx-zk-banner ' + (won ? "win" : "out") + '"><span class="fx-zk-cup">' + (won ? "✓" : "×") + '</span><div><b>' + (won ? "TUR ATLADIK" : "KUPAYA VEDA") + '</b><span>' + esc(last.tur || "Kupa") + ' · ' + esc(teamNameOf(other)) + ' eşleşmesi sonuçlandı.</span></div></div>';
+    }
+    var myLigNow = myLig();
+    if (myLigNow === "SL") {
+      return '<div class="fx-zk-banner"><span class="fx-zk-cup">i</span><div><b>5. ELEME TURU BEKLENİYOR</b><span>Süper Lig kulüpleri 22-24 Aralık 2026 tarihlerinde 5. Eleme Turu\'ndan kupaya katılır.</span></div></div>';
+    }
+    if (myLigNow === "1L") {
+      return '<div class="fx-zk-banner"><span class="fx-zk-cup">i</span><div><b>ELEME TURU BEKLENİYOR</b><span>1. Lig kulüpleri 3. ve 4. Eleme Turlarında kupaya dahil olur.</span></div></div>';
+    }
+    return '<div class="fx-zk-banner"><span class="fx-zk-cup">i</span><div><b>KURA ÇEKİLDİ</b><span>1. Eleme Turu ile kupa başlıyor.</span></div></div>';
+  }
+  function zkTeamRow(m, code, side, winnerOverride) {
+    var t = teamOfCode(code);
+    var Z = activeDomesticCup();
+    var win = winnerOverride ? (winnerOverride === code) : (Z && Z.winnerOf(m) === code);
+    var isMine = code === state.myCode;
+    var score = m && m.skor ? (side === "ev" ? m.skor[0] : m.skor[1]) : "";
+    var pen = m && m.pen ? (side === "ev" ? m.pen[0] : m.pen[1]) : "";
+    return '<div class="fx-zk-team' + (win ? " win" : "") + (isMine ? " mine" : "") + '">' +
+      logoImg(t, "fx-zk-tlogo") +
+      '<span class="fx-zk-tname">' + esc(t ? t.name : (code || "—")) + '</span>' +
+      (isMine ? '<i class="fx-zk-you">SEN</i>' : '') +
+      '<span class="fx-zk-tscore">' + (score !== "" ? esc(score) : "") +
+      (pen !== "" ? '<small>(' + esc(pen) + ' P)</small>' : '') + '</span>' +
+      '</div>';
+  }
+  function zkTieHTML(m, idx) {
+    var isMine = m.ev === state.myCode || m.dep === state.myCode;
+    var clickable = isMine && !m.skor && window.__macBridge && window.__macBridge.openFixtureMatchByIdx;
+    var cls = "fx-zk-tie" + (isMine ? " mine" : "") + (m.skor ? " played" : "") + (m.notr ? " neutral" : "");
+    var footTxt = m.walkover ? "HÜKMEN" : (m.skor ? (m.pen ? "PENALTI" : (m.uzatma ? "UZATMA" : "SONUÇ")) : (m.notr ? "TARAFSIZ SAHA" : "OYNANMADI"));
+    return '<div class="' + cls + '"' + (clickable ? ' data-macidx="' + idx + '" role="button" tabindex="0"' : '') + '>' +
+      zkTeamRow(m, m.ev, "ev") + zkTeamRow(m, m.dep, "dep") +
+      '<div class="fx-zk-tie-foot"><span>' + footTxt + '</span>' +
+      (isMine && !m.skor ? '<b>MAÇ ▸</b>' : '') + '</div>' +
+      '</div>';
+  }
+  function zkTwoLegTieHTML(tie, Z) {
+    var s = Z.tieSummary ? Z.tieSummary(tie) : null;
+    if (!s) return "";
+    var tA = teamOfCode(s.teamA), tB = teamOfCode(s.teamB);
+    var isMine = s.teamA === state.myCode || s.teamB === state.myCode;
+    var l1 = s.leg1, l2 = s.leg2;
+    var idx1 = l1 ? DATA.maclar.indexOf(l1) : -1;
+    var idx2 = l2 ? DATA.maclar.indexOf(l2) : -1;
+    var click1 = l1 && !l1.skor && (l1.ev === state.myCode || l1.dep === state.myCode) && window.__macBridge && window.__macBridge.openFixtureMatchByIdx;
+    var click2 = l2 && !l2.skor && (l2.ev === state.myCode || l2.dep === state.myCode) && window.__macBridge && window.__macBridge.openFixtureMatchByIdx;
+    var aggBadge = (s.played1 || s.played2) ? (s.aggA + " - " + s.aggB) : "0 - 0";
+    var stateTag = s.winner ? (s.pen ? "PENALTI" : (s.uzatma ? "UZATMA" : "TOPLAM")) : (s.played1 ? "1. MAÇ OYNANDI" : "ÇİFT MAÇ");
+    function legLine(m, idx, legNo, clickable) {
+      if (!m) return "";
+      var d = parseYMD(m.tarih);
+      var sc = m.skor ? (m.skor[0] + " - " + m.skor[1] + (m.pen ? " (P " + m.pen[0] + "-" + m.pen[1] + ")" : (m.uzatma ? " (U)" : ""))) : "— : —";
+      return '<div class="fx-zk-leg' + (m.skor ? " played" : "") + '"' + (clickable ? ' data-macidx="' + idx + '" role="button" tabindex="0"' : '') + '>' +
+        '<span class="fx-zk-leg-no">' + legNo + '. MAÇ</span>' +
+        '<span class="fx-zk-leg-teams">' + esc(teamNameOf(m.ev)) + ' – ' + esc(teamNameOf(m.dep)) + '</span>' +
+        '<span class="fx-zk-leg-date">' + (d ? fmtShort(d) : m.tarih) + '</span>' +
+        '<b class="fx-zk-leg-sc">' + esc(sc) + '</b>' +
+        (clickable ? '<i class="fx-zk-leg-go">MAÇ ▸</i>' : '') +
+      '</div>';
+    }
+    return '<div class="fx-zk-twoleg' + (isMine ? " mine" : "") + (s.winner ? " done" : "") + '">' +
+      '<div class="fx-zk-twoleg-head">' +
+        '<span class="fx-zk-twoleg-tag">ÇİFT MAÇ ELEME · YARI FİNAL</span>' +
+        '<span class="fx-zk-twoleg-agg">' + stateTag + ': <b>' + esc(aggBadge) + '</b></span>' +
+      '</div>' +
+      '<div class="fx-zk-twoleg-summary">' +
+        '<div class="fx-zk-tl-club' + (s.winner === s.teamA ? " win" : "") + (s.teamA === state.myCode ? " mine" : "") + '">' +
+          logoImg(tA, "fx-zk-tlogo") + '<span>' + esc(tA ? tA.name : s.teamA) + '</span>' +
+          (s.teamA === state.myCode ? '<i class="fx-zk-you">SEN</i>' : '') +
+          '<b>' + (s.played1 || s.played2 ? s.aggA : "—") + '</b>' +
+        '</div>' +
+        '<div class="fx-zk-tl-club' + (s.winner === s.teamB ? " win" : "") + (s.teamB === state.myCode ? " mine" : "") + '">' +
+          logoImg(tB, "fx-zk-tlogo") + '<span>' + esc(tB ? tB.name : s.teamB) + '</span>' +
+          (s.teamB === state.myCode ? '<i class="fx-zk-you">SEN</i>' : '') +
+          '<b>' + (s.played1 || s.played2 ? s.aggB : "—") + '</b>' +
+        '</div>' +
+      '</div>' +
+      '<div class="fx-zk-legs">' +
+        legLine(l1, idx1, 1, click1) +
+        legLine(l2, idx2, 2, click2) +
+      '</div>' +
+    '</div>';
+  }
+  function renderZiraat() {
+    var host = $("fxZiraatList");
+    if (!host) return;
+    var Z = activeDomesticCup();
+    if (!Z) {
+      host.innerHTML = '<div class="fx-state">Ziraat Türkiye Kupası yükleniyor…</div>';
+      return;
+    }
+    Z.ensure();
+    var season = Z.season ? Z.season() : "2026-27";
+    var fmt = Z.formatText ? Z.formatText() : "";
+    var allRounds = Z.rounds ? Z.rounds() : [];
+    var sched = Z.schedule ? Z.schedule() : [];
+    var mine = zkMyMatches();
+
+    var html = '<div class="fx-zk">' +
+      '<div class="fx-zk-hero">' +
+        '<img class="fx-zk-hero-logo" src="' + esc(Z.logo || "") + '" alt="Ziraat Türkiye Kupası" draggable="false">' +
+        '<div class="fx-zk-hero-copy">' +
+          '<span class="fx-zk-kicker">' + (Z.id === "CI" ? "İTALYA KUPASI" : "TÜRKİYE KUPASI") + ' · ' + esc(season) + '</span>' +
+          '<h3>' + esc((Z.ad || "ZİRAAT TÜRKİYE KUPASI").toUpperCase()) + '</h3>' +
+          '<p>' + esc(fmt) + '</p>' +
+          '<div class="fx-zk-chips">' +
+            '<span>' + (Z.id === "CI" ? "44 KULÜP · TEK MAÇ" : "5 ELEME TURU · TEK MAÇ") + '</span>' +
+            '<span>YARI FİNAL · ÇİFT MAÇ</span>' +
+            '<span>FİNAL · 29 MAYIS TARAFSIZ SAHA</span>' +
+            '<span>UZATMA +1 DEĞİŞİKLİK</span>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      zkStatusHTML();
+
+    if (mine.length) {
+      html += '<div class="fx-zk-phase-head sub"><b>KUPA MAÇLARIM</b><span>' + mine.length + ' MAÇ</span></div>' +
+        '<div class="fx-zk-mygrid">' + mine.map(function (m) { return zkTieHTML(m, DATA.maclar.indexOf(m)); }).join("") + '</div>';
+    }
+
+    /* 1-5. Eleme Turları */
+    html += '<div class="fx-zk-phase-head"><b>ELEME TURLARI (1–5)</b><span>TEK MAÇ ELEME · 2026-27 TAKVİMİ</span></div>';
+    for (var ei = 0; ei < 5; ei++) {
+      var ed = sched[ei];
+      var er = allRounds[ei];
+      var eDone = er && er.matches && er.matches.length && er.matches.every(function (m) { return !!m.skor; });
+      var eTitle = (ed ? ed.name : ((ei + 1) + ". Eleme Turu")) + ' · ' + (ed ? ed.dateLabel : "");
+      if (er && er.matches && er.matches.length) {
+        var eGrid = er.matches.map(function (m) { return zkTieHTML(m, DATA.maclar.indexOf(m)); }).join("");
+        html += '<details class="fx-zk-fold"' + (eDone ? '' : ' open') + '>' +
+          '<summary>' + esc(eTitle) + ' · ' + er.matches.length + ' MAÇ' + (eDone ? ' ✓' : '') + '</summary>' +
+          '<div class="fx-zk-prelim-grid">' + eGrid + '</div></details>';
+      } else {
+        html += '<div class="fx-zk-wait-row"><b>' + esc(ed ? ed.name : ((ei + 1) + ". Eleme Turu")) + '</b><span>' + esc(ed ? ed.dateLabel : "") + ' · Önceki tur bekleniyor</span></div>';
+      }
+    }
+
+    /* Son 16, Çeyrek Final, Çift Maç Yarı Final, Tarafsız Saha Final */
+    html += '<div class="fx-zk-phase-head"><b>SON 16 · ÇEYREK · YARI FİNAL · FİNAL</b><span>YARI FİNAL ÇİFT MAÇ · FİNAL TARAFSIZ SAHA</span></div>' +
+      '<div class="fx-zk-bracket-wrap"><div class="fx-zk-bracket">';
+    for (var ki = 5; ki < sched.length; ki++) {
+      var rd = sched[ki];
+      var round = allRounds[ki];
+      var done = round && round.matches && round.matches.length && round.matches.every(function (m) { return !!m.skor; });
+      html += '<section class="fx-zk-round' + (done ? " done" : "") + (rd.twoLeg ? " twoleg" : "") + (rd.neutral ? " final" : "") + '">' +
+        '<header><b>' + esc(rd.name) + '</b><span>' + esc(rd.dateLabel || rd.date) + '</span></header>' +
+        '<div class="fx-zk-ties">';
+      if (round && round.matches && round.matches.length) {
+        if (round.twoLeg && round.ties && round.ties.length) {
+          round.ties.forEach(function (tie) { html += zkTwoLegTieHTML(tie, Z); });
+        } else {
+          round.matches.forEach(function (m) { html += zkTieHTML(m, DATA.maclar.indexOf(m)); });
+        }
+      } else {
+        html += '<div class="fx-zk-empty"><span>KURA BEKLİYOR</span><small>' +
+          (rd.twoLeg ? "Çeyrek Final bitince çekilir (çift maç eleme)." : (rd.neutral ? "TFF tarafsız sahada tek maç." : "Önceki tur tamamlanınca çekilir.")) +
+          '</small></div>';
+      }
+      html += '</div></section>';
+    }
+    html += '</div></div>' +
+      '<p class="fx-zk-note"><b>FORMAT:</b> 1–5. Eleme Turu, Son 16 Turu, Çeyrek Final ve Final tek maçlı elemedir; yalnızca Yarı Final çift maçlı eleme oynanır. Final TFF\'nin belirlediği tarafsız sahada oynanır. Uzatmalara giden maçlarda mevcut değişiklik haklarından bağımsız +1 ek oyuncu değişikliği hakkı tanınır.</p></div>';
+    host.innerHTML = html;
+  }
+
   function dateTextShort(iso) {
     var d = parseYMD(iso);
     return d ? fmtShort(d) : iso || "—";
@@ -1321,6 +1747,7 @@
     renderMacList();
     renderTablo();
     renderKupa();
+    renderZiraat();
     if (fxScroll) setTimeout(function () { fxScroll.refresh(); }, 40);
   }
 
@@ -1353,8 +1780,21 @@
     });
     $("fxTabTablo").addEventListener("click", function () {
       state.tab = "tablo";
+      /* KULÜBÜM'de tablo ligi kulübün ligidir; gezgin başlığı da hizalanır. */
+      if (state.scope === "mine") state.navLig = myLig();
       syncTabs();
+      syncNavigator();
       renderTablo();
+      fxScrollTop();
+    });
+    var ziraatTab = $("fxTabZiraat");
+    if (ziraatTab) ziraatTab.addEventListener("click", function () {
+      state.tab = "ziraat";
+      if (window.ZIRAAT_KUPASI) window.ZIRAAT_KUPASI.ensure();
+      if (window.COPPA_ITALIA) window.COPPA_ITALIA.ensure();
+      if (window.COUPE_DE_FRANCE) window.COUPE_DE_FRANCE.ensure();
+      syncTabs();
+      renderZiraat();
       fxScrollTop();
     });
     var kupaTab = $("fxTabKupa");
@@ -1410,6 +1850,39 @@
       var el = e.target.closest ? e.target.closest("[data-tid]") : null;
       if (el && el.hasAttribute("data-tid")) openClubById(el.getAttribute("data-tid"));
     });
+    var ziraatList = $("fxZiraatList");
+    if (ziraatList) {
+      ziraatList.addEventListener("click", function (e) {
+        var macEl = e.target.closest ? e.target.closest("[data-macidx]") : null;
+        if (macEl && window.__macBridge && window.__macBridge.openFixtureMatchByIdx) {
+          window.__macBridge.openFixtureMatchByIdx(Number(macEl.getAttribute("data-macidx")));
+        }
+      });
+    }
+    /* ÜLKE ÇEKMECESİ: Türkiye / İtalya; lig değişince rozet otomatik güncellenir. */
+    var countryToggle = $("fxCountryToggle");
+    var countryMenu = $("fxCountryMenu");
+    if (countryToggle && countryMenu) {
+      countryToggle.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var open = countryMenu.hasAttribute("hidden");
+        if (open) countryMenu.removeAttribute("hidden"); else countryMenu.setAttribute("hidden", "");
+        countryToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      countryMenu.addEventListener("click", function (e) {
+        var item = e.target.closest ? e.target.closest("[data-country]") : null;
+        if (!item) return;
+        countryMenu.setAttribute("hidden", "");
+        countryToggle.setAttribute("aria-expanded", "false");
+        selectCountry(item.getAttribute("data-country"));
+      });
+      document.addEventListener("click", function (e) {
+        if (!countryMenu.hasAttribute("hidden") && !countryMenu.contains(e.target) && !countryToggle.contains(e.target)) {
+          countryMenu.setAttribute("hidden", "");
+          countryToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
     /* dash kartı açılabilir */
     var dashPrev = $("dashFxPreview");
     if (dashPrev) dashPrev.addEventListener("click", function (e) {
@@ -1493,8 +1966,16 @@
     var byId = {};
     teams.forEach(function (t) { byId[String(t.id)] = t; });
     Object.keys(DATA.takimlar).forEach(function (kod) {
-      var dir = DATA.takimlar[kod].game;
-      if (!dir) return;
+      var entry = DATA.takimlar[kod];
+      var dir = entry && entry.game;
+      if (!dir) {
+        /* Ziraat ön elemesinde alt lig temsilcisi: kadro verisi yok,
+           yalnız fikstür/kuçe görünümü için hafif takım nesnesi. */
+        if (entry && entry.filler) {
+          state.teamByCode[kod] = { id: "filler-" + kod, name: entry.ad, filler: true, logo_url: "" };
+        }
+        return;
+      }
       var id = String(parseInt(dir, 10));
       var t = byId[id];
       if (!t) return;
@@ -1531,12 +2012,24 @@
     state.liveScores = {};
     state.liveOk = false;
     ESPN.lastTry = 0;
+    if (window.ZIRAAT_KUPASI) window.ZIRAAT_KUPASI.resetForNewCareer();
+    if (window.COPPA_ITALIA) window.COPPA_ITALIA.resetForNewCareer();
+    if (window.COUPE_DE_FRANCE) window.COUPE_DE_FRANCE.resetForNewCareer();
     mapTeams(); /* myClub null → myCode null */
     var host = $("dashFxPreview");
     if (host) host.innerHTML = '<p class="dash-placeholder">Fikstür yükleniyor…</p>';
   }
 
   function onDayAdvance() {
+    if (window.ZIRAAT_KUPASI) {
+      try { window.ZIRAAT_KUPASI.onDayAdvance(); } catch (eZK) {}
+    }
+    if (window.COPPA_ITALIA) {
+      try { window.COPPA_ITALIA.onDayAdvance(); } catch (eCI) {}
+    }
+    if (window.COUPE_DE_FRANCE) {
+      try { window.COUPE_DE_FRANCE.onDayAdvance(); } catch (eCDF) {}
+    }
     ensureSeasonFixtures();
     renderDashPreview();
     if ($("fixtureScreen") && $("fixtureScreen").classList.contains("active")) {

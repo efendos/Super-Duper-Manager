@@ -1,0 +1,98 @@
+{
+  "id": 676411,
+  "transfermarkt_id": 676411,
+  "name": "Dailon Livramento",
+  "slug": "dailon-livramento",
+  "jersey_number": 14,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "04.05.2001",
+  "birth_date_iso": "2001-05-04",
+  "age": 25,
+  "height_cm": 185,
+  "nationality": "Yeşil Burun Adaları",
+  "nationalities": [
+    "Yeşil Burun Adaları"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/676411-dailon-livramento/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/676411-dailon-livramento/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 68,
+      "uzun_pas": 66,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "dripling": 77,
+      "calim": 66,
+      "sut": 68,
+      "bitiricilik": 76,
+      "ortalar": 57,
+      "kafa_vurusu": 79,
+      "top_kapma": 54,
+      "markaj": 47,
+      "duran_top": 63,
+      "korner": 59,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 70,
+      "dayaniklilik": 69,
+      "guc": 78,
+      "mucadele_gucu": 60,
+      "denge": 71,
+      "esneklik": 75,
+      "ceviklik": 62,
+      "ziplama": 67,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 69,
+      "oyun_gorusu": 66,
+      "karar_alma": 63,
+      "kararlilik": 77,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 67,
+      "liderlik": 69,
+      "caliskanlik": 67,
+      "agresiflik": 58,
+      "cesaret": 65,
+      "onsezi": 71,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 72
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 781709,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Sochaux",
+  "tm_full_name": "FC Sochaux-Montbéliard",
+  "slug": "fc-sochaux-montbeliard",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/ymsdjh1766618296.png",
+  "squad_size": 29,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 5,
+    "bek": 3,
+    "orta_saha": 8,
+    "kanat": 2,
+    "forvet": 8,
+    "kiralik_oyuncu": 2,
+    "yabanci_uyruklu": 12
+  },
+  "ovr_summary": {
+    "average": 64.5,
+    "top_players": [
+      {
+        "name": "Saad Agouzoul",
+        "ovr": 69,
+        "position": "Stoper"
+      },
+      {
+        "name": "Victor Lobry",
+        "ovr": 69,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Yohan Demoncy",
+        "ovr": 68,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Kapit Djoco",
+        "ovr": 68,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Benjamin Gomel",
+        "ovr": 68,
+        "position": "Ofansif Orta Saha"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 64.7,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Louicius Don Deedson",
+        "ovr": 60,
+        "potential": 64,
+        "growth": 4
+      }
+    ]
+  },
+  "budget_million_eur": 12,
+  "loaned_out_players": [
+    {
+      "name": "Enzo Dodé-Zéhé",
+      "player_id": 960081,
+      "to_club": "Paris 13 Atletico",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Aboubacar Sidibé",
+      "player_id": 974621,
+      "to_club": "Paris 13 Atletico",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Football_Club_Sochaux-Montbéliard",
+  "player_ids": [
+    965621,
+    15751062,
+    9449904,
+    15018600,
+    944286,
+    989508,
+    5516952,
+    10349306,
+    958372,
+    15439929,
+    12655304,
+    979300,
+    15686350,
+    14081319,
+    996557,
+    12034571,
+    12698649,
+    926598,
+    16826884,
+    940980,
+    16505550,
+    17404771,
+    16233362,
+    991169,
+    922927,
+    955463,
+    948929,
+    948911,
+    917912
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "781709-fc-sochaux-montbeliard"
+}

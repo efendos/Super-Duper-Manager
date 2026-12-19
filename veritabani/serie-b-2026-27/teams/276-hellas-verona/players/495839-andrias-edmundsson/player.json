@@ -1,0 +1,98 @@
+{
+  "id": 495839,
+  "transfermarkt_id": 495839,
+  "name": "Andrias Edmundsson",
+  "slug": "andrias-edmundsson",
+  "jersey_number": 5,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "18.12.2000",
+  "birth_date_iso": "2000-12-18",
+  "age": 25,
+  "height_cm": 196,
+  "nationality": "Faroe Adaları",
+  "nationalities": [
+    "Faroe Adaları"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/495839-andrias-edmundsson/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/495839-andrias-edmundsson/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 62,
+      "uzun_pas": 71,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 74,
+      "dripling": 61,
+      "calim": 61,
+      "sut": 61,
+      "bitiricilik": 65,
+      "ortalar": 66,
+      "kafa_vurusu": 77,
+      "top_kapma": 77,
+      "markaj": 75,
+      "duran_top": 75,
+      "korner": 66,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 75,
+      "dayaniklilik": 67,
+      "guc": 80,
+      "mucadele_gucu": 77,
+      "denge": 73,
+      "esneklik": 78,
+      "ceviklik": 66,
+      "ziplama": 79,
+      "hava_mucadelesi": 84,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 73,
+      "oyun_gorusu": 63,
+      "karar_alma": 71,
+      "kararlilik": 74,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 79,
+      "liderlik": 65,
+      "caliskanlik": 76,
+      "agresiflik": 74,
+      "cesaret": 68,
+      "onsezi": 73,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 70
+    }
+  }
+}

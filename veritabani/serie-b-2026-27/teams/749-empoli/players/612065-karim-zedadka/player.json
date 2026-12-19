@@ -1,0 +1,100 @@
+{
+  "id": 612065,
+  "transfermarkt_id": 612065,
+  "name": "Karim Zedadka",
+  "slug": "karim-zedadka",
+  "jersey_number": 98,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "09.06.2000",
+  "birth_date_iso": "2000-06-09",
+  "age": 26,
+  "height_cm": 184,
+  "nationality": "Cezayir",
+  "nationalities": [
+    "Cezayir"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "FC Südtirol",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "atesli",
+  "photo_file": "players/612065-karim-zedadka/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/612065-karim-zedadka/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 79,
+      "uzun_pas": 72,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 76,
+      "dripling": 64,
+      "calim": 61,
+      "sut": 58,
+      "bitiricilik": 57,
+      "ortalar": 55,
+      "kafa_vurusu": 66,
+      "top_kapma": 53,
+      "markaj": 60,
+      "duran_top": 64,
+      "korner": 59,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 63,
+      "dayaniklilik": 73,
+      "guc": 67,
+      "mucadele_gucu": 67,
+      "denge": 76,
+      "esneklik": 77,
+      "ceviklik": 65,
+      "ziplama": 66,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 65,
+      "oyun_gorusu": 73,
+      "karar_alma": 63,
+      "kararlilik": 74,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 65,
+      "liderlik": 63,
+      "caliskanlik": 72,
+      "agresiflik": 60,
+      "cesaret": 62,
+      "onsezi": 64,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 67
+    }
+  }
+}

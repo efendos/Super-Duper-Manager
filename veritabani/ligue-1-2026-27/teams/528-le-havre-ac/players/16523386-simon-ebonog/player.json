@@ -1,0 +1,193 @@
+{
+  "id": 16523386,
+  "transfermarkt_id": null,
+  "name": "Simon Ebonog",
+  "slug": "simon-ebonog",
+  "jersey_number": 26,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "16.08.2004",
+  "birth_date_iso": "2004-08-16",
+  "age": 22,
+  "height_cm": 180,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Havre AC",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2010000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p271252.png?padding=0.7",
+  "photo_file": "players/16523386-simon-ebonog/photo.webp",
+  "photo_path": "teams/528-le-havre-ac/players/16523386-simon-ebonog/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Simon_Ebonog",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 76,
+      "uzun_pas": 74,
+      "ara_pas": 74,
+      "sut": 64,
+      "bitiricilik": 59,
+      "kafa_vurusu": 66,
+      "vole": 50,
+      "dripling": 73,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 77,
+      "calim": 70,
+      "top_kapma": 71,
+      "markaj": 70,
+      "ortalar": 71,
+      "duran_top": 48,
+      "korner": 68,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 72,
+      "patlayici_guc": 70,
+      "dayaniklilik": 68,
+      "guc": 66,
+      "ziplama": 72,
+      "ceviklik": 68,
+      "denge": 67,
+      "reaksiyon": 72,
+      "esneklik": 68,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 69,
+      "toparlanma": 68,
+      "sprint_dayanikliligi": 68,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 67
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "oyun_gorusu": 71,
+      "karar_alma": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 71,
+      "agresiflik": 69,
+      "liderlik": 57,
+      "calisma_azmi": 68,
+      "cesaret": 62,
+      "takim_oyunu": 74,
+      "tutarlilik": 71,
+      "saha_okuma": 70,
+      "kararlilik": 72,
+      "bos_alan_bulma": 64,
+      "baski_yonetimi": 71,
+      "caliskanlik": 68,
+      "onsezi": 70
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 61,
+    "baski_direnci": 45,
+    "sadakat": 45,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16523386-simon-ebonog"
+}

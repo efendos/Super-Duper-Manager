@@ -1,0 +1,183 @@
+{
+  "id": 10349306,
+  "transfermarkt_id": null,
+  "name": "Bendjaloud Youssouf",
+  "slug": "bendjaloud-youssouf",
+  "jersey_number": 17,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "11.02.1994",
+  "birth_date_iso": "1994-02-11",
+  "age": 32,
+  "height_cm": 188,
+  "birthplace": "Komorlar",
+  "nationality": "Komorlar",
+  "nationalities": [
+    "Komorlar"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Sochaux-Montbéliard",
+  "joined": null,
+  "joined_from": "USL Dunkerque",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p223445.png?padding=0.7",
+  "photo_file": "players/10349306-bendjaloud-youssouf/photo.webp",
+  "photo_path": "teams/781709-fc-sochaux-montbeliard/players/10349306-bendjaloud-youssouf/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Bendjaloud_Youssouf",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 61,
+      "uzun_pas": 57,
+      "ara_pas": 60,
+      "sut": 60,
+      "bitiricilik": 61,
+      "kafa_vurusu": 59,
+      "vole": 39,
+      "dripling": 58,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 62,
+      "calim": 61,
+      "top_kapma": 58,
+      "markaj": 57,
+      "ortalar": 62,
+      "duran_top": 34,
+      "korner": 62,
+      "penalti": 41
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 72,
+      "patlayici_guc": 72,
+      "dayaniklilik": 74,
+      "guc": 71,
+      "ziplama": 71,
+      "ceviklik": 64,
+      "denge": 72,
+      "reaksiyon": 62,
+      "esneklik": 68,
+      "koordinasyon": 65,
+      "hava_topu_gucu": 71,
+      "toparlanma": 74,
+      "sprint_dayanikliligi": 74,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 60,
+      "karar_alma": 60,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 60,
+      "agresiflik": 64,
+      "liderlik": 66,
+      "calisma_azmi": 74,
+      "cesaret": 59,
+      "takim_oyunu": 60,
+      "tutarlilik": 60,
+      "saha_okuma": 58,
+      "kararlilik": 62,
+      "bos_alan_bulma": 63,
+      "baski_yonetimi": 60,
+      "caliskanlik": 74,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 63 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 69,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 65,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 72,
+    "baski_direnci": 49,
+    "sadakat": 44,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10349306-bendjaloud-youssouf"
+}

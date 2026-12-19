@@ -1,0 +1,98 @@
+{
+  "id": 451310,
+  "transfermarkt_id": 451310,
+  "name": "Maxime Leverbe",
+  "slug": "maxime-leverbe",
+  "jersey_number": 6,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "15.02.1997",
+  "birth_date_iso": "1997-02-15",
+  "age": 29,
+  "height_cm": 188,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 550000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/451310-maxime-leverbe/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/451310-maxime-leverbe/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 54,
+      "uzun_pas": 57,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 70,
+      "dripling": 62,
+      "calim": 63,
+      "sut": 50,
+      "bitiricilik": 55,
+      "ortalar": 51,
+      "kafa_vurusu": 74,
+      "top_kapma": 68,
+      "markaj": 71,
+      "duran_top": 57,
+      "korner": 55,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 65,
+      "dayaniklilik": 66,
+      "guc": 64,
+      "mucadele_gucu": 71,
+      "denge": 64,
+      "esneklik": 64,
+      "ceviklik": 58,
+      "ziplama": 64,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 60
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 73,
+      "oyun_gorusu": 58,
+      "karar_alma": 67,
+      "kararlilik": 65,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 68,
+      "liderlik": 57,
+      "caliskanlik": 72,
+      "agresiflik": 67,
+      "cesaret": 60,
+      "onsezi": 59,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 63
+    }
+  }
+}

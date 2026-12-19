@@ -1,0 +1,98 @@
+{
+  "id": 721731,
+  "transfermarkt_id": 721731,
+  "name": "Antonio Prisco",
+  "slug": "antonio-prisco",
+  "jersey_number": 4,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "08.04.2004",
+  "birth_date_iso": "2004-04-08",
+  "age": 22,
+  "height_cm": 177,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/721731-antonio-prisco/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/721731-antonio-prisco/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 57,
+      "uzun_pas": 66,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 64,
+      "dripling": 60,
+      "calim": 54,
+      "sut": 64,
+      "bitiricilik": 54,
+      "ortalar": 60,
+      "kafa_vurusu": 64,
+      "top_kapma": 73,
+      "markaj": 78,
+      "duran_top": 60,
+      "korner": 60,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 72,
+      "dayaniklilik": 68,
+      "guc": 79,
+      "mucadele_gucu": 76,
+      "denge": 73,
+      "esneklik": 70,
+      "ceviklik": 60,
+      "ziplama": 61,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 64,
+      "oyun_gorusu": 57,
+      "karar_alma": 64,
+      "kararlilik": 72,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 75,
+      "liderlik": 60,
+      "caliskanlik": 63,
+      "agresiflik": 67,
+      "cesaret": 68,
+      "onsezi": 77,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 69
+    }
+  }
+}

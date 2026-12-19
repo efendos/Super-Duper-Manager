@@ -1,0 +1,76 @@
+{
+  "id": 667905,
+  "transfermarkt_id": 667905,
+  "name": "Luca Ferretti",
+  "slug": "luca-ferretti",
+  "jersey_number": 40,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "23.12.2003",
+  "birth_date_iso": "2003-12-23",
+  "age": 22,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 50000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/667905-luca-ferretti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/667905-luca-ferretti/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 61,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 67,
+      "top_tutma": 78,
+      "refleks_kurtaris": 80,
+      "cizgi_kurtarisi": 69,
+      "ortalar_hakimiyeti": 63,
+      "pas": 63,
+      "top_kontrolu": 61,
+      "uzun_pas": 64
+    },
+    "fiziksel": {
+      "hiz": 42,
+      "dayaniklilik": 67,
+      "guc": 63,
+      "mucadele_gucu": 72,
+      "esneklik": 78,
+      "ceviklik": 63,
+      "ziplama": 77,
+      "hava_topu_gucu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "konsantrasyon": 65,
+      "karar_alma": 76,
+      "sogukkanlilik": 69,
+      "liderlik": 62,
+      "cesaret": 53
+    }
+  }
+}

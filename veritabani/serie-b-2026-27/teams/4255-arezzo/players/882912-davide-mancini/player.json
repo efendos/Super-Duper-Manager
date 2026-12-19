@@ -1,0 +1,98 @@
+{
+  "id": 882912,
+  "transfermarkt_id": 882912,
+  "name": "Davide Mancini",
+  "slug": "davide-mancini",
+  "jersey_number": 33,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "02.05.2005",
+  "birth_date_iso": "2005-05-02",
+  "age": 21,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/882912-davide-mancini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/882912-davide-mancini/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 54,
+      "ara_pas": 60,
+      "uzun_pas": 64,
+      "top_kontrolu": 52,
+      "ilk_dokunus": 55,
+      "dripling": 48,
+      "calim": 48,
+      "sut": 54,
+      "bitiricilik": 46,
+      "ortalar": 55,
+      "kafa_vurusu": 71,
+      "top_kapma": 64,
+      "markaj": 69,
+      "duran_top": 62,
+      "korner": 51,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 56,
+      "dayaniklilik": 61,
+      "guc": 63,
+      "mucadele_gucu": 71,
+      "denge": 61,
+      "esneklik": 61,
+      "ceviklik": 61,
+      "ziplama": 64,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 60
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 63,
+      "oyun_gorusu": 60,
+      "karar_alma": 60,
+      "kararlilik": 68,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 62,
+      "liderlik": 59,
+      "caliskanlik": 57,
+      "agresiflik": 65,
+      "cesaret": 67,
+      "onsezi": 63,
+      "takim_oyunu": 62,
+      "baski_yonetimi": 58
+    }
+  }
+}

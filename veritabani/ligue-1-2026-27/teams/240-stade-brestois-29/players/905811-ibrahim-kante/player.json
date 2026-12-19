@@ -1,0 +1,181 @@
+{
+  "id": 905811,
+  "transfermarkt_id": null,
+  "name": "Ibrahim Kanté",
+  "slug": "ibrahim-kante",
+  "jersey_number": 21,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "18.03.2007",
+  "birth_date_iso": "2007-03-18",
+  "age": 19,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 59,
+      "uzun_pas": 51,
+      "ara_pas": 59,
+      "sut": 61,
+      "bitiricilik": 57,
+      "kafa_vurusu": 40,
+      "vole": 44,
+      "dripling": 64,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 69,
+      "top_kapma": 35,
+      "markaj": 27,
+      "ortalar": 55,
+      "duran_top": 42,
+      "korner": 55,
+      "penalti": 46
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 79,
+      "patlayici_guc": 77,
+      "dayaniklilik": 46,
+      "guc": 56,
+      "ziplama": 55,
+      "ceviklik": 74,
+      "denge": 78,
+      "reaksiyon": 50,
+      "esneklik": 76,
+      "koordinasyon": 72,
+      "hava_topu_gucu": 55,
+      "toparlanma": 46,
+      "sprint_dayanikliligi": 46,
+      "mucadele_gucu": 47,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 56,
+      "oyun_gorusu": 60,
+      "karar_alma": 59,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "agresiflik": 39,
+      "liderlik": 54,
+      "calisma_azmi": 46,
+      "cesaret": 65,
+      "takim_oyunu": 59,
+      "tutarlilik": 59,
+      "saha_okuma": 43,
+      "kararlilik": 50,
+      "bos_alan_bulma": 56,
+      "baski_yonetimi": 59,
+      "caliskanlik": 46,
+      "onsezi": 53
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 59 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 56,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 60,
+    "uyum": 64,
+    "baski_direnci": 46,
+    "sadakat": 49,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "905811-ibrahim-kante"
+}

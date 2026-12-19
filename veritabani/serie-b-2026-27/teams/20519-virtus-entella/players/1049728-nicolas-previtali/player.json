@@ -1,0 +1,98 @@
+{
+  "id": 1049728,
+  "transfermarkt_id": 1049728,
+  "name": "Nicolas Previtali",
+  "slug": "nicolas-previtali",
+  "jersey_number": 3,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "20.11.2004",
+  "birth_date_iso": "2004-11-20",
+  "age": 22,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/1049728-nicolas-previtali/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/1049728-nicolas-previtali/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 54,
+      "ara_pas": 62,
+      "uzun_pas": 54,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 59,
+      "dripling": 61,
+      "calim": 69,
+      "sut": 60,
+      "bitiricilik": 56,
+      "ortalar": 71,
+      "kafa_vurusu": 59,
+      "top_kapma": 77,
+      "markaj": 69,
+      "duran_top": 53,
+      "korner": 63,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 63,
+      "dayaniklilik": 64,
+      "guc": 63,
+      "mucadele_gucu": 63,
+      "denge": 69,
+      "esneklik": 63,
+      "ceviklik": 72,
+      "ziplama": 56,
+      "hava_mucadelesi": 57,
+      "vucut_kontrolu": 61,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 60
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 60,
+      "oyun_gorusu": 63,
+      "karar_alma": 61,
+      "kararlilik": 57,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 57,
+      "liderlik": 51,
+      "caliskanlik": 63,
+      "agresiflik": 60,
+      "cesaret": 68,
+      "onsezi": 66,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 61
+    }
+  }
+}

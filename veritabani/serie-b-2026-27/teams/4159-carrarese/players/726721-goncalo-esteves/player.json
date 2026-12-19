@@ -1,0 +1,100 @@
+{
+  "id": 726721,
+  "transfermarkt_id": 726721,
+  "name": "Gonçalo Esteves",
+  "slug": "goncalo-esteves",
+  "jersey_number": 20,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "27.02.2004",
+  "birth_date_iso": "2004-02-27",
+  "age": 22,
+  "height_cm": 176,
+  "nationality": "Portekiz",
+  "nationalities": [
+    "Portekiz"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "US Catanzaro",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/726721-goncalo-esteves/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/726721-goncalo-esteves/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 68,
+      "uzun_pas": 68,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 68,
+      "dripling": 65,
+      "calim": 65,
+      "sut": 60,
+      "bitiricilik": 59,
+      "ortalar": 66,
+      "kafa_vurusu": 64,
+      "top_kapma": 73,
+      "markaj": 80,
+      "duran_top": 58,
+      "korner": 54,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 72,
+      "dayaniklilik": 63,
+      "guc": 68,
+      "mucadele_gucu": 74,
+      "denge": 71,
+      "esneklik": 61,
+      "ceviklik": 63,
+      "ziplama": 59,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 64,
+      "oyun_gorusu": 62,
+      "karar_alma": 62,
+      "kararlilik": 68,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 73,
+      "liderlik": 60,
+      "caliskanlik": 66,
+      "agresiflik": 59,
+      "cesaret": 63,
+      "onsezi": 70,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 64
+    }
+  }
+}

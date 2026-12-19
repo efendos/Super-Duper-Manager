@@ -1,0 +1,100 @@
+{
+  "id": 603675,
+  "transfermarkt_id": 603675,
+  "name": "Francesco Folino",
+  "slug": "francesco-folino",
+  "jersey_number": 23,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "23.01.2002",
+  "birth_date_iso": "2002-01-23",
+  "age": 24,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "US Cremonese",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/603675-francesco-folino/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/603675-francesco-folino/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 62,
+      "uzun_pas": 69,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 68,
+      "dripling": 58,
+      "calim": 62,
+      "sut": 62,
+      "bitiricilik": 60,
+      "ortalar": 59,
+      "kafa_vurusu": 77,
+      "top_kapma": 72,
+      "markaj": 81,
+      "duran_top": 67,
+      "korner": 57,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 63,
+      "dayaniklilik": 67,
+      "guc": 71,
+      "mucadele_gucu": 73,
+      "denge": 74,
+      "esneklik": 67,
+      "ceviklik": 66,
+      "ziplama": 76,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 68,
+      "oyun_gorusu": 58,
+      "karar_alma": 72,
+      "kararlilik": 61,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 71,
+      "liderlik": 62,
+      "caliskanlik": 68,
+      "agresiflik": 73,
+      "cesaret": 71,
+      "onsezi": 73,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 68
+    }
+  }
+}

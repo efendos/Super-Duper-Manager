@@ -1,0 +1,100 @@
+{
+  "id": 444662,
+  "transfermarkt_id": 444662,
+  "name": "Niccolò Corrado",
+  "slug": "niccolo-corrado",
+  "jersey_number": 91,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "19.03.2000",
+  "birth_date_iso": "2000-03-19",
+  "age": 26,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Frosinone Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/444662-niccolo-corrado/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/444662-niccolo-corrado/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 72,
+      "uzun_pas": 69,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 69,
+      "dripling": 65,
+      "calim": 64,
+      "sut": 71,
+      "bitiricilik": 64,
+      "ortalar": 60,
+      "kafa_vurusu": 61,
+      "top_kapma": 54,
+      "markaj": 56,
+      "duran_top": 64,
+      "korner": 69,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 81,
+      "dayaniklilik": 76,
+      "guc": 71,
+      "mucadele_gucu": 71,
+      "denge": 69,
+      "esneklik": 75,
+      "ceviklik": 77,
+      "ziplama": 71,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 80,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 73,
+      "oyun_gorusu": 74,
+      "karar_alma": 67,
+      "kararlilik": 70,
+      "konsantrasyon": 80,
+      "sogukkanlilik": 69,
+      "liderlik": 65,
+      "caliskanlik": 74,
+      "agresiflik": 69,
+      "cesaret": 70,
+      "onsezi": 68,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 76
+    }
+  }
+}

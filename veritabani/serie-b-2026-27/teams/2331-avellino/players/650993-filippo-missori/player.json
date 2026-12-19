@@ -1,0 +1,100 @@
+{
+  "id": 650993,
+  "transfermarkt_id": 650993,
+  "name": "Filippo Missori",
+  "slug": "filippo-missori",
+  "jersey_number": 2,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "24.03.2004",
+  "birth_date_iso": "2004-03-24",
+  "age": 22,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "US Sassuolo",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/650993-filippo-missori/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/650993-filippo-missori/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 63,
+      "uzun_pas": 70,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 72,
+      "dripling": 73,
+      "calim": 82,
+      "sut": 55,
+      "bitiricilik": 61,
+      "ortalar": 75,
+      "kafa_vurusu": 66,
+      "top_kapma": 80,
+      "markaj": 75,
+      "duran_top": 71,
+      "korner": 60,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 85,
+      "hizlanma": 73,
+      "dayaniklilik": 71,
+      "guc": 64,
+      "mucadele_gucu": 83,
+      "denge": 76,
+      "esneklik": 70,
+      "ceviklik": 74,
+      "ziplama": 72,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 69,
+      "oyun_gorusu": 65,
+      "karar_alma": 71,
+      "kararlilik": 78,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 79,
+      "liderlik": 66,
+      "caliskanlik": 79,
+      "agresiflik": 70,
+      "cesaret": 68,
+      "onsezi": 76,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 65
+    }
+  }
+}

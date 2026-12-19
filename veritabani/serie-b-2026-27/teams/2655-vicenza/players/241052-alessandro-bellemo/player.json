@@ -1,0 +1,98 @@
+{
+  "id": 241052,
+  "transfermarkt_id": 241052,
+  "name": "Alessandro Bellemo",
+  "slug": "alessandro-bellemo",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "07.08.1995",
+  "birth_date_iso": "1995-08-07",
+  "age": 31,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/241052-alessandro-bellemo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/241052-alessandro-bellemo/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 78,
+      "ara_pas": 78,
+      "uzun_pas": 74,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 74,
+      "dripling": 71,
+      "calim": 56,
+      "sut": 57,
+      "bitiricilik": 63,
+      "ortalar": 62,
+      "kafa_vurusu": 62,
+      "top_kapma": 50,
+      "markaj": 53,
+      "duran_top": 61,
+      "korner": 59,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 70,
+      "dayaniklilik": 78,
+      "guc": 62,
+      "mucadele_gucu": 60,
+      "denge": 66,
+      "esneklik": 70,
+      "ceviklik": 71,
+      "ziplama": 69,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 65,
+      "oyun_gorusu": 79,
+      "karar_alma": 71,
+      "kararlilik": 70,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 75,
+      "liderlik": 54,
+      "caliskanlik": 67,
+      "agresiflik": 68,
+      "cesaret": 70,
+      "onsezi": 69,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 74
+    }
+  }
+}

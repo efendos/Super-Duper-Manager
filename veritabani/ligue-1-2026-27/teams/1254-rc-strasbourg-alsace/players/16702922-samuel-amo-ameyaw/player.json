@@ -1,0 +1,195 @@
+{
+  "id": 16702922,
+  "transfermarkt_id": null,
+  "name": "Samuel Amo-Ameyaw",
+  "slug": "samuel-amo-ameyaw",
+  "jersey_number": 7,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "18.07.2006",
+  "birth_date_iso": "2006-07-18",
+  "age": 20,
+  "height_cm": 174,
+  "birthplace": "İngiltere",
+  "nationality": "İngiltere",
+  "nationalities": [
+    "İngiltere"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "RC Strasbourg Alsace",
+  "joined": null,
+  "joined_from": "Southampton FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2430000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p277561.png?padding=0.7",
+  "photo_file": "players/16702922-samuel-amo-ameyaw/photo.webp",
+  "photo_path": "teams/1254-rc-strasbourg-alsace/players/16702922-samuel-amo-ameyaw/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Samuel_Amo-Ameyaw",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 75,
+      "uzun_pas": 70,
+      "ara_pas": 76,
+      "sut": 63,
+      "bitiricilik": 66,
+      "kafa_vurusu": 47,
+      "vole": 48,
+      "dripling": 77,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 77,
+      "calim": 80,
+      "top_kapma": 34,
+      "markaj": 27,
+      "ortalar": 65,
+      "duran_top": 51,
+      "korner": 64,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 80,
+      "patlayici_guc": 79,
+      "dayaniklilik": 65,
+      "guc": 42,
+      "ziplama": 54,
+      "ceviklik": 84,
+      "denge": 86,
+      "reaksiyon": 69,
+      "esneklik": 85,
+      "koordinasyon": 82,
+      "hava_topu_gucu": 48,
+      "toparlanma": 65,
+      "sprint_dayanikliligi": 65,
+      "mucadele_gucu": 40,
+      "hava_mucadelesi": 54,
+      "vucut_kontrolu": 86
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 76,
+      "karar_alma": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 75,
+      "agresiflik": 38,
+      "liderlik": 51,
+      "calisma_azmi": 65,
+      "cesaret": 62,
+      "takim_oyunu": 76,
+      "tutarlilik": 75,
+      "saha_okuma": 52,
+      "kararlilik": 69,
+      "bos_alan_bulma": 65,
+      "baski_yonetimi": 75,
+      "caliskanlik": 65,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 72 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 72,
+    "baski_direnci": 69,
+    "sadakat": 48,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16702922-samuel-amo-ameyaw"
+}

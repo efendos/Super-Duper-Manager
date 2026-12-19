@@ -1,0 +1,98 @@
+{
+  "id": 413605,
+  "transfermarkt_id": 413605,
+  "name": "David Okereke",
+  "slug": "david-okereke",
+  "jersey_number": 29,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "29.08.1997",
+  "birth_date_iso": "1997-08-29",
+  "age": 29,
+  "height_cm": 181,
+  "nationality": "Nijerya",
+  "nationalities": [
+    "Nijerya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/413605-david-okereke/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/413605-david-okereke/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 71,
+      "uzun_pas": 70,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 67,
+      "dripling": 76,
+      "calim": 73,
+      "sut": 79,
+      "bitiricilik": 76,
+      "ortalar": 65,
+      "kafa_vurusu": 80,
+      "top_kapma": 65,
+      "markaj": 63,
+      "duran_top": 74,
+      "korner": 68,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 71,
+      "dayaniklilik": 70,
+      "guc": 84,
+      "mucadele_gucu": 73,
+      "denge": 69,
+      "esneklik": 80,
+      "ceviklik": 75,
+      "ziplama": 78,
+      "hava_mucadelesi": 83,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 68,
+      "oyun_gorusu": 76,
+      "karar_alma": 75,
+      "kararlilik": 71,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 71,
+      "liderlik": 73,
+      "caliskanlik": 72,
+      "agresiflik": 70,
+      "cesaret": 78,
+      "onsezi": 79,
+      "takim_oyunu": 83,
+      "baski_yonetimi": 77
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 330288,
+  "transfermarkt_id": 330288,
+  "name": "Fabio Gerli",
+  "slug": "fabio-gerli",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "23.12.1996",
+  "birth_date_iso": "1996-12-23",
+  "age": 29,
+  "height_cm": 173,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/330288-fabio-gerli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/330288-fabio-gerli/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 64,
+      "uzun_pas": 67,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 78,
+      "dripling": 59,
+      "calim": 59,
+      "sut": 66,
+      "bitiricilik": 56,
+      "ortalar": 57,
+      "kafa_vurusu": 72,
+      "top_kapma": 71,
+      "markaj": 73,
+      "duran_top": 61,
+      "korner": 65,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 76,
+      "dayaniklilik": 66,
+      "guc": 71,
+      "mucadele_gucu": 79,
+      "denge": 78,
+      "esneklik": 66,
+      "ceviklik": 67,
+      "ziplama": 73,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 80
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 71,
+      "oyun_gorusu": 65,
+      "karar_alma": 77,
+      "kararlilik": 67,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 78,
+      "liderlik": 63,
+      "caliskanlik": 78,
+      "agresiflik": 69,
+      "cesaret": 68,
+      "onsezi": 78,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 68
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 351955,
+  "transfermarkt_id": 351955,
+  "name": "Federico Baschirotto",
+  "slug": "federico-baschirotto",
+  "jersey_number": 6,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "20.09.1996",
+  "birth_date_iso": "1996-09-20",
+  "age": 30,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/351955-federico-baschirotto/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/351955-federico-baschirotto/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 65,
+      "uzun_pas": 66,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 68,
+      "dripling": 61,
+      "calim": 68,
+      "sut": 68,
+      "bitiricilik": 61,
+      "ortalar": 60,
+      "kafa_vurusu": 80,
+      "top_kapma": 80,
+      "markaj": 75,
+      "duran_top": 71,
+      "korner": 62,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 68,
+      "dayaniklilik": 73,
+      "guc": 81,
+      "mucadele_gucu": 82,
+      "denge": 68,
+      "esneklik": 73,
+      "ceviklik": 72,
+      "ziplama": 79,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 81,
+      "patlayici_guc": 82,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 73,
+      "oyun_gorusu": 76,
+      "karar_alma": 80,
+      "kararlilik": 68,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 73,
+      "liderlik": 69,
+      "caliskanlik": 76,
+      "agresiflik": 80,
+      "cesaret": 78,
+      "onsezi": 79,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 78
+    }
+  }
+}

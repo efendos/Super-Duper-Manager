@@ -1,0 +1,98 @@
+{
+  "id": 552472,
+  "transfermarkt_id": 552472,
+  "name": "Nahuel Estévez",
+  "slug": "nahuel-estevez",
+  "jersey_number": 24,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "14.11.1995",
+  "birth_date_iso": "1995-11-14",
+  "age": 31,
+  "height_cm": 181,
+  "nationality": "Arjantin",
+  "nationalities": [
+    "Arjantin"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/552472-nahuel-estevez/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/552472-nahuel-estevez/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 69,
+      "uzun_pas": 75,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 67,
+      "dripling": 60,
+      "calim": 65,
+      "sut": 64,
+      "bitiricilik": 57,
+      "ortalar": 66,
+      "kafa_vurusu": 66,
+      "top_kapma": 83,
+      "markaj": 70,
+      "duran_top": 63,
+      "korner": 71,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 67,
+      "dayaniklilik": 68,
+      "guc": 77,
+      "mucadele_gucu": 67,
+      "denge": 73,
+      "esneklik": 63,
+      "ceviklik": 60,
+      "ziplama": 61,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 76,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 72,
+      "oyun_gorusu": 62,
+      "karar_alma": 74,
+      "kararlilik": 66,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 69,
+      "liderlik": 59,
+      "caliskanlik": 73,
+      "agresiflik": 65,
+      "cesaret": 62,
+      "onsezi": 65,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 69
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 989621,
+  "transfermarkt_id": 989621,
+  "name": "İsak Vural",
+  "slug": "isak-vural",
+  "jersey_number": 21,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.05.2006",
+  "birth_date_iso": "2006-05-28",
+  "age": 20,
+  "height_cm": 189,
+  "nationality": "Türkiye",
+  "nationalities": [
+    "Türkiye"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 5000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/989621-isak-vural/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/989621-isak-vural/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 73,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 70,
+      "uzun_pas": 70,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 80,
+      "dripling": 74,
+      "calim": 58,
+      "sut": 58,
+      "bitiricilik": 60,
+      "ortalar": 58,
+      "kafa_vurusu": 68,
+      "top_kapma": 55,
+      "markaj": 63,
+      "duran_top": 69,
+      "korner": 71,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 76,
+      "dayaniklilik": 73,
+      "guc": 62,
+      "mucadele_gucu": 71,
+      "denge": 67,
+      "esneklik": 68,
+      "ceviklik": 63,
+      "ziplama": 73,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 78,
+      "oyun_gorusu": 75,
+      "karar_alma": 70,
+      "kararlilik": 72,
+      "konsantrasyon": 79,
+      "sogukkanlilik": 76,
+      "liderlik": 69,
+      "caliskanlik": 71,
+      "agresiflik": 59,
+      "cesaret": 63,
+      "onsezi": 64,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 66
+    }
+  }
+}

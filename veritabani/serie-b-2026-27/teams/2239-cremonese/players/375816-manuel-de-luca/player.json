@@ -1,0 +1,98 @@
+{
+  "id": 375816,
+  "transfermarkt_id": 375816,
+  "name": "Manuel De Luca",
+  "slug": "manuel-de-luca",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "17.07.1998",
+  "birth_date_iso": "1998-07-17",
+  "age": 28,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/375816-manuel-de-luca/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/375816-manuel-de-luca/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 59,
+      "uzun_pas": 69,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 72,
+      "dripling": 70,
+      "calim": 58,
+      "sut": 81,
+      "bitiricilik": 69,
+      "ortalar": 60,
+      "kafa_vurusu": 81,
+      "top_kapma": 62,
+      "markaj": 58,
+      "duran_top": 58,
+      "korner": 58,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 71,
+      "dayaniklilik": 64,
+      "guc": 77,
+      "mucadele_gucu": 62,
+      "denge": 75,
+      "esneklik": 76,
+      "ceviklik": 61,
+      "ziplama": 69,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 74,
+      "oyun_gorusu": 69,
+      "karar_alma": 71,
+      "kararlilik": 68,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 71,
+      "liderlik": 56,
+      "caliskanlik": 70,
+      "agresiflik": 69,
+      "cesaret": 61,
+      "onsezi": 60,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 64
+    }
+  }
+}

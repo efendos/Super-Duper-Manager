@@ -1,0 +1,194 @@
+{
+  "id": 17382527,
+  "transfermarkt_id": null,
+  "name": "Nolan Binet",
+  "slug": "nolan-binet",
+  "jersey_number": 19,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "21.03.2004",
+  "birth_date_iso": "2004-03-21",
+  "age": 22,
+  "height_cm": 180,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "US Boulogne",
+  "joined": null,
+  "joined_from": "Istres Football Club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p79791.png?padding=0.7",
+  "photo_file": "players/17382527-nolan-binet/photo.webp",
+  "photo_path": "teams/792207-us-boulogne/players/17382527-nolan-binet/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Nolan_Binet",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 65,
+      "ara_pas": 66,
+      "sut": 61,
+      "bitiricilik": 62,
+      "kafa_vurusu": 67,
+      "vole": 37,
+      "dripling": 64,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 61,
+      "top_kapma": 66,
+      "markaj": 65,
+      "ortalar": 56,
+      "duran_top": 45,
+      "korner": 51,
+      "penalti": 38
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 82,
+      "patlayici_guc": 74,
+      "dayaniklilik": 89,
+      "guc": 78,
+      "ziplama": 85,
+      "ceviklik": 58,
+      "denge": 72,
+      "reaksiyon": 70,
+      "esneklik": 65,
+      "koordinasyon": 65,
+      "hava_topu_gucu": 82,
+      "toparlanma": 89,
+      "sprint_dayanikliligi": 89,
+      "mucadele_gucu": 72,
+      "hava_mucadelesi": 85,
+      "vucut_kontrolu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 63,
+      "karar_alma": 64,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 64,
+      "agresiflik": 67,
+      "liderlik": 52,
+      "calisma_azmi": 89,
+      "cesaret": 58,
+      "takim_oyunu": 66,
+      "tutarlilik": 64,
+      "saha_okuma": 64,
+      "kararlilik": 70,
+      "bos_alan_bulma": 59,
+      "baski_yonetimi": 64,
+      "caliskanlik": 89,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Regista",
+      "fm_role": "Regista",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Regista rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 59,
+    "baski_direnci": 61,
+    "sadakat": 57,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17382527-nolan-binet"
+}

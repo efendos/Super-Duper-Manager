@@ -1,0 +1,195 @@
+{
+  "id": 8852839,
+  "transfermarkt_id": null,
+  "name": "Mathieu Michel",
+  "slug": "mathieu-michel",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "04.09.1991",
+  "birth_date_iso": "1991-09-04",
+  "age": 35,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Montpellier HSC",
+  "joined": null,
+  "joined_from": "AC Ajaccio",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p209423.png?padding=0.7",
+  "photo_file": "players/8852839-mathieu-michel/photo.webp",
+  "photo_path": "teams/714483-montpellier-hsc/players/8852839-mathieu-michel/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mathieu_Michel",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 66,
+      "uzun_degaj": 67,
+      "oyun_kurma": 67,
+      "top_tutma": 67,
+      "kurtaris": 70,
+      "yumruklama": 67,
+      "refleks_kurtaris": 70,
+      "cizgi_kurtarisi": 69,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 64,
+      "top_kapma": 69,
+      "markaj": 70,
+      "ortalar_hakimiyeti": 64,
+      "duran_top_kurtarma": 67,
+      "degaj_isabeti": 67,
+      "penalti_kurtarma": 70
+    },
+    "fiziksel": {
+      "hiz": 42,
+      "hizlanma": 41,
+      "patlayici_guc": 60,
+      "dayaniklilik": 58,
+      "guc": 60,
+      "ziplama": 62,
+      "ceviklik": 60,
+      "denge": 58,
+      "reaksiyon": 62,
+      "esneklik": 61,
+      "koordinasyon": 60,
+      "hava_topu_gucu": 60,
+      "toparlanma": 58,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 59
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 67,
+      "karar_alma": 70,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 68,
+      "agresiflik": 55,
+      "liderlik": 77,
+      "calisma_azmi": 66,
+      "cesaret": 55,
+      "defans_orgutleme": 64,
+      "tutarlilik": 67,
+      "saha_okuma": 69,
+      "kararlilik": 68,
+      "cikis_zamanlamasi": 64,
+      "baski_yonetimi": 66,
+      "caliskanlik": 65,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Atış",
+        "ea_playstyle": "Far Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 66,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 66,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 57,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 67,
+    "uyum": 68,
+    "baski_direnci": 77,
+    "sadakat": 76,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "8852839-mathieu-michel"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 110923,
+  "transfermarkt_id": 110923,
+  "name": "Mattia Perin",
+  "slug": "mattia-perin",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "10.11.1992",
+  "birth_date_iso": "1992-11-10",
+  "age": 34,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/110923-mattia-perin/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/110923-mattia-perin/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 95,
+      "top_tutma": 87,
+      "refleks_kurtaris": 99,
+      "cizgi_kurtarisi": 87,
+      "ortalar_hakimiyeti": 85,
+      "pas": 75,
+      "top_kontrolu": 80,
+      "uzun_pas": 86
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "dayaniklilik": 79,
+      "guc": 85,
+      "mucadele_gucu": 82,
+      "esneklik": 94,
+      "ceviklik": 97,
+      "ziplama": 96,
+      "hava_topu_gucu": 98
+    },
+    "mental": {
+      "pozisyon_alma": 90,
+      "konsantrasyon": 86,
+      "karar_alma": 89,
+      "sogukkanlilik": 96,
+      "liderlik": 70,
+      "cesaret": 65
+    }
+  }
+}

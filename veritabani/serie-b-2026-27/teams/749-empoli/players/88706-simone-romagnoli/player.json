@@ -1,0 +1,98 @@
+{
+  "id": 88706,
+  "transfermarkt_id": 88706,
+  "name": "Simone Romagnoli",
+  "slug": "simone-romagnoli",
+  "jersey_number": 6,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "09.02.1990",
+  "birth_date_iso": "1990-02-09",
+  "age": 36,
+  "height_cm": 193,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/88706-simone-romagnoli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/88706-simone-romagnoli/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 53,
+      "ara_pas": 57,
+      "uzun_pas": 53,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 63,
+      "dripling": 58,
+      "calim": 48,
+      "sut": 58,
+      "bitiricilik": 54,
+      "ortalar": 46,
+      "kafa_vurusu": 60,
+      "top_kapma": 61,
+      "markaj": 62,
+      "duran_top": 51,
+      "korner": 51,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 55,
+      "dayaniklilik": 58,
+      "guc": 66,
+      "mucadele_gucu": 71,
+      "denge": 63,
+      "esneklik": 68,
+      "ceviklik": 62,
+      "ziplama": 67,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 54,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 60,
+      "oyun_gorusu": 50,
+      "karar_alma": 54,
+      "kararlilik": 63,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 60,
+      "liderlik": 58,
+      "caliskanlik": 63,
+      "agresiflik": 56,
+      "cesaret": 55,
+      "onsezi": 64,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 63
+    }
+  }
+}

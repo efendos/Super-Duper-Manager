@@ -1,0 +1,98 @@
+{
+  "id": 254997,
+  "transfermarkt_id": 254997,
+  "name": "Francesco Salvemini",
+  "slug": "francesco-salvemini",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "25.09.1996",
+  "birth_date_iso": "1996-09-25",
+  "age": 30,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/254997-francesco-salvemini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/254997-francesco-salvemini/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 60,
+      "uzun_pas": 61,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 67,
+      "dripling": 68,
+      "calim": 59,
+      "sut": 63,
+      "bitiricilik": 66,
+      "ortalar": 55,
+      "kafa_vurusu": 62,
+      "top_kapma": 53,
+      "markaj": 42,
+      "duran_top": 63,
+      "korner": 56,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 68,
+      "dayaniklilik": 63,
+      "guc": 76,
+      "mucadele_gucu": 57,
+      "denge": 61,
+      "esneklik": 59,
+      "ceviklik": 59,
+      "ziplama": 69,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 66,
+      "oyun_gorusu": 67,
+      "karar_alma": 67,
+      "kararlilik": 71,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 69,
+      "liderlik": 52,
+      "caliskanlik": 66,
+      "agresiflik": 57,
+      "cesaret": 65,
+      "onsezi": 56,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 67
+    }
+  }
+}

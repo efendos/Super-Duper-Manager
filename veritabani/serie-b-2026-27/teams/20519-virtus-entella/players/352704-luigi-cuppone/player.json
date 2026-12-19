@@ -1,0 +1,98 @@
+{
+  "id": 352704,
+  "transfermarkt_id": 352704,
+  "name": "Luigi Cuppone",
+  "slug": "luigi-cuppone",
+  "jersey_number": 10,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "06.08.1997",
+  "birth_date_iso": "1997-08-06",
+  "age": 29,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 450000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/352704-luigi-cuppone/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/352704-luigi-cuppone/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 58,
+      "uzun_pas": 60,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 69,
+      "dripling": 72,
+      "calim": 60,
+      "sut": 75,
+      "bitiricilik": 72,
+      "ortalar": 63,
+      "kafa_vurusu": 73,
+      "top_kapma": 46,
+      "markaj": 50,
+      "duran_top": 55,
+      "korner": 57,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 69,
+      "dayaniklilik": 68,
+      "guc": 72,
+      "mucadele_gucu": 61,
+      "denge": 64,
+      "esneklik": 61,
+      "ceviklik": 67,
+      "ziplama": 74,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 61,
+      "oyun_gorusu": 68,
+      "karar_alma": 60,
+      "kararlilik": 69,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 64,
+      "liderlik": 64,
+      "caliskanlik": 61,
+      "agresiflik": 62,
+      "cesaret": 65,
+      "onsezi": 69,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 65
+    }
+  }
+}

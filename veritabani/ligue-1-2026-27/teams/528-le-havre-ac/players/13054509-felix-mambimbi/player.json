@@ -1,0 +1,202 @@
+{
+  "id": 13054509,
+  "transfermarkt_id": null,
+  "name": "Felix Mambimbi",
+  "slug": "felix-mambimbi",
+  "jersey_number": 10,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "18.01.2001",
+  "birth_date_iso": "2001-01-18",
+  "age": 25,
+  "height_cm": 170,
+  "birthplace": "İsviçre",
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Havre AC",
+  "joined": null,
+  "joined_from": "FC Saint-Gall",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 900000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p247519.png?padding=0.7",
+  "photo_file": "players/13054509-felix-mambimbi/photo.webp",
+  "photo_path": "teams/528-le-havre-ac/players/13054509-felix-mambimbi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Felix_Mambimbi",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 69,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 53,
+      "ara_pas": 62,
+      "sut": 68,
+      "bitiricilik": 67,
+      "kafa_vurusu": 59,
+      "vole": 59,
+      "dripling": 73,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 70,
+      "calim": 81,
+      "top_kapma": 25,
+      "markaj": 25,
+      "ortalar": 56,
+      "duran_top": 44,
+      "korner": 53,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 88,
+      "hizlanma": 88,
+      "patlayici_guc": 88,
+      "dayaniklilik": 55,
+      "guc": 56,
+      "ziplama": 72,
+      "ceviklik": 89,
+      "denge": 94,
+      "reaksiyon": 70,
+      "esneklik": 92,
+      "koordinasyon": 85,
+      "hava_topu_gucu": 64,
+      "toparlanma": 55,
+      "sprint_dayanikliligi": 55,
+      "mucadele_gucu": 54,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 94
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 60,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 53,
+      "liderlik": 55,
+      "calisma_azmi": 55,
+      "cesaret": 62,
+      "takim_oyunu": 62,
+      "tutarlilik": 68,
+      "saha_okuma": 42,
+      "kararlilik": 70,
+      "bos_alan_bulma": 65,
+      "baski_yonetimi": 68,
+      "caliskanlik": 55,
+      "onsezi": 70
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 67 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 76,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 67,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 58,
+    "uyum": 72,
+    "baski_direnci": 49,
+    "sadakat": 68,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13054509-felix-mambimbi"
+}

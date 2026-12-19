@@ -1,0 +1,98 @@
+{
+  "id": 813296,
+  "transfermarkt_id": 813296,
+  "name": "Mark Natta",
+  "slug": "mark-natta",
+  "jersey_number": 2,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "28.11.2002",
+  "birth_date_iso": "2002-11-28",
+  "age": 24,
+  "height_cm": 189,
+  "nationality": "Avustralya",
+  "nationalities": [
+    "Avustralya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/813296-mark-natta/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/813296-mark-natta/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 69,
+      "uzun_pas": 65,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 66,
+      "dripling": 61,
+      "calim": 61,
+      "sut": 53,
+      "bitiricilik": 54,
+      "ortalar": 54,
+      "kafa_vurusu": 76,
+      "top_kapma": 80,
+      "markaj": 69,
+      "duran_top": 57,
+      "korner": 59,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 63,
+      "dayaniklilik": 70,
+      "guc": 67,
+      "mucadele_gucu": 68,
+      "denge": 63,
+      "esneklik": 63,
+      "ceviklik": 68,
+      "ziplama": 67,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 65,
+      "oyun_gorusu": 59,
+      "karar_alma": 61,
+      "kararlilik": 62,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 62,
+      "liderlik": 57,
+      "caliskanlik": 69,
+      "agresiflik": 71,
+      "cesaret": 64,
+      "onsezi": 72,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 61
+    }
+  }
+}

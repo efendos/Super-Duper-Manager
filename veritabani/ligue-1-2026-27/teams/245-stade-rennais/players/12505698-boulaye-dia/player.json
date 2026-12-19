@@ -1,0 +1,187 @@
+{
+  "id": 12505698,
+  "transfermarkt_id": null,
+  "name": "Boulaye Dia",
+  "slug": "boulaye-dia",
+  "jersey_number": 22,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "16.11.1996",
+  "birth_date_iso": "1996-11-16",
+  "age": 30,
+  "height_cm": 180,
+  "birthplace": "Senegal",
+  "nationality": "Senegal",
+  "nationalities": [
+    "Senegal"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Rennais FC",
+  "joined": null,
+  "joined_from": "SS Lazio",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 7900000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "SS Lazio",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/o4gqzs1797092580.jpg",
+  "photo_file": "players/12505698-boulaye-dia/photo.webp",
+  "photo_path": "teams/245-stade-rennais/players/12505698-boulaye-dia/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Boulaye_Dia",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 54,
+      "ara_pas": 63,
+      "sut": 73,
+      "bitiricilik": 74,
+      "kafa_vurusu": 72,
+      "vole": 73,
+      "dripling": 65,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 73,
+      "calim": 63,
+      "top_kapma": 55,
+      "markaj": 53,
+      "ortalar": 60,
+      "duran_top": 68,
+      "korner": 57,
+      "penalti": 76
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 74,
+      "patlayici_guc": 72,
+      "dayaniklilik": 58,
+      "guc": 66,
+      "ziplama": 65,
+      "ceviklik": 66,
+      "denge": 71,
+      "reaksiyon": 70,
+      "esneklik": 63,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 71,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 68,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 61,
+      "karar_alma": 68,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 67,
+      "agresiflik": 60,
+      "liderlik": 67,
+      "calisma_azmi": 64,
+      "cesaret": 65,
+      "takim_oyunu": 61,
+      "tutarlilik": 65,
+      "saha_okuma": 61,
+      "kararlilik": 64,
+      "bos_alan_bulma": 67,
+      "baski_yonetimi": 70,
+      "caliskanlik": 66,
+      "onsezi": 62
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 70,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 72,
+    "baski_direnci": 43,
+    "sadakat": 54,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12505698-boulaye-dia"
+}

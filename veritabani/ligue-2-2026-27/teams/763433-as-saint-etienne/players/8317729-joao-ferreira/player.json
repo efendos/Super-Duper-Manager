@@ -1,0 +1,183 @@
+{
+  "id": 8317729,
+  "transfermarkt_id": null,
+  "name": "João Ferreira",
+  "slug": "joao-ferreira",
+  "jersey_number": 13,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "22.03.2001",
+  "birth_date_iso": "2001-03-22",
+  "age": 25,
+  "height_cm": null,
+  "birthplace": "Portekiz",
+  "nationality": "Portekiz",
+  "nationalities": [
+    "Portekiz"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "AS Saint-Étienne",
+  "joined": null,
+  "joined_from": "Watford FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1620000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p252577.png?padding=0.7",
+  "photo_file": "players/8317729-joao-ferreira/photo.webp",
+  "photo_path": "teams/763433-as-saint-etienne/players/8317729-joao-ferreira/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/João_Ferreira",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 72,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 65,
+      "uzun_pas": 64,
+      "ara_pas": 62,
+      "sut": 50,
+      "bitiricilik": 33,
+      "kafa_vurusu": 67,
+      "vole": 48,
+      "dripling": 67,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "calim": 65,
+      "top_kapma": 69,
+      "markaj": 71,
+      "ortalar": 65,
+      "duran_top": 34,
+      "korner": 60,
+      "penalti": 46
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 82,
+      "patlayici_guc": 82,
+      "dayaniklilik": 76,
+      "guc": 79,
+      "ziplama": 85,
+      "ceviklik": 63,
+      "denge": 67,
+      "reaksiyon": 73,
+      "esneklik": 65,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 82,
+      "toparlanma": 76,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 78,
+      "hava_mucadelesi": 85,
+      "vucut_kontrolu": 67
+    },
+    "mental": {
+      "pozisyon_alma": 55,
+      "oyun_gorusu": 60,
+      "karar_alma": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 76,
+      "liderlik": 55,
+      "calisma_azmi": 76,
+      "cesaret": 62,
+      "takim_oyunu": 62,
+      "tutarlilik": 67,
+      "saha_okuma": 66,
+      "kararlilik": 73,
+      "bos_alan_bulma": 69,
+      "baski_yonetimi": 67,
+      "caliskanlik": 76,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 70 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 72,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 73,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 70,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 72,
+    "baski_direnci": 46,
+    "sadakat": 71,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "8317729-joao-ferreira"
+}

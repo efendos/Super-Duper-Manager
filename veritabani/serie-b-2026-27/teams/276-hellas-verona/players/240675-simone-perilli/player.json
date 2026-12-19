@@ -1,0 +1,76 @@
+{
+  "id": 240675,
+  "transfermarkt_id": 240675,
+  "name": "Simone Perilli",
+  "slug": "simone-perilli",
+  "jersey_number": 34,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "07.01.1995",
+  "birth_date_iso": "1995-01-07",
+  "age": 31,
+  "height_cm": 196,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/240675-simone-perilli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/240675-simone-perilli/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 92,
+      "top_tutma": 89,
+      "refleks_kurtaris": 81,
+      "cizgi_kurtarisi": 81,
+      "ortalar_hakimiyeti": 82,
+      "pas": 69,
+      "top_kontrolu": 69,
+      "uzun_pas": 82
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "dayaniklilik": 73,
+      "guc": 87,
+      "mucadele_gucu": 84,
+      "esneklik": 81,
+      "ceviklik": 79,
+      "ziplama": 85,
+      "hava_topu_gucu": 84
+    },
+    "mental": {
+      "pozisyon_alma": 84,
+      "konsantrasyon": 78,
+      "karar_alma": 81,
+      "sogukkanlilik": 83,
+      "liderlik": 68,
+      "cesaret": 69
+    }
+  }
+}

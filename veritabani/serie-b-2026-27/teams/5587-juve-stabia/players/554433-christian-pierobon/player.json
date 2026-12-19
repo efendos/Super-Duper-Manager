@@ -1,0 +1,98 @@
+{
+  "id": 554433,
+  "transfermarkt_id": 554433,
+  "name": "Christian Pierobon",
+  "slug": "christian-pierobon",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "26.03.2002",
+  "birth_date_iso": "2002-03-26",
+  "age": 24,
+  "height_cm": 169,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/554433-christian-pierobon/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/554433-christian-pierobon/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 77,
+      "uzun_pas": 66,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 68,
+      "dripling": 66,
+      "calim": 66,
+      "sut": 61,
+      "bitiricilik": 66,
+      "ortalar": 62,
+      "kafa_vurusu": 61,
+      "top_kapma": 55,
+      "markaj": 54,
+      "duran_top": 69,
+      "korner": 61,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 77,
+      "dayaniklilik": 74,
+      "guc": 66,
+      "mucadele_gucu": 64,
+      "denge": 70,
+      "esneklik": 75,
+      "ceviklik": 75,
+      "ziplama": 75,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 68,
+      "oyun_gorusu": 83,
+      "karar_alma": 76,
+      "kararlilik": 67,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 75,
+      "liderlik": 57,
+      "caliskanlik": 70,
+      "agresiflik": 63,
+      "cesaret": 64,
+      "onsezi": 74,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 73
+    }
+  }
+}

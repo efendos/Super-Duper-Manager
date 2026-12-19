@@ -1,0 +1,98 @@
+{
+  "id": 324804,
+  "transfermarkt_id": 324804,
+  "name": "Yann Karamoh",
+  "slug": "yann-karamoh",
+  "jersey_number": 14,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "08.07.1998",
+  "birth_date_iso": "1998-07-08",
+  "age": 28,
+  "height_cm": 184,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/324804-yann-karamoh/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/324804-yann-karamoh/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 59,
+      "uzun_pas": 63,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 75,
+      "dripling": 70,
+      "calim": 73,
+      "sut": 72,
+      "bitiricilik": 67,
+      "ortalar": 71,
+      "kafa_vurusu": 62,
+      "top_kapma": 58,
+      "markaj": 60,
+      "duran_top": 73,
+      "korner": 58,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 71,
+      "dayaniklilik": 71,
+      "guc": 69,
+      "mucadele_gucu": 64,
+      "denge": 68,
+      "esneklik": 74,
+      "ceviklik": 69,
+      "ziplama": 70,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 67,
+      "oyun_gorusu": 68,
+      "karar_alma": 77,
+      "kararlilik": 74,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 72,
+      "liderlik": 70,
+      "caliskanlik": 77,
+      "agresiflik": 68,
+      "cesaret": 70,
+      "onsezi": 63,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 66
+    }
+  }
+}

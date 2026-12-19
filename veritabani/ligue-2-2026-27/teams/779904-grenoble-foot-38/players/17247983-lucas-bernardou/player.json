@@ -1,0 +1,204 @@
+{
+  "id": 17247983,
+  "transfermarkt_id": null,
+  "name": "Lucas Bernardou",
+  "slug": "lucas-bernardou",
+  "jersey_number": 8,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "24.09.2000",
+  "birth_date_iso": "2000-09-24",
+  "age": 26,
+  "height_cm": 178,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "Sans club",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 890000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Lucas_Bernardou",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 69,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 73,
+      "uzun_pas": 74,
+      "ara_pas": 72,
+      "sut": 58,
+      "bitiricilik": 54,
+      "kafa_vurusu": 47,
+      "vole": 49,
+      "dripling": 69,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 72,
+      "top_kapma": 63,
+      "markaj": 65,
+      "ortalar": 57,
+      "duran_top": 50,
+      "korner": 56,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 67,
+      "patlayici_guc": 67,
+      "dayaniklilik": 82,
+      "guc": 63,
+      "ziplama": 60,
+      "ceviklik": 75,
+      "denge": 74,
+      "reaksiyon": 64,
+      "esneklik": 74,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 62,
+      "toparlanma": 82,
+      "sprint_dayanikliligi": 82,
+      "mucadele_gucu": 62,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 74
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 71,
+      "karar_alma": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 62,
+      "liderlik": 55,
+      "calisma_azmi": 82,
+      "cesaret": 58,
+      "takim_oyunu": 72,
+      "tutarlilik": 67,
+      "saha_okuma": 68,
+      "kararlilik": 64,
+      "bos_alan_bulma": 66,
+      "baski_yonetimi": 67,
+      "caliskanlik": 82,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 67 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Yıkıcı Kanat",
+      "fm_role": "Defensive Winger",
+      "uyum": 71,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Yıkıcı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 69,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 66,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 54,
+    "uyum": 62,
+    "baski_direnci": 59,
+    "sadakat": 48,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "17247983-lucas-bernardou"
+}

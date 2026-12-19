@@ -1,0 +1,184 @@
+{
+  "id": 915438,
+  "transfermarkt_id": null,
+  "name": "Guy-Noël Zohouri",
+  "slug": "guy-noel-zohouri",
+  "jersey_number": 24,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "01.02.2007",
+  "birth_date_iso": "2007-02-01",
+  "age": 19,
+  "height_cm": null,
+  "birthplace": "Fildişi Sahili",
+  "nationality": "Fildişi Sahili",
+  "nationalities": [
+    "Fildişi Sahili"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Le Havre AC",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 71,
+      "uzun_pas": 68,
+      "ara_pas": 69,
+      "sut": 58,
+      "bitiricilik": 54,
+      "kafa_vurusu": 54,
+      "vole": 47,
+      "dripling": 62,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "calim": 61,
+      "top_kapma": 65,
+      "markaj": 56,
+      "ortalar": 54,
+      "duran_top": 50,
+      "korner": 55,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 54,
+      "patlayici_guc": 55,
+      "dayaniklilik": 38,
+      "guc": 65,
+      "ziplama": 59,
+      "ceviklik": 60,
+      "denge": 52,
+      "reaksiyon": 62,
+      "esneklik": 56,
+      "koordinasyon": 58,
+      "hava_topu_gucu": 62,
+      "toparlanma": 38,
+      "sprint_dayanikliligi": 38,
+      "mucadele_gucu": 65,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 52
+    },
+    "mental": {
+      "pozisyon_alma": 57,
+      "oyun_gorusu": 67,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 64,
+      "liderlik": 54,
+      "calisma_azmi": 38,
+      "cesaret": 57,
+      "takim_oyunu": 69,
+      "tutarlilik": 65,
+      "saha_okuma": 61,
+      "kararlilik": 62,
+      "bos_alan_bulma": 56,
+      "baski_yonetimi": 65,
+      "caliskanlik": 38,
+      "onsezi": 59
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 61 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 64,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 48,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 45,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 64,
+    "uyum": 72,
+    "baski_direnci": 67,
+    "sadakat": 55,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "915438-guy-noel-zohouri"
+}

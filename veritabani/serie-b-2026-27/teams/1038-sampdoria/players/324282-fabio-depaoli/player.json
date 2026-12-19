@@ -1,0 +1,98 @@
+{
+  "id": 324282,
+  "transfermarkt_id": 324282,
+  "name": "Fabio Depaoli",
+  "slug": "fabio-depaoli",
+  "jersey_number": 23,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "24.04.1997",
+  "birth_date_iso": "1997-04-24",
+  "age": 29,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/324282-fabio-depaoli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/324282-fabio-depaoli/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 68,
+      "uzun_pas": 71,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 71,
+      "dripling": 77,
+      "calim": 71,
+      "sut": 49,
+      "bitiricilik": 56,
+      "ortalar": 66,
+      "kafa_vurusu": 54,
+      "top_kapma": 71,
+      "markaj": 80,
+      "duran_top": 59,
+      "korner": 55,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 70,
+      "dayaniklilik": 67,
+      "guc": 68,
+      "mucadele_gucu": 67,
+      "denge": 62,
+      "esneklik": 65,
+      "ceviklik": 65,
+      "ziplama": 63,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 58,
+      "oyun_gorusu": 56,
+      "karar_alma": 72,
+      "kararlilik": 67,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 59,
+      "liderlik": 54,
+      "caliskanlik": 67,
+      "agresiflik": 68,
+      "cesaret": 62,
+      "onsezi": 67,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 67
+    }
+  }
+}

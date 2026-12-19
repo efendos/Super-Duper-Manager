@@ -1,0 +1,183 @@
+{
+  "id": 14672775,
+  "transfermarkt_id": null,
+  "name": "Bradley Locko",
+  "slug": "bradley-locko",
+  "jersey_number": 2,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "06.05.2002",
+  "birth_date_iso": "2002-05-06",
+  "age": 24,
+  "height_cm": 180,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "Stade de Reims",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4470000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p263908.png?padding=0.7",
+  "photo_file": "players/14672775-bradley-locko/photo.webp",
+  "photo_path": "teams/240-stade-brestois-29/players/14672775-bradley-locko/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Bradley_Locko",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 72,
+      "uzun_pas": 59,
+      "ara_pas": 63,
+      "sut": 53,
+      "bitiricilik": 48,
+      "kafa_vurusu": 69,
+      "vole": 29,
+      "dripling": 73,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 71,
+      "top_kapma": 76,
+      "markaj": 74,
+      "ortalar": 72,
+      "duran_top": 43,
+      "korner": 67,
+      "penalti": 50
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 70,
+      "patlayici_guc": 74,
+      "dayaniklilik": 68,
+      "guc": 67,
+      "ziplama": 73,
+      "ceviklik": 68,
+      "denge": 70,
+      "reaksiyon": 69,
+      "esneklik": 69,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 70,
+      "toparlanma": 68,
+      "sprint_dayanikliligi": 68,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 57,
+      "oyun_gorusu": 53,
+      "karar_alma": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 69,
+      "liderlik": 52,
+      "calisma_azmi": 68,
+      "cesaret": 56,
+      "takim_oyunu": 63,
+      "tutarlilik": 67,
+      "saha_okuma": 63,
+      "kararlilik": 69,
+      "bos_alan_bulma": 72,
+      "baski_yonetimi": 67,
+      "caliskanlik": 68,
+      "onsezi": 63
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 71,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 70,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 52,
+    "uyum": 64,
+    "baski_direnci": 57,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14672775-bradley-locko"
+}

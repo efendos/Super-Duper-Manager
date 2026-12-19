@@ -1,0 +1,76 @@
+{
+  "id": 42796,
+  "transfermarkt_id": 42796,
+  "name": "Nicola Ravaglia",
+  "slug": "nicola-ravaglia",
+  "jersey_number": 30,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "12.12.1988",
+  "birth_date_iso": "1988-12-12",
+  "age": 37,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 50000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/42796-nicola-ravaglia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/42796-nicola-ravaglia/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 61,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 72,
+      "top_tutma": 72,
+      "refleks_kurtaris": 82,
+      "cizgi_kurtarisi": 69,
+      "ortalar_hakimiyeti": 74,
+      "pas": 56,
+      "top_kontrolu": 53,
+      "uzun_pas": 74
+    },
+    "fiziksel": {
+      "hiz": 50,
+      "dayaniklilik": 65,
+      "guc": 77,
+      "mucadele_gucu": 71,
+      "esneklik": 76,
+      "ceviklik": 75,
+      "ziplama": 74,
+      "hava_topu_gucu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "konsantrasyon": 79,
+      "karar_alma": 67,
+      "sogukkanlilik": 72,
+      "liderlik": 63,
+      "cesaret": 60
+    }
+  }
+}

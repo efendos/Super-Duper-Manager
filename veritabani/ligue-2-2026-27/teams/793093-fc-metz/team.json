@@ -1,0 +1,102 @@
+{
+  "id": 793093,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Metz",
+  "tm_full_name": "FC Metz",
+  "slug": "fc-metz",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/1iuew61688452857.png",
+  "squad_size": 29,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 5,
+    "bek": 4,
+    "orta_saha": 7,
+    "kanat": 1,
+    "forvet": 9,
+    "kiralik_oyuncu": 0,
+    "yabanci_uyruklu": 19
+  },
+  "ovr_summary": {
+    "average": 67.8,
+    "top_players": [
+      {
+        "name": "Téji Savanier",
+        "ovr": 74,
+        "position": "Ofansif Orta Saha"
+      },
+      {
+        "name": "Jessy Deminguet",
+        "ovr": 73,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Jonathan Fischer",
+        "ovr": 73,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Nampalys Mendy",
+        "ovr": 73,
+        "position": "Ön Libero"
+      },
+      {
+        "name": "Maxime Colin",
+        "ovr": 71,
+        "position": "Sağ Bek"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 67.9,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Vincent Gomis",
+        "ovr": 60,
+        "potential": 64,
+        "growth": 4
+      }
+    ]
+  },
+  "budget_million_eur": 35,
+  "loaned_out_players": [],
+  "source_url": "https://fr.wikipedia.org/wiki/Football_Club_de_Metz",
+  "player_ids": [
+    16617493,
+    917695,
+    15520619,
+    993296,
+    5685940,
+    9806496,
+    16690480,
+    9504256,
+    984218,
+    980767,
+    17522493,
+    7525862,
+    17526318,
+    4916314,
+    6863588,
+    16804303,
+    16866773,
+    11687517,
+    903795,
+    970091,
+    16218761,
+    13183594,
+    17365448,
+    928286,
+    16570807,
+    17398519,
+    934982,
+    17439872,
+    17453416
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "793093-fc-metz"
+}

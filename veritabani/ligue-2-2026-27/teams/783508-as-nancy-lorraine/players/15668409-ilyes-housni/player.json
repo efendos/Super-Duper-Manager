@@ -1,0 +1,192 @@
+{
+  "id": 15668409,
+  "transfermarkt_id": null,
+  "name": "Ilyes Housni",
+  "slug": "ilyes-housni",
+  "jersey_number": 9,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "14.05.2005",
+  "birth_date_iso": "2005-05-14",
+  "age": 21,
+  "height_cm": 172,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AS Nancy-Lorraine",
+  "joined": null,
+  "joined_from": "Le Havre AC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 900000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p273975.png?padding=0.7",
+  "photo_file": "players/15668409-ilyes-housni/photo.webp",
+  "photo_path": "teams/783508-as-nancy-lorraine/players/15668409-ilyes-housni/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ilyes_Housni",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 69,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 53,
+      "ara_pas": 66,
+      "sut": 72,
+      "bitiricilik": 71,
+      "kafa_vurusu": 64,
+      "vole": 62,
+      "dripling": 75,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 74,
+      "top_kapma": 25,
+      "markaj": 25,
+      "ortalar": 51,
+      "duran_top": 47,
+      "korner": 54,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 68,
+      "patlayici_guc": 64,
+      "dayaniklilik": 39,
+      "guc": 54,
+      "ziplama": 64,
+      "ceviklik": 74,
+      "denge": 81,
+      "reaksiyon": 67,
+      "esneklik": 78,
+      "koordinasyon": 77,
+      "hava_topu_gucu": 59,
+      "toparlanma": 39,
+      "sprint_dayanikliligi": 39,
+      "mucadele_gucu": 50,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 81
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 63,
+      "karar_alma": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 71,
+      "agresiflik": 47,
+      "liderlik": 50,
+      "calisma_azmi": 39,
+      "cesaret": 57,
+      "takim_oyunu": 66,
+      "tutarlilik": 71,
+      "saha_okuma": 44,
+      "kararlilik": 67,
+      "bos_alan_bulma": 67,
+      "baski_yonetimi": 71,
+      "caliskanlik": 39,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 67 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 70,
+    "baski_direnci": 50,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15668409-ilyes-housni"
+}

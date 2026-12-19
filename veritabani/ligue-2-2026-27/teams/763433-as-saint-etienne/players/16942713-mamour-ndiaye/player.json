@@ -1,0 +1,195 @@
+{
+  "id": 16942713,
+  "transfermarkt_id": null,
+  "name": "Mamour Ndiaye",
+  "slug": "mamour-ndiaye",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "22.10.2005",
+  "birth_date_iso": "2005-10-22",
+  "age": 21,
+  "height_cm": 190,
+  "birthplace": "Senegal",
+  "nationality": "Senegal",
+  "nationalities": [
+    "Senegal"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AS Saint-Étienne",
+  "joined": null,
+  "joined_from": "Sarpsborg 08",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 1090000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p72672.png?padding=0.7",
+  "photo_file": "players/16942713-mamour-ndiaye/photo.webp",
+  "photo_path": "teams/763433-as-saint-etienne/players/16942713-mamour-ndiaye/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mamour_Ndiaye",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 63,
+      "uzun_degaj": 69,
+      "oyun_kurma": 69,
+      "top_tutma": 68,
+      "kurtaris": 70,
+      "yumruklama": 68,
+      "refleks_kurtaris": 69,
+      "cizgi_kurtarisi": 72,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 62,
+      "top_kapma": 72,
+      "markaj": 67,
+      "ortalar_hakimiyeti": 68,
+      "duran_top_kurtarma": 68,
+      "degaj_isabeti": 69,
+      "penalti_kurtarma": 70
+    },
+    "fiziksel": {
+      "hiz": 40,
+      "hizlanma": 40,
+      "patlayici_guc": 69,
+      "dayaniklilik": 71,
+      "guc": 66,
+      "ziplama": 71,
+      "ceviklik": 67,
+      "denge": 65,
+      "reaksiyon": 72,
+      "esneklik": 70,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 68,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 67,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 67
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 64,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 67,
+      "agresiflik": 45,
+      "liderlik": 58,
+      "calisma_azmi": 63,
+      "cesaret": 59,
+      "defans_orgutleme": 68,
+      "tutarlilik": 65,
+      "saha_okuma": 67,
+      "kararlilik": 66,
+      "cikis_zamanlamasi": 68,
+      "baski_yonetimi": 63,
+      "caliskanlik": 65,
+      "onsezi": 67
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Atış",
+        "ea_playstyle": "Far Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 68,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 67,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 58,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 54,
+    "uyum": 72,
+    "baski_direnci": 68,
+    "sadakat": 55,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16942713-mamour-ndiaye"
+}

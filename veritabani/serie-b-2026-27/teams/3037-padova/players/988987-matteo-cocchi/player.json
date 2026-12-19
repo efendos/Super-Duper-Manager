@@ -1,0 +1,100 @@
+{
+  "id": 988987,
+  "transfermarkt_id": 988987,
+  "name": "Matteo Cocchi",
+  "slug": "matteo-cocchi",
+  "jersey_number": 34,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "01.02.2007",
+  "birth_date_iso": "2007-02-01",
+  "age": 19,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Inter U23",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/988987-matteo-cocchi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/988987-matteo-cocchi/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 68,
+      "uzun_pas": 71,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 76,
+      "dripling": 82,
+      "calim": 73,
+      "sut": 60,
+      "bitiricilik": 59,
+      "ortalar": 77,
+      "kafa_vurusu": 68,
+      "top_kapma": 74,
+      "markaj": 72,
+      "duran_top": 74,
+      "korner": 66,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 72,
+      "dayaniklilik": 72,
+      "guc": 63,
+      "mucadele_gucu": 76,
+      "denge": 78,
+      "esneklik": 65,
+      "ceviklik": 77,
+      "ziplama": 62,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 80
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 71,
+      "oyun_gorusu": 71,
+      "karar_alma": 69,
+      "kararlilik": 72,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 68,
+      "liderlik": 59,
+      "caliskanlik": 73,
+      "agresiflik": 67,
+      "cesaret": 67,
+      "onsezi": 78,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 68
+    }
+  }
+}

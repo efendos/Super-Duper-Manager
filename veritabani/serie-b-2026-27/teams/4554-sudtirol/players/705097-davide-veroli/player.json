@@ -1,0 +1,100 @@
+{
+  "id": 705097,
+  "transfermarkt_id": 705097,
+  "name": "Davide Veroli",
+  "slug": "davide-veroli",
+  "jersey_number": 3,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "29.01.2003",
+  "birth_date_iso": "2003-01-29",
+  "age": 23,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Cagliari Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/705097-davide-veroli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/705097-davide-veroli/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 57,
+      "uzun_pas": 71,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 72,
+      "dripling": 64,
+      "calim": 57,
+      "sut": 61,
+      "bitiricilik": 48,
+      "ortalar": 59,
+      "kafa_vurusu": 73,
+      "top_kapma": 73,
+      "markaj": 72,
+      "duran_top": 67,
+      "korner": 62,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 67,
+      "dayaniklilik": 61,
+      "guc": 75,
+      "mucadele_gucu": 71,
+      "denge": 60,
+      "esneklik": 63,
+      "ceviklik": 56,
+      "ziplama": 68,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 62,
+      "oyun_gorusu": 63,
+      "karar_alma": 67,
+      "kararlilik": 60,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 70,
+      "liderlik": 57,
+      "caliskanlik": 66,
+      "agresiflik": 63,
+      "cesaret": 68,
+      "onsezi": 68,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 72
+    }
+  }
+}

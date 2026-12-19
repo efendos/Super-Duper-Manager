@@ -1,0 +1,76 @@
+{
+  "id": 1188773,
+  "transfermarkt_id": 1188773,
+  "name": "Edoardo Torrielli",
+  "slug": "edoardo-torrielli",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "08.08.2006",
+  "birth_date_iso": "2006-08-08",
+  "age": 20,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 125000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/1188773-edoardo-torrielli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/1188773-edoardo-torrielli/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 83,
+      "top_tutma": 74,
+      "refleks_kurtaris": 71,
+      "cizgi_kurtarisi": 73,
+      "ortalar_hakimiyeti": 71,
+      "pas": 66,
+      "top_kontrolu": 63,
+      "uzun_pas": 71
+    },
+    "fiziksel": {
+      "hiz": 50,
+      "dayaniklilik": 67,
+      "guc": 71,
+      "mucadele_gucu": 66,
+      "esneklik": 70,
+      "ceviklik": 68,
+      "ziplama": 72,
+      "hava_topu_gucu": 83
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "konsantrasyon": 79,
+      "karar_alma": 78,
+      "sogukkanlilik": 74,
+      "liderlik": 55,
+      "cesaret": 56
+    }
+  }
+}

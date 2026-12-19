@@ -1,0 +1,100 @@
+{
+  "id": 707295,
+  "transfermarkt_id": 707295,
+  "name": "Giuseppe Ambrosino",
+  "slug": "giuseppe-ambrosino",
+  "jersey_number": 70,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "10.09.2003",
+  "birth_date_iso": "2003-09-10",
+  "age": 23,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "SSC Napoli",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/707295-giuseppe-ambrosino/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/707295-giuseppe-ambrosino/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 78,
+      "ara_pas": 69,
+      "uzun_pas": 63,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 66,
+      "dripling": 80,
+      "calim": 63,
+      "sut": 83,
+      "bitiricilik": 83,
+      "ortalar": 64,
+      "kafa_vurusu": 69,
+      "top_kapma": 57,
+      "markaj": 56,
+      "duran_top": 72,
+      "korner": 66,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 75,
+      "dayaniklilik": 79,
+      "guc": 74,
+      "mucadele_gucu": 70,
+      "denge": 76,
+      "esneklik": 72,
+      "ceviklik": 73,
+      "ziplama": 70,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 78,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 79
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 71,
+      "oyun_gorusu": 60,
+      "karar_alma": 65,
+      "kararlilik": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 71,
+      "liderlik": 69,
+      "caliskanlik": 70,
+      "agresiflik": 65,
+      "cesaret": 69,
+      "onsezi": 76,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 75
+    }
+  }
+}

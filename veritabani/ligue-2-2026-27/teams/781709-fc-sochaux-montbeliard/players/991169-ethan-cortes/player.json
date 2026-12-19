@@ -1,0 +1,192 @@
+{
+  "id": 991169,
+  "transfermarkt_id": null,
+  "name": "Ethan Cortes",
+  "slug": "ethan-cortes",
+  "jersey_number": 29,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "29.06.2007",
+  "birth_date_iso": "2007-06-29",
+  "age": 19,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Sochaux-Montbéliard",
+  "joined": null,
+  "joined_from": "Olympiakós U19",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 57,
+      "uzun_pas": 48,
+      "ara_pas": 61,
+      "sut": 61,
+      "bitiricilik": 60,
+      "kafa_vurusu": 47,
+      "vole": 60,
+      "dripling": 61,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "calim": 64,
+      "top_kapma": 35,
+      "markaj": 29,
+      "ortalar": 55,
+      "duran_top": 59,
+      "korner": 55,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 81,
+      "patlayici_guc": 79,
+      "dayaniklilik": 51,
+      "guc": 53,
+      "ziplama": 57,
+      "ceviklik": 67,
+      "denge": 63,
+      "reaksiyon": 55,
+      "esneklik": 65,
+      "koordinasyon": 64,
+      "hava_topu_gucu": 55,
+      "toparlanma": 51,
+      "sprint_dayanikliligi": 51,
+      "mucadele_gucu": 48,
+      "hava_mucadelesi": 57,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 64,
+      "karar_alma": 50,
+      "konsantrasyon": 50,
+      "sogukkanlilik": 50,
+      "agresiflik": 43,
+      "liderlik": 52,
+      "calisma_azmi": 51,
+      "cesaret": 61,
+      "takim_oyunu": 61,
+      "tutarlilik": 50,
+      "saha_okuma": 47,
+      "kararlilik": 55,
+      "bos_alan_bulma": 56,
+      "baski_yonetimi": 50,
+      "caliskanlik": 51,
+      "onsezi": 58
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 59 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 57,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 53,
+    "baski_direnci": 55,
+    "sadakat": 64,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "991169-ethan-cortes"
+}

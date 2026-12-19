@@ -1,0 +1,98 @@
+{
+  "id": 218067,
+  "transfermarkt_id": 218067,
+  "name": "Jacopo Petriccione",
+  "slug": "jacopo-petriccione",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "22.02.1995",
+  "birth_date_iso": "1995-02-22",
+  "age": 31,
+  "height_cm": 176,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/218067-jacopo-petriccione/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/218067-jacopo-petriccione/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 58,
+      "uzun_pas": 62,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 68,
+      "dripling": 66,
+      "calim": 64,
+      "sut": 52,
+      "bitiricilik": 59,
+      "ortalar": 55,
+      "kafa_vurusu": 63,
+      "top_kapma": 80,
+      "markaj": 76,
+      "duran_top": 61,
+      "korner": 64,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 67,
+      "dayaniklilik": 65,
+      "guc": 76,
+      "mucadele_gucu": 74,
+      "denge": 73,
+      "esneklik": 66,
+      "ceviklik": 59,
+      "ziplama": 61,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 61
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 67,
+      "oyun_gorusu": 56,
+      "karar_alma": 68,
+      "kararlilik": 71,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 71,
+      "liderlik": 61,
+      "caliskanlik": 62,
+      "agresiflik": 70,
+      "cesaret": 61,
+      "onsezi": 74,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 73
+    }
+  }
+}

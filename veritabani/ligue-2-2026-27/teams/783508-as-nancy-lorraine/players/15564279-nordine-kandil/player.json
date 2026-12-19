@@ -1,0 +1,200 @@
+{
+  "id": 15564279,
+  "transfermarkt_id": null,
+  "name": "Nordine Kandil",
+  "slug": "nordine-kandil",
+  "jersey_number": 70,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "31.10.2001",
+  "birth_date_iso": "2001-10-31",
+  "age": 25,
+  "height_cm": 167,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "AS Nancy-Lorraine",
+  "joined": null,
+  "joined_from": "Amiens SC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1280000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p263107.png?padding=0.7",
+  "photo_file": "players/15564279-nordine-kandil/photo.webp",
+  "photo_path": "teams/783508-as-nancy-lorraine/players/15564279-nordine-kandil/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Nordine_Kandil",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 75,
+      "uzun_pas": 71,
+      "ara_pas": 72,
+      "sut": 60,
+      "bitiricilik": 58,
+      "kafa_vurusu": 56,
+      "vole": 56,
+      "dripling": 74,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 82,
+      "top_kapma": 47,
+      "markaj": 41,
+      "ortalar": 67,
+      "duran_top": 66,
+      "korner": 68,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 75,
+      "patlayici_guc": 76,
+      "dayaniklilik": 83,
+      "guc": 34,
+      "ziplama": 53,
+      "ceviklik": 90,
+      "denge": 93,
+      "reaksiyon": 63,
+      "esneklik": 92,
+      "koordinasyon": 86,
+      "hava_topu_gucu": 44,
+      "toparlanma": 83,
+      "sprint_dayanikliligi": 83,
+      "mucadele_gucu": 41,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 93
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "oyun_gorusu": 69,
+      "karar_alma": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 71,
+      "agresiflik": 48,
+      "liderlik": 53,
+      "calisma_azmi": 83,
+      "cesaret": 59,
+      "takim_oyunu": 72,
+      "tutarlilik": 71,
+      "saha_okuma": 55,
+      "kararlilik": 63,
+      "bos_alan_bulma": 67,
+      "baski_yonetimi": 71,
+      "caliskanlik": 83,
+      "onsezi": 60
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 71,
+    "uyum": 74,
+    "baski_direnci": 57,
+    "sadakat": 44,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15564279-nordine-kandil"
+}

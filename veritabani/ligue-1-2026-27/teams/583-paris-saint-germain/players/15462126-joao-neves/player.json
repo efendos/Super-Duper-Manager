@@ -1,0 +1,237 @@
+{
+  "id": 15462126,
+  "transfermarkt_id": null,
+  "name": "João Neves",
+  "slug": "joao-neves",
+  "jersey_number": 87,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "27.09.2004",
+  "birth_date_iso": "2004-09-27",
+  "age": 22,
+  "height_cm": 174,
+  "birthplace": "Portekiz",
+  "nationality": "Portekiz",
+  "nationalities": [
+    "Portekiz"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris Saint-Germain FC",
+  "joined": null,
+  "joined_from": "SL Benfica",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 72600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p272834.png?padding=0.7",
+  "photo_file": "players/15462126-joao-neves/photo.webp",
+  "photo_path": "teams/583-paris-saint-germain/players/15462126-joao-neves/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/João_Neves",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 88,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 90,
+      "uzun_pas": 89,
+      "ara_pas": 89,
+      "sut": 76,
+      "bitiricilik": 72,
+      "kafa_vurusu": 90,
+      "vole": 85,
+      "dripling": 85,
+      "top_kontrolu": 90,
+      "ilk_dokunus": 90,
+      "calim": 84,
+      "top_kapma": 87,
+      "markaj": 84,
+      "ortalar": 69,
+      "duran_top": 72,
+      "korner": 72,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 75,
+      "patlayici_guc": 72,
+      "dayaniklilik": 92,
+      "guc": 73,
+      "ziplama": 93,
+      "ceviklik": 84,
+      "denge": 86,
+      "reaksiyon": 87,
+      "esneklik": 85,
+      "koordinasyon": 85,
+      "hava_topu_gucu": 83,
+      "toparlanma": 92,
+      "sprint_dayanikliligi": 92,
+      "mucadele_gucu": 80,
+      "hava_mucadelesi": 93,
+      "vucut_kontrolu": 86
+    },
+    "mental": {
+      "pozisyon_alma": 85,
+      "oyun_gorusu": 88,
+      "karar_alma": 85,
+      "konsantrasyon": 85,
+      "sogukkanlilik": 85,
+      "agresiflik": 88,
+      "liderlik": 51,
+      "calisma_azmi": 92,
+      "cesaret": 57,
+      "takim_oyunu": 89,
+      "tutarlilik": 85,
+      "saha_okuma": 86,
+      "kararlilik": 87,
+      "bos_alan_bulma": 80,
+      "baski_yonetimi": 85,
+      "caliskanlik": 92,
+      "onsezi": 86
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 88 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 88,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hassas Kafa",
+        "ea_playstyle": "Precision Header",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Akrobat",
+        "ea_playstyle": "Acrobatic",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Delici Pas",
+        "ea_playstyle": "Incisive Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yaratıcı",
+        "ea_playstyle": "Inventive",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Baskıya Dayanıklı",
+        "ea_playstyle": "Press Proven",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Tiki Taka",
+        "ea_playstyle": "Tiki Taka+",
+        "aciklama": "EA FC 27 resmi playstyle+",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 89,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Regista",
+      "fm_role": "Regista",
+      "uyum": 89,
+      "pozisyonlar": [
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Regista rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 84,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 55,
+    "uyum": 72,
+    "baski_direnci": 57,
+    "sadakat": 44,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15462126-joao-neves"
+}

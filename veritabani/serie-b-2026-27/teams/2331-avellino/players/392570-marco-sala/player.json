@@ -1,0 +1,98 @@
+{
+  "id": 392570,
+  "transfermarkt_id": 392570,
+  "name": "Marco Sala",
+  "slug": "marco-sala",
+  "jersey_number": 3,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "04.06.1999",
+  "birth_date_iso": "1999-06-04",
+  "age": 27,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/392570-marco-sala/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/392570-marco-sala/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 60,
+      "uzun_pas": 75,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 74,
+      "dripling": 67,
+      "calim": 66,
+      "sut": 56,
+      "bitiricilik": 59,
+      "ortalar": 72,
+      "kafa_vurusu": 57,
+      "top_kapma": 76,
+      "markaj": 71,
+      "duran_top": 73,
+      "korner": 67,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 70,
+      "dayaniklilik": 66,
+      "guc": 59,
+      "mucadele_gucu": 80,
+      "denge": 68,
+      "esneklik": 64,
+      "ceviklik": 77,
+      "ziplama": 62,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 75,
+      "oyun_gorusu": 68,
+      "karar_alma": 67,
+      "kararlilik": 70,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 63,
+      "liderlik": 55,
+      "caliskanlik": 72,
+      "agresiflik": 63,
+      "cesaret": 65,
+      "onsezi": 77,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 69
+    }
+  }
+}

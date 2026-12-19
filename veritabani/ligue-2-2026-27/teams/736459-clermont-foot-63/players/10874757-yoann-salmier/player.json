@@ -1,0 +1,210 @@
+{
+  "id": 10874757,
+  "transfermarkt_id": null,
+  "name": "Yoann Salmier",
+  "slug": "yoann-salmier",
+  "jersey_number": 21,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "21.11.1992",
+  "birth_date_iso": "1992-11-21",
+  "age": 34,
+  "height_cm": 188,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Clermont Foot 63",
+  "joined": null,
+  "joined_from": "Le Havre AC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1110000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p235553.png?padding=0.7",
+  "photo_file": "players/10874757-yoann-salmier/photo.webp",
+  "photo_path": "teams/736459-clermont-foot-63/players/10874757-yoann-salmier/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Yoann_Salmier",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 63,
+      "uzun_pas": 57,
+      "ara_pas": 59,
+      "sut": 50,
+      "bitiricilik": 36,
+      "kafa_vurusu": 69,
+      "vole": 29,
+      "dripling": 47,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 60,
+      "calim": 42,
+      "top_kapma": 67,
+      "markaj": 72,
+      "ortalar": 59,
+      "duran_top": 25,
+      "korner": 52,
+      "penalti": 35
+    },
+    "fiziksel": {
+      "hiz": 32,
+      "hizlanma": 34,
+      "patlayici_guc": 33,
+      "dayaniklilik": 64,
+      "guc": 89,
+      "ziplama": 72,
+      "ceviklik": 36,
+      "denge": 44,
+      "reaksiyon": 70,
+      "esneklik": 40,
+      "koordinasyon": 42,
+      "hava_topu_gucu": 80,
+      "toparlanma": 64,
+      "sprint_dayanikliligi": 64,
+      "mucadele_gucu": 80,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 44
+    },
+    "mental": {
+      "pozisyon_alma": 41,
+      "oyun_gorusu": 55,
+      "karar_alma": 69,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 69,
+      "agresiflik": 72,
+      "liderlik": 80,
+      "calisma_azmi": 64,
+      "cesaret": 64,
+      "takim_oyunu": 59,
+      "tutarlilik": 69,
+      "saha_okuma": 64,
+      "kararlilik": 70,
+      "bos_alan_bulma": 52,
+      "baski_yonetimi": 69,
+      "caliskanlik": 64,
+      "onsezi": 56
+    },
+    "meta": {
+      "analist_duzeltmesi": "kaptan: liderlik +11 (analist paketi)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaba Kuvvet",
+        "ea_playstyle": "Bruiser",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 70,
+    "uyum": 76,
+    "baski_direnci": 50,
+    "sadakat": 43,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10874757-yoann-salmier"
+}

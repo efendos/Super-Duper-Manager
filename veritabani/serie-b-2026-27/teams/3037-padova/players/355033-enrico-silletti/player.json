@@ -1,0 +1,98 @@
+{
+  "id": 355033,
+  "transfermarkt_id": 355033,
+  "name": "Enrico Silletti",
+  "slug": "enrico-silletti",
+  "jersey_number": 18,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "02.12.1997",
+  "birth_date_iso": "1997-12-02",
+  "age": 29,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/355033-enrico-silletti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/355033-enrico-silletti/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 58,
+      "uzun_pas": 63,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 62,
+      "dripling": 57,
+      "calim": 66,
+      "sut": 51,
+      "bitiricilik": 57,
+      "ortalar": 57,
+      "kafa_vurusu": 67,
+      "top_kapma": 78,
+      "markaj": 70,
+      "duran_top": 69,
+      "korner": 58,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 62,
+      "dayaniklilik": 67,
+      "guc": 67,
+      "mucadele_gucu": 76,
+      "denge": 73,
+      "esneklik": 66,
+      "ceviklik": 71,
+      "ziplama": 65,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 63,
+      "oyun_gorusu": 60,
+      "karar_alma": 62,
+      "kararlilik": 65,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 72,
+      "liderlik": 59,
+      "caliskanlik": 68,
+      "agresiflik": 70,
+      "cesaret": 70,
+      "onsezi": 76,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 67
+    }
+  }
+}

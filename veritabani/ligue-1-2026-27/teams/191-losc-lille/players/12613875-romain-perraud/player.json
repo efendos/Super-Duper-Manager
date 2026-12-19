@@ -1,0 +1,190 @@
+{
+  "id": 12613875,
+  "transfermarkt_id": null,
+  "name": "Romain Perraud",
+  "slug": "romain-perraud",
+  "jersey_number": 15,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "22.09.1997",
+  "birth_date_iso": "1997-09-22",
+  "age": 29,
+  "height_cm": 173,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "LOSC Lille",
+  "joined": null,
+  "joined_from": "Real Betis",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 8270000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p231318.png?padding=0.7",
+  "photo_file": "players/12613875-romain-perraud/photo.webp",
+  "photo_path": "teams/191-losc-lille/players/12613875-romain-perraud/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Romain_Perraud",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 79,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 81,
+      "uzun_pas": 77,
+      "ara_pas": 79,
+      "sut": 78,
+      "bitiricilik": 71,
+      "kafa_vurusu": 66,
+      "vole": 74,
+      "dripling": 77,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 79,
+      "calim": 76,
+      "top_kapma": 73,
+      "markaj": 73,
+      "ortalar": 82,
+      "duran_top": 72,
+      "korner": 80,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 75,
+      "patlayici_guc": 73,
+      "dayaniklilik": 83,
+      "guc": 66,
+      "ziplama": 74,
+      "ceviklik": 75,
+      "denge": 81,
+      "reaksiyon": 79,
+      "esneklik": 78,
+      "koordinasyon": 78,
+      "hava_topu_gucu": 70,
+      "toparlanma": 83,
+      "sprint_dayanikliligi": 83,
+      "mucadele_gucu": 71,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 81
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "oyun_gorusu": 76,
+      "karar_alma": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 70,
+      "agresiflik": 76,
+      "liderlik": 60,
+      "calisma_azmi": 83,
+      "cesaret": 60,
+      "takim_oyunu": 79,
+      "tutarlilik": 70,
+      "saha_okuma": 75,
+      "kararlilik": 79,
+      "bos_alan_bulma": 76,
+      "baski_yonetimi": 70,
+      "caliskanlik": 83,
+      "onsezi": 79
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 78 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 79,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Güçlü Şut",
+        "ea_playstyle": "Power Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 78,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 77,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 80,
+    "uyum": 65,
+    "baski_direnci": 49,
+    "sadakat": 54,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12613875-romain-perraud"
+}

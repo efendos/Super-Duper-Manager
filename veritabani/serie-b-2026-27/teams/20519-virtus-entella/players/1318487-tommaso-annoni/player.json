@@ -1,0 +1,98 @@
+{
+  "id": 1318487,
+  "transfermarkt_id": 1318487,
+  "name": "Tommaso Annoni",
+  "slug": "tommaso-annoni",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "17.12.2007",
+  "birth_date_iso": "2007-12-17",
+  "age": 18,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 25000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/1318487-tommaso-annoni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/1318487-tommaso-annoni/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 65,
+      "uzun_pas": 61,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 58,
+      "dripling": 61,
+      "calim": 57,
+      "sut": 48,
+      "bitiricilik": 49,
+      "ortalar": 48,
+      "kafa_vurusu": 52,
+      "top_kapma": 44,
+      "markaj": 47,
+      "duran_top": 55,
+      "korner": 64,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 59,
+      "dayaniklilik": 72,
+      "guc": 60,
+      "mucadele_gucu": 65,
+      "denge": 63,
+      "esneklik": 63,
+      "ceviklik": 55,
+      "ziplama": 64,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 57,
+      "saha_okuma": 70,
+      "oyun_gorusu": 71,
+      "karar_alma": 58,
+      "kararlilik": 67,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 62,
+      "liderlik": 47,
+      "caliskanlik": 64,
+      "agresiflik": 55,
+      "cesaret": 66,
+      "onsezi": 55,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 68
+    }
+  }
+}

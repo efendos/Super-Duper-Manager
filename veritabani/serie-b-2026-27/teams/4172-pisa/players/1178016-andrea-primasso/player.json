@@ -1,0 +1,98 @@
+{
+  "id": 1178016,
+  "transfermarkt_id": 1178016,
+  "name": "Andrea Primasso",
+  "slug": "andrea-primasso",
+  "jersey_number": 13,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "10.10.2005",
+  "birth_date_iso": "2005-10-10",
+  "age": 21,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/1178016-andrea-primasso/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/1178016-andrea-primasso/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 50,
+      "uzun_pas": 55,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 63,
+      "dripling": 53,
+      "calim": 53,
+      "sut": 54,
+      "bitiricilik": 52,
+      "ortalar": 58,
+      "kafa_vurusu": 61,
+      "top_kapma": 76,
+      "markaj": 71,
+      "duran_top": 58,
+      "korner": 52,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 65,
+      "dayaniklilik": 70,
+      "guc": 69,
+      "mucadele_gucu": 73,
+      "denge": 55,
+      "esneklik": 63,
+      "ceviklik": 60,
+      "ziplama": 59,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 57,
+      "patlayici_guc": 59,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 61,
+      "oyun_gorusu": 57,
+      "karar_alma": 68,
+      "kararlilik": 66,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 61,
+      "liderlik": 57,
+      "caliskanlik": 64,
+      "agresiflik": 68,
+      "cesaret": 60,
+      "onsezi": 60,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 67
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": 73929,
+  "transfermarkt_id": 73929,
+  "name": "Antony Iannarilli",
+  "slug": "antony-iannarilli",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "18.12.1990",
+  "birth_date_iso": "1990-12-18",
+  "age": 35,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/73929-antony-iannarilli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/73929-antony-iannarilli/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 72,
+      "top_tutma": 82,
+      "refleks_kurtaris": 70,
+      "cizgi_kurtarisi": 70,
+      "ortalar_hakimiyeti": 66,
+      "pas": 59,
+      "top_kontrolu": 61,
+      "uzun_pas": 65
+    },
+    "fiziksel": {
+      "hiz": 48,
+      "dayaniklilik": 69,
+      "guc": 73,
+      "mucadele_gucu": 74,
+      "esneklik": 73,
+      "ceviklik": 73,
+      "ziplama": 82,
+      "hava_topu_gucu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "konsantrasyon": 73,
+      "karar_alma": 75,
+      "sogukkanlilik": 72,
+      "liderlik": 64,
+      "cesaret": 54
+    }
+  }
+}

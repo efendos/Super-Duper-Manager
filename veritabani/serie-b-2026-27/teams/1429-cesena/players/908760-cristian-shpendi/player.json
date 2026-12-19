@@ -1,0 +1,98 @@
+{
+  "id": 908760,
+  "transfermarkt_id": 908760,
+  "name": "Cristian Shpendi",
+  "slug": "cristian-shpendi",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "19.05.2003",
+  "birth_date_iso": "2003-05-19",
+  "age": 23,
+  "height_cm": 181,
+  "nationality": "Arnavutluk",
+  "nationalities": [
+    "Arnavutluk"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 5000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/908760-cristian-shpendi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/908760-cristian-shpendi/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 71,
+      "uzun_pas": 69,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 73,
+      "dripling": 80,
+      "calim": 67,
+      "sut": 76,
+      "bitiricilik": 76,
+      "ortalar": 66,
+      "kafa_vurusu": 84,
+      "top_kapma": 64,
+      "markaj": 51,
+      "duran_top": 71,
+      "korner": 62,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 68,
+      "dayaniklilik": 80,
+      "guc": 76,
+      "mucadele_gucu": 75,
+      "denge": 79,
+      "esneklik": 66,
+      "ceviklik": 76,
+      "ziplama": 72,
+      "hava_mucadelesi": 84,
+      "vucut_kontrolu": 79,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 65,
+      "oyun_gorusu": 71,
+      "karar_alma": 70,
+      "kararlilik": 69,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 77,
+      "liderlik": 64,
+      "caliskanlik": 73,
+      "agresiflik": 71,
+      "cesaret": 73,
+      "onsezi": 69,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 65
+    }
+  }
+}

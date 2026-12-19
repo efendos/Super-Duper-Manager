@@ -1,0 +1,207 @@
+{
+  "id": 8504208,
+  "transfermarkt_id": null,
+  "name": "Yvon Mvogo",
+  "slug": "yvon-mvogo",
+  "jersey_number": 38,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "06.08.1994",
+  "birth_date_iso": "1994-08-06",
+  "age": 32,
+  "height_cm": 190,
+  "birthplace": "İsviçre",
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Lorient",
+  "joined": null,
+  "joined_from": "RB Leipzig",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 6790000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p206003.png?padding=0.7",
+  "photo_file": "players/8504208-yvon-mvogo/photo.webp",
+  "photo_path": "teams/1130-fc-lorient/players/8504208-yvon-mvogo/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Yvon_Mvogo",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 78,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 76,
+      "uzun_degaj": 75,
+      "oyun_kurma": 75,
+      "top_tutma": 78,
+      "kurtaris": 80,
+      "yumruklama": 78,
+      "refleks_kurtaris": 81,
+      "cizgi_kurtarisi": 79,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 75,
+      "top_kapma": 79,
+      "markaj": 79,
+      "ortalar_hakimiyeti": 74,
+      "duran_top_kurtarma": 77,
+      "degaj_isabeti": 75,
+      "penalti_kurtarma": 80
+    },
+    "fiziksel": {
+      "hiz": 43,
+      "hizlanma": 43,
+      "patlayici_guc": 73,
+      "dayaniklilik": 71,
+      "guc": 71,
+      "ziplama": 74,
+      "ceviklik": 73,
+      "denge": 71,
+      "reaksiyon": 74,
+      "esneklik": 75,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 72,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 73,
+      "mucadele_gucu": 71,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "oyun_gorusu": 76,
+      "karar_alma": 79,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 78,
+      "agresiflik": 53,
+      "liderlik": 71,
+      "calisma_azmi": 76,
+      "cesaret": 50,
+      "defans_orgutleme": 74,
+      "tutarlilik": 77,
+      "saha_okuma": 79,
+      "kararlilik": 76,
+      "cikis_zamanlamasi": 74,
+      "baski_yonetimi": 76,
+      "caliskanlik": 77,
+      "onsezi": 79
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 77 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 78,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Ayak Oyunu",
+        "ea_playstyle": "Footwork",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Konumcu Kaleci",
+        "ea_playstyle": "Far Reach",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 77,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 77,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 63,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 71,
+    "uyum": 72,
+    "baski_direnci": 74,
+    "sadakat": 60,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "8504208-yvon-mvogo"
+}

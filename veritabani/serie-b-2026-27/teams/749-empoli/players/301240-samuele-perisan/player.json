@@ -1,0 +1,76 @@
+{
+  "id": 301240,
+  "transfermarkt_id": 301240,
+  "name": "Samuele Perisan",
+  "slug": "samuele-perisan",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "21.08.1997",
+  "birth_date_iso": "1997-08-21",
+  "age": 29,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/301240-samuele-perisan/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/301240-samuele-perisan/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 92,
+      "top_tutma": 85,
+      "refleks_kurtaris": 90,
+      "cizgi_kurtarisi": 90,
+      "ortalar_hakimiyeti": 79,
+      "pas": 68,
+      "top_kontrolu": 75,
+      "uzun_pas": 76
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "dayaniklilik": 75,
+      "guc": 84,
+      "mucadele_gucu": 76,
+      "esneklik": 84,
+      "ceviklik": 82,
+      "ziplama": 79,
+      "hava_topu_gucu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "konsantrasyon": 78,
+      "karar_alma": 79,
+      "sogukkanlilik": 78,
+      "liderlik": 69,
+      "cesaret": 69
+    }
+  }
+}

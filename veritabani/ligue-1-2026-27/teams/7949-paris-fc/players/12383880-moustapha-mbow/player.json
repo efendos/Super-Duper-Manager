@@ -1,0 +1,216 @@
+{
+  "id": 12383880,
+  "transfermarkt_id": null,
+  "name": "Moustapha Mbow",
+  "slug": "moustapha-mbow",
+  "jersey_number": 5,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "08.03.2000",
+  "birth_date_iso": "2000-03-08",
+  "age": 26,
+  "height_cm": 192,
+  "birthplace": "Senegal",
+  "nationality": "Senegal",
+  "nationalities": [
+    "Senegal"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris FC",
+  "joined": null,
+  "joined_from": "Stade de Reims",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 4430000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p247248.png?padding=0.7",
+  "photo_file": "players/12383880-moustapha-mbow/photo.webp",
+  "photo_path": "teams/7949-paris-fc/players/12383880-moustapha-mbow/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Moustapha_Mbow",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 72,
+      "uzun_pas": 70,
+      "ara_pas": 62,
+      "sut": 45,
+      "bitiricilik": 37,
+      "kafa_vurusu": 74,
+      "vole": 30,
+      "dripling": 60,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "calim": 51,
+      "top_kapma": 78,
+      "markaj": 75,
+      "ortalar": 25,
+      "duran_top": 33,
+      "korner": 31,
+      "penalti": 40
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 65,
+      "patlayici_guc": 71,
+      "dayaniklilik": 75,
+      "guc": 83,
+      "ziplama": 83,
+      "ceviklik": 42,
+      "denge": 41,
+      "reaksiyon": 75,
+      "esneklik": 41,
+      "koordinasyon": 48,
+      "hava_topu_gucu": 83,
+      "toparlanma": 75,
+      "sprint_dayanikliligi": 75,
+      "mucadele_gucu": 79,
+      "hava_mucadelesi": 83,
+      "vucut_kontrolu": 41
+    },
+    "mental": {
+      "pozisyon_alma": 25,
+      "oyun_gorusu": 52,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 74,
+      "liderlik": 53,
+      "calisma_azmi": 75,
+      "cesaret": 62,
+      "takim_oyunu": 62,
+      "tutarlilik": 68,
+      "saha_okuma": 63,
+      "kararlilik": 75,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 68,
+      "caliskanlik": 75,
+      "onsezi": 50
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Blok",
+        "ea_playstyle": "Block",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kayan Müdahale",
+        "ea_playstyle": "Slide Tackle",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 72,
+    "baski_direnci": 62,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12383880-moustapha-mbow"
+}

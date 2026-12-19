@@ -1,0 +1,98 @@
+{
+  "id": 109110,
+  "transfermarkt_id": 109110,
+  "name": "Nicolò Brighenti",
+  "slug": "nicolo-brighenti",
+  "jersey_number": 23,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "01.08.1989",
+  "birth_date_iso": "1989-08-01",
+  "age": 37,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/109110-nicolo-brighenti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/109110-nicolo-brighenti/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 57,
+      "uzun_pas": 54,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 58,
+      "dripling": 60,
+      "calim": 55,
+      "sut": 47,
+      "bitiricilik": 43,
+      "ortalar": 45,
+      "kafa_vurusu": 61,
+      "top_kapma": 63,
+      "markaj": 60,
+      "duran_top": 50,
+      "korner": 47,
+      "penalti": 48
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 55,
+      "dayaniklilik": 68,
+      "guc": 63,
+      "mucadele_gucu": 59,
+      "denge": 62,
+      "esneklik": 63,
+      "ceviklik": 53,
+      "ziplama": 62,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 56,
+      "sprint_dayanikliligi": 55,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 69,
+      "oyun_gorusu": 59,
+      "karar_alma": 67,
+      "kararlilik": 57,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 60,
+      "liderlik": 54,
+      "caliskanlik": 69,
+      "agresiflik": 59,
+      "cesaret": 53,
+      "onsezi": 69,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 60
+    }
+  }
+}

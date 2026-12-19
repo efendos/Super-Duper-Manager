@@ -1,0 +1,98 @@
+{
+  "id": 929771,
+  "transfermarkt_id": 929771,
+  "name": "Diego Ronco",
+  "slug": "diego-ronco",
+  "jersey_number": 34,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "21.10.2004",
+  "birth_date_iso": "2004-10-21",
+  "age": 22,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/929771-diego-ronco/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/929771-diego-ronco/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 62,
+      "uzun_pas": 60,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 69,
+      "dripling": 56,
+      "calim": 52,
+      "sut": 54,
+      "bitiricilik": 53,
+      "ortalar": 55,
+      "kafa_vurusu": 70,
+      "top_kapma": 69,
+      "markaj": 73,
+      "duran_top": 55,
+      "korner": 58,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 55,
+      "hizlanma": 54,
+      "dayaniklilik": 59,
+      "guc": 65,
+      "mucadele_gucu": 64,
+      "denge": 65,
+      "esneklik": 63,
+      "ceviklik": 62,
+      "ziplama": 64,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 72,
+      "oyun_gorusu": 64,
+      "karar_alma": 66,
+      "kararlilik": 59,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 61,
+      "liderlik": 55,
+      "caliskanlik": 72,
+      "agresiflik": 67,
+      "cesaret": 58,
+      "onsezi": 71,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 67
+    }
+  }
+}

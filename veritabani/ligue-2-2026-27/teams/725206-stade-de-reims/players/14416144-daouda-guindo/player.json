@@ -1,0 +1,190 @@
+{
+  "id": 14416144,
+  "transfermarkt_id": null,
+  "name": "Daouda Guindo",
+  "slug": "daouda-guindo",
+  "jersey_number": 27,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "14.10.2002",
+  "birth_date_iso": "2002-10-14",
+  "age": 24,
+  "height_cm": 183,
+  "birthplace": "Mali",
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade de Reims",
+  "joined": null,
+  "joined_from": "Stade brestois 29",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 3000000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p260237.png?padding=0.7",
+  "photo_file": "players/14416144-daouda-guindo/photo.webp",
+  "photo_path": "teams/725206-stade-de-reims/players/14416144-daouda-guindo/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Daouda_Guindo",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 71,
+      "uzun_pas": 58,
+      "ara_pas": 64,
+      "sut": 59,
+      "bitiricilik": 35,
+      "kafa_vurusu": 68,
+      "vole": 31,
+      "dripling": 74,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 80,
+      "top_kapma": 70,
+      "markaj": 70,
+      "ortalar": 64,
+      "duran_top": 48,
+      "korner": 61,
+      "penalti": 45
+    },
+    "fiziksel": {
+      "hiz": 84,
+      "hizlanma": 86,
+      "patlayici_guc": 85,
+      "dayaniklilik": 79,
+      "guc": 62,
+      "ziplama": 79,
+      "ceviklik": 86,
+      "denge": 65,
+      "reaksiyon": 68,
+      "esneklik": 75,
+      "koordinasyon": 75,
+      "hava_topu_gucu": 71,
+      "toparlanma": 79,
+      "sprint_dayanikliligi": 79,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 56,
+      "oyun_gorusu": 57,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 78,
+      "liderlik": 51,
+      "calisma_azmi": 79,
+      "cesaret": 57,
+      "takim_oyunu": 64,
+      "tutarlilik": 65,
+      "saha_okuma": 63,
+      "kararlilik": 68,
+      "bos_alan_bulma": 70,
+      "baski_yonetimi": 65,
+      "caliskanlik": 79,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Markajcı",
+        "ea_playstyle": "Jockey",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 75,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 75,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 64,
+    "uyum": 72,
+    "baski_direnci": 49,
+    "sadakat": 79,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14416144-daouda-guindo"
+}

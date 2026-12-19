@@ -1,0 +1,98 @@
+{
+  "id": 487633,
+  "transfermarkt_id": 487633,
+  "name": "Patrick Enrici",
+  "slug": "patrick-enrici",
+  "jersey_number": 56,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "02.05.2001",
+  "birth_date_iso": "2001-05-02",
+  "age": 25,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 900000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/487633-patrick-enrici/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/487633-patrick-enrici/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 70,
+      "uzun_pas": 67,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 69,
+      "dripling": 68,
+      "calim": 56,
+      "sut": 53,
+      "bitiricilik": 55,
+      "ortalar": 54,
+      "kafa_vurusu": 75,
+      "top_kapma": 82,
+      "markaj": 76,
+      "duran_top": 67,
+      "korner": 63,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 61,
+      "dayaniklilik": 67,
+      "guc": 77,
+      "mucadele_gucu": 73,
+      "denge": 71,
+      "esneklik": 64,
+      "ceviklik": 64,
+      "ziplama": 77,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 68,
+      "oyun_gorusu": 67,
+      "karar_alma": 62,
+      "kararlilik": 67,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 75,
+      "liderlik": 68,
+      "caliskanlik": 67,
+      "agresiflik": 73,
+      "cesaret": 75,
+      "onsezi": 70,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 68
+    }
+  }
+}

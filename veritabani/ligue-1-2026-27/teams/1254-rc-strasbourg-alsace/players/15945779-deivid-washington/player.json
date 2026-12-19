@@ -1,0 +1,187 @@
+{
+  "id": 15945779,
+  "transfermarkt_id": null,
+  "name": "Deivid Washington",
+  "slug": "deivid-washington",
+  "jersey_number": 17,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "05.06.2005",
+  "birth_date_iso": "2005-06-05",
+  "age": 21,
+  "height_cm": 188,
+  "birthplace": "Brezilya",
+  "nationality": "Brezilya",
+  "nationalities": [
+    "Brezilya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "RC Strasbourg Alsace",
+  "joined": null,
+  "joined_from": "Chelsea FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 7950000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bb2fc3b57b68.jpg",
+  "photo_file": "players/15945779-deivid-washington/photo.webp",
+  "photo_path": "teams/1254-rc-strasbourg-alsace/players/15945779-deivid-washington/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Deivid_Washington",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 59,
+      "uzun_pas": 47,
+      "ara_pas": 55,
+      "sut": 70,
+      "bitiricilik": 69,
+      "kafa_vurusu": 70,
+      "vole": 69,
+      "dripling": 59,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 68,
+      "calim": 58,
+      "top_kapma": 48,
+      "markaj": 47,
+      "ortalar": 52,
+      "duran_top": 61,
+      "korner": 48,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 72,
+      "patlayici_guc": 72,
+      "dayaniklilik": 64,
+      "guc": 63,
+      "ziplama": 64,
+      "ceviklik": 66,
+      "denge": 69,
+      "reaksiyon": 70,
+      "esneklik": 62,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 71,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 52,
+      "oyun_gorusu": 53,
+      "karar_alma": 60,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 61,
+      "agresiflik": 62,
+      "liderlik": 50,
+      "calisma_azmi": 57,
+      "cesaret": 63,
+      "takim_oyunu": 56,
+      "tutarlilik": 58,
+      "saha_okuma": 54,
+      "kararlilik": 58,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 63,
+      "caliskanlik": 58,
+      "onsezi": 56
+    }
+  },
+  "potential": 81,
+  "potential_detail": {
+    "growth": 14,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 64,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 67,
+    "uyum": 72,
+    "baski_direnci": 51,
+    "sadakat": 57,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15945779-deivid-washington"
+}

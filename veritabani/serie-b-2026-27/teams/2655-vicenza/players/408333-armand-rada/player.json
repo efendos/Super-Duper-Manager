@@ -1,0 +1,98 @@
+{
+  "id": 408333,
+  "transfermarkt_id": 408333,
+  "name": "Armand Rada",
+  "slug": "armand-rada",
+  "jersey_number": 77,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "10.01.1999",
+  "birth_date_iso": "1999-01-10",
+  "age": 27,
+  "height_cm": 180,
+  "nationality": "Arnavutluk",
+  "nationalities": [
+    "Arnavutluk"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/408333-armand-rada/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/408333-armand-rada/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 67,
+      "uzun_pas": 67,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 68,
+      "dripling": 60,
+      "calim": 55,
+      "sut": 64,
+      "bitiricilik": 59,
+      "ortalar": 57,
+      "kafa_vurusu": 62,
+      "top_kapma": 80,
+      "markaj": 81,
+      "duran_top": 58,
+      "korner": 61,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 63,
+      "dayaniklilik": 63,
+      "guc": 76,
+      "mucadele_gucu": 65,
+      "denge": 66,
+      "esneklik": 62,
+      "ceviklik": 65,
+      "ziplama": 62,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 62,
+      "oyun_gorusu": 63,
+      "karar_alma": 60,
+      "kararlilik": 62,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 73,
+      "liderlik": 61,
+      "caliskanlik": 74,
+      "agresiflik": 68,
+      "cesaret": 60,
+      "onsezi": 66,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 70
+    }
+  }
+}

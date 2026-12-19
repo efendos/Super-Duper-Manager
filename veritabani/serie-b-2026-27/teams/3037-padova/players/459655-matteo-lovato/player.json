@@ -1,0 +1,98 @@
+{
+  "id": 459655,
+  "transfermarkt_id": 459655,
+  "name": "Matteo Lovato",
+  "slug": "matteo-lovato",
+  "jersey_number": 5,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "14.02.2000",
+  "birth_date_iso": "2000-02-14",
+  "age": 26,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/459655-matteo-lovato/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/459655-matteo-lovato/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 58,
+      "uzun_pas": 73,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 76,
+      "dripling": 68,
+      "calim": 57,
+      "sut": 57,
+      "bitiricilik": 54,
+      "ortalar": 55,
+      "kafa_vurusu": 81,
+      "top_kapma": 74,
+      "markaj": 79,
+      "duran_top": 71,
+      "korner": 66,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 60,
+      "hizlanma": 60,
+      "dayaniklilik": 71,
+      "guc": 72,
+      "mucadele_gucu": 75,
+      "denge": 73,
+      "esneklik": 74,
+      "ceviklik": 65,
+      "ziplama": 72,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 73,
+      "oyun_gorusu": 61,
+      "karar_alma": 70,
+      "kararlilik": 67,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 74,
+      "liderlik": 64,
+      "caliskanlik": 66,
+      "agresiflik": 67,
+      "cesaret": 66,
+      "onsezi": 75,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 74
+    }
+  }
+}

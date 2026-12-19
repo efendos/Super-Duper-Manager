@@ -1,0 +1,98 @@
+{
+  "id": 197473,
+  "transfermarkt_id": 197473,
+  "name": "Alberto Grassi",
+  "slug": "alberto-grassi",
+  "jersey_number": 33,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "07.03.1995",
+  "birth_date_iso": "1995-03-07",
+  "age": 31,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 900000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/197473-alberto-grassi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/197473-alberto-grassi/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 70,
+      "uzun_pas": 69,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 75,
+      "dripling": 66,
+      "calim": 54,
+      "sut": 53,
+      "bitiricilik": 57,
+      "ortalar": 56,
+      "kafa_vurusu": 58,
+      "top_kapma": 71,
+      "markaj": 72,
+      "duran_top": 71,
+      "korner": 63,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 73,
+      "dayaniklilik": 68,
+      "guc": 67,
+      "mucadele_gucu": 76,
+      "denge": 69,
+      "esneklik": 71,
+      "ceviklik": 61,
+      "ziplama": 64,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 68,
+      "oyun_gorusu": 61,
+      "karar_alma": 63,
+      "kararlilik": 76,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 75,
+      "liderlik": 54,
+      "caliskanlik": 66,
+      "agresiflik": 67,
+      "cesaret": 61,
+      "onsezi": 67,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 64
+    }
+  }
+}

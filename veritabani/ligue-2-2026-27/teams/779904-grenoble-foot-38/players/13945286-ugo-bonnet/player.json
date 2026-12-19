@@ -1,0 +1,192 @@
+{
+  "id": 13945286,
+  "transfermarkt_id": null,
+  "name": "Ugo Bonnet",
+  "slug": "ugo-bonnet",
+  "jersey_number": 12,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "17.09.1993",
+  "birth_date_iso": "1993-09-17",
+  "age": 33,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "FK IMT Belgrade",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 590000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Ugo_Bonnet",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 62,
+      "uzun_pas": 41,
+      "ara_pas": 61,
+      "sut": 70,
+      "bitiricilik": 67,
+      "kafa_vurusu": 69,
+      "vole": 65,
+      "dripling": 60,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 65,
+      "calim": 66,
+      "top_kapma": 25,
+      "markaj": 31,
+      "ortalar": 45,
+      "duran_top": 50,
+      "korner": 46,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 69,
+      "patlayici_guc": 72,
+      "dayaniklilik": 81,
+      "guc": 76,
+      "ziplama": 77,
+      "ceviklik": 71,
+      "denge": 70,
+      "reaksiyon": 63,
+      "esneklik": 70,
+      "koordinasyon": 67,
+      "hava_topu_gucu": 76,
+      "toparlanma": 81,
+      "sprint_dayanikliligi": 81,
+      "mucadele_gucu": 66,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "oyun_gorusu": 60,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 56,
+      "liderlik": 66,
+      "calisma_azmi": 81,
+      "cesaret": 64,
+      "takim_oyunu": 61,
+      "tutarlilik": 65,
+      "saha_okuma": 46,
+      "kararlilik": 63,
+      "bos_alan_bulma": 62,
+      "baski_yonetimi": 65,
+      "caliskanlik": 81,
+      "onsezi": 65
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 65,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 76,
+    "uyum": 60,
+    "baski_direnci": 61,
+    "sadakat": 62,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "13945286-ugo-bonnet"
+}

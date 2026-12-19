@@ -1,0 +1,100 @@
+{
+  "id": 1044794,
+  "transfermarkt_id": 1044794,
+  "name": "Alessandro Debenedetti",
+  "slug": "alessandro-debenedetti",
+  "jersey_number": 91,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "23.09.2003",
+  "birth_date_iso": "2003-09-23",
+  "age": 23,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Genoa CFC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/1044794-alessandro-debenedetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/1044794-alessandro-debenedetti/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 63,
+      "uzun_pas": 71,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 65,
+      "dripling": 64,
+      "calim": 64,
+      "sut": 76,
+      "bitiricilik": 71,
+      "ortalar": 56,
+      "kafa_vurusu": 68,
+      "top_kapma": 52,
+      "markaj": 55,
+      "duran_top": 64,
+      "korner": 67,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 66,
+      "dayaniklilik": 73,
+      "guc": 75,
+      "mucadele_gucu": 59,
+      "denge": 67,
+      "esneklik": 73,
+      "ceviklik": 65,
+      "ziplama": 65,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 68,
+      "oyun_gorusu": 59,
+      "karar_alma": 64,
+      "kararlilik": 65,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 74,
+      "liderlik": 54,
+      "caliskanlik": 72,
+      "agresiflik": 65,
+      "cesaret": 68,
+      "onsezi": 58,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 63
+    }
+  }
+}

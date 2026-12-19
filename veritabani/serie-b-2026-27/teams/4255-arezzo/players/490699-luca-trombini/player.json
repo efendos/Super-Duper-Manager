@@ -1,0 +1,76 @@
+{
+  "id": 490699,
+  "transfermarkt_id": 490699,
+  "name": "Luca Trombini",
+  "slug": "luca-trombini",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "04.02.2001",
+  "birth_date_iso": "2001-02-04",
+  "age": 25,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/490699-luca-trombini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/490699-luca-trombini/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 87,
+      "top_tutma": 91,
+      "refleks_kurtaris": 89,
+      "cizgi_kurtarisi": 78,
+      "ortalar_hakimiyeti": 84,
+      "pas": 71,
+      "top_kontrolu": 67,
+      "uzun_pas": 81
+    },
+    "fiziksel": {
+      "hiz": 55,
+      "dayaniklilik": 75,
+      "guc": 78,
+      "mucadele_gucu": 83,
+      "esneklik": 87,
+      "ceviklik": 85,
+      "ziplama": 82,
+      "hava_topu_gucu": 87
+    },
+    "mental": {
+      "pozisyon_alma": 84,
+      "konsantrasyon": 80,
+      "karar_alma": 85,
+      "sogukkanlilik": 77,
+      "liderlik": 68,
+      "cesaret": 67
+    }
+  }
+}

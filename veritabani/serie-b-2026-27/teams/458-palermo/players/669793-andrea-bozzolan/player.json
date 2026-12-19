@@ -1,0 +1,100 @@
+{
+  "id": 669793,
+  "transfermarkt_id": 669793,
+  "name": "Andrea Bozzolan",
+  "slug": "andrea-bozzolan",
+  "jersey_number": 33,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "23.02.2004",
+  "birth_date_iso": "2004-02-23",
+  "age": 22,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2200000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AC Reggiana 1919",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/669793-andrea-bozzolan/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/669793-andrea-bozzolan/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 68,
+      "uzun_pas": 71,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 66,
+      "dripling": 71,
+      "calim": 75,
+      "sut": 61,
+      "bitiricilik": 52,
+      "ortalar": 67,
+      "kafa_vurusu": 57,
+      "top_kapma": 69,
+      "markaj": 77,
+      "duran_top": 67,
+      "korner": 63,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 75,
+      "dayaniklilik": 78,
+      "guc": 69,
+      "mucadele_gucu": 66,
+      "denge": 69,
+      "esneklik": 74,
+      "ceviklik": 73,
+      "ziplama": 67,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 70,
+      "oyun_gorusu": 62,
+      "karar_alma": 65,
+      "kararlilik": 67,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 72,
+      "liderlik": 55,
+      "caliskanlik": 71,
+      "agresiflik": 68,
+      "cesaret": 71,
+      "onsezi": 69,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 64
+    }
+  }
+}

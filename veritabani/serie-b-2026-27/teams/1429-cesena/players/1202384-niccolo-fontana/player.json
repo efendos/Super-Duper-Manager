@@ -1,0 +1,76 @@
+{
+  "id": 1202384,
+  "transfermarkt_id": 1202384,
+  "name": "Niccolò Fontana",
+  "slug": "niccolo-fontana",
+  "jersey_number": 39,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "15.10.2007",
+  "birth_date_iso": "2007-10-15",
+  "age": 19,
+  "height_cm": 193,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/1202384-niccolo-fontana/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/1202384-niccolo-fontana/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 72,
+      "top_tutma": 70,
+      "refleks_kurtaris": 74,
+      "cizgi_kurtarisi": 71,
+      "ortalar_hakimiyeti": 75,
+      "pas": 59,
+      "top_kontrolu": 55,
+      "uzun_pas": 67
+    },
+    "fiziksel": {
+      "hiz": 44,
+      "dayaniklilik": 67,
+      "guc": 70,
+      "mucadele_gucu": 75,
+      "esneklik": 73,
+      "ceviklik": 65,
+      "ziplama": 71,
+      "hava_topu_gucu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "konsantrasyon": 80,
+      "karar_alma": 74,
+      "sogukkanlilik": 73,
+      "liderlik": 52,
+      "cesaret": 59
+    }
+  }
+}

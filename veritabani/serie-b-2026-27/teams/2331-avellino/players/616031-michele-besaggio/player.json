@@ -1,0 +1,98 @@
+{
+  "id": 616031,
+  "transfermarkt_id": 616031,
+  "name": "Michele Besaggio",
+  "slug": "michele-besaggio",
+  "jersey_number": 39,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.04.2002",
+  "birth_date_iso": "2002-04-28",
+  "age": 24,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/616031-michele-besaggio/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/616031-michele-besaggio/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 79,
+      "uzun_pas": 76,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 76,
+      "dripling": 64,
+      "calim": 68,
+      "sut": 59,
+      "bitiricilik": 61,
+      "ortalar": 60,
+      "kafa_vurusu": 63,
+      "top_kapma": 58,
+      "markaj": 58,
+      "duran_top": 71,
+      "korner": 69,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 79,
+      "dayaniklilik": 83,
+      "guc": 77,
+      "mucadele_gucu": 66,
+      "denge": 73,
+      "esneklik": 68,
+      "ceviklik": 67,
+      "ziplama": 76,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 74,
+      "oyun_gorusu": 83,
+      "karar_alma": 76,
+      "kararlilik": 77,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 77,
+      "liderlik": 63,
+      "caliskanlik": 78,
+      "agresiflik": 65,
+      "cesaret": 64,
+      "onsezi": 75,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 71
+    }
+  }
+}

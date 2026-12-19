@@ -1,0 +1,98 @@
+{
+  "id": 292422,
+  "transfermarkt_id": 292422,
+  "name": "Simone Pontisso",
+  "slug": "simone-pontisso",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "20.03.1997",
+  "birth_date_iso": "1997-03-20",
+  "age": 29,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/292422-simone-pontisso/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/292422-simone-pontisso/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 70,
+      "uzun_pas": 67,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 75,
+      "dripling": 64,
+      "calim": 59,
+      "sut": 53,
+      "bitiricilik": 55,
+      "ortalar": 56,
+      "kafa_vurusu": 64,
+      "top_kapma": 49,
+      "markaj": 56,
+      "duran_top": 61,
+      "korner": 57,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 63,
+      "dayaniklilik": 79,
+      "guc": 63,
+      "mucadele_gucu": 65,
+      "denge": 70,
+      "esneklik": 68,
+      "ceviklik": 73,
+      "ziplama": 64,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 65,
+      "oyun_gorusu": 69,
+      "karar_alma": 71,
+      "kararlilik": 68,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 72,
+      "liderlik": 57,
+      "caliskanlik": 70,
+      "agresiflik": 64,
+      "cesaret": 61,
+      "onsezi": 67,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 73
+    }
+  }
+}

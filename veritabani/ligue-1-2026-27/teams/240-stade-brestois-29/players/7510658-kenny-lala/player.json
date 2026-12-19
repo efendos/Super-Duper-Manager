@@ -1,0 +1,214 @@
+{
+  "id": 7510658,
+  "transfermarkt_id": null,
+  "name": "Kenny Lala",
+  "slug": "kenny-lala",
+  "jersey_number": 70,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "03.10.1991",
+  "birth_date_iso": "1991-10-03",
+  "age": 35,
+  "height_cm": 178,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "Olympiakós FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4430000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p204105.png?padding=0.7",
+  "photo_file": "players/7510658-kenny-lala/photo.webp",
+  "photo_path": "teams/240-stade-brestois-29/players/7510658-kenny-lala/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Kenny_Lala",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 75,
+      "uzun_pas": 71,
+      "ara_pas": 72,
+      "sut": 66,
+      "bitiricilik": 60,
+      "kafa_vurusu": 69,
+      "vole": 45,
+      "dripling": 74,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 70,
+      "top_kapma": 77,
+      "markaj": 75,
+      "ortalar": 74,
+      "duran_top": 76,
+      "korner": 75,
+      "penalti": 76
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 67,
+      "patlayici_guc": 71,
+      "dayaniklilik": 76,
+      "guc": 72,
+      "ziplama": 75,
+      "ceviklik": 66,
+      "denge": 71,
+      "reaksiyon": 72,
+      "esneklik": 69,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 73,
+      "toparlanma": 76,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 73,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "oyun_gorusu": 69,
+      "karar_alma": 73,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 73,
+      "agresiflik": 73,
+      "liderlik": 65,
+      "calisma_azmi": 76,
+      "cesaret": 55,
+      "takim_oyunu": 72,
+      "tutarlilik": 73,
+      "saha_okuma": 72,
+      "kararlilik": 72,
+      "bos_alan_bulma": 74,
+      "baski_yonetimi": 73,
+      "caliskanlik": 76,
+      "onsezi": 73
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Fırçalı Orta",
+        "ea_playstyle": "Whipped Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Markajcı",
+        "ea_playstyle": "Jockey",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Uzun Taç",
+        "ea_playstyle": "Long Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 73,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 73,
+    "uyum": 59,
+    "baski_direnci": 53,
+    "sadakat": 71,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "7510658-kenny-lala"
+}

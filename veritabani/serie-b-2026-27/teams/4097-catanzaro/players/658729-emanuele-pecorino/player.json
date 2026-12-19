@@ -1,0 +1,98 @@
+{
+  "id": 658729,
+  "transfermarkt_id": 658729,
+  "name": "Emanuele Pecorino",
+  "slug": "emanuele-pecorino",
+  "jersey_number": 31,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "15.07.2001",
+  "birth_date_iso": "2001-07-15",
+  "age": 25,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 900000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/658729-emanuele-pecorino/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/658729-emanuele-pecorino/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 54,
+      "uzun_pas": 59,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 61,
+      "dripling": 68,
+      "calim": 61,
+      "sut": 73,
+      "bitiricilik": 79,
+      "ortalar": 50,
+      "kafa_vurusu": 72,
+      "top_kapma": 57,
+      "markaj": 52,
+      "duran_top": 66,
+      "korner": 63,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 71,
+      "dayaniklilik": 75,
+      "guc": 74,
+      "mucadele_gucu": 62,
+      "denge": 60,
+      "esneklik": 72,
+      "ceviklik": 58,
+      "ziplama": 72,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 61,
+      "oyun_gorusu": 67,
+      "karar_alma": 70,
+      "kararlilik": 65,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 69,
+      "liderlik": 62,
+      "caliskanlik": 69,
+      "agresiflik": 66,
+      "cesaret": 62,
+      "onsezi": 60,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 67
+    }
+  }
+}

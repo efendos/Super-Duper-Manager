@@ -1,0 +1,78 @@
+{
+  "id": 918811,
+  "transfermarkt_id": 918811,
+  "name": "Mattia Fortin",
+  "slug": "mattia-fortin",
+  "jersey_number": 14,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "08.07.2003",
+  "birth_date_iso": "2003-07-08",
+  "age": 23,
+  "height_cm": 197,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2200000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "RC Lens",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/918811-mattia-fortin/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/918811-mattia-fortin/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 99,
+      "top_tutma": 97,
+      "refleks_kurtaris": 99,
+      "cizgi_kurtarisi": 90,
+      "ortalar_hakimiyeti": 93,
+      "pas": 81,
+      "top_kontrolu": 89,
+      "uzun_pas": 86
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "dayaniklilik": 93,
+      "guc": 99,
+      "mucadele_gucu": 88,
+      "esneklik": 99,
+      "ceviklik": 96,
+      "ziplama": 99,
+      "hava_topu_gucu": 99
+    },
+    "mental": {
+      "pozisyon_alma": 96,
+      "konsantrasyon": 95,
+      "karar_alma": 92,
+      "sogukkanlilik": 92,
+      "liderlik": 72,
+      "cesaret": 77
+    }
+  }
+}

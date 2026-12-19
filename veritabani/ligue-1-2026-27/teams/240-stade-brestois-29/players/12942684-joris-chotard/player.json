@@ -1,0 +1,198 @@
+{
+  "id": 12942684,
+  "transfermarkt_id": null,
+  "name": "Joris Chotard",
+  "slug": "joris-chotard",
+  "jersey_number": 13,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "24.09.2001",
+  "birth_date_iso": "2001-09-24",
+  "age": 25,
+  "height_cm": 179,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "Montpellier HSC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3010000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p252541.png?padding=0.7",
+  "photo_file": "players/12942684-joris-chotard/photo.webp",
+  "photo_path": "teams/240-stade-brestois-29/players/12942684-joris-chotard/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Joris_Chotard",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 77,
+      "uzun_pas": 75,
+      "ara_pas": 77,
+      "sut": 60,
+      "bitiricilik": 57,
+      "kafa_vurusu": 60,
+      "vole": 49,
+      "dripling": 75,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 77,
+      "top_kapma": 73,
+      "markaj": 71,
+      "ortalar": 70,
+      "duran_top": 59,
+      "korner": 69,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 66,
+      "patlayici_guc": 64,
+      "dayaniklilik": 91,
+      "guc": 68,
+      "ziplama": 69,
+      "ceviklik": 79,
+      "denge": 73,
+      "reaksiyon": 71,
+      "esneklik": 76,
+      "koordinasyon": 76,
+      "hava_topu_gucu": 68,
+      "toparlanma": 91,
+      "sprint_dayanikliligi": 91,
+      "mucadele_gucu": 72,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 73
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 77,
+      "karar_alma": 77,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 77,
+      "agresiflik": 77,
+      "liderlik": 54,
+      "calisma_azmi": 91,
+      "cesaret": 61,
+      "takim_oyunu": 77,
+      "tutarlilik": 77,
+      "saha_okuma": 74,
+      "kararlilik": 71,
+      "bos_alan_bulma": 70,
+      "baski_yonetimi": 77,
+      "caliskanlik": 91,
+      "onsezi": 70
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Yaratıcı",
+        "ea_playstyle": "Inventive",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 79,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 75,
+    "uyum": 60,
+    "baski_direnci": 45,
+    "sadakat": 65,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12942684-joris-chotard"
+}

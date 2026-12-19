@@ -1,0 +1,98 @@
+{
+  "id": 659420,
+  "transfermarkt_id": 659420,
+  "name": "Mattia Motolese",
+  "slug": "mattia-motolese",
+  "jersey_number": 39,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "13.04.2004",
+  "birth_date_iso": "2004-04-13",
+  "age": 22,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/659420-mattia-motolese/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/659420-mattia-motolese/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 54,
+      "uzun_pas": 64,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 63,
+      "dripling": 56,
+      "calim": 50,
+      "sut": 50,
+      "bitiricilik": 48,
+      "ortalar": 54,
+      "kafa_vurusu": 65,
+      "top_kapma": 72,
+      "markaj": 74,
+      "duran_top": 66,
+      "korner": 59,
+      "penalti": 51
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 65,
+      "dayaniklilik": 67,
+      "guc": 71,
+      "mucadele_gucu": 60,
+      "denge": 65,
+      "esneklik": 64,
+      "ceviklik": 54,
+      "ziplama": 62,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 61
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "saha_okuma": 62,
+      "oyun_gorusu": 60,
+      "karar_alma": 62,
+      "kararlilik": 66,
+      "konsantrasyon": 57,
+      "sogukkanlilik": 66,
+      "liderlik": 63,
+      "caliskanlik": 68,
+      "agresiflik": 69,
+      "cesaret": 60,
+      "onsezi": 69,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 60
+    }
+  }
+}

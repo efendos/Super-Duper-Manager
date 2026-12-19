@@ -1,0 +1,98 @@
+{
+  "id": 423615,
+  "transfermarkt_id": 423615,
+  "name": "Leonardo Benedetti",
+  "slug": "leonardo-benedetti",
+  "jersey_number": 80,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "06.06.2000",
+  "birth_date_iso": "2000-06-06",
+  "age": 26,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/423615-leonardo-benedetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/423615-leonardo-benedetti/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 74,
+      "uzun_pas": 74,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 76,
+      "dripling": 68,
+      "calim": 65,
+      "sut": 68,
+      "bitiricilik": 61,
+      "ortalar": 66,
+      "kafa_vurusu": 66,
+      "top_kapma": 55,
+      "markaj": 55,
+      "duran_top": 65,
+      "korner": 60,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 76,
+      "dayaniklilik": 70,
+      "guc": 61,
+      "mucadele_gucu": 72,
+      "denge": 75,
+      "esneklik": 73,
+      "ceviklik": 70,
+      "ziplama": 76,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 74,
+      "oyun_gorusu": 74,
+      "karar_alma": 74,
+      "kararlilik": 74,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 78,
+      "liderlik": 58,
+      "caliskanlik": 80,
+      "agresiflik": 70,
+      "cesaret": 71,
+      "onsezi": 64,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 69
+    }
+  }
+}

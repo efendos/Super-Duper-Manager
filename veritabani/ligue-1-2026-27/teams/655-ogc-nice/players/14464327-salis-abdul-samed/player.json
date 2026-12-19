@@ -1,0 +1,194 @@
+{
+  "id": 14464327,
+  "transfermarkt_id": null,
+  "name": "Salis Abdul Samed",
+  "slug": "salis-abdul-samed",
+  "jersey_number": 99,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "26.03.2000",
+  "birth_date_iso": "2000-03-26",
+  "age": 26,
+  "height_cm": 179,
+  "birthplace": "Gana",
+  "nationality": "Gana",
+  "nationalities": [
+    "Gana"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "OGC Nice",
+  "joined": null,
+  "joined_from": "RC Lens",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2390000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p252059.png?padding=0.7",
+  "photo_file": "players/14464327-salis-abdul-samed/photo.webp",
+  "photo_path": "teams/655-ogc-nice/players/14464327-salis-abdul-samed/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Salis_Abdul_Samed",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 73,
+      "uzun_pas": 72,
+      "ara_pas": 71,
+      "sut": 52,
+      "bitiricilik": 53,
+      "kafa_vurusu": 69,
+      "vole": 40,
+      "dripling": 68,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 63,
+      "top_kapma": 73,
+      "markaj": 73,
+      "ortalar": 50,
+      "duran_top": 36,
+      "korner": 50,
+      "penalti": 47
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 57,
+      "patlayici_guc": 57,
+      "dayaniklilik": 76,
+      "guc": 74,
+      "ziplama": 73,
+      "ceviklik": 58,
+      "denge": 72,
+      "reaksiyon": 72,
+      "esneklik": 65,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 74,
+      "toparlanma": 76,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 69,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "agresiflik": 77,
+      "liderlik": 59,
+      "calisma_azmi": 76,
+      "cesaret": 61,
+      "takim_oyunu": 71,
+      "tutarlilik": 72,
+      "saha_okuma": 71,
+      "kararlilik": 72,
+      "bos_alan_bulma": 68,
+      "baski_yonetimi": 72,
+      "caliskanlik": 76,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 72 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 71,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Regista",
+      "fm_role": "Regista",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Regista rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 67,
+    "uyum": 72,
+    "baski_direnci": 64,
+    "sadakat": 53,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14464327-salis-abdul-samed"
+}

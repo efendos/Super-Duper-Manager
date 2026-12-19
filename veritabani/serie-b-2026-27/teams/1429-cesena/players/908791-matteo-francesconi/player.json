@@ -1,0 +1,98 @@
+{
+  "id": 908791,
+  "transfermarkt_id": 908791,
+  "name": "Matteo Francesconi",
+  "slug": "matteo-francesconi",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "11.02.2004",
+  "birth_date_iso": "2004-02-11",
+  "age": 22,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/908791-matteo-francesconi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/908791-matteo-francesconi/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 65,
+      "uzun_pas": 61,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 64,
+      "dripling": 56,
+      "calim": 64,
+      "sut": 63,
+      "bitiricilik": 47,
+      "ortalar": 63,
+      "kafa_vurusu": 65,
+      "top_kapma": 60,
+      "markaj": 55,
+      "duran_top": 67,
+      "korner": 61,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 61,
+      "dayaniklilik": 70,
+      "guc": 67,
+      "mucadele_gucu": 65,
+      "denge": 63,
+      "esneklik": 74,
+      "ceviklik": 62,
+      "ziplama": 72,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 74,
+      "oyun_gorusu": 74,
+      "karar_alma": 65,
+      "kararlilik": 74,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 74,
+      "liderlik": 68,
+      "caliskanlik": 77,
+      "agresiflik": 61,
+      "cesaret": 71,
+      "onsezi": 73,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 73
+    }
+  }
+}

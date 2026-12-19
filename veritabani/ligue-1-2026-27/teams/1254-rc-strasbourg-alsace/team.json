@@ -1,0 +1,173 @@
+{
+  "id": 1254,
+  "transfermarkt_id": 1254,
+  "name": "Strasbourg",
+  "tm_full_name": "RC Strasbourg Alsace",
+  "slug": "rc-strasbourg-alsace",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/7/70/Racing_Club_de_Strasbourg_Alsace_%28RC_Strasbourg_-_RCS_-_RCSA%29_logo_officiel.svg/60px-Racing_Club_de_Strasbourg_Alsace_%28RC_Strasbourg_-_RCS_-_RCSA%29_logo_officiel.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 32,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 7,
+    "bek": 2,
+    "orta_saha": 10,
+    "kanat": 4,
+    "forvet": 6,
+    "kiralik_oyuncu": 8,
+    "yabanci_uyruklu": 26
+  },
+  "ovr_summary": {
+    "average": 71.1,
+    "top_players": [
+      {
+        "name": "Joaquín Panichelli",
+        "ovr": 80,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Ismaël Doukouré",
+        "ovr": 78,
+        "position": "Stoper"
+      },
+      {
+        "name": "Filip Jörgensen",
+        "ovr": 78,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Martial Godo",
+        "ovr": 77,
+        "position": "Kanat"
+      },
+      {
+        "name": "Sebastian Nanasi",
+        "ovr": 76,
+        "position": "Ofansif Orta Saha"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 73.9,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Dário Essugo",
+        "ovr": 68,
+        "potential": 82,
+        "growth": 14
+      },
+      {
+        "name": "Deivid Washington",
+        "ovr": 64,
+        "potential": 78,
+        "growth": 14
+      },
+      {
+        "name": "Kingsley Olufadé",
+        "ovr": 59,
+        "potential": 73,
+        "growth": 14
+      }
+    ]
+  },
+  "budget_million_eur": 100,
+  "loaned_out_players": [
+    {
+      "name": "Andrew Omobamidele",
+      "player_id": 951890,
+      "to_club": "RSC Anderlecht",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Soumaïla Coulibaly",
+      "player_id": 991541,
+      "to_club": "Watford FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Saïdou Sow",
+      "player_id": 914932,
+      "to_club": "FC Nantes",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Yoni Gomis",
+      "player_id": 981304,
+      "to_club": "SK Beveren",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Mathis Amougou",
+      "player_id": 16005162,
+      "to_club": "Toulouse FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Óscar Perea",
+      "player_id": 973854,
+      "to_club": "Club América",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Miloš Luković",
+      "player_id": 946498,
+      "to_club": "1. FC Kaiserslautern",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Rayane Messi",
+      "player_id": 924494,
+      "to_club": "Al-Ettifaq FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Racing_Club_de_Strasbourg_Alsace",
+  "player_ids": [
+    15899256,
+    921909,
+    999315,
+    16373486,
+    14251644,
+    17373950,
+    16831646,
+    16879184,
+    9303563,
+    4446830,
+    924286,
+    16521369,
+    12893599,
+    14301660,
+    14128672,
+    17176650,
+    15523804,
+    17589301,
+    17575013,
+    939773,
+    17081271,
+    929245,
+    16702922,
+    16804139,
+    14313203,
+    15945779,
+    17080526,
+    17707975,
+    946942,
+    947519,
+    16445340,
+    16578353
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "1254-rc-strasbourg-alsace"
+}

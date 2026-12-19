@@ -1,0 +1,98 @@
+{
+  "id": 197751,
+  "transfermarkt_id": 197751,
+  "name": "Alberto Cerri",
+  "slug": "alberto-cerri",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "16.04.1996",
+  "birth_date_iso": "1996-04-16",
+  "age": 30,
+  "height_cm": 194,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/197751-alberto-cerri/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/197751-alberto-cerri/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 56,
+      "uzun_pas": 56,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 67,
+      "dripling": 70,
+      "calim": 50,
+      "sut": 68,
+      "bitiricilik": 68,
+      "ortalar": 55,
+      "kafa_vurusu": 70,
+      "top_kapma": 51,
+      "markaj": 46,
+      "duran_top": 63,
+      "korner": 64,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 63,
+      "dayaniklilik": 71,
+      "guc": 77,
+      "mucadele_gucu": 62,
+      "denge": 69,
+      "esneklik": 64,
+      "ceviklik": 57,
+      "ziplama": 63,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 69,
+      "oyun_gorusu": 63,
+      "karar_alma": 58,
+      "kararlilik": 66,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 63,
+      "liderlik": 61,
+      "caliskanlik": 73,
+      "agresiflik": 62,
+      "cesaret": 70,
+      "onsezi": 58,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 70
+    }
+  }
+}

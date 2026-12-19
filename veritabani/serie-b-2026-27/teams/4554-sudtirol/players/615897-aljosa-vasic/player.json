@@ -1,0 +1,100 @@
+{
+  "id": 615897,
+  "transfermarkt_id": 615897,
+  "name": "Aljosa Vasic",
+  "slug": "aljosa-vasic",
+  "jersey_number": 14,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "21.04.2002",
+  "birth_date_iso": "2002-04-21",
+  "age": 24,
+  "height_cm": 188,
+  "nationality": "Sırbistan",
+  "nationalities": [
+    "Sırbistan"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Palermo FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "atesli",
+  "photo_file": "players/615897-aljosa-vasic/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/615897-aljosa-vasic/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 78,
+      "ara_pas": 71,
+      "uzun_pas": 66,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 75,
+      "dripling": 64,
+      "calim": 57,
+      "sut": 53,
+      "bitiricilik": 49,
+      "ortalar": 65,
+      "kafa_vurusu": 71,
+      "top_kapma": 63,
+      "markaj": 54,
+      "duran_top": 69,
+      "korner": 62,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 72,
+      "dayaniklilik": 73,
+      "guc": 62,
+      "mucadele_gucu": 72,
+      "denge": 74,
+      "esneklik": 73,
+      "ceviklik": 64,
+      "ziplama": 62,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 77,
+      "oyun_gorusu": 70,
+      "karar_alma": 66,
+      "kararlilik": 72,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 67,
+      "liderlik": 63,
+      "caliskanlik": 79,
+      "agresiflik": 62,
+      "cesaret": 66,
+      "onsezi": 71,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 69
+    }
+  }
+}

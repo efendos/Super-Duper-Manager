@@ -1,0 +1,98 @@
+{
+  "id": 843286,
+  "transfermarkt_id": 843286,
+  "name": "Felipe Loyola",
+  "slug": "felipe-loyola",
+  "jersey_number": 14,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "09.11.2000",
+  "birth_date_iso": "2000-11-09",
+  "age": 26,
+  "height_cm": 180,
+  "nationality": "Şili",
+  "nationalities": [
+    "Şili"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 5500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/843286-felipe-loyola/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/843286-felipe-loyola/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 76,
+  "potential": 76,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 79,
+      "ara_pas": 80,
+      "uzun_pas": 80,
+      "top_kontrolu": 80,
+      "ilk_dokunus": 75,
+      "dripling": 78,
+      "calim": 75,
+      "sut": 74,
+      "bitiricilik": 59,
+      "ortalar": 70,
+      "kafa_vurusu": 75,
+      "top_kapma": 58,
+      "markaj": 60,
+      "duran_top": 75,
+      "korner": 71,
+      "penalti": 79
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 80,
+      "dayaniklilik": 74,
+      "guc": 77,
+      "mucadele_gucu": 73,
+      "denge": 70,
+      "esneklik": 77,
+      "ceviklik": 75,
+      "ziplama": 75,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 84,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 81,
+      "toparlanma": 85
+    },
+    "mental": {
+      "pozisyon_alma": 84,
+      "saha_okuma": 78,
+      "oyun_gorusu": 80,
+      "karar_alma": 80,
+      "kararlilik": 71,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 84,
+      "liderlik": 74,
+      "caliskanlik": 81,
+      "agresiflik": 71,
+      "cesaret": 72,
+      "onsezi": 69,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 70
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": 934159,
+  "transfermarkt_id": 934159,
+  "name": "Tommaso Martinelli",
+  "slug": "tommaso-martinelli",
+  "jersey_number": 50,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "06.01.2006",
+  "birth_date_iso": "2006-01-06",
+  "age": 20,
+  "height_cm": 194,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 5000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "ACF Fiorentina",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/934159-tommaso-martinelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/934159-tommaso-martinelli/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 75,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 99,
+      "top_tutma": 88,
+      "refleks_kurtaris": 90,
+      "cizgi_kurtarisi": 97,
+      "ortalar_hakimiyeti": 94,
+      "pas": 75,
+      "top_kontrolu": 79,
+      "uzun_pas": 88
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "dayaniklilik": 90,
+      "guc": 91,
+      "mucadele_gucu": 86,
+      "esneklik": 99,
+      "ceviklik": 98,
+      "ziplama": 92,
+      "hava_topu_gucu": 96
+    },
+    "mental": {
+      "pozisyon_alma": 96,
+      "konsantrasyon": 87,
+      "karar_alma": 86,
+      "sogukkanlilik": 95,
+      "liderlik": 69,
+      "cesaret": 78
+    }
+  }
+}

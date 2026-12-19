@@ -1,0 +1,98 @@
+{
+  "id": 398030,
+  "transfermarkt_id": 398030,
+  "name": "Giuseppe Caso",
+  "slug": "giuseppe-caso",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "09.12.1998",
+  "birth_date_iso": "1998-12-09",
+  "age": 27,
+  "height_cm": 172,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/398030-giuseppe-caso/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/398030-giuseppe-caso/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 79,
+      "uzun_pas": 71,
+      "top_kontrolu": 82,
+      "ilk_dokunus": 78,
+      "dripling": 84,
+      "calim": 67,
+      "sut": 77,
+      "bitiricilik": 71,
+      "ortalar": 63,
+      "kafa_vurusu": 65,
+      "top_kapma": 54,
+      "markaj": 63,
+      "duran_top": 73,
+      "korner": 61,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 67,
+      "dayaniklilik": 77,
+      "guc": 63,
+      "mucadele_gucu": 73,
+      "denge": 74,
+      "esneklik": 77,
+      "ceviklik": 67,
+      "ziplama": 77,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 79,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 77,
+      "oyun_gorusu": 75,
+      "karar_alma": 78,
+      "kararlilik": 80,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 81,
+      "liderlik": 69,
+      "caliskanlik": 69,
+      "agresiflik": 68,
+      "cesaret": 69,
+      "onsezi": 73,
+      "takim_oyunu": 83,
+      "baski_yonetimi": 73
+    }
+  }
+}

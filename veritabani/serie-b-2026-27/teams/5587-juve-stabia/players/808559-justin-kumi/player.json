@@ -1,0 +1,100 @@
+{
+  "id": 808559,
+  "transfermarkt_id": 808559,
+  "name": "Justin Kumi",
+  "slug": "justin-kumi",
+  "jersey_number": 24,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "16.07.2004",
+  "birth_date_iso": "2004-07-16",
+  "age": 22,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "US Sassuolo",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/808559-justin-kumi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/808559-justin-kumi/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 69,
+      "uzun_pas": 68,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 77,
+      "dripling": 65,
+      "calim": 58,
+      "sut": 55,
+      "bitiricilik": 62,
+      "ortalar": 55,
+      "kafa_vurusu": 62,
+      "top_kapma": 54,
+      "markaj": 61,
+      "duran_top": 60,
+      "korner": 67,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 74,
+      "dayaniklilik": 76,
+      "guc": 68,
+      "mucadele_gucu": 63,
+      "denge": 73,
+      "esneklik": 76,
+      "ceviklik": 65,
+      "ziplama": 72,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 68,
+      "oyun_gorusu": 77,
+      "karar_alma": 67,
+      "kararlilik": 73,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 72,
+      "liderlik": 69,
+      "caliskanlik": 65,
+      "agresiflik": 66,
+      "cesaret": 68,
+      "onsezi": 67,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 72
+    }
+  }
+}

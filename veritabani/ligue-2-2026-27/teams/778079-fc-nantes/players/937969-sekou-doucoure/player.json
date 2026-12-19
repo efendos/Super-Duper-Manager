@@ -1,0 +1,191 @@
+{
+  "id": 937969,
+  "transfermarkt_id": null,
+  "name": "Sékou Doucouré",
+  "slug": "sekou-doucoure",
+  "jersey_number": 72,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": null,
+  "birthplace": "Mali",
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "FC Nantes",
+  "joined": null,
+  "joined_from": "Paris Saint-Germain",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p75316.png?padding=0.7",
+  "photo_file": "players/937969-sekou-doucoure/photo.webp",
+  "photo_path": "teams/778079-fc-nantes/players/937969-sekou-doucoure/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 61,
+      "uzun_pas": 51,
+      "ara_pas": 46,
+      "sut": 30,
+      "bitiricilik": 25,
+      "kafa_vurusu": 70,
+      "vole": 27,
+      "dripling": 43,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 61,
+      "calim": 46,
+      "top_kapma": 72,
+      "markaj": 61,
+      "ortalar": 34,
+      "duran_top": 25,
+      "korner": 34,
+      "penalti": 34
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 54,
+      "patlayici_guc": 62,
+      "dayaniklilik": 61,
+      "guc": 68,
+      "ziplama": 68,
+      "ceviklik": 50,
+      "denge": 58,
+      "reaksiyon": 60,
+      "esneklik": 54,
+      "koordinasyon": 50,
+      "hava_topu_gucu": 68,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 65,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 58
+    },
+    "mental": {
+      "pozisyon_alma": 25,
+      "oyun_gorusu": 31,
+      "karar_alma": 50,
+      "konsantrasyon": 50,
+      "sogukkanlilik": 50,
+      "agresiflik": 62,
+      "liderlik": 55,
+      "calisma_azmi": 61,
+      "cesaret": 66,
+      "takim_oyunu": 46,
+      "tutarlilik": 50,
+      "saha_okuma": 46,
+      "kararlilik": 60,
+      "bos_alan_bulma": 45,
+      "baski_yonetimi": 50,
+      "caliskanlik": 61,
+      "onsezi": 42
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 64 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 53,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 50,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 47,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 76,
+    "uyum": 72,
+    "baski_direnci": 46,
+    "sadakat": 46,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "937969-sekou-doucoure"
+}

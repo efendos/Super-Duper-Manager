@@ -1,0 +1,101 @@
+{
+  "id": 706166,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Pau",
+  "tm_full_name": "Pau FC",
+  "slug": "pau-fc",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/g1p2l71653308318.png",
+  "squad_size": 27,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 9,
+    "bek": 0,
+    "orta_saha": 8,
+    "kanat": 0,
+    "forvet": 7,
+    "kiralik_oyuncu": 1,
+    "yabanci_uyruklu": 8
+  },
+  "ovr_summary": {
+    "average": 65.3,
+    "top_players": [
+      {
+        "name": "Jessy Benet",
+        "ovr": 74,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Gaëtan Paquiez",
+        "ovr": 71,
+        "position": "Stoper"
+      },
+      {
+        "name": "Brice Maubleu",
+        "ovr": 71,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Anthony Briançon",
+        "ovr": 71,
+        "position": "Stoper"
+      },
+      {
+        "name": "Axel Bamba",
+        "ovr": 69,
+        "position": "Stoper"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 65.4,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 9,
+  "loaned_out_players": [
+    {
+      "name": "Tom Gomes",
+      "player_id": 994970,
+      "to_club": "Bourg-en-Bresse Péronnas",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Pau_Football_Club",
+  "player_ids": [
+    12410766,
+    939894,
+    15889513,
+    16842988,
+    957694,
+    16095246,
+    956601,
+    9322406,
+    10863514,
+    924804,
+    16041470,
+    13397168,
+    14656906,
+    13611673,
+    8595952,
+    15010745,
+    13257204,
+    14081274,
+    929360,
+    16937288,
+    16997219,
+    997750,
+    14592969,
+    17467107,
+    14958524,
+    16278970,
+    960747
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "706166-pau-fc"
+}

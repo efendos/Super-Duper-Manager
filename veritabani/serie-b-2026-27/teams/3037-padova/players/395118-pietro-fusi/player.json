@@ -1,0 +1,98 @@
+{
+  "id": 395118,
+  "transfermarkt_id": 395118,
+  "name": "Pietro Fusi",
+  "slug": "pietro-fusi",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "21.01.1998",
+  "birth_date_iso": "1998-01-21",
+  "age": 28,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/395118-pietro-fusi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/395118-pietro-fusi/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 77,
+      "uzun_pas": 67,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 73,
+      "dripling": 65,
+      "calim": 63,
+      "sut": 61,
+      "bitiricilik": 60,
+      "ortalar": 61,
+      "kafa_vurusu": 58,
+      "top_kapma": 57,
+      "markaj": 55,
+      "duran_top": 71,
+      "korner": 56,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 64,
+      "dayaniklilik": 74,
+      "guc": 58,
+      "mucadele_gucu": 60,
+      "denge": 64,
+      "esneklik": 71,
+      "ceviklik": 68,
+      "ziplama": 70,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 76,
+      "oyun_gorusu": 75,
+      "karar_alma": 64,
+      "kararlilik": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 61,
+      "liderlik": 68,
+      "caliskanlik": 63,
+      "agresiflik": 58,
+      "cesaret": 60,
+      "onsezi": 60,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 75
+    }
+  }
+}

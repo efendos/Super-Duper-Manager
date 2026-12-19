@@ -1,0 +1,204 @@
+{
+  "id": 11978838,
+  "transfermarkt_id": null,
+  "name": "Mathieu Cafaro",
+  "slug": "mathieu-cafaro",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": 175,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Nantes",
+  "joined": null,
+  "joined_from": "Paris FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2010000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p231236.png?padding=0.7",
+  "photo_file": "players/11978838-mathieu-cafaro/photo.webp",
+  "photo_path": "teams/778079-fc-nantes/players/11978838-mathieu-cafaro/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mathieu_Cafaro",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 72,
+      "uzun_pas": 68,
+      "ara_pas": 72,
+      "sut": 70,
+      "bitiricilik": 66,
+      "kafa_vurusu": 49,
+      "vole": 60,
+      "dripling": 75,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 73,
+      "calim": 78,
+      "top_kapma": 52,
+      "markaj": 46,
+      "ortalar": 72,
+      "duran_top": 74,
+      "korner": 72,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 81,
+      "patlayici_guc": 76,
+      "dayaniklilik": 78,
+      "guc": 61,
+      "ziplama": 66,
+      "ceviklik": 80,
+      "denge": 85,
+      "reaksiyon": 70,
+      "esneklik": 82,
+      "koordinasyon": 80,
+      "hava_topu_gucu": 64,
+      "toparlanma": 78,
+      "sprint_dayanikliligi": 78,
+      "mucadele_gucu": 61,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 85
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 72,
+      "karar_alma": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 70,
+      "agresiflik": 61,
+      "liderlik": 55,
+      "calisma_azmi": 78,
+      "cesaret": 61,
+      "takim_oyunu": 72,
+      "tutarlilik": 70,
+      "saha_okuma": 59,
+      "kararlilik": 70,
+      "bos_alan_bulma": 68,
+      "baski_yonetimi": 70,
+      "caliskanlik": 78,
+      "onsezi": 70
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Fırçalı Orta",
+        "ea_playstyle": "Whipped Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 71,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 64,
+    "uyum": 52,
+    "baski_direnci": 60,
+    "sadakat": 61,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "11978838-mathieu-cafaro"
+}

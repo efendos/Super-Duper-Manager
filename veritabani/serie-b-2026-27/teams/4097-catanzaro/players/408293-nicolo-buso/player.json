@@ -1,0 +1,98 @@
+{
+  "id": 408293,
+  "transfermarkt_id": 408293,
+  "name": "Nicolò Buso",
+  "slug": "nicolo-buso",
+  "jersey_number": 7,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "01.02.2000",
+  "birth_date_iso": "2000-02-01",
+  "age": 26,
+  "height_cm": 176,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/408293-nicolo-buso/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/408293-nicolo-buso/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 80,
+      "uzun_pas": 71,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 64,
+      "dripling": 71,
+      "calim": 61,
+      "sut": 78,
+      "bitiricilik": 72,
+      "ortalar": 56,
+      "kafa_vurusu": 59,
+      "top_kapma": 56,
+      "markaj": 51,
+      "duran_top": 65,
+      "korner": 65,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 76,
+      "dayaniklilik": 78,
+      "guc": 73,
+      "mucadele_gucu": 61,
+      "denge": 78,
+      "esneklik": 68,
+      "ceviklik": 70,
+      "ziplama": 69,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "saha_okuma": 69,
+      "oyun_gorusu": 68,
+      "karar_alma": 68,
+      "kararlilik": 78,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 75,
+      "liderlik": 70,
+      "caliskanlik": 77,
+      "agresiflik": 57,
+      "cesaret": 69,
+      "onsezi": 74,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 70
+    }
+  }
+}

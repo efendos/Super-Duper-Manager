@@ -1,0 +1,100 @@
+{
+  "id": 930767,
+  "transfermarkt_id": 930767,
+  "name": "Giacomo De Pieri",
+  "slug": "giacomo-de-pieri",
+  "jersey_number": 21,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "29.12.2006",
+  "birth_date_iso": "2006-12-29",
+  "age": 19,
+  "height_cm": 174,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Inter U23",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/930767-giacomo-de-pieri/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/930767-giacomo-de-pieri/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 61,
+      "uzun_pas": 73,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 75,
+      "dripling": 65,
+      "calim": 66,
+      "sut": 73,
+      "bitiricilik": 76,
+      "ortalar": 70,
+      "kafa_vurusu": 67,
+      "top_kapma": 56,
+      "markaj": 50,
+      "duran_top": 62,
+      "korner": 67,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 79,
+      "dayaniklilik": 71,
+      "guc": 58,
+      "mucadele_gucu": 69,
+      "denge": 64,
+      "esneklik": 72,
+      "ceviklik": 74,
+      "ziplama": 71,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 71,
+      "oyun_gorusu": 59,
+      "karar_alma": 62,
+      "kararlilik": 68,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 61,
+      "liderlik": 65,
+      "caliskanlik": 73,
+      "agresiflik": 60,
+      "cesaret": 65,
+      "onsezi": 68,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 71
+    }
+  }
+}

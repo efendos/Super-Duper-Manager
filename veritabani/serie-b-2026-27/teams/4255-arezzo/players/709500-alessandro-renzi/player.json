@@ -1,0 +1,98 @@
+{
+  "id": 709500,
+  "transfermarkt_id": 709500,
+  "name": "Alessandro Renzi",
+  "slug": "alessandro-renzi",
+  "jersey_number": 6,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "27.01.2004",
+  "birth_date_iso": "2004-01-27",
+  "age": 22,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/709500-alessandro-renzi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/709500-alessandro-renzi/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 65,
+      "uzun_pas": 66,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 62,
+      "dripling": 71,
+      "calim": 67,
+      "sut": 55,
+      "bitiricilik": 55,
+      "ortalar": 68,
+      "kafa_vurusu": 55,
+      "top_kapma": 70,
+      "markaj": 82,
+      "duran_top": 70,
+      "korner": 69,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 70,
+      "dayaniklilik": 73,
+      "guc": 69,
+      "mucadele_gucu": 68,
+      "denge": 70,
+      "esneklik": 67,
+      "ceviklik": 65,
+      "ziplama": 67,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 72,
+      "oyun_gorusu": 59,
+      "karar_alma": 73,
+      "kararlilik": 74,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 64,
+      "liderlik": 60,
+      "caliskanlik": 64,
+      "agresiflik": 62,
+      "cesaret": 60,
+      "onsezi": 63,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 66
+    }
+  }
+}

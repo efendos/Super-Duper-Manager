@@ -1,0 +1,202 @@
+{
+  "id": 12755837,
+  "transfermarkt_id": null,
+  "name": "Jim Allevinah",
+  "slug": "jim-allevinah",
+  "jersey_number": 18,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "27.02.1995",
+  "birth_date_iso": "1995-02-27",
+  "age": 31,
+  "height_cm": 172,
+  "birthplace": "Gabon",
+  "nationality": "Gabon",
+  "nationalities": [
+    "Gabon"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "Kasımpaşa SK",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1310000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p251191.png?padding=0.7",
+  "photo_file": "players/12755837-jim-allevinah/photo.webp",
+  "photo_path": "teams/423-angers-sco/players/12755837-jim-allevinah/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jim_Allevinah",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 51,
+      "ara_pas": 68,
+      "sut": 72,
+      "bitiricilik": 69,
+      "kafa_vurusu": 45,
+      "vole": 68,
+      "dripling": 73,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 74,
+      "calim": 75,
+      "top_kapma": 55,
+      "markaj": 50,
+      "ortalar": 72,
+      "duran_top": 63,
+      "korner": 74,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 84,
+      "patlayici_guc": 82,
+      "dayaniklilik": 66,
+      "guc": 44,
+      "ziplama": 53,
+      "ceviklik": 77,
+      "denge": 81,
+      "reaksiyon": 64,
+      "esneklik": 79,
+      "koordinasyon": 77,
+      "hava_topu_gucu": 48,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 47,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 81
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "oyun_gorusu": 69,
+      "karar_alma": 69,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 69,
+      "agresiflik": 50,
+      "liderlik": 66,
+      "calisma_azmi": 66,
+      "cesaret": 56,
+      "takim_oyunu": 68,
+      "tutarlilik": 69,
+      "saha_okuma": 60,
+      "kararlilik": 64,
+      "bos_alan_bulma": 70,
+      "baski_yonetimi": 69,
+      "caliskanlik": 66,
+      "onsezi": 65
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 69,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 78,
+    "uyum": 72,
+    "baski_direnci": 50,
+    "sadakat": 70,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12755837-jim-allevinah"
+}

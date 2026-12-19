@@ -1,0 +1,98 @@
+{
+  "id": 934761,
+  "transfermarkt_id": 934761,
+  "name": "Jacopo Frosali",
+  "slug": "jacopo-frosali",
+  "jersey_number": 24,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "29.09.2006",
+  "birth_date_iso": "2006-09-29",
+  "age": 20,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/934761-jacopo-frosali/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/934761-jacopo-frosali/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 57,
+      "ara_pas": 63,
+      "uzun_pas": 65,
+      "top_kontrolu": 53,
+      "ilk_dokunus": 60,
+      "dripling": 54,
+      "calim": 49,
+      "sut": 59,
+      "bitiricilik": 55,
+      "ortalar": 58,
+      "kafa_vurusu": 58,
+      "top_kapma": 75,
+      "markaj": 64,
+      "duran_top": 54,
+      "korner": 56,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 59,
+      "dayaniklilik": 57,
+      "guc": 62,
+      "mucadele_gucu": 71,
+      "denge": 63,
+      "esneklik": 64,
+      "ceviklik": 56,
+      "ziplama": 60,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 58,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 70,
+      "oyun_gorusu": 53,
+      "karar_alma": 67,
+      "kararlilik": 67,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 55,
+      "liderlik": 57,
+      "caliskanlik": 66,
+      "agresiflik": 57,
+      "cesaret": 65,
+      "onsezi": 59,
+      "takim_oyunu": 62,
+      "baski_yonetimi": 57
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": 908121,
+  "transfermarkt_id": null,
+  "name": "Moustapha Dabo",
+  "slug": "moustapha-dabo",
+  "jersey_number": 47,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Nantes",
+  "joined": null,
+  "joined_from": "Paris 13 Atletico",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 48,
+      "ara_pas": 64,
+      "sut": 60,
+      "bitiricilik": 63,
+      "kafa_vurusu": 43,
+      "vole": 47,
+      "dripling": 70,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 69,
+      "top_kapma": 34,
+      "markaj": 26,
+      "ortalar": 62,
+      "duran_top": 53,
+      "korner": 60,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 80,
+      "patlayici_guc": 80,
+      "dayaniklilik": 47,
+      "guc": 50,
+      "ziplama": 54,
+      "ceviklik": 68,
+      "denge": 56,
+      "reaksiyon": 54,
+      "esneklik": 62,
+      "koordinasyon": 65,
+      "hava_topu_gucu": 52,
+      "toparlanma": 47,
+      "sprint_dayanikliligi": 47,
+      "mucadele_gucu": 41,
+      "hava_mucadelesi": 54,
+      "vucut_kontrolu": 56
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 63,
+      "karar_alma": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "agresiflik": 32,
+      "liderlik": 55,
+      "calisma_azmi": 47,
+      "cesaret": 67,
+      "takim_oyunu": 64,
+      "tutarlilik": 66,
+      "saha_okuma": 44,
+      "kararlilik": 54,
+      "bos_alan_bulma": 59,
+      "baski_yonetimi": 66,
+      "caliskanlik": 47,
+      "onsezi": 57
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 63 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 60,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 67,
+    "uyum": 56,
+    "baski_direnci": 59,
+    "sadakat": 76,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "908121-moustapha-dabo"
+}

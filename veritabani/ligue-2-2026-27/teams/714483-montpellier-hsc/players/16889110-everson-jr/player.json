@@ -1,0 +1,192 @@
+{
+  "id": 16889110,
+  "transfermarkt_id": null,
+  "name": "Everson Jr",
+  "slug": "everson-jr",
+  "jersey_number": 77,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "07.11.2003",
+  "birth_date_iso": "2003-11-07",
+  "age": 23,
+  "height_cm": 178,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Montpellier HSC",
+  "joined": null,
+  "joined_from": "AC Ajaccio",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 800000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Everson_Jr",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 57,
+      "uzun_pas": 44,
+      "ara_pas": 62,
+      "sut": 59,
+      "bitiricilik": 63,
+      "kafa_vurusu": 44,
+      "vole": 54,
+      "dripling": 62,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 63,
+      "calim": 61,
+      "top_kapma": 38,
+      "markaj": 39,
+      "ortalar": 57,
+      "duran_top": 51,
+      "korner": 51,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 63,
+      "patlayici_guc": 67,
+      "dayaniklilik": 57,
+      "guc": 51,
+      "ziplama": 44,
+      "ceviklik": 61,
+      "denge": 62,
+      "reaksiyon": 62,
+      "esneklik": 61,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 42,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 62,
+      "mucadele_gucu": 50,
+      "hava_mucadelesi": 39,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 47,
+      "oyun_gorusu": 55,
+      "karar_alma": 53,
+      "konsantrasyon": 52,
+      "sogukkanlilik": 56,
+      "agresiflik": 59,
+      "liderlik": 57,
+      "calisma_azmi": 52,
+      "cesaret": 57,
+      "takim_oyunu": 51,
+      "tutarlilik": 52,
+      "saha_okuma": 51,
+      "kararlilik": 48,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 53,
+      "caliskanlik": 53,
+      "onsezi": 52
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 6,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 57,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 57,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 70,
+    "uyum": 63,
+    "baski_direnci": 48,
+    "sadakat": 54,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "16889110-everson-jr"
+}

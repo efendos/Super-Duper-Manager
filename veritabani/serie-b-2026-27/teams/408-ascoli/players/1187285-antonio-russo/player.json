@@ -1,0 +1,98 @@
+{
+  "id": 1187285,
+  "transfermarkt_id": 1187285,
+  "name": "Antonio Russo",
+  "slug": "antonio-russo",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "14.06.2008",
+  "birth_date_iso": "2008-06-14",
+  "age": 18,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 75000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1187285-antonio-russo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/1187285-antonio-russo/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 54,
+      "ara_pas": 60,
+      "uzun_pas": 63,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 68,
+      "dripling": 60,
+      "calim": 58,
+      "sut": 56,
+      "bitiricilik": 46,
+      "ortalar": 44,
+      "kafa_vurusu": 55,
+      "top_kapma": 63,
+      "markaj": 72,
+      "duran_top": 60,
+      "korner": 54,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 58,
+      "dayaniklilik": 60,
+      "guc": 65,
+      "mucadele_gucu": 62,
+      "denge": 67,
+      "esneklik": 55,
+      "ceviklik": 57,
+      "ziplama": 63,
+      "hava_mucadelesi": 57,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 59
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 56,
+      "oyun_gorusu": 51,
+      "karar_alma": 60,
+      "kararlilik": 60,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 57,
+      "liderlik": 49,
+      "caliskanlik": 59,
+      "agresiflik": 65,
+      "cesaret": 59,
+      "onsezi": 68,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 61
+    }
+  }
+}

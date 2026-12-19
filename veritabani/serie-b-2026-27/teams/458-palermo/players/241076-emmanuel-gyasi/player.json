@@ -1,0 +1,98 @@
+{
+  "id": 241076,
+  "transfermarkt_id": 241076,
+  "name": "Emmanuel Gyasi",
+  "slug": "emmanuel-gyasi",
+  "jersey_number": 11,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "11.01.1994",
+  "birth_date_iso": "1994-01-11",
+  "age": 32,
+  "height_cm": 181,
+  "nationality": "Gana",
+  "nationalities": [
+    "Gana"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/241076-emmanuel-gyasi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/241076-emmanuel-gyasi/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 77,
+      "uzun_pas": 74,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "dripling": 72,
+      "calim": 57,
+      "sut": 59,
+      "bitiricilik": 62,
+      "ortalar": 61,
+      "kafa_vurusu": 64,
+      "top_kapma": 58,
+      "markaj": 49,
+      "duran_top": 66,
+      "korner": 72,
+      "penalti": 74
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 74,
+      "dayaniklilik": 76,
+      "guc": 75,
+      "mucadele_gucu": 71,
+      "denge": 78,
+      "esneklik": 66,
+      "ceviklik": 72,
+      "ziplama": 71,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 80,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 74,
+      "oyun_gorusu": 70,
+      "karar_alma": 65,
+      "kararlilik": 76,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 73,
+      "liderlik": 60,
+      "caliskanlik": 69,
+      "agresiflik": 60,
+      "cesaret": 64,
+      "onsezi": 75,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 76
+    }
+  }
+}

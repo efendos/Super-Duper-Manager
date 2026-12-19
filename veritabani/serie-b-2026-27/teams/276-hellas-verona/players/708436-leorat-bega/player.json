@@ -1,0 +1,98 @@
+{
+  "id": 708436,
+  "transfermarkt_id": 708436,
+  "name": "Leorat Bega",
+  "slug": "leorat-bega",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "18.07.2003",
+  "birth_date_iso": "2003-07-18",
+  "age": 23,
+  "height_cm": 194,
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/708436-leorat-bega/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/708436-leorat-bega/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 63,
+      "uzun_pas": 68,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 64,
+      "dripling": 56,
+      "calim": 58,
+      "sut": 52,
+      "bitiricilik": 58,
+      "ortalar": 52,
+      "kafa_vurusu": 56,
+      "top_kapma": 69,
+      "markaj": 79,
+      "duran_top": 59,
+      "korner": 64,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 70,
+      "dayaniklilik": 72,
+      "guc": 64,
+      "mucadele_gucu": 74,
+      "denge": 66,
+      "esneklik": 65,
+      "ceviklik": 62,
+      "ziplama": 65,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 64,
+      "oyun_gorusu": 64,
+      "karar_alma": 62,
+      "kararlilik": 72,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 68,
+      "liderlik": 55,
+      "caliskanlik": 71,
+      "agresiflik": 62,
+      "cesaret": 68,
+      "onsezi": 60,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 63
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 727225,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Dijon",
+  "tm_full_name": "Dijon FCO",
+  "slug": "dijon-fco",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/viin5f1547898121.png",
+  "squad_size": 32,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 12,
+    "bek": 0,
+    "orta_saha": 10,
+    "kanat": 0,
+    "forvet": 7,
+    "kiralik_oyuncu": 0,
+    "yabanci_uyruklu": 10
+  },
+  "ovr_summary": {
+    "average": 64.0,
+    "top_players": [
+      {
+        "name": "Adel Lembezat",
+        "ovr": 69,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Michaël Barreto",
+        "ovr": 68,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Paul Delecroix",
+        "ovr": 68,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Jordan Marié",
+        "ovr": 68,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Quentin Bernard",
+        "ovr": 68,
+        "position": "Stoper"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 64.1,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 15,
+  "loaned_out_players": [],
+  "source_url": "https://fr.wikipedia.org/wiki/Dijon_Football_Côte-d'Or",
+  "player_ids": [
+    7639982,
+    991472,
+    997224,
+    9229064,
+    962150,
+    966743,
+    922263,
+    16744987,
+    994658,
+    963459,
+    936777,
+    920927,
+    969191,
+    7044015,
+    953821,
+    10896430,
+    974679,
+    946153,
+    7679675,
+    958478,
+    923123,
+    955155,
+    16222112,
+    978830,
+    936457,
+    953519,
+    977231,
+    6736157,
+    918408,
+    986856,
+    948260,
+    928233
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "727225-dijon-fco"
+}

@@ -1,0 +1,118 @@
+{
+  "id": 240,
+  "transfermarkt_id": 240,
+  "name": "Brest",
+  "tm_full_name": "Stade Brestois 29",
+  "slug": "stade-brestois-29",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Logo_SB29_2010.svg/60px-Logo_SB29_2010.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 26,
+  "squad_summary": {
+    "kaleci": 4,
+    "stoper": 3,
+    "bek": 4,
+    "orta_saha": 8,
+    "kanat": 4,
+    "forvet": 3,
+    "kiralik_oyuncu": 1,
+    "yabanci_uyruklu": 8
+  },
+  "ovr_summary": {
+    "average": 70.1,
+    "top_players": [
+      {
+        "name": "Ludovic Ajorque",
+        "ovr": 78,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Brendan Chardonnet",
+        "ovr": 77,
+        "position": "Stoper"
+      },
+      {
+        "name": "Hugo Magnetti",
+        "ovr": 77,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Gautier Lloris",
+        "ovr": 76,
+        "position": "Stoper"
+      },
+      {
+        "name": "Bradley Locko",
+        "ovr": 76,
+        "position": "Sol Bek"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 73.4,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Djylian N'Guessan",
+        "ovr": 59,
+        "potential": 73,
+        "growth": 14
+      },
+      {
+        "name": "Noé Poillion",
+        "ovr": 60,
+        "potential": 73,
+        "growth": 13
+      },
+      {
+        "name": "Samba Diop",
+        "ovr": 60,
+        "potential": 73,
+        "growth": 13
+      }
+    ]
+  },
+  "budget_million_eur": 40,
+  "loaned_out_players": [
+    {
+      "name": "Hamidou Makalou",
+      "player_id": 969224,
+      "to_club": "SC Bastia",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Stade_brestois_29",
+  "player_ids": [
+    14982802,
+    999199,
+    939519,
+    959820,
+    14672775,
+    14033570,
+    10894266,
+    974677,
+    16676754,
+    7510658,
+    17424949,
+    15101086,
+    16532898,
+    13633007,
+    12942684,
+    15132253,
+    919111,
+    10156902,
+    16586926,
+    16938368,
+    16812992,
+    13097988,
+    11430860,
+    905811,
+    999987,
+    16864470
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "240-stade-brestois-29"
+}

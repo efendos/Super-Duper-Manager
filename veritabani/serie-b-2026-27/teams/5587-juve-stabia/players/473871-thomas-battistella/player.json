@@ -1,0 +1,98 @@
+{
+  "id": 473871,
+  "transfermarkt_id": 473871,
+  "name": "Thomas Battistella",
+  "slug": "thomas-battistella",
+  "jersey_number": 5,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "29.07.2001",
+  "birth_date_iso": "2001-07-29",
+  "age": 25,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/473871-thomas-battistella/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/473871-thomas-battistella/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 72,
+      "uzun_pas": 73,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 69,
+      "dripling": 56,
+      "calim": 57,
+      "sut": 56,
+      "bitiricilik": 58,
+      "ortalar": 52,
+      "kafa_vurusu": 56,
+      "top_kapma": 57,
+      "markaj": 52,
+      "duran_top": 61,
+      "korner": 63,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 67,
+      "dayaniklilik": 71,
+      "guc": 62,
+      "mucadele_gucu": 62,
+      "denge": 66,
+      "esneklik": 71,
+      "ceviklik": 69,
+      "ziplama": 63,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 77,
+      "oyun_gorusu": 71,
+      "karar_alma": 75,
+      "kararlilik": 77,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 62,
+      "liderlik": 66,
+      "caliskanlik": 78,
+      "agresiflik": 57,
+      "cesaret": 61,
+      "onsezi": 63,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 64
+    }
+  }
+}

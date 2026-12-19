@@ -1,0 +1,186 @@
+{
+  "id": 6459507,
+  "transfermarkt_id": null,
+  "name": "Adrián Ortolá",
+  "slug": "adrian-ortola",
+  "jersey_number": 16,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "20.08.1993",
+  "birth_date_iso": "1993-08-20",
+  "age": 33,
+  "height_cm": 182,
+  "birthplace": "İspanya",
+  "nationality": "İspanya",
+  "nationalities": [
+    "İspanya"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "EA Guingamp",
+  "joined": null,
+  "joined_from": "USL Dunkerque",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1090000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p204966.png?padding=0.7",
+  "photo_file": "players/6459507-adrian-ortola/photo.webp",
+  "photo_path": "teams/721361-ea-guingamp/players/6459507-adrian-ortola/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Adrián_Ortolá",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 68,
+      "uzun_degaj": 73,
+      "oyun_kurma": 73,
+      "top_tutma": 70,
+      "kurtaris": 70,
+      "yumruklama": 70,
+      "refleks_kurtaris": 70,
+      "cizgi_kurtarisi": 71,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 67,
+      "top_kapma": 71,
+      "markaj": 73,
+      "ortalar_hakimiyeti": 67,
+      "duran_top_kurtarma": 68,
+      "degaj_isabeti": 73,
+      "penalti_kurtarma": 70
+    },
+    "fiziksel": {
+      "hiz": 41,
+      "hizlanma": 40,
+      "patlayici_guc": 63,
+      "dayaniklilik": 60,
+      "guc": 61,
+      "ziplama": 64,
+      "ceviklik": 60,
+      "denge": 60,
+      "reaksiyon": 66,
+      "esneklik": 64,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 62,
+      "toparlanma": 58,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 61
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 69,
+      "karar_alma": 70,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 70,
+      "agresiflik": 52,
+      "liderlik": 70,
+      "calisma_azmi": 67,
+      "cesaret": 55,
+      "defans_orgutleme": 67,
+      "tutarlilik": 70,
+      "saha_okuma": 72,
+      "kararlilik": 67,
+      "cikis_zamanlamasi": 67,
+      "baski_yonetimi": 68,
+      "caliskanlik": 68,
+      "onsezi": 72
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 68,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 67,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 58,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 75,
+    "uyum": 72,
+    "baski_direnci": 54,
+    "sadakat": 60,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "6459507-adrian-ortola"
+}

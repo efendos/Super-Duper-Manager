@@ -1,0 +1,98 @@
+{
+  "id": 1396610,
+  "transfermarkt_id": 1396610,
+  "name": "Alessio Sorace",
+  "slug": "alessio-sorace",
+  "jersey_number": 99,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "02.02.2008",
+  "birth_date_iso": "2008-02-02",
+  "age": 18,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 75000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1396610-alessio-sorace/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/1396610-alessio-sorace/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 55,
+      "uzun_pas": 63,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 62,
+      "dripling": 67,
+      "calim": 61,
+      "sut": 64,
+      "bitiricilik": 69,
+      "ortalar": 69,
+      "kafa_vurusu": 58,
+      "top_kapma": 41,
+      "markaj": 42,
+      "duran_top": 56,
+      "korner": 62,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 65,
+      "dayaniklilik": 66,
+      "guc": 51,
+      "mucadele_gucu": 60,
+      "denge": 63,
+      "esneklik": 55,
+      "ceviklik": 68,
+      "ziplama": 52,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 61,
+      "patlayici_guc": 58,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 57
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "saha_okuma": 62,
+      "oyun_gorusu": 63,
+      "karar_alma": 61,
+      "kararlilik": 60,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 57,
+      "liderlik": 49,
+      "caliskanlik": 67,
+      "agresiflik": 49,
+      "cesaret": 59,
+      "onsezi": 55,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 68
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": 1190022,
+  "transfermarkt_id": 1190022,
+  "name": "Rocco Dente",
+  "slug": "rocco-dente",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "04.07.2008",
+  "birth_date_iso": "2008-07-04",
+  "age": 18,
+  "height_cm": 191,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 25000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/1190022-rocco-dente/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/1190022-rocco-dente/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 76,
+      "top_tutma": 67,
+      "refleks_kurtaris": 71,
+      "cizgi_kurtarisi": 74,
+      "ortalar_hakimiyeti": 76,
+      "pas": 64,
+      "top_kontrolu": 51,
+      "uzun_pas": 73
+    },
+    "fiziksel": {
+      "hiz": 47,
+      "dayaniklilik": 67,
+      "guc": 73,
+      "mucadele_gucu": 75,
+      "esneklik": 76,
+      "ceviklik": 69,
+      "ziplama": 68,
+      "hava_topu_gucu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "konsantrasyon": 69,
+      "karar_alma": 68,
+      "sogukkanlilik": 78,
+      "liderlik": 59,
+      "cesaret": 62
+    }
+  }
+}

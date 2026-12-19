@@ -1,0 +1,201 @@
+{
+  "id": 954880,
+  "transfermarkt_id": null,
+  "name": "Simon Ngapandouetnbu",
+  "slug": "simon-ngapandouetnbu",
+  "jersey_number": 31,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "12.04.2003",
+  "birth_date_iso": "2003-04-12",
+  "age": 23,
+  "height_cm": null,
+  "birthplace": "Kamerun",
+  "nationality": "Kamerun",
+  "nationalities": [
+    "Kamerun"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Montpellier HSC",
+  "joined": null,
+  "joined_from": "Ol. Marseille",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p255151.png?padding=0.7",
+  "photo_file": "players/954880-simon-ngapandouetnbu/photo.webp",
+  "photo_path": "teams/714483-montpellier-hsc/players/954880-simon-ngapandouetnbu/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 65,
+      "uzun_degaj": 69,
+      "oyun_kurma": 69,
+      "top_tutma": 71,
+      "kurtaris": 74,
+      "yumruklama": 71,
+      "refleks_kurtaris": 74,
+      "cizgi_kurtarisi": 74,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 63,
+      "top_kapma": 74,
+      "markaj": 69,
+      "ortalar_hakimiyeti": 72,
+      "duran_top_kurtarma": 73,
+      "degaj_isabeti": 69,
+      "penalti_kurtarma": 74
+    },
+    "fiziksel": {
+      "hiz": 40,
+      "hizlanma": 39,
+      "patlayici_guc": 70,
+      "dayaniklilik": 71,
+      "guc": 68,
+      "ziplama": 71,
+      "ceviklik": 67,
+      "denge": 68,
+      "reaksiyon": 73,
+      "esneklik": 71,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 68,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 70,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 68
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 66,
+      "karar_alma": 68,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 66,
+      "agresiflik": 49,
+      "liderlik": 62,
+      "calisma_azmi": 65,
+      "cesaret": 57,
+      "defans_orgutleme": 72,
+      "tutarlilik": 67,
+      "saha_okuma": 69,
+      "kararlilik": 70,
+      "cikis_zamanlamasi": 72,
+      "baski_yonetimi": 64,
+      "caliskanlik": 64,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Ayak Oyunu",
+        "ea_playstyle": "Footwork",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kedi Refleksi",
+        "ea_playstyle": "Deflector",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 70,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 70,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 58,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 72,
+    "baski_direnci": 65,
+    "sadakat": 40,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "954880-simon-ngapandouetnbu"
+}

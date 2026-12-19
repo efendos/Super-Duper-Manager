@@ -1,0 +1,177 @@
+{
+  "id": 990227,
+  "transfermarkt_id": null,
+  "name": "Lucas Margueron",
+  "slug": "lucas-margueron",
+  "jersey_number": 16,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "12.02.2001",
+  "birth_date_iso": "2001-02-12",
+  "age": 25,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Rodez AF",
+  "joined": null,
+  "joined_from": "RFC Seraing",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 59,
+      "uzun_degaj": 65,
+      "oyun_kurma": 65,
+      "top_tutma": 64,
+      "kurtaris": 67,
+      "yumruklama": 64,
+      "refleks_kurtaris": 67,
+      "cizgi_kurtarisi": 66,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 58,
+      "top_kapma": 66,
+      "markaj": 64,
+      "ortalar_hakimiyeti": 63,
+      "duran_top_kurtarma": 65,
+      "degaj_isabeti": 65,
+      "penalti_kurtarma": 67
+    },
+    "fiziksel": {
+      "hiz": 38,
+      "hizlanma": 37,
+      "patlayici_guc": 62,
+      "dayaniklilik": 62,
+      "guc": 62,
+      "ziplama": 63,
+      "ceviklik": 61,
+      "denge": 61,
+      "reaksiyon": 64,
+      "esneklik": 63,
+      "koordinasyon": 62,
+      "hava_topu_gucu": 62,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 63,
+      "mucadele_gucu": 60,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 62
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 62,
+      "karar_alma": 64,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 63,
+      "agresiflik": 53,
+      "liderlik": 62,
+      "calisma_azmi": 60,
+      "cesaret": 53,
+      "defans_orgutleme": 63,
+      "tutarlilik": 61,
+      "saha_okuma": 64,
+      "kararlilik": 60,
+      "cikis_zamanlamasi": 63,
+      "baski_yonetimi": 59,
+      "caliskanlik": 60,
+      "onsezi": 63
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 61 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 64,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 62,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 62,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 60,
+    "uyum": 67,
+    "baski_direnci": 80,
+    "sadakat": 61,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "990227-lucas-margueron"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 650989,
+  "transfermarkt_id": 650989,
+  "name": "Simone Scaglia",
+  "slug": "simone-scaglia",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "12.07.2004",
+  "birth_date_iso": "2004-07-12",
+  "age": 22,
+  "height_cm": 196,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/650989-simone-scaglia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/650989-simone-scaglia/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 75,
+      "top_tutma": 71,
+      "refleks_kurtaris": 73,
+      "cizgi_kurtarisi": 70,
+      "ortalar_hakimiyeti": 82,
+      "pas": 65,
+      "top_kontrolu": 68,
+      "uzun_pas": 78
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "dayaniklilik": 75,
+      "guc": 81,
+      "mucadele_gucu": 74,
+      "esneklik": 72,
+      "ceviklik": 72,
+      "ziplama": 84,
+      "hava_topu_gucu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "konsantrasyon": 83,
+      "karar_alma": 69,
+      "sogukkanlilik": 69,
+      "liderlik": 62,
+      "cesaret": 64
+    }
+  }
+}

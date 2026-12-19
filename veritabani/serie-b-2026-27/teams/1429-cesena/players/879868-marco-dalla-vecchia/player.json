@@ -1,0 +1,100 @@
+{
+  "id": 879868,
+  "transfermarkt_id": 879868,
+  "name": "Marco Dalla Vecchia",
+  "slug": "marco-dalla-vecchia",
+  "jersey_number": 27,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "13.02.2005",
+  "birth_date_iso": "2005-02-13",
+  "age": 21,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Torino FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/879868-marco-dalla-vecchia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/879868-marco-dalla-vecchia/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 65,
+      "uzun_pas": 71,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 61,
+      "dripling": 64,
+      "calim": 53,
+      "sut": 55,
+      "bitiricilik": 58,
+      "ortalar": 51,
+      "kafa_vurusu": 57,
+      "top_kapma": 52,
+      "markaj": 58,
+      "duran_top": 57,
+      "korner": 58,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 74,
+      "dayaniklilik": 64,
+      "guc": 69,
+      "mucadele_gucu": 61,
+      "denge": 70,
+      "esneklik": 69,
+      "ceviklik": 63,
+      "ziplama": 63,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 75,
+      "oyun_gorusu": 72,
+      "karar_alma": 75,
+      "kararlilik": 65,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 73,
+      "liderlik": 63,
+      "caliskanlik": 67,
+      "agresiflik": 65,
+      "cesaret": 59,
+      "onsezi": 63,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 65
+    }
+  }
+}

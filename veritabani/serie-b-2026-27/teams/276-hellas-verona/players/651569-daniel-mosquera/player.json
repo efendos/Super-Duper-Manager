@@ -1,0 +1,98 @@
+{
+  "id": 651569,
+  "transfermarkt_id": 651569,
+  "name": "Daniel Mosquera",
+  "slug": "daniel-mosquera",
+  "jersey_number": 25,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "20.10.1999",
+  "birth_date_iso": "1999-10-20",
+  "age": 27,
+  "height_cm": 180,
+  "nationality": "Kolombiya",
+  "nationalities": [
+    "Kolombiya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/651569-daniel-mosquera/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/651569-daniel-mosquera/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 64,
+      "uzun_pas": 77,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 78,
+      "dripling": 78,
+      "calim": 65,
+      "sut": 74,
+      "bitiricilik": 82,
+      "ortalar": 58,
+      "kafa_vurusu": 75,
+      "top_kapma": 66,
+      "markaj": 63,
+      "duran_top": 69,
+      "korner": 68,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 72,
+      "dayaniklilik": 82,
+      "guc": 82,
+      "mucadele_gucu": 73,
+      "denge": 80,
+      "esneklik": 75,
+      "ceviklik": 70,
+      "ziplama": 74,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 77,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 74,
+      "oyun_gorusu": 75,
+      "karar_alma": 74,
+      "kararlilik": 69,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 75,
+      "liderlik": 66,
+      "caliskanlik": 81,
+      "agresiflik": 69,
+      "cesaret": 70,
+      "onsezi": 73,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 71
+    }
+  }
+}

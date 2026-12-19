@@ -1,0 +1,76 @@
+{
+  "id": 1193344,
+  "transfermarkt_id": 1193344,
+  "name": "Andrea Maran",
+  "slug": "andrea-maran",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "12.08.2008",
+  "birth_date_iso": "2008-08-12",
+  "age": 18,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/1193344-andrea-maran/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/1193344-andrea-maran/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 70,
+      "top_tutma": 71,
+      "refleks_kurtaris": 72,
+      "cizgi_kurtarisi": 71,
+      "ortalar_hakimiyeti": 66,
+      "pas": 60,
+      "top_kontrolu": 48,
+      "uzun_pas": 69
+    },
+    "fiziksel": {
+      "hiz": 49,
+      "dayaniklilik": 69,
+      "guc": 72,
+      "mucadele_gucu": 69,
+      "esneklik": 65,
+      "ceviklik": 74,
+      "ziplama": 77,
+      "hava_topu_gucu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "konsantrasyon": 73,
+      "karar_alma": 73,
+      "sogukkanlilik": 76,
+      "liderlik": 56,
+      "cesaret": 59
+    }
+  }
+}

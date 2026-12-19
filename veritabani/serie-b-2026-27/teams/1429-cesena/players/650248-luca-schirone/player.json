@@ -1,0 +1,100 @@
+{
+  "id": 650248,
+  "transfermarkt_id": 650248,
+  "name": "Luca Schirone",
+  "slug": "luca-schirone",
+  "jersey_number": 5,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "24.02.2003",
+  "birth_date_iso": "2003-02-24",
+  "age": 23,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Pineto Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/650248-luca-schirone/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/650248-luca-schirone/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 67,
+      "uzun_pas": 67,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 73,
+      "dripling": 55,
+      "calim": 52,
+      "sut": 56,
+      "bitiricilik": 56,
+      "ortalar": 50,
+      "kafa_vurusu": 55,
+      "top_kapma": 54,
+      "markaj": 53,
+      "duran_top": 62,
+      "korner": 67,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 70,
+      "dayaniklilik": 62,
+      "guc": 59,
+      "mucadele_gucu": 58,
+      "denge": 61,
+      "esneklik": 72,
+      "ceviklik": 61,
+      "ziplama": 56,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "saha_okuma": 70,
+      "oyun_gorusu": 70,
+      "karar_alma": 64,
+      "kararlilik": 72,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 73,
+      "liderlik": 58,
+      "caliskanlik": 72,
+      "agresiflik": 64,
+      "cesaret": 60,
+      "onsezi": 68,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 68
+    }
+  }
+}

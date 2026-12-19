@@ -1,0 +1,98 @@
+{
+  "id": 1337321,
+  "transfermarkt_id": 1337321,
+  "name": "Salvatore Cerbone",
+  "slug": "salvatore-cerbone",
+  "jersey_number": 35,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "22.10.2007",
+  "birth_date_iso": "2007-10-22",
+  "age": 19,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 1700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/1337321-salvatore-cerbone/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/1337321-salvatore-cerbone/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 61,
+      "uzun_pas": 63,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 69,
+      "dripling": 68,
+      "calim": 73,
+      "sut": 70,
+      "bitiricilik": 72,
+      "ortalar": 76,
+      "kafa_vurusu": 56,
+      "top_kapma": 50,
+      "markaj": 46,
+      "duran_top": 64,
+      "korner": 59,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 77,
+      "dayaniklilik": 71,
+      "guc": 58,
+      "mucadele_gucu": 60,
+      "denge": 61,
+      "esneklik": 65,
+      "ceviklik": 69,
+      "ziplama": 56,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 60
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 64,
+      "oyun_gorusu": 65,
+      "karar_alma": 68,
+      "kararlilik": 69,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "liderlik": 55,
+      "caliskanlik": 61,
+      "agresiflik": 64,
+      "cesaret": 72,
+      "onsezi": 59,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 60
+    }
+  }
+}

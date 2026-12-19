@@ -1,0 +1,100 @@
+{
+  "id": 801075,
+  "transfermarkt_id": 801075,
+  "name": "Andrej Pogacar",
+  "slug": "andrej-pogacar",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "20.08.2002",
+  "birth_date_iso": "2002-08-20",
+  "age": 24,
+  "height_cm": 172,
+  "nationality": "Slovenya",
+  "nationalities": [
+    "Slovenya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "NK Radomlje",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/801075-andrej-pogacar/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/801075-andrej-pogacar/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 75,
+      "uzun_pas": 74,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 71,
+      "dripling": 78,
+      "calim": 61,
+      "sut": 79,
+      "bitiricilik": 71,
+      "ortalar": 58,
+      "kafa_vurusu": 67,
+      "top_kapma": 58,
+      "markaj": 56,
+      "duran_top": 66,
+      "korner": 64,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 69,
+      "dayaniklilik": 66,
+      "guc": 60,
+      "mucadele_gucu": 59,
+      "denge": 72,
+      "esneklik": 65,
+      "ceviklik": 61,
+      "ziplama": 69,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 76,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 68,
+      "oyun_gorusu": 73,
+      "karar_alma": 62,
+      "kararlilik": 70,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 64,
+      "liderlik": 67,
+      "caliskanlik": 67,
+      "agresiflik": 67,
+      "cesaret": 64,
+      "onsezi": 68,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 75
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": 219,
+  "transfermarkt_id": 219,
+  "name": "Toulouse",
+  "tm_full_name": "Toulouse FC",
+  "slug": "toulouse-fc",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/5/58/Toulouse_FC_logo_2021.svg/60px-Toulouse_FC_logo_2021.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 32,
+  "squad_summary": {
+    "kaleci": 4,
+    "stoper": 8,
+    "bek": 3,
+    "orta_saha": 9,
+    "kanat": 4,
+    "forvet": 4,
+    "kiralik_oyuncu": 5,
+    "yabanci_uyruklu": 21
+  },
+  "ovr_summary": {
+    "average": 69.1,
+    "top_players": [
+      {
+        "name": "Guillaume Restes",
+        "ovr": 79,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Rasmus Nicolaisen",
+        "ovr": 77,
+        "position": "Stoper"
+      },
+      {
+        "name": "Aron Dønnum",
+        "ovr": 77,
+        "position": "Sol Kanat"
+      },
+      {
+        "name": "Cristian Cásseres Jr.",
+        "ovr": 77,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Mark McKenzie",
+        "ovr": 76,
+        "position": "Stoper"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 70.8,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Mathis Amougou",
+        "ovr": 64,
+        "potential": 78,
+        "growth": 14
+      },
+      {
+        "name": "Aymen Amaaouch",
+        "ovr": 55,
+        "potential": 68,
+        "growth": 13
+      },
+      {
+        "name": "Théo Collin",
+        "ovr": 62,
+        "potential": 74,
+        "growth": 12
+      }
+    ]
+  },
+  "budget_million_eur": 75,
+  "loaned_out_players": [
+    {
+      "name": "Charlie Cresswell",
+      "player_id": 15045295,
+      "to_club": "Stade Rennais FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Ylies Aradj",
+      "player_id": 993671,
+      "to_club": "SC Aubagne Air-Bel",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Mathis Saka",
+      "player_id": 944960,
+      "to_club": "Rodez AF",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Mário Sauer",
+      "player_id": 997647,
+      "to_club": "1. FC Kaiserslautern",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Enzo Faty",
+      "player_id": 911142,
+      "to_club": "Royal Francs-Borains",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Toulouse_Football_Club",
+  "player_ids": [
+    921439,
+    15864969,
+    939368,
+    15674056,
+    13230975,
+    13021865,
+    17427222,
+    17623795,
+    15679052,
+    16775051,
+    902442,
+    986662,
+    968813,
+    965975,
+    17156319,
+    16734624,
+    15663358,
+    13917599,
+    16005162,
+    14664332,
+    11538049,
+    966338,
+    957985,
+    16988271,
+    16832671,
+    17755137,
+    16241466,
+    13271087,
+    15147918,
+    16864449,
+    919601,
+    960237
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "219-toulouse-fc"
+}

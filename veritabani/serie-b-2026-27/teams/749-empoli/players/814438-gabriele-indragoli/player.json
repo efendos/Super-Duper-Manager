@@ -1,0 +1,98 @@
+{
+  "id": 814438,
+  "transfermarkt_id": 814438,
+  "name": "Gabriele Indragoli",
+  "slug": "gabriele-indragoli",
+  "jersey_number": 28,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "20.02.2004",
+  "birth_date_iso": "2004-02-20",
+  "age": 22,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/814438-gabriele-indragoli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/814438-gabriele-indragoli/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 64,
+      "uzun_pas": 60,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 58,
+      "dripling": 54,
+      "calim": 61,
+      "sut": 50,
+      "bitiricilik": 50,
+      "ortalar": 50,
+      "kafa_vurusu": 76,
+      "top_kapma": 75,
+      "markaj": 75,
+      "duran_top": 59,
+      "korner": 61,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 59,
+      "dayaniklilik": 67,
+      "guc": 63,
+      "mucadele_gucu": 73,
+      "denge": 71,
+      "esneklik": 70,
+      "ceviklik": 65,
+      "ziplama": 70,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 66,
+      "oyun_gorusu": 61,
+      "karar_alma": 59,
+      "kararlilik": 67,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 59,
+      "liderlik": 61,
+      "caliskanlik": 65,
+      "agresiflik": 72,
+      "cesaret": 67,
+      "onsezi": 73,
+      "takim_oyunu": 62,
+      "baski_yonetimi": 67
+    }
+  }
+}

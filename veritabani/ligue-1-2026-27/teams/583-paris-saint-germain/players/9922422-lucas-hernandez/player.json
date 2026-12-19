@@ -1,0 +1,204 @@
+{
+  "id": 9922422,
+  "transfermarkt_id": null,
+  "name": "Lucas Hernandez",
+  "slug": "lucas-hernandez",
+  "jersey_number": 21,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "14.02.1996",
+  "birth_date_iso": "1996-02-14",
+  "age": 30,
+  "height_cm": 184,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Paris Saint-Germain FC",
+  "joined": null,
+  "joined_from": "Bayern Munich",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 15560000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p220814.png?padding=0.7",
+  "photo_file": "players/9922422-lucas-hernandez/photo.webp",
+  "photo_path": "teams/583-paris-saint-germain/players/9922422-lucas-hernandez/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Lucas_Hernandez",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 82,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 79,
+      "uzun_pas": 67,
+      "ara_pas": 75,
+      "sut": 58,
+      "bitiricilik": 50,
+      "kafa_vurusu": 81,
+      "vole": 47,
+      "dripling": 66,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 78,
+      "calim": 68,
+      "top_kapma": 85,
+      "markaj": 84,
+      "ortalar": 79,
+      "duran_top": 40,
+      "korner": 71,
+      "penalti": 44
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 69,
+      "patlayici_guc": 72,
+      "dayaniklilik": 69,
+      "guc": 74,
+      "ziplama": 83,
+      "ceviklik": 70,
+      "denge": 70,
+      "reaksiyon": 82,
+      "esneklik": 70,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 79,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 82,
+      "hava_mucadelesi": 83,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "oyun_gorusu": 70,
+      "karar_alma": 78,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 78,
+      "agresiflik": 90,
+      "liderlik": 61,
+      "calisma_azmi": 69,
+      "cesaret": 65,
+      "takim_oyunu": 75,
+      "tutarlilik": 78,
+      "saha_okuma": 77,
+      "kararlilik": 82,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 78,
+      "caliskanlik": 69,
+      "onsezi": 75
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 81 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 82,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kayan Müdahale",
+        "ea_playstyle": "Slide Tackle",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaba Kuvvet",
+        "ea_playstyle": "Bruiser",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 79,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 76,
+    "uyum": 71,
+    "baski_direnci": 67,
+    "sadakat": 79,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "9922422-lucas-hernandez"
+}

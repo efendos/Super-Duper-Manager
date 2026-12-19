@@ -1,0 +1,100 @@
+{
+  "id": 1188613,
+  "transfermarkt_id": 1188613,
+  "name": "Romeo Sandrucci",
+  "slug": "romeo-sandrucci",
+  "jersey_number": 30,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "22.08.2007",
+  "birth_date_iso": "2007-08-22",
+  "age": 19,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Torino FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/1188613-romeo-sandrucci/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/1188613-romeo-sandrucci/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 64,
+      "uzun_pas": 56,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 58,
+      "dripling": 69,
+      "calim": 73,
+      "sut": 73,
+      "bitiricilik": 67,
+      "ortalar": 69,
+      "kafa_vurusu": 63,
+      "top_kapma": 49,
+      "markaj": 52,
+      "duran_top": 55,
+      "korner": 53,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 72,
+      "dayaniklilik": 60,
+      "guc": 61,
+      "mucadele_gucu": 60,
+      "denge": 59,
+      "esneklik": 64,
+      "ceviklik": 65,
+      "ziplama": 65,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 64,
+      "oyun_gorusu": 55,
+      "karar_alma": 60,
+      "kararlilik": 61,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 69,
+      "liderlik": 61,
+      "caliskanlik": 63,
+      "agresiflik": 61,
+      "cesaret": 60,
+      "onsezi": 62,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 71
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": 16686314,
+  "transfermarkt_id": null,
+  "name": "Maxime Hautbois",
+  "slug": "maxime-hautbois",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "03.01.1991",
+  "birth_date_iso": "1991-01-03",
+  "age": 35,
+  "height_cm": 181,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Lavallois",
+  "joined": null,
+  "joined_from": "Lyon-La Duchère",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p199705.png?padding=0.7",
+  "photo_file": "players/16686314-maxime-hautbois/photo.webp",
+  "photo_path": "teams/798314-stade-lavallois/players/16686314-maxime-hautbois/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Maxime_Hautbois",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 62,
+      "uzun_degaj": 64,
+      "oyun_kurma": 64,
+      "top_tutma": 67,
+      "kurtaris": 64,
+      "yumruklama": 67,
+      "refleks_kurtaris": 66,
+      "cizgi_kurtarisi": 63,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 62,
+      "top_kapma": 63,
+      "markaj": 68,
+      "ortalar_hakimiyeti": 64,
+      "duran_top_kurtarma": 65,
+      "degaj_isabeti": 64,
+      "penalti_kurtarma": 64
+    },
+    "fiziksel": {
+      "hiz": 38,
+      "hizlanma": 39,
+      "patlayici_guc": 57,
+      "dayaniklilik": 54,
+      "guc": 56,
+      "ziplama": 59,
+      "ceviklik": 56,
+      "denge": 54,
+      "reaksiyon": 59,
+      "esneklik": 58,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 56,
+      "toparlanma": 53,
+      "sprint_dayanikliligi": 56,
+      "mucadele_gucu": 54,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 56
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 63,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 66,
+      "agresiflik": 48,
+      "liderlik": 76,
+      "calisma_azmi": 62,
+      "cesaret": 56,
+      "defans_orgutleme": 64,
+      "tutarlilik": 65,
+      "saha_okuma": 67,
+      "kararlilik": 65,
+      "cikis_zamanlamasi": 64,
+      "baski_yonetimi": 62,
+      "caliskanlik": 64,
+      "onsezi": 67
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 63 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 62,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 61,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 54,
+    "baski_direnci": 67,
+    "sadakat": 80,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16686314-maxime-hautbois"
+}

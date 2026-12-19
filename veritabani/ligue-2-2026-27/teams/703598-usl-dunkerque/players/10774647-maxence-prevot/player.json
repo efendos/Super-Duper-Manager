@@ -1,0 +1,195 @@
+{
+  "id": 10774647,
+  "transfermarkt_id": null,
+  "name": "Maxence Prévot",
+  "slug": "maxence-prevot",
+  "jersey_number": 16,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": 187,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "USL Dunkerque",
+  "joined": null,
+  "joined_from": "OH Louvain",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 690000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p231841.png?padding=0.7",
+  "photo_file": "players/10774647-maxence-prevot/photo.webp",
+  "photo_path": "teams/703598-usl-dunkerque/players/10774647-maxence-prevot/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Maxence_Prévot",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 64,
+      "uzun_degaj": 68,
+      "oyun_kurma": 68,
+      "top_tutma": 69,
+      "kurtaris": 66,
+      "yumruklama": 69,
+      "refleks_kurtaris": 65,
+      "cizgi_kurtarisi": 66,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "top_kapma": 66,
+      "markaj": 69,
+      "ortalar_hakimiyeti": 69,
+      "duran_top_kurtarma": 67,
+      "degaj_isabeti": 68,
+      "penalti_kurtarma": 66
+    },
+    "fiziksel": {
+      "hiz": 37,
+      "hizlanma": 38,
+      "patlayici_guc": 67,
+      "dayaniklilik": 66,
+      "guc": 65,
+      "ziplama": 68,
+      "ceviklik": 65,
+      "denge": 64,
+      "reaksiyon": 67,
+      "esneklik": 68,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 66,
+      "toparlanma": 63,
+      "sprint_dayanikliligi": 65,
+      "mucadele_gucu": 64,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "oyun_gorusu": 65,
+      "karar_alma": 68,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 53,
+      "liderlik": 58,
+      "calisma_azmi": 65,
+      "cesaret": 59,
+      "defans_orgutleme": 69,
+      "tutarlilik": 66,
+      "saha_okuma": 67,
+      "kararlilik": 66,
+      "cikis_zamanlamasi": 69,
+      "baski_yonetimi": 63,
+      "caliskanlik": 64,
+      "onsezi": 67
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Gelen Top Ustası",
+        "ea_playstyle": "Cross Claimer",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 65,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 64,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 56,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 66,
+    "uyum": 72,
+    "baski_direnci": 56,
+    "sadakat": 80,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10774647-maxence-prevot"
+}

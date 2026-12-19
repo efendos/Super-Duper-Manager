@@ -1,0 +1,98 @@
+{
+  "id": 195057,
+  "transfermarkt_id": 195057,
+  "name": "Raffaele Celia",
+  "slug": "raffaele-celia",
+  "jersey_number": 13,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "04.03.1999",
+  "birth_date_iso": "1999-03-04",
+  "age": 27,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/195057-raffaele-celia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/195057-raffaele-celia/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 65,
+      "uzun_pas": 62,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 69,
+      "dripling": 76,
+      "calim": 72,
+      "sut": 57,
+      "bitiricilik": 49,
+      "ortalar": 69,
+      "kafa_vurusu": 56,
+      "top_kapma": 77,
+      "markaj": 77,
+      "duran_top": 60,
+      "korner": 62,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 77,
+      "dayaniklilik": 70,
+      "guc": 60,
+      "mucadele_gucu": 70,
+      "denge": 64,
+      "esneklik": 59,
+      "ceviklik": 69,
+      "ziplama": 63,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 62,
+      "oyun_gorusu": 68,
+      "karar_alma": 68,
+      "kararlilik": 73,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 69,
+      "liderlik": 63,
+      "caliskanlik": 65,
+      "agresiflik": 73,
+      "cesaret": 69,
+      "onsezi": 64,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 61
+    }
+  }
+}

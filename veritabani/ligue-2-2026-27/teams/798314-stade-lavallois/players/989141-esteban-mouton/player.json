@@ -1,0 +1,192 @@
+{
+  "id": 989141,
+  "transfermarkt_id": null,
+  "name": "Esteban Mouton",
+  "slug": "esteban-mouton",
+  "jersey_number": 23,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "10.09.2003",
+  "birth_date_iso": "2003-09-10",
+  "age": 23,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade Lavallois",
+  "joined": null,
+  "joined_from": "US Orléans",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 63,
+      "uzun_pas": 58,
+      "ara_pas": 49,
+      "sut": 29,
+      "bitiricilik": 33,
+      "kafa_vurusu": 55,
+      "vole": 27,
+      "dripling": 55,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 59,
+      "calim": 55,
+      "top_kapma": 61,
+      "markaj": 61,
+      "ortalar": 68,
+      "duran_top": 34,
+      "korner": 56,
+      "penalti": 45
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 71,
+      "patlayici_guc": 65,
+      "dayaniklilik": 66,
+      "guc": 60,
+      "ziplama": 62,
+      "ceviklik": 54,
+      "denge": 62,
+      "reaksiyon": 57,
+      "esneklik": 58,
+      "koordinasyon": 57,
+      "hava_topu_gucu": 61,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 62
+    },
+    "mental": {
+      "pozisyon_alma": 48,
+      "oyun_gorusu": 34,
+      "karar_alma": 45,
+      "konsantrasyon": 45,
+      "sogukkanlilik": 45,
+      "agresiflik": 59,
+      "liderlik": 58,
+      "calisma_azmi": 66,
+      "cesaret": 66,
+      "takim_oyunu": 49,
+      "tutarlilik": 45,
+      "saha_okuma": 47,
+      "kararlilik": 57,
+      "bos_alan_bulma": 40,
+      "baski_yonetimi": 45,
+      "caliskanlik": 66,
+      "onsezi": 53
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 61 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 64,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 53,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 52,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 50,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 52,
+    "baski_direnci": 56,
+    "sadakat": 50,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "989141-esteban-mouton"
+}

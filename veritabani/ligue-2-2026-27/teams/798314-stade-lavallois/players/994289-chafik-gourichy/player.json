@@ -1,0 +1,193 @@
+{
+  "id": 994289,
+  "transfermarkt_id": null,
+  "name": "Chafik Gourichy",
+  "slug": "chafik-gourichy",
+  "jersey_number": 7,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "05.10.2000",
+  "birth_date_iso": "2000-10-05",
+  "age": 26,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Stade Lavallois",
+  "joined": null,
+  "joined_from": "ADO La Haye",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 100000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p72982.png?padding=0.7",
+  "photo_file": "players/994289-chafik-gourichy/photo.webp",
+  "photo_path": "teams/798314-stade-lavallois/players/994289-chafik-gourichy/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 60,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 55,
+      "uzun_pas": 48,
+      "ara_pas": 53,
+      "sut": 55,
+      "bitiricilik": 54,
+      "kafa_vurusu": 50,
+      "vole": 47,
+      "dripling": 68,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 75,
+      "top_kapma": 46,
+      "markaj": 39,
+      "ortalar": 57,
+      "duran_top": 52,
+      "korner": 57,
+      "penalti": 51
+    },
+    "fiziksel": {
+      "hiz": 87,
+      "hizlanma": 86,
+      "patlayici_guc": 87,
+      "dayaniklilik": 49,
+      "guc": 37,
+      "ziplama": 53,
+      "ceviklik": 81,
+      "denge": 77,
+      "reaksiyon": 53,
+      "esneklik": 79,
+      "koordinasyon": 75,
+      "hava_topu_gucu": 45,
+      "toparlanma": 49,
+      "sprint_dayanikliligi": 49,
+      "mucadele_gucu": 43,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 44,
+      "oyun_gorusu": 52,
+      "karar_alma": 46,
+      "konsantrasyon": 46,
+      "sogukkanlilik": 46,
+      "agresiflik": 48,
+      "liderlik": 59,
+      "calisma_azmi": 49,
+      "cesaret": 60,
+      "takim_oyunu": 53,
+      "tutarlilik": 46,
+      "saha_okuma": 45,
+      "kararlilik": 53,
+      "bos_alan_bulma": 55,
+      "baski_yonetimi": 46,
+      "caliskanlik": 49,
+      "onsezi": 49
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 57 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 60,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 53,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 52,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 50,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 59,
+    "uyum": 62,
+    "baski_direnci": 47,
+    "sadakat": 65,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "994289-chafik-gourichy"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 167879,
+  "transfermarkt_id": 167879,
+  "name": "Tommaso Cancellotti",
+  "slug": "tommaso-cancellotti",
+  "jersey_number": 29,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "22.05.1992",
+  "birth_date_iso": "1992-05-22",
+  "age": 34,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 225000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/167879-tommaso-cancellotti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/167879-tommaso-cancellotti/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 57,
+      "ara_pas": 65,
+      "uzun_pas": 66,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 69,
+      "dripling": 75,
+      "calim": 71,
+      "sut": 56,
+      "bitiricilik": 54,
+      "ortalar": 69,
+      "kafa_vurusu": 53,
+      "top_kapma": 70,
+      "markaj": 64,
+      "duran_top": 60,
+      "korner": 64,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 68,
+      "dayaniklilik": 63,
+      "guc": 55,
+      "mucadele_gucu": 66,
+      "denge": 57,
+      "esneklik": 65,
+      "ceviklik": 69,
+      "ziplama": 60,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 62,
+      "oyun_gorusu": 53,
+      "karar_alma": 71,
+      "kararlilik": 60,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 66,
+      "liderlik": 64,
+      "caliskanlik": 66,
+      "agresiflik": 66,
+      "cesaret": 66,
+      "onsezi": 69,
+      "takim_oyunu": 62,
+      "baski_yonetimi": 64
+    }
+  }
+}

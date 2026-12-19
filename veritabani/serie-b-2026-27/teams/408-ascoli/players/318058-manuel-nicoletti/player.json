@@ -1,0 +1,98 @@
+{
+  "id": 318058,
+  "transfermarkt_id": 318058,
+  "name": "Manuel Nicoletti",
+  "slug": "manuel-nicoletti",
+  "jersey_number": 3,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "09.12.1998",
+  "birth_date_iso": "1998-12-09",
+  "age": 27,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/318058-manuel-nicoletti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/318058-manuel-nicoletti/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 53,
+      "uzun_pas": 62,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 57,
+      "dripling": 55,
+      "calim": 54,
+      "sut": 54,
+      "bitiricilik": 52,
+      "ortalar": 48,
+      "kafa_vurusu": 75,
+      "top_kapma": 66,
+      "markaj": 68,
+      "duran_top": 57,
+      "korner": 56,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 67,
+      "dayaniklilik": 71,
+      "guc": 72,
+      "mucadele_gucu": 67,
+      "denge": 64,
+      "esneklik": 67,
+      "ceviklik": 65,
+      "ziplama": 72,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 58,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 63,
+      "oyun_gorusu": 62,
+      "karar_alma": 65,
+      "kararlilik": 58,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 64,
+      "liderlik": 65,
+      "caliskanlik": 69,
+      "agresiflik": 72,
+      "cesaret": 64,
+      "onsezi": 59,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 66
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 476624,
+  "transfermarkt_id": 476624,
+  "name": "Christian Pastina",
+  "slug": "christian-pastina",
+  "jersey_number": 58,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "15.02.2001",
+  "birth_date_iso": "2001-02-15",
+  "age": 25,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/476624-christian-pastina/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/476624-christian-pastina/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 64,
+      "uzun_pas": 66,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 62,
+      "dripling": 62,
+      "calim": 55,
+      "sut": 58,
+      "bitiricilik": 53,
+      "ortalar": 61,
+      "kafa_vurusu": 73,
+      "top_kapma": 77,
+      "markaj": 67,
+      "duran_top": 57,
+      "korner": 54,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 70,
+      "dayaniklilik": 75,
+      "guc": 76,
+      "mucadele_gucu": 77,
+      "denge": 60,
+      "esneklik": 74,
+      "ceviklik": 64,
+      "ziplama": 64,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 66,
+      "oyun_gorusu": 59,
+      "karar_alma": 69,
+      "kararlilik": 61,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 60,
+      "liderlik": 64,
+      "caliskanlik": 76,
+      "agresiflik": 72,
+      "cesaret": 63,
+      "onsezi": 62,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 71
+    }
+  }
+}

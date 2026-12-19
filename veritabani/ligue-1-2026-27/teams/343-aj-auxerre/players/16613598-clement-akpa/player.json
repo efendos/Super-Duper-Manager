@@ -1,0 +1,190 @@
+{
+  "id": 16613598,
+  "transfermarkt_id": null,
+  "name": "Clément Akpa",
+  "slug": "clement-akpa",
+  "jersey_number": 92,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "24.11.2001",
+  "birth_date_iso": "2001-11-24",
+  "age": 25,
+  "height_cm": 181,
+  "birthplace": "Fildişi Sahili",
+  "nationality": "Fildişi Sahili",
+  "nationalities": [
+    "Fildişi Sahili"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "AJ Auxerre",
+  "joined": null,
+  "joined_from": "US Orléans",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3030000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p277503.png?padding=0.7",
+  "photo_file": "players/16613598-clement-akpa/photo.webp",
+  "photo_path": "teams/343-aj-auxerre/players/16613598-clement-akpa/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Clément_Akpa",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 72,
+      "uzun_pas": 50,
+      "ara_pas": 66,
+      "sut": 44,
+      "bitiricilik": 44,
+      "kafa_vurusu": 75,
+      "vole": 40,
+      "dripling": 66,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 66,
+      "top_kapma": 78,
+      "markaj": 74,
+      "ortalar": 66,
+      "duran_top": 39,
+      "korner": 62,
+      "penalti": 47
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 72,
+      "patlayici_guc": 71,
+      "dayaniklilik": 69,
+      "guc": 76,
+      "ziplama": 82,
+      "ceviklik": 65,
+      "denge": 68,
+      "reaksiyon": 75,
+      "esneklik": 66,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 79,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 74,
+      "hava_mucadelesi": 82,
+      "vucut_kontrolu": 68
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 59,
+      "karar_alma": 74,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 74,
+      "agresiflik": 71,
+      "liderlik": 58,
+      "calisma_azmi": 69,
+      "cesaret": 61,
+      "takim_oyunu": 66,
+      "tutarlilik": 74,
+      "saha_okuma": 66,
+      "kararlilik": 75,
+      "bos_alan_bulma": 71,
+      "baski_yonetimi": 74,
+      "caliskanlik": 69,
+      "onsezi": 67
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 67,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 66,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 55,
+    "uyum": 72,
+    "baski_direnci": 45,
+    "sadakat": 76,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16613598-clement-akpa"
+}

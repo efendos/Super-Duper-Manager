@@ -1,0 +1,157 @@
+{
+  "id": 343,
+  "transfermarkt_id": 343,
+  "name": "Auxerre",
+  "tm_full_name": "AJ Auxerre",
+  "slug": "aj-auxerre",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/8/8e/Logo_AJ_Auxerre_%28Pantone%29_1997.svg/60px-Logo_AJ_Auxerre_%28Pantone%29_1997.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 37,
+  "squad_summary": {
+    "kaleci": 4,
+    "stoper": 10,
+    "bek": 5,
+    "orta_saha": 10,
+    "kanat": 3,
+    "forvet": 5,
+    "kiralik_oyuncu": 5,
+    "yabanci_uyruklu": 20
+  },
+  "ovr_summary": {
+    "average": 67.8,
+    "top_players": [
+      {
+        "name": "Kévin Danois",
+        "ovr": 77,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Romain Faivre",
+        "ovr": 76,
+        "position": "Ofansif Orta Saha"
+      },
+      {
+        "name": "Sinaly Diomandé",
+        "ovr": 76,
+        "position": "Stoper"
+      },
+      {
+        "name": "Danny Namaso",
+        "ovr": 75,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Rémy Labeau-Lascary",
+        "ovr": 75,
+        "position": "Kanat"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 69.6,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Mohamed Coulibaly",
+        "ovr": 55,
+        "potential": 68,
+        "growth": 13
+      },
+      {
+        "name": "Pierre Reale",
+        "ovr": 54,
+        "potential": 67,
+        "growth": 13
+      },
+      {
+        "name": "Elyes Saïdi",
+        "ovr": 55,
+        "potential": 68,
+        "growth": 13
+      }
+    ]
+  },
+  "budget_million_eur": 50,
+  "loaned_out_players": [
+    {
+      "name": "Théo De Percin",
+      "player_id": 916791,
+      "to_club": "SC Bastia",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Francisco Sierralta",
+      "player_id": 940212,
+      "to_club": "Piast Gliwice",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Lasso Coulibaly",
+      "player_id": 989238,
+      "to_club": "Viborg FF",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Josué Casimir",
+      "player_id": 979309,
+      "to_club": "FK Dynamo Moscou",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Theo Bair",
+      "player_id": 903556,
+      "to_club": "Bolton Wanderers",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Association_de_la_jeunesse_auxerroise",
+  "player_ids": [
+    7953297,
+    3365157,
+    933446,
+    10807151,
+    994189,
+    16685562,
+    13698762,
+    15114756,
+    16605624,
+    17499685,
+    15426928,
+    901378,
+    16864583,
+    921523,
+    992712,
+    16613598,
+    924980,
+    16608695,
+    10176692,
+    15124169,
+    16158027,
+    953404,
+    998869,
+    954750,
+    16606609,
+    15628299,
+    15022053,
+    11198426,
+    16637318,
+    13624565,
+    983185,
+    947400,
+    934348,
+    17346349,
+    904824,
+    924989,
+    16806254
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "343-aj-auxerre"
+}

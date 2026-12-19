@@ -1,0 +1,192 @@
+{
+ "version": "1.2-L1",
+ "description": "Saha oyuncusu için 51 stat (17 Teknik + 17 Fiziksel + 17 Mental), kaleci için 50 stat (16 Teknik + 17 Fiziksel + 17 Mental). Değerler 1-99 ölçeğindedir. Ligue 1 2026-27 paketi — Süper Lig/Serie A paketleriyle aynı stat modeli ve şema yapısı; değerler SL-kalibrasyonlu arketip motoruyla (analist OVR çapası) üretilmiştir.",
+ "value_scale": {
+  "type": "integer",
+  "min": 1,
+  "max": 99,
+  "current_state": "dolduruldu — 1-99 tam sayı. null yok (26.052 değer)",
+  "fm_conversion": "FM özellikleri 1-20 ölçeğindedir → ×5 ile 100'lük ölçeğe çevrilir (1 FM puanı = 5 puan)"
+ },
+ "templates": {
+  "outfield": "Saha oyuncuları (Stoper, Bek, Orta Saha, Kanat, Forvet)",
+  "goalkeeper": "Kaleciler — kaleciye özgü statlar içerir"
+ },
+ "outfield": {
+  "teknik": {
+   "pas": "Pas",
+   "uzun_pas": "Uzun Pas",
+   "ara_pas": "Ara Pas",
+   "sut": "Şut",
+   "bitiricilik": "Bitiricilik",
+   "kafa_vurusu": "Kafa Vuruşu",
+   "vole": "Vole",
+   "dripling": "Dripling",
+   "top_kontrolu": "Top Kontrolü",
+   "ilk_dokunus": "İlk Dokunuş",
+   "calim": "Çalım (Adam Geçme)",
+   "top_kapma": "Top Kapma (Müdahale)",
+   "markaj": "Markaj",
+   "ortalar": "Ortalar",
+   "duran_top": "Duran Top",
+   "korner": "Korner",
+   "penalti": "Penaltı"
+  },
+  "fiziksel": {
+   "hiz": "Hız",
+   "hizlanma": "Hızlanma",
+   "patlayici_guc": "Patlayıcı Güç",
+   "dayaniklilik": "Dayanıklılık",
+   "guc": "Güç",
+   "ziplama": "Zıplama",
+   "ceviklik": "Çeviklik",
+   "denge": "Denge",
+   "reaksiyon": "Reaksiyon",
+   "esneklik": "Esneklik",
+   "koordinasyon": "Koordinasyon",
+   "hava_topu_gucu": "Hava Topu Gücü",
+   "toparlanma": "Toparlanma Hızı",
+   "sprint_dayanikliligi": "Sprint Dayanıklılığı",
+   "mucadele_gucu": "Mücadele Gücü",
+   "hava_mucadelesi": "Hava Mücadelesi",
+   "vucut_kontrolu": "Vücut Kontrolü"
+  },
+  "mental": {
+   "pozisyon_alma": "Pozisyon Alma",
+   "oyun_gorusu": "Oyun Görüşü",
+   "karar_alma": "Karar Alma",
+   "konsantrasyon": "Konsantrasyon",
+   "sogukkanlilik": "Soğukkanlılık",
+   "agresiflik": "Agresiflik",
+   "liderlik": "Liderlik",
+   "calisma_azmi": "Çalışma Azmi",
+   "cesaret": "Cesaret",
+   "takim_oyunu": "Takım Oyunu",
+   "tutarlilik": "Tutarlılık",
+   "saha_okuma": "Saha Okuma",
+   "kararlilik": "Kararlılık",
+   "bos_alan_bulma": "Boş Alan Bulma",
+   "baski_yonetimi": "Baskı Yönetimi",
+   "caliskanlik": "Çalışkanlık",
+   "onsezi": "Önsezi"
+  }
+ },
+ "goalkeeper": {
+  "teknik": {
+   "pas": "Kısa Pas (Dağıtım)",
+   "uzun_degaj": "Uzun Degaj",
+   "degaj_isabeti": "Degaj İsabeti",
+   "oyun_kurma": "Ayakla Oyun Kurma",
+   "top_tutma": "Top Tutma",
+   "kurtaris": "Uçarak Kurtarış",
+   "refleks_kurtaris": "Refleks Kurtarış",
+   "cizgi_kurtarisi": "Çizgi Kurtarışı",
+   "duran_top_kurtarma": "Duran Top Kurtarma",
+   "penalti_kurtarma": "Penaltı Kurtarma",
+   "top_kapma": "Ayakta Top Kapma (Birebir)",
+   "markaj": "Markaj",
+   "yumruklama": "Yumruklama",
+   "ortalar_hakimiyeti": "Hava Topu Hakimiyeti",
+   "ilk_dokunus": "İlk Dokunuş",
+   "top_kontrolu": "Top Kontrolü"
+  },
+  "fiziksel": {
+   "hiz": "Hız",
+   "hizlanma": "Hızlanma",
+   "patlayici_guc": "Patlayıcı Güç",
+   "dayaniklilik": "Dayanıklılık",
+   "guc": "Güç",
+   "ziplama": "Zıplama",
+   "ceviklik": "Çeviklik",
+   "denge": "Denge",
+   "reaksiyon": "Reaksiyon",
+   "esneklik": "Esneklik",
+   "koordinasyon": "Koordinasyon",
+   "hava_topu_gucu": "Hava Topu Gücü",
+   "toparlanma": "Toparlanma Hızı",
+   "sprint_dayanikliligi": "Sprint Dayanıklılığı",
+   "mucadele_gucu": "Mücadele Gücü",
+   "hava_mucadelesi": "Hava Mücadelesi",
+   "vucut_kontrolu": "Vücut Kontrolü"
+  },
+  "mental": {
+   "pozisyon_alma": "Pozisyon Alma",
+   "oyun_gorusu": "Oyun Görüşü",
+   "karar_alma": "Karar Alma (Çıkış Kararları)",
+   "konsantrasyon": "Konsantrasyon",
+   "sogukkanlilik": "Soğukkanlılık",
+   "agresiflik": "Agresiflik",
+   "liderlik": "Liderlik (Kale Organizasyonu)",
+   "calisma_azmi": "Çalışma Azmi",
+   "cesaret": "Cesaret (Birebir)",
+   "defans_orgutleme": "Defans Organizasyonu",
+   "tutarlilik": "Tutarlılık",
+   "saha_okuma": "Saha Okuma",
+   "kararlilik": "Kararlılık",
+   "cikis_zamanlamasi": "Çıkış Zamanlaması",
+   "baski_yonetimi": "Baskı Yönetimi",
+   "caliskanlik": "Çalışkanlık",
+   "onsezi": "Önsezi"
+  }
+ },
+ "goalkeeper_differences": {
+  "note": "Kaleci şablonunda fiziksel blok aynıdır; teknik blokta 12, mental blokta 2 stat kaleciye özgüdür (toplam 14 farklı stat).",
+  "teknik": {
+   "uzun_pas": "uzun_degaj",
+   "ara_pas": "oyun_kurma",
+   "sut": "top_tutma",
+   "bitiricilik": "kurtaris",
+   "kafa_vurusu": "yumruklama",
+   "vole": "refleks_kurtaris",
+   "dripling": "cizgi_kurtarisi",
+   "calim": "top_kapma",
+   "ortalar": "ortalar_hakimiyeti",
+   "duran_top": "duran_top_kurtarma",
+   "korner": "degaj_isabeti",
+   "penalti": "penalti_kurtarma"
+  },
+  "mental": {
+   "takim_oyunu": "defans_orgutleme",
+   "bos_alan_bulma": "cikis_zamanlamasi"
+  }
+ },
+ "generation": {
+  "anchor": "analist kalibrasyon OVR (L1 güç dengesi; SL MV eğrisiyle çapraz denetimli) → FM seviyesi = OVR / 5",
+  "roles": [
+   "GK",
+   "CB",
+   "FB",
+   "WB",
+   "DM",
+   "CM",
+   "AM",
+   "WM",
+   "W",
+   "CF",
+   "ST"
+  ],
+  "role_blend": "birincil %72, ikincil %18, üçüncü %7, dördüncü %3",
+  "individualization": [
+   "yaş eğrisi ve boy düzeltmeleri (Süper Lig paketinden NNLS ile öğrenilmiş kovaryat katsayıları)",
+   "deterministik md5 tohumlu gürültü (uzman statlarda ×2)",
+   "deterministik md5 tohumlu gürültü (uzman statlarda ×2)",
+   "analist incelemesi: 68 manuel kalibrasyon düzeltmesi (4 bağımsız ajan denetimi)"
+  ],
+  "reconciliation": "ağırlıklı ortalama, araştırılan OVR çapasına 3 iterasyonla oturtulur",
+  "meta": "her oyuncunun stats.meta bloğunda çapa/türetilen OVR, rol profili ve yöntem notu vardır",
+  "analist incelemesi": "tüm kadrolar tek tek analist denetiminden geçti; OVR/MV atamaları AN tablosunda"
+ },
+ "usage": "Oyuncu statlarına erişim: player.stats.teknik.pas, player.stats.fiziksel.hiz, player.stats.mental.liderlik",
+ "hidden_attributes": {
+  "key": "gizli_statlar",
+  "count": 4,
+  "stats": [
+   "profesyonellik",
+   "uyum",
+   "baski_direnci",
+   "sadakat"
+  ],
+  "scale": "1-99 (FM 1-20 × 5)",
+  "note": "Yetenekle ölçeklenmez; kişilik/karar özellikleri. player.json içinde ayrı blok."
+ }
+}

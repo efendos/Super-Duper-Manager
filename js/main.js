@@ -143,13 +143,12 @@
     if (__phCache[key]) return __phCache[key];
     var initials = String(name || "?").trim().split(/\s+/).map(function (w) { return w.charAt(0); }).slice(0, 2).join("").toUpperCase() || "?";
     var svg =
-      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">' +
+      '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">' +
       '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">' +
       '<stop offset="0" stop-color="#1d2836"/><stop offset="1" stop-color="#131a24"/></linearGradient></defs>' +
       '<rect width="100" height="100" rx="18" fill="url(#g)"/>' +
-      '<circle cx="50" cy="40" r="17" fill="none" stroke="rgba(255,255,255,0.30)" stroke-width="3"/>' +
-      '<path d="M22 86c4-15 15-22 28-22s24 7 28 22" fill="none" stroke="rgba(255,255,255,0.30)" stroke-width="3" stroke-linecap="round"/>' +
-      '<text x="50" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="rgba(255,255,255,0.82)">' + initials + '</text>' +
+      '<circle cx="50" cy="50" r="38" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="2"/>' +
+      '<text x="50" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" font-weight="800" fill="rgba(255,255,255,0.86)">' + initials + '</text>' +
       (num ? '<text x="50" y="97" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#7ee7ff">' + num + '</text>' : '') +
       '</svg>';
     var url = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
@@ -163,7 +162,7 @@
     if (__phCache[key]) return __phCache[key];
     var txt = String(initials || "?").trim().toUpperCase().slice(0, 3) || "?";
     var svg =
-      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">' +
+      '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">' +
       '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">' +
       '<stop offset="0" stop-color="#1b2a3d"/><stop offset="1" stop-color="#0a1220"/></linearGradient></defs>' +
       '<path d="M50 6 88 20v30c0 22-15 36-38 44C27 86 12 72 12 50V20Z" fill="url(#g)" stroke="#2ee6ff" stroke-width="4"/>' +
@@ -182,7 +181,7 @@
   function teamLogoImg(team, cls) {
     if (!team) return '<span class="' + cls + ' logo-ph">?</span>';
     var local = (team.id != null && team.slug) ? localTeamLogo(team) : "";
-    var png = (team.id != null && team.slug && team.logo_file) ? dbBaseFor(team) + "teams/" + team.id + "-" + team.slug + "/" + team.logo_file : "";
+    var png = (team.id != null && team.slug && team.logo_file) ? dbBaseFor(team) + teamFolderOf(team) + "/" + team.logo_file : "";
     var remote = team.logo_url || "";
     var src = local || png || remote;
     return '<img class="' + cls + '" src="' + src + '" data-fallback="' + remote + '"' +
@@ -194,11 +193,17 @@
      (Tüm yeni ekranlar — taktik tahtası tokenları dahil — BUNU kullanır.) */
   function playerPhotoImg(p, cls) {
     var src = localPlayerPhoto(p) || (p && p.photo_url) || "";
+    var noPhoto = !src;
     var num = p && p.jersey_number ? String(p.jersey_number) : "";
     var name = p && p.name ? p.name : "?";
+    /* Fotoğrafı olmayan oyuncuda boş src bırakmıyoruz: tarayıcı boş kaynağı
+       "kırık resim" olarak çizmiyor, satırdaki isim/etiketler kayıyordu.
+       Baş harfli sabit boyutlu profil SVG'si doğrudan src olarak verilir. */
+    if (!src) src = photoPlaceholderDataUrl(name, num);
+    var attrName = String(name).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
     return '<img class="' + cls + '" src="' + src + '" data-fallback="' + ((p && p.photo_url) || "") + '"' +
-      ' loading="lazy" decoding="async" draggable="false"' +
-      ' data-ph-fallback="1" data-ph-name="' + name + '" data-ph-num="' + num + '" alt="' + name + '">';
+      ' loading="' + (noPhoto ? "eager" : "lazy") + '" decoding="async" draggable="false"' +
+      ' data-ph-fallback="1" data-ph-name="' + attrName + '" data-ph-num="' + num + '" alt="' + attrName + '">';
   }
 
   /* Task 48 — RESİMLER SÜRÜKLENEMEZ (kullanıcı: "oyuncu profilinde resimler
@@ -338,7 +343,14 @@
     var db;
     var srcSL = (typeof SUPER_LIG_DATABASE !== "undefined" && SUPER_LIG_DATABASE) ? SUPER_LIG_DATABASE : [];
     var src1L = (typeof TFF_1_LIG_DATABASE !== "undefined" && TFF_1_LIG_DATABASE) ? TFF_1_LIG_DATABASE : [];
-    var SRC = srcSL.concat(src1L);
+    var srcSA = (typeof SERIE_A_DATABASE !== "undefined" && SERIE_A_DATABASE) ? SERIE_A_DATABASE : [];
+    var srcSB = (typeof SERIE_B_DATABASE !== "undefined" && SERIE_B_DATABASE) ? SERIE_B_DATABASE : [];
+    var srcL1 = (typeof LIGUE_1_DATABASE !== "undefined" && LIGUE_1_DATABASE) ? LIGUE_1_DATABASE : [];
+    var srcL2 = (typeof LIGUE_2_DATABASE !== "undefined" && LIGUE_2_DATABASE) ? LIGUE_2_DATABASE : [];
+    var src2L = (typeof TFF_2_LIG_DATABASE !== "undefined" && TFF_2_LIG_DATABASE) ? TFF_2_LIG_DATABASE : [];
+    var srcSC = (typeof SERIE_C_DATABASE !== "undefined" && SERIE_C_DATABASE) ? SERIE_C_DATABASE : [];
+    var srcFN = (typeof NATIONAL_FR_DATABASE !== "undefined" && NATIONAL_FR_DATABASE) ? NATIONAL_FR_DATABASE : [];
+    var SRC = srcSL.concat(src1L).concat(srcSA).concat(srcSB).concat(srcL1).concat(srcL2).concat(src2L).concat(srcSC).concat(srcFN);
     if (typeof structuredClone === "function") {
       try { db = structuredClone(SRC); } catch (e) { db = null; }
     }
@@ -384,7 +396,8 @@
         advDays: 0, advClaimed: false,
         promoteCount: 0, promoteClaimed: false,
         scoutCount: 0, scoutClaimed: false,
-        winsClaimed: false, trophyClaimed: false
+        winsClaimed: false, trophyClaimed: false,
+        extraClaimed: {}   /* zincir görevleri: play5 / firstwin / win3 / play15 */
       },
       career: { matches: 0, leagueMatches: 0, wins: 0, draws: 0, losses: 0, trophies: 0 },
       trophySeasons: [],
@@ -523,6 +536,8 @@
     if (typeof fxModule !== "undefined" && fxModule && fxModule.resetForNewCareer) fxModule.resetForNewCareer();
     /* SEZON ÖNÜ KUPALARI — yeni kariyere hiçbir turnuva/fikstür taşınmaz */
     if (window.SEZONONU && window.SEZONONU.resetForNewCareer) window.SEZONONU.resetForNewCareer();
+    if (window.OYUNCU_TEMSILCI && window.OYUNCU_TEMSILCI.resetForNewCareer) window.OYUNCU_TEMSILCI.resetForNewCareer();
+    if (window.YONETIM_MERKEZI && window.YONETIM_MERKEZI.resetForNewCareer) window.YONETIM_MERKEZI.resetForNewCareer();
     /* LİG LİSTESİ taze kopyadan yeniden kurulur */
     renderLeagues();
     if (typeof leagueScreenScroll !== "undefined" && leagueScreenScroll && leagueScreenScroll.refresh) leagueScreenScroll.refresh();
@@ -805,7 +820,8 @@
       scoutCount: 0,     /* alınan izci sayısı (görev sayacı) */
       scoutClaimed: false,
       winsClaimed: false,   /* 10 maç kazan görevi */
-      trophyClaimed: false  /* kupa kazanma görevi */
+      trophyClaimed: false, /* kupa kazanma görevi */
+      extraClaimed: {}      /* zincir görevleri: play5 / firstwin / win3 / play15 */
     },
     /* Kariyer sayıları — maçlar oynandıkça güncellenecek */
     career: {
@@ -882,6 +898,24 @@
     return LICENSE_LEVELS[levelText] || 1;
   }
 
+  var LICENSE_ORDER = [
+    { cat: "Ulusal", tier: 1, cost: 0 },
+    { cat: "Ulusal", tier: 2, cost: 1500000 },
+    { cat: "Ulusal", tier: 3, cost: 3000000 },
+    { cat: "Kıtasal", tier: 1, cost: 6000000 },
+    { cat: "Kıtasal", tier: 2, cost: 10000000 },
+    { cat: "Kıtasal", tier: 3, cost: 16000000 },
+    { cat: "Dünya Çapında", tier: 1, cost: 26000000 },
+    { cat: "Dünya Çapında", tier: 2, cost: 40000000 },
+    { cat: "Dünya Çapında", tier: 3, cost: 60000000 }
+  ];
+
+  function nextLicenseInfo() {
+    var idx = licenseIndexOf((manager.levelCat || "Ulusal") + " " + (manager.levelTier || 1));
+    if (idx >= 9) return null;
+    return LICENSE_ORDER[idx];
+  }
+
   // Özellik satırı ikonlarını ATTRS listesinden doldur
   document.querySelectorAll(".attr-ic").forEach(function (el) {
     var key = el.getAttribute("data-ic");
@@ -947,13 +981,84 @@
       licenseBar.appendChild(seg);
     }
 
+    var stepEl = $("previewLicenseStep");
+    if (stepEl) stepEl.textContent = levelIndex + "/9";
+
     var total = 0;
+    var bestKey = null;
+    var bestVal = -1;
+    var minVal = 99;
     ATTRS.forEach(function (a) {
-      total += manager.attrs[a.key];
+      var v = manager.attrs[a.key];
+      total += v;
+      if (v > bestVal) {
+        bestVal = v;
+        bestKey = a.key;
+      }
+      if (v < minVal) minVal = v;
     });
     var rating = Math.round((total / ATTRS.length) * 5);
     var ratingEl = $("previewRatingNum");
     if (ratingEl) ratingEl.textContent = rating;
+
+    var archEl = $("previewArchetype");
+    if (archEl) {
+      var archMap = {
+        tactics: "Taktik Dehası",
+        training: "Gelişim Mimarı",
+        transfer: "Transfer Sihirbazı",
+        motivation: "Soyunma Odası Lideri",
+        youth: "Altyapı Kaşifi"
+      };
+      archEl.textContent = (bestVal - minVal <= 2) ? "Dengeli Stratejist" : (archMap[bestKey] || "Teknik Direktör");
+    }
+
+    var radarSvg = $("previewRadarSvg");
+    if (radarSvg) {
+      var cx = 100, cy = 100, maxR = 64;
+      var shortNames = {
+        tactics: "TAK",
+        training: "ANT",
+        transfer: "TRF",
+        motivation: "MOT",
+        youth: "GEN"
+      };
+      var rings = [0.33, 0.66, 1];
+      var svgParts = [
+        '<defs><linearGradient id="mpRadarGrad" x1="0%" y1="0%" x2="100%" y2="100%">' +
+        '<stop offset="0%" stop-color="#10b981" stop-opacity="0.46"/>' +
+        '<stop offset="100%" stop-color="#38bdf8" stop-opacity="0.34"/>' +
+        '</linearGradient></defs>'
+      ];
+      rings.forEach(function (rFrac) {
+        var pts = ATTRS.map(function (_, idx) {
+          var ang = -Math.PI / 2 + (idx * 2 * Math.PI) / ATTRS.length;
+          return (cx + Math.cos(ang) * maxR * rFrac).toFixed(1) + "," + (cy + Math.sin(ang) * maxR * rFrac).toFixed(1);
+        }).join(" ");
+        svgParts.push('<polygon points="' + pts + '" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="1"/>');
+      });
+      var dataPts = [];
+      ATTRS.forEach(function (a, idx) {
+        var ang = -Math.PI / 2 + (idx * 2 * Math.PI) / ATTRS.length;
+        var cosA = Math.cos(ang), sinA = Math.sin(ang);
+        var ox = (cx + cosA * maxR).toFixed(1);
+        var oy = (cy + sinA * maxR).toFixed(1);
+        svgParts.push('<line x1="' + cx + '" y1="' + cy + '" x2="' + ox + '" y2="' + oy + '" stroke="rgba(148,163,184,0.18)" stroke-width="1"/>');
+        var frac = Math.max(0.08, manager.attrs[a.key] / 20);
+        var px = (cx + cosA * maxR * frac).toFixed(1);
+        var py = (cy + sinA * maxR * frac).toFixed(1);
+        dataPts.push(px + "," + py);
+        var lx = (cx + cosA * (maxR + 17)).toFixed(1);
+        var ly = (cy + sinA * (maxR + 17) + 3.5).toFixed(1);
+        svgParts.push('<text x="' + lx + '" y="' + ly + '" text-anchor="middle" fill="rgba(226,232,240,0.82)" font-size="9.5" font-weight="800" letter-spacing="0.6">' + (shortNames[a.key] || a.label.slice(0, 3).toUpperCase()) + '</text>');
+      });
+      svgParts.push('<polygon points="' + dataPts.join(" ") + '" fill="url(#mpRadarGrad)" stroke="#34d399" stroke-width="2" stroke-linejoin="round"/>');
+      dataPts.forEach(function (pt) {
+        var xy = pt.split(",");
+        svgParts.push('<circle cx="' + xy[0] + '" cy="' + xy[1] + '" r="3.2" fill="#38bdf8" stroke="#0f172a" stroke-width="1.4"/>');
+      });
+      radarSvg.innerHTML = svgParts.join("");
+    }
 
     var attrsWrap = $("previewAttrs");
     attrsWrap.innerHTML = "";
@@ -962,18 +1067,18 @@
       var tier = val <= 6 ? "low" : val <= 13 ? "mid" : "high";
       var pct = Math.round((val / 20) * 1000) / 10;
       var row = document.createElement("div");
-      row.className = "h-attr";
+      row.className = "mp-stat-row";
       row.innerHTML =
-        '<div class="h-attr-icon">' +
+        '<div class="mp-stat-icon">' +
         a.icon +
-        '</div><div class="h-attr-info"><div class="h-attr-top"><span class="h-attr-name">' +
+        '</div><div class="mp-stat-body"><div class="mp-stat-top"><span class="mp-stat-name">' +
         a.label +
-        '</span><span class="h-attr-val val-' +
+        '</span><span class="mp-stat-val val-' +
         tier +
         '">' +
         val +
         '</span></div>' +
-        '<div class="h-bar"><div class="h-fill fill-' +
+        '<div class="mp-stat-bar"><div class="mp-stat-fill fill-' +
         tier +
         '" style="width:' +
         pct +
@@ -1303,11 +1408,12 @@
 
   updateManagerPreview();
 
-  /* İKİ LİG: Süper Lig + TFF 1. Lig — takım nesnelerindeki "league" alanı ayrımı taşır.
-     NOT: allTeams resetCareerRuntime() içinde TAZE KOPYA olarak kurulur; burada
-     yeniden SUPER_LIG_DATABASE'e bağlanırsa klon boşa gider ve oyun fabrika
-     verisini kirletir (mobilde bellek şişmesinin ana nedeniydi). */
-  var allTeams = (window.SUPER_LIG_DATABASE || []).concat(window.TFF_1_LIG_DATABASE || []);
+  /* LİGLER: Süper Lig + TFF 1. Lig + Serie A — takım nesnelerindeki "league"
+     alanı ayrımı taşır. NOT: allTeams resetCareerRuntime() içinde TAZE KOPYA
+     olarak kurulur; burada yeniden SUPER_LIG_DATABASE'e bağlanırsa klon boşa
+     gider ve oyun fabrika verisini kirletir (mobilde bellek şişmesinin ana
+     nedeniydi). */
+  var allTeams = (window.SUPER_LIG_DATABASE || []).concat(window.TFF_1_LIG_DATABASE || []).concat(window.SERIE_A_DATABASE || []).concat(window.SERIE_B_DATABASE || []).concat(window.LIGUE_1_DATABASE || []).concat(window.LIGUE_2_DATABASE || []).concat(window.TFF_2_LIG_DATABASE || []).concat(window.SERIE_C_DATABASE || []).concat(window.NATIONAL_FR_DATABASE || []);
   var selectedTeam = null;
 
   function shieldSvg(filled) {
@@ -1432,11 +1538,11 @@
     var sprint = statGroupVal(p, "fiziksel", "sprint_dayanikliligi", 65);
     var c = conditionOf(p);
     return clampNum(
-      3 + (topar - 60) * 0.10 + (dayan - 60) * 0.06 + (sprint - 60) * 0.03
-      - Math.max(0, age - 29) * 0.4
+      5.2 + (topar - 60) * 0.08 + (dayan - 60) * 0.04 + (sprint - 60) * 0.02
+      - Math.max(0, age - 29) * 0.25
       + (Math.max(1, trainingLevel || 1) - 1) * 0.15
-      + (c < 45 ? 1.5 : 0),
-      1, 12
+      + (c < 40 ? 0.6 : 0),
+      3.5, 9.5
     );
   }
   /* A TAKIM + AKADEMİ tek listede: günlük işlemler (iyileşme, kondisyon,
@@ -1467,13 +1573,24 @@
       });
     });
   }
-  function matchDrainOf(p, minutes) {
+  function matchDrainOf(p, minutes, infoRow) {
+    var pos = String((infoRow && infoRow.role) || (p && p.pos) || "").toUpperCase();
+    var isGk = pos === "KL" || pos === "GK";
     var dayan = statGroupVal(p, "fiziksel", "dayaniklilik", 65);
     var sprint = statGroupVal(p, "fiziksel", "sprint_dayanikliligi", 65);
-    return clampNum(
-      (Math.max(0, minutes) / 90) * (18 + (100 - dayan) * 0.10 + (100 - sprint) * 0.04),
-      2, 40
-    );
+    var mins = Math.max(0, minutes || 0);
+    if (isGk) {
+      return clampNum((mins / 90) * (4.5 + (100 - dayan) * 0.04), 1, 9);
+    }
+    var posMul = (pos === "STP" || pos === "CB") ? 0.88
+      : (pos === "SF" || pos === "ST") ? 0.94
+      : (pos === "SLB" || pos === "SGB" || pos === "LB" || pos === "RB" || pos === "DOS" || pos === "DM") ? 1.06
+      : (pos === "MO" || pos === "CM" || pos === "SLO" || pos === "SGO" || pos === "WM" || pos === "WB") ? 1.16
+      : 1.20;
+    var dist = infoRow && typeof infoRow.distanceRun === "number" && infoRow.distanceRun > 500 ? infoRow.distanceRun : (mins * 105);
+    var distFactor = clampNum(dist / Math.max(1, mins * 102), 0.78, 1.32);
+    var base = (mins / 90) * (31 + (100 - dayan) * 0.19 + (100 - sprint) * 0.11) * posMul * distFactor;
+    return clampNum(base, 4, 58);
   }
 
   function playerFormBase(p) {
@@ -1514,13 +1631,7 @@
   /* ===== SAKATLIK SİSTEMİ =====
      minor (knock) oynanabilir + %20 risk; muscle/moderate/serious kadro dışı.
      Süreler gün cinsindendir ve gün atlamayı KİLİTLEMEZ. */
-  var INJURY_DEFS = {
-    knock: { label: "Çarpma (mikro)", severity: "minor", min: 1, max: 3, playable: true },
-    muscle: { label: "Kas zorlanması", severity: "moderate", min: 4, max: 7, playable: false },
-    moderate: { label: "Kas gerilmesi", severity: "moderate", min: 8, max: 14, playable: false },
-    weeks: { label: "Bağ zorlanması (2-3 hafta)", severity: "serious", min: 15, max: 23, playable: false },
-    thigh_tear: { label: "Uyluk/bağ yırtığı (uzun)", severity: "serious", min: 24, max: 60, playable: false }
-  };
+  var INJURY_DEFS = (window.OYUN_VERILERI && window.OYUN_VERILERI.INJURY_DEFS) || {};
   function injuryDefOf(type) { return INJURY_DEFS[type] || INJURY_DEFS.knock; }
   function isInjured(p) {
     return !!(p && p.injury && typeof p.injury.daysLeft === "number" && p.injury.daysLeft > 0);
@@ -1533,6 +1644,10 @@
     var days = opts && typeof opts.days === "number"
       ? opts.days
       : (def.min + Math.floor(Math.random() * (def.max - def.min + 1)));
+    if ((def.severity === "moderate" || def.severity === "serious") && myClub && (myClub.players || []).indexOf(p) >= 0) {
+      var docSt = window.YONETIM_MERKEZI ? window.YONETIM_MERKEZI.doctorStars() : 0;
+      if (docSt > 0) days = Math.max(1, Math.round(days * (1 - docSt * 0.01)));
+    }
     p.injury = {
       type: type, label: def.label, severity: def.severity,
       daysLeft: Math.max(1, Math.round(days)),
@@ -1675,7 +1790,14 @@
         if (isInjured(p)) {
           p.injury.daysLeft--;
           if (p.injury.daysLeft <= 0) {
+            var injType = (p.injury && p.injury.type) || "knock";
+            var injPenMap = { knock: 6, muscle: 15, moderate: 24, weeks: 34, thigh_tear: 44 };
+            var basePen = injPenMap[injType] || 15;
+            var mot = (team === myClub && manager && manager.attrs && typeof manager.attrs.motivation === "number") ? manager.attrs.motivation : 0;
+            var motReduce = clampNum(mot, 0, 100) * 0.0012;
+            var finalPen = basePen * (1 - motReduce);
             healInjury(p);
+            p.condition = clampNum(conditionOf(p) - finalPen, 18, 95);
             if (team === myClub) notifyInjuryHealed(p, team);
           }
           return;
@@ -1719,19 +1841,9 @@
     var form = playerFormOf(p);
     var formAvg = form.reduce(function (a, b) { return a + b; }, 0) / Math.max(1, form.length);
     var fatigue = clampNum(100 - conditionOf(p), 2, 92);
-    var m = function (k, d) { return statGroupVal(p, "mental", k, d); };
-    var teamForm = teamFormPointsOf(team) / 15;
-    var morale = clampNum(
-      52
-      + (m("tutarlilik", 60) - 60) * 0.22
-      + (m("liderlik", 60) - 60) * 0.12
-      + (m("cesaret", 60) - 60) * 0.08
-      + (m("konsantrasyon", 60) - 60) * 0.08
-      + (teamForm - 0.5) * 12
-      + (formAvg - 6.5) * 4
-      + captainLeadershipMoraleBoost(team),
-      20, 95
-    );
+    /* MORAL SİSTEMİ: maç motoru artık 20 faktörlü gerçek moral değerini
+       kullanır — arayüzdeki yüzlerle aynı kaynak, gizli ikinci bir moral yok. */
+    var morale = clampNum(playerMoraleOf(p, team), 5, 99);
     return { fatigue: Math.round(fatigue), morale: Math.round(morale), form: form };
   }
   function dayOffsetOfISO(iso) {
@@ -1803,7 +1915,7 @@
         }
       }
       p.formHistory = (Array.isArray(p.formHistory) ? p.formHistory : []).concat([Math.round(r.rating * 10) / 10]).slice(-5);
-      p.condition = clampNum(conditionOf(p) - matchDrainOf(p, r.minutes), 0, 100);
+      p.condition = clampNum(conditionOf(p) - matchDrainOf(p, r.minutes, r), 0, 100);
       p.lastMatch = {
         day: dayOffset,
         opponent: team === myClub ? oppName : "",
@@ -1811,6 +1923,19 @@
         rating: Math.round(r.rating * 10) / 10,
         matchKey: matchKey
       };
+      /* MORAL OLAYI: maç sonucu + oyuncunun kendi puanı 14 gün moralde yaşar */
+      if (m && m.skor) {
+        var mHome = String(fxTeamCode(team)) === String(m.ev);
+        var mgf = mHome ? m.skor[0] : m.skor[1];
+        var mga = mHome ? m.skor[1] : m.skor[0];
+        var outcome = mgf > mga ? 5 : (mgf < mga ? -5 : 0);
+        var ratingMood = (r.rating - 6.4) * 1.6;
+        var mood = moraleClamp(outcome + ratingMood, -5, 11);
+        if (Math.abs(mood) >= 1.5) {
+          addMoraleEvent(p, outcome > 0 ? "Maç galibiyeti" : (outcome < 0 ? "Maç mağlubiyeti" : "Maç beraberliği"), Math.round(mood), 14);
+        }
+      }
+      if (r.injury) addMoraleEvent(p, "Sakatlık", -5, 21);
       if (m && !m.turnuva) {
         var ss = ensureSeasonStats(p, statSeason);
         ss.apps++;
@@ -1855,76 +1980,13 @@
   var nextPlayerIdCache = null;
   var CLUB_PERSONALITIES = ["vizyoner", "sabirli", "baskici", "ticari", "taraftar"];
   /* Gerçek teknik direktörler — AI kulüplerinde isim üretimi yerine sabit eşleme. */
-  var AI_MANAGER_BY_CLUB = {
-    "Galatasaray": "Okan Buruk",
-    "Fenerbahçe": "İsmail Kartal",
-    "Beşiktaş": "Vincenzo Italiano",
-    "Trabzonspor": "Fatih Tekke",
-    "İstanbul Başakşehir": "Nuri Şahin",
-    "Alanyaspor": "João Pereira",
-    "Çaykur Rizespor": "Recep Uçar",
-    "Göztepe": "Stanimir Stoilov",
-    "Konyaspor": "İlhan Palut",
-    "Kasımpaşa": "Emre Belözoğlu",
-    "Samsunspor": "Thorsten Fink",
-    "Gaziantep FK": "Mirel Rădoi",
-    "Eyüpspor": "Özhan Pulat",
-    "Kocaelispor": "Selçuk İnan",
-    "Çorum FK": "Burak Yılmaz",
-    "Erzurumspor FK": "Serkan Özbalta",
-    "Gençlerbirliği": "Bernd Storck",
-    "Amed SFK": "Besnik Hasi"
-  };
+  var AI_MANAGER_BY_CLUB = (window.TEKNIK_DIREKTORLER && window.TEKNIK_DIREKTORLER.AI_MANAGER_BY_CLUB) || {};
   /* TD KİŞİLİĞİ → TAKTİK ARKETİP: diziliş tercihi + talimat eğilimleri.
      AI plan üreticisi (mac-motoru.js) bu profili okur; basın tonu ayrı kalır. */
-  var AI_TACTIC_ARCHETYPES = {
-    hucum: {
-      tpl: "dtikitaka", forms: ["4-3-3", "4-2-3-1"], adapt: 0.6,
-      bias: { risk: 1, sut: 1, tempo: 1, baski: 1, hat: 1, orta: 1, kontra: 1, donus: 1 }
-    },
-    gegenpress: {
-      tpl: "gegenpress", forms: ["4-2-3-1", "4-3-3"], adapt: 0.75,
-      bias: { baski: 1, hat: 1, markaj: 1, tempo: 1, donus: 1, faul: 1 }
-    },
-    tikitaka: {
-      tpl: "tikitaka", forms: ["4-2-3-1", "4-3-3"], adapt: 0.5,
-      bias: { pas: -1, kurma: 1, tempo: 1, hat: 1, risk: -1, baski: 1 }
-    },
-    kontra: {
-      tpl: "kontra", forms: ["4-4-2", "4-1-4-1"], adapt: 0.75,
-      bias: { kontra: 2, hat: -1, baski: -1, markaj: 1, sut: 1, tempo: 1, derinlik: 1 }
-    },
-    savunma: {
-      tpl: "otobus", forms: ["5-3-2", "4-4-2"], adapt: 0.65,
-      bias: { hat: -1, baski: -1, markaj: 1, faul: 1, zaman: 1, derinlik: 1, kontra: 1 }
-    },
-    dengeli: {
-      tpl: "dtikitaka", forms: ["4-2-3-1", "4-4-2"], adapt: 0.5,
-      bias: { risk: 0, markaj: 0, kontra: 0 }
-    }
-  };
-  var AI_MANAGER_TACTICS = {
-    "Okan Buruk": { arch: "hucum", tpl: "gegenpress", forms: ["4-2-3-1", "4-3-3"], adapt: 0.75 },
-    "İsmail Kartal": { arch: "dengeli", tpl: "dtikitaka", forms: ["4-2-3-1", "4-1-4-1"], adapt: 0.5 },
-    "Vincenzo Italiano": { arch: "gegenpress", forms: ["4-2-3-1", "4-3-3"], adapt: 0.8 },
-    "Fatih Tekke": { arch: "hucum", forms: ["4-2-3-1", "4-4-2"], adapt: 0.6 },
-    "Nuri Şahin": { arch: "tikitaka", forms: ["4-2-3-1", "4-1-4-1"], adapt: 0.55 },
-    "João Pereira": { arch: "kontra", forms: ["4-4-2", "4-3-3"], adapt: 0.6 },
-    "Recep Uçar": { arch: "savunma", forms: ["5-3-2", "4-4-2"], adapt: 0.55 },
-    "Stanimir Stoilov": { arch: "dengeli", tpl: "kontra", forms: ["4-4-2", "4-1-4-1"], adapt: 0.55 },
-    "İlhan Palut": { arch: "savunma", tpl: "kontra", forms: ["4-4-2", "5-3-2"], adapt: 0.65 },
-    "Emre Belözoğlu": { arch: "tikitaka", forms: ["4-2-3-1", "4-3-3"], adapt: 0.5 },
-    "Thorsten Fink": { arch: "dengeli", forms: ["4-2-3-1", "4-4-2"], adapt: 0.5 },
-    "Mirel Rădoi": { arch: "savunma", forms: ["5-3-2", "4-1-4-1"], adapt: 0.55 },
-    "Özhan Pulat": { arch: "kontra", forms: ["4-1-4-1", "4-4-2"], adapt: 0.55 },
-    "Selçuk İnan": { arch: "tikitaka", forms: ["4-2-3-1", "4-3-3"], adapt: 0.5 },
-    "Burak Yılmaz": { arch: "hucum", tpl: "uzuntop", forms: ["4-4-2", "4-2-3-1"], adapt: 0.6 },
-    "Serkan Özbalta": { arch: "dengeli", tpl: "kontra", forms: ["4-4-1-1", "4-4-2"], adapt: 0.5 },
-    "Bernd Storck": { arch: "dengeli", forms: ["4-1-4-1", "4-2-3-1"], adapt: 0.5 },
-    "Besnik Hasi": { arch: "kontra", forms: ["4-4-2", "5-3-2"], adapt: 0.6 }
-  };
+  var AI_TACTIC_ARCHETYPES = (window.TEKNIK_DIREKTORLER && window.TEKNIK_DIREKTORLER.AI_TACTIC_ARCHETYPES) || {};
+  var AI_MANAGER_TACTICS = (window.TEKNIK_DIREKTORLER && window.TEKNIK_DIREKTORLER.AI_MANAGER_TACTICS) || {};
   function aiManagerProfileFor(nm) {
-    var keys = ["hucum", "gegenpress", "tikitaka", "kontra", "savunma", "dengeli"];
+    var keys = ["hucum", "gegenpress", "tikitaka", "kontra", "savunma", "dengeli", "uzuntop", "kanat"];
     var spec = AI_MANAGER_TACTICS[nm];
     if (!spec) {
       /* BOŞTA GERÇEK TD HAVUZU: havuzdaki isimler imza attıklarında kendi
@@ -1945,35 +2007,10 @@
     };
   }
   /* Kulüp başkanları ve bütçe kişiliği: tutumlu / dengeli / harcamacı / vizyoner / taraftar */
-  var PRESIDENT_BY_CLUB = {
-    "Galatasaray": { name: "Dursun Özbek", personality: "harcamaci" },
-    "Fenerbahçe": { name: "Aziz Yıldırım", personality: "harcamaci" },
-    "Beşiktaş": { name: "Serdal Adalı", personality: "taraftar" },
-    "Trabzonspor": { name: "Ertuğrul Doğan", personality: "dengeli" },
-    "İstanbul Başakşehir": { name: "Göksel Gümüşdağ", personality: "dengeli" },
-    "Alanyaspor": { name: "Hasan Çavuşoğlu", personality: "tutumlu" },
-    "Çaykur Rizespor": { name: "İbrahim Turgut", personality: "tutumlu" },
-    "Göztepe": { name: "Rasmus Ankersen", personality: "vizyoner" },
-    "Konyaspor": { name: "Ömer Korkmaz", personality: "dengeli" },
-    "Kasımpaşa": { name: "Halil İbrahim Akyıldız", personality: "tutumlu" },
-    "Samsunspor": { name: "Yüksel Yıldırım", personality: "harcamaci" },
-    "Gaziantep FK": { name: "Memik Yılmaz", personality: "dengeli" },
-    "Eyüpspor": { name: "Murat Özkaya", personality: "vizyoner" },
-    "Kocaelispor": { name: "Recep Durul", personality: "taraftar" },
-    "Çorum FK": { name: "Baran Korkmazoğlu", personality: "tutumlu" },
-    "Erzurumspor FK": { name: "Ahmet Dal", personality: "dengeli" },
-    "Gençlerbirliği": { name: "Osman Sungur", personality: "tutumlu" },
-    "Amed SFK": { name: "Burç Baysal", personality: "dengeli" }
-  };
-  var PRESIDENT_BUDGET_FACTOR = { tutumlu: 0.08, dengeli: 0.15, harcamaci: 0.25, vizyoner: 0.18, taraftar: 0.20 };
-  var PRESIDENT_TYPE_LABELS = { tutumlu: "Tutumlu", dengeli: "Dengeli", harcamaci: "Harcamacı", vizyoner: "Vizyoner", taraftar: "Taraftar" };
-  var PRESIDENT_LABELS = {
-    vizyoner: "Vizyoner",
-    sabirli: "Sabırlı",
-    baskici: "Baskıcı",
-    ticari: "Ticari",
-    taraftar: "Taraftar"
-  };
+  var PRESIDENT_BY_CLUB = (window.TEKNIK_DIREKTORLER && window.TEKNIK_DIREKTORLER.PRESIDENT_BY_CLUB) || {};
+  var PRESIDENT_BUDGET_FACTOR = (window.TEKNIK_DIREKTORLER && window.TEKNIK_DIREKTORLER.PRESIDENT_BUDGET_FACTOR) || {};
+  var PRESIDENT_TYPE_LABELS = (window.TEKNIK_DIREKTORLER && window.TEKNIK_DIREKTORLER.PRESIDENT_TYPE_LABELS) || {};
+  var PRESIDENT_LABELS = (window.TEKNIK_DIREKTORLER && window.TEKNIK_DIREKTORLER.PRESIDENT_LABELS) || {};
 
   function activeSeasonLabel() {
     if (window.FIKSTUR && window.FIKSTUR.activeSeason) {
@@ -2032,7 +2069,8 @@
 
   function buildSeasonExpectation() {
     if (!myClub) return null;
-    var sorted = allTeams.slice().sort(function (a, b) { return budgetOf(b) - budgetOf(a); });
+    var pool = (myClub.league === "Serie A" || myClub.league === "Serie B") ? allTeams.filter(function (t) { return t && (t.league === "Serie A" || t.league === "Serie B"); }) : allTeams;
+    var sorted = pool.slice().sort(function (a, b) { return budgetOf(b) - budgetOf(a); });
     var rank = sorted.indexOf(myClub) + 1;
     if (rank <= 0) rank = 10;
     var target = rank <= 3 ? 1 : rank <= 6 ? 4 : rank <= 10 ? 8 : rank <= 14 ? 12 : 15;
@@ -2280,8 +2318,8 @@
       budget: budgetNow,
       fanHappiness: myClub ? (myClub.fanHappiness != null ? myClub.fanHappiness : 60) : 60
     };
-    /* (5) DİĞER LİG ÖZETİ — oyuncunun ligi SL ise 1. Lig, 1L ise Süper Lig */
-    var otherLig = (myClub && myClub.league === "TFF 1. Lig") ? "SL" : "1L";
+    /* (5) DİĞER LİG ÖZETİ — 1. Lig'deyse Süper Lig, diğerlerinde 1. Lig */
+    var otherLig = (myClub && myClub.league === "Serie A") ? "SB" : (myClub && myClub.league === "Serie B") ? "SA" : (myClub && myClub.league === "TFF 1. Lig") ? "SL" : "1L";
     var otherRows = (window.FIKSTUR && window.FIKSTUR.tableFor) ? window.FIKSTUR.tableFor(otherLig) : [];
     data.otherLeague = {
       ad: otherLig === "1L" ? "TFF 1. Lig" : "Trendyol Süper Lig",
@@ -2728,6 +2766,7 @@
         renderDashMoney();
         renderDashNewsPreview();
         refreshAdvanceBtn();
+    if (window.OTORITE && window.OTORITE.refreshDashboardPill) window.OTORITE.refreshDashboardPill();
       }
       return;
     }
@@ -3004,15 +3043,18 @@
     var content = $("leagueScreenContent");
     content.innerHTML = "";
 
-    /* İKİ LİG: Süper Lig + TFF 1. Lig ayrı kartlar — hangisinden seçersen kariyer orada başlar */
+    /* LİGLER: Süper Lig + TFF 1. Lig + Serie A ayrı kartlar — hangisinden
+       seçersen kariyer o ligde başlar. */
     var leagueDefs = [
-      { key: "SL", name: "Trendyol Süper Lig • 2026-27", logo: "veritabani/trendyol-super-lig-2026-27/logo.webp?v=2027" },
-      { key: "1L", name: "TFF 1. Lig • 2026-27", logo: "veritabani/tff-1-lig-2026-27/logo.png" }
+      { key: "SL", league: "Trendyol Süper Lig", name: "Trendyol Süper Lig • 2026-27", logo: "veritabani/trendyol-super-lig-2026-27/logo.webp?v=2027" },
+      { key: "1L", league: "TFF 1. Lig", name: "TFF 1. Lig • 2026-27", logo: "veritabani/tff-1-lig-2026-27/logo.png" },
+      { key: "SA", league: "Serie A", name: "Serie A • 2026-27", logo: "veritabani/serie-a-2026-27/logo.svg" },
+      { key: "SB", league: "Serie B", name: "Serie B • 2026-27", logo: "veritabani/serie-b-2026-27/logo.png" },
+      { key: "L1", league: "Ligue 1", name: "Ligue 1 • 2026-27", logo: "veritabani/ligue-1-2026-27/logo.png" },
+      { key: "L2", league: "Ligue 2", name: "Ligue 2 • 2026-27", logo: "veritabani/ligue-2-2026-27/logo.png" }
     ];
     leagueDefs.forEach(function (def) {
-      var leagueTeams = allTeams.filter(function (t) {
-        return def.key === "SL" ? (t.league !== "TFF 1. Lig") : (t.league === "TFF 1. Lig");
-      });
+      var leagueTeams = allTeams.filter(function (t) { return t.league === def.league; });
       if (!leagueTeams.length) return;
 
     var card = document.createElement("div");
@@ -3058,11 +3100,12 @@
     var card = document.createElement("div");
     card.className = "player-card";
     var posShort = p.position_detail || p.position || "";
+    var isJerseyConflict = (window.FORMA_NUMARASI && window.FORMA_NUMARASI.isConflict) ? window.FORMA_NUMARASI.isConflict(team, p.jersey_number) : false;
     var licTag = (team && myClub && String(team.id) === String(myClub.id) &&
       !tourLicenseIsLicensed(team, p))
       ? '<span class="player-lic-badge">LİSANSSIZ</span>' : "";
     card.innerHTML =
-      '<div class="player-number">' + (p.jersey_number || "-") + '</div>' +
+      '<div class="player-number' + (team && myClub && String(team.id) === String(myClub.id) ? ' editable' : '') + (!(p.jersey_number >= 1 && p.jersey_number <= 99) ? ' missing' : '') + (isJerseyConflict ? ' conflict' : '') + '" data-jersey-edit="1" title="' + (isJerseyConflict ? 'Çakışan forma numarası! Değiştirmek için tıkla' : 'Forma numarasını değiştir') + '">' + (p.jersey_number || "?") + '</div>' +
       '<div class="player-info">' +
         '<div class="player-name">' + p.name + licTag + '</div>' +
         '<div class="player-meta">' +
@@ -3072,6 +3115,13 @@
         '</div>' +
       '</div>' +
       '<div class="player-stats"><span class="player-ovr-badge ' + ovrBadgeCls(ovrShownVal(p)) + '">' + ovrShownVal(p) + '</span></div>';
+    var numEl = card.querySelector("[data-jersey-edit]");
+    if (numEl && team && myClub && String(team.id) === String(myClub.id)) {
+      numEl.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        openJerseyModal(p);
+      });
+    }
     card.addEventListener("click", function () {
       card.classList.add("name-green"); /* Task 44: tıklamada ad yeşile döner */
       playerBackTarget = source === "teamMenu" ? "teamMenuScreen" : "teamScreen";
@@ -3156,6 +3206,7 @@
     return Math.max(35, Math.min(99, shown)) + "%";
   }
 
+  var _currentMatchInstrFn = null;
   function openPlayer(player, team, opts) {
     opts = opts || {};
     var readOnly = !!opts.readOnly;
@@ -3216,7 +3267,12 @@
     html += '<div class="pic-main">';
     html += '<div class="pic-name"><span class="pic-name-text">' + mpEsc(player.name) + '</span>' + _statusChips + '</div>';
     if (player.name_in_home_country) html += '<div class="pic-subname">' + player.name_in_home_country + '</div>';
-    html += '<div class="pic-pos">' + (player.position_full || player.position || '') + '</div>';
+    var _posRaw = String(player.position_full || player.position || '').trim();
+    var _posParts = _posRaw.split(/\s*-\s*/);
+    var _posClean = (_posParts.length === 2 && _posParts[0] && _posParts[0].toLowerCase() === _posParts[1].toLowerCase())
+      ? _posParts[0]
+      : _posRaw;
+    html += '<div class="pic-pos">' + _posClean + '</div>';
     html += '</div>';
     html += '</div>';
 
@@ -3234,6 +3290,10 @@
     var _condVal = Math.round(conditionOf(player));
     var _condCol = _condVal >= 80 ? "#2ee07f" : (_condVal >= 60 ? "#f4b24a" : "#ff6b6b");
     html += '<div class="pic-badge"><span class="pic-badge-val" style="color:' + _condCol + '" data-tip="KONDİSYON\nMaçlar arasında taşınır. Düşük kondisyon başlangıç enerjisini ve performansı azaltır; dinlenme ve antrenmanla toparlanır.">' + _condVal + '%</span><span class="pic-badge-lbl">Kondisyon</span></div>';
+    var _moraleInfo = moraleInfoOf(player, toOriginTeamOf(player) || myClub);
+    html += '<div class="pic-badge" data-tip="' + moraleTipOf(player, toOriginTeamOf(player) || myClub).replace(/"/g, "&quot;") + '">' +
+      '<span class="pic-badge-val" style="color:' + _moraleInfo.color + '">' + _moraleInfo.value + '</span>' +
+      '<span class="pic-badge-lbl">Moral</span></div>';
     if (isInjured(player)) {
       html += '<div class="pic-badge"><span class="pic-badge-val" style="color:#ff6b6b" data-tip="SAKATLIK\n' + player.injury.label + (player.injury.playable ? ' — oynatılabilir; sakatlık riski artar.' : ' — kadro dışı.') + '">' + player.injury.daysLeft + ' gün</span><span class="pic-badge-lbl">Sakat</span></div>';
     }
@@ -3245,7 +3305,12 @@
     html += '</div>';
     /* EYLEMLER butonu — MAÇ MODUNDA SALT OKUNUR: profil açılır, hiçbir
        eylem (sözleşme/transfer/terfi) yapılamaz. */
-    if (readOnly) {
+    _currentMatchInstrFn = (readOnly && typeof opts.matchInstr === "function") ? opts.matchInstr : null;
+    if (readOnly && _currentMatchInstrFn) {
+      html += '<button id="picMatchInstrBtn" class="pic-actions-btn" style="background:linear-gradient(135deg,#2ee07f,#38bdf8);color:#041c18;border:none" data-tip="MAÇ İÇİ TALİMATLAR\nBlokları birleştirerek oyuncuya maç içi özel talimatlar kur.">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="5" y="14" width="14" height="6" rx="2"/></svg>' +
+        '<span>Maç İçi Talimatlar</span></button>';
+    } else if (readOnly) {
       var roLabel = opts.readOnlyLabel || "SALT OKUNUR";
       var roTip = opts.readOnlyTip || "SALT OKUNUR\nBu oyuncu profili yalnızca görüntüleme içindir — eylem yapılamaz.";
       html += '<div class="pic-actions-btn" style="opacity:.75;pointer-events:none;justify-content:center" data-tip="' + roTip + '">' +
@@ -3265,8 +3330,18 @@
     var _liveClub = toOriginTeamOf(player);
     html += '<div class="info-item"><span class="info-label">Kulüp</span><span class="info-val">' + (_liveClub ? _liveClub.name : "Serbest") + '</span></div>';
     html += '<div class="info-item"><span class="info-label">Uyruk</span><span class="info-val">' + (player.nationality || "-") + '</span></div>';
+    var _agTxt = (window.OYUNCU_TEMSILCI && window.OYUNCU_TEMSILCI.agentSummaryText) ? window.OYUNCU_TEMSILCI.agentSummaryText(player) : "-";
+    html += '<div class="info-item"><span class="info-label">Temsilci</span><span class="info-val" title="Oyuncu temsilcisi seviyesi maaş ve sözleşme pazarlık gücünü etkiler">' + _agTxt + '</span></div>';
     html += '<div class="info-item"><span class="info-label">Ayak</span><span class="info-val">' + (player.foot || "-") + '</span></div>' +
-      '<div class="info-item"><span class="info-label">Zayıf Ayak</span><span class="info-val">' + ((player.weak_foot != null ? player.weak_foot : (player.profile && player.profile.weakFoot)) || "-") + '/5</span></div>';
+      '<div class="info-item"><span class="info-label">Zayıf Ayak</span><span class="info-val">' + (function () {
+        var wf = player.weak_foot != null ? player.weak_foot : (player.profile && player.profile.weakFoot);
+        if (wf != null && wf !== "" && wf !== "-") return wf;
+        var ft = String(player.foot || (player.profile && player.profile.foot) || "").toLowerCase();
+        if (ft.indexOf("iki") >= 0 || ft.indexOf("her") >= 0) return 5;
+        var h = 0, s = String(player.id || player.name || "0");
+        for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+        return 2 + (h % 3);
+      })() + '/5</span></div>';
     /* GEREKSİZ INFO TEMİZLİĞİ (Task 41): "Doğum" (Yaş rozeti yeterli) ve "Boy"
        (cm rozeti yeterli) satırları SİLİNDİ — rozetlerle mükerrerdi */
     /* SÖZLEŞME BİTİŞİ (kullanıcı: "sözleşme bitişi gözükmüyor … düzelt"):
@@ -3760,7 +3835,9 @@
          KİRALIK OYUNCU: sözleşme yenileme tamamen KAPALI — buton pasif + açıklama */
       var lockDays = ctLockDaysLeft(actionsDrawerTarget);
       var sellPend = pendingOutgoingFor(actionsDrawerTarget);
-      if (renewBtn) renewBtn.disabled = lockDays > 0 || loaned || !!sellPend;
+      var wantRaise = !!(actionsDrawerTarget && actionsDrawerTarget.raiseRequest && actionsDrawerTarget.raiseRequest.status === "pending");
+      var lowMorale = false;
+      if (renewBtn) renewBtn.disabled = lockDays > 0 || loaned || !!sellPend || !wantRaise;
       if (lockHint) {
         if (sellPend) {
           lockHint.style.display = "";
@@ -3768,6 +3845,9 @@
         } else if (loaned) {
           lockHint.style.display = "";
           lockHint.textContent = actionsDrawerTarget.name + " " + loanParentClubOf(actionsDrawerTarget) + " kulübünden kiralık geliyor — kiralık oyuncularla sözleşme yenilenemez.";
+        } else if (lowMorale) {
+          lockHint.style.display = "";
+          lockHint.textContent = actionsDrawerTarget.name + " çok mutsuz (moral " + playerMoraleOf(actionsDrawerTarget) + "/100) — moral " + MORALE_CONTRACT_MIN + " üzerine çıkana kadar sözleşme yenilemiyor. Moral konuşması yap ya da formunu yükselt.";
         } else if (lockDays > 0) {
           lockHint.style.display = "";
           lockHint.textContent = "Pazarlığa kapalı — " + lockDays + " gün sonra bu oyuncuyle tekrar görüşebilirsin.";
@@ -4053,6 +4133,7 @@
      yeniden kurulduğu için) — kalıcı delege dinleyiciyle yakalanır */
   $("playerProfileContent").addEventListener("click", function (e) {
     if (e.target && e.target.closest && e.target.closest("#playerActionsBtn")) openActionsDrawer();
+    if (e.target && e.target.closest && e.target.closest("#picMatchInstrBtn") && typeof _currentMatchInstrFn === "function") _currentMatchInstrFn();
   });
   document.querySelector("#actionsDrawer .actions-close").addEventListener("click", closeActionsDrawer);
   document.querySelector("#actionsDrawer .actions-backdrop").addEventListener("click", closeActionsDrawer);
@@ -4297,14 +4378,24 @@
 
   /* Bitiş metni: sayısal sözleşmede "30.06.YYYY" üretilir, tarihli olan aynen */
   function contractEndText(p) {
-    if (!p || !p.contract_until) return "-";
+    if (!p) return "-";
+    if (typeof isLoanedPlayer === "function" && isLoanedPlayer(p) && typeof loanEndStr === "function" && typeof loanEndDayOf === "function") {
+      return loanEndStr(loanEndDayOf(p));
+    }
+    if (!p.contract_until) return "-";
     var v = p.contract_until;
     if (typeof v === "number") v = "30.06." + v;
     return String(v);
   }
 
-  /* Kalan süre rozeti: "3,9 yıl kaldı" / "7 ay kaldı" / "sözleşme bitiyor" */
+  /* Kalan süre rozeti: "3,9 yıl kaldı" / "7 ay kaldı" / "sözleşme bitiyor" (kiralıkta kiralık süresi) */
   function contractYearsLeftText(p) {
+    if (p && typeof isLoanedPlayer === "function" && isLoanedPlayer(p) && typeof loanEndDayOf === "function") {
+      var ld = Math.max(0, loanEndDayOf(p) - (typeof dayOffset === "number" ? dayOffset : 0));
+      if (ld <= 0) return "Kiralık bitiyor";
+      if (ld < 45) return "Kiralık · " + ld + " gün";
+      return "Kiralık · " + Math.max(1, Math.round(ld / 30)) + " ay";
+    }
     var d = contractDaysLeft(p);
     if (d <= 0) return "sözleşme bitiyor";
     var y = d / 365;
@@ -4372,6 +4463,20 @@
        yönetim farkı üstlenir, oyuncu yine serbest kalır. */
     var budgetNow = Number(myClub.budget);
     if (!isFinite(budgetNow) || budgetNow < 0) budgetNow = 0;
+    var authWarnEl = $("releaseAuthorityWarn");
+    if (authWarnEl && !loaned && window.OTORITE && window.OTORITE.checkReleaseFriction) {
+      var relFric = window.OTORITE.checkReleaseFriction(myClub, releaseTarget);
+      if (relFric && relFric.risky) {
+        authWarnEl.textContent = relFric.message;
+        authWarnEl.classList.add("show");
+      } else {
+        authWarnEl.textContent = "";
+        authWarnEl.classList.remove("show");
+      }
+    } else if (authWarnEl) {
+      authWarnEl.textContent = "";
+      authWarnEl.classList.remove("show");
+    }
     var budgetNote = $("releaseBudgetNote");
     if (budgetNote) {
       if (!loaned && comp > budgetNow) {
@@ -4500,7 +4605,8 @@
       closeReleaseModal();
       refreshOpenRosters();
       var boardCovered = Math.max(0, comp - budgetBefore);
-      showToast(name + " serbest bırakıldı — " +
+      if (window.OTORITE && window.OTORITE.onAfterRelease) window.OTORITE.onAfterRelease(myClub, p, false);
+    showToast(name + " serbest bırakıldı — " +
         (boardCovered > 0
           ? (boardCovered >= comp
               ? fmtMoney(comp) + " tazminatın tamamını yönetim üstlendi"
@@ -4598,150 +4704,7 @@
      en yüksek puanlı tip kazanır) ve p.personality olarak kalıcı kaydedilir.
      Kişilik pazarlığın HER adımına karışır: talep çarpanı, taviz eşiği,
      sabır, madde istekleri ve replikler. */
-  var CT_PERSONALITIES = {
-    paragoz: {
-      key: "paragoz", name: "Paragöz", cls: "pers-paragoz",
-      desc: "Her kuruşu hesaplar. İmza primini bayılıyor, ama maaştan tavize gelmez.",
-      chips: ["Talep +%15", "Taviz zor", "İmza primini çok sever"],
-      demandMul: 1.15, floor: 0.94, serious: 0.90, concession: 0.30,
-      patienceMax: 110, patInsult: 1.2, patRole: 1, patSerious: 1,
-      chanceAmp: { imza: 1.7 }, bonusAmp: { imza: 1.8 }, penaltyAmp: { imza: 1.3 },
-      appsAdj: 0,
-      quotes: {
-        counter: "{ask} olursa düşünebilirim — param gözümü kamaştırmadan imza atmam.",
-        insult: "Bu rakamla beni stajyerle karıştırıyorsun! En az {ask}!"
-      }
-    },
-    primManyagi: {
-      key: "primManyagi", name: "Prim Manyağı", cls: "pers-primmanyagi",
-      desc: "Maaş onun için ikinci plandır — imza atmak için prim ister. Primlerini kaldırmak ona hakarettir.",
-      chips: ["Maaş piyasa altı", "Prim ister", "Prim kaldırma = kızgın"],
-      demandMul: 0.92, floor: 0.86, serious: 0.85, concession: 0.5,
-      patienceMax: 100, patInsult: 1, patRole: 1, patSerious: 1,
-      chanceAmp: { maca: 1.8, gol: 1.8, asist: 1.8, samp: 1.5 },
-      bonusAmp: { maca: 1.6, gol: 1.6, asist: 1.6, samp: 1.4 },
-      penaltyAmp: { maca: 1.5, gol: 1.5, asist: 1.5, samp: 1.4 },
-      appsAdj: 0,
-      quotes: {
-        counter: "Maaş olmaz ama primsiz de olmaz — primlerle paket {ask} edersek otururuz.",
-        insult: "Primsiz imza atmayacağımı sanıyor musun? {ask} edersek konuşalım!"
-      }
-    },
-    formaAvcisi: {
-      key: "formaAvcisi", name: "Forma Avcısı", cls: "pers-formaavcisi",
-      desc: "Forma onun için onur meselesi. Süre sözünden dönmez, düşük rol taahhüdüne imza atmaz.",
-      chips: ["Ekstra forma ister", "Rol sözüne titiz"],
-      demandMul: 1.05, floor: 0.88, serious: 0.85, concession: 0.5,
-      patienceMax: 100, patInsult: 1, patRole: 1.4, patSerious: 1,
-      chanceAmp: { maca: 1.3 }, bonusAmp: {}, penaltyAmp: {},
-      appsAdj: 6,
-      /* Seviye kapısı: daha zayıf/az başarılı kulübe inmeyi reddeder */
-      refuseQuote: "Orada daha çok forma oynarım ama seviye düşüşü onuruma dokunur. Görüşmek istemiyorum.",
-      quotes: {
-        counter: "{ask} olur ama forma sözü şart — onu vermezsen konuşmayız.",
-        insult: "Ne forma ne para? O zaman {ask}!"
-      }
-    },
-    kayitsiz: {
-      key: "kayitsiz", name: "Kayıtsız", cls: "pers-kayitsiz",
-      desc: "Bench'te otururken bile sorun çıkmaz; asıl derdi paketin parası. Rol ne olursa olsun.",
-      chips: ["Forma umrunda değil", "Kolay taviz", "Yedekliğe razı"],
-      demandMul: 1.0, floor: 0.85, serious: 0.80, concession: 0.6,
-      patienceMax: 120, patInsult: 0.6, patRole: 0.5, patSerious: 0.8,
-      chanceAmp: {}, bonusAmp: {}, penaltyAmp: {},
-      appsAdj: -8, appsCap: 14, skipHighLevel: true, skipAppsRule: true,
-      refuseQuote: "Bu takım bence benim seviyemin altında… neyse, boşver — hayır, görüşmek istemiyorum.",
-      quotes: {
-        counter: "Ben kolay adamım — {ask} olursa imzalarım.",
-        insult: "Bu kadar da olmaz hocam, en az {ask}."
-      }
-    },
-    alcakgonullu: {
-      key: "alcakgonullu", name: "Alçakgönüllü", cls: "pers-alcakgonullu",
-      desc: "Kulübe yardım için geldi: piyasanın altına razı, masada erken imza atar.",
-      chips: ["Talep −%15", "Erken imza", "Az para yeter"],
-      demandMul: 0.85, floor: 0.72, serious: 0.70, concession: 0.55,
-      patienceMax: 115, patInsult: 0.8, patRole: 0.8, patSerious: 0.8,
-      chanceAmp: {}, bonusAmp: {}, penaltyAmp: {},
-      appsAdj: 0,
-      refuseQuote: "Özür dilerim ama bu benim için bir geri adım olur. Görüşmek istemiyorum.",
-      quotes: {
-        counter: "Aşırıya kaçmıyorum, {ask} bana yeter.",
-        insult: "Bu kadar mı? {ask} isterim, fazlasını istemem."
-      }
-    },
-    kibirli: {
-      key: "kibirli", name: "Kibirli", cls: "pers-kibirli",
-      desc: "Kendini yıldız görür. Yıldız rolü ve yıldız ücreti olmadan masaya oturmaz.",
-      chips: ["Talep +%10", "Hızlı kızar", "Yıldız rolü ister"],
-      demandMul: 1.10, floor: 0.90, serious: 0.88, concession: 0.40,
-      patienceMax: 85, patInsult: 1.4, patRole: 1.8, patSerious: 1.2,
-      chanceAmp: { samp: 1.2 }, bonusAmp: {}, penaltyAmp: { samp: 1.2 },
-      appsAdj: 4,
-      refuseQuote: "Ben mi? Bu takıma mı? Kendinizi tanımıyor gibisiniz — burada görüşmem.",
-      quotes: {
-        counter: "Yıldız ücretim {ask} — bilirsin.",
-        insult: "Beni mi teklif ediyorsun? {ask} olmadan oturmam!"
-      }
-    },
-    sadik: {
-      key: "sadik", name: "Sadık Kaptan", cls: "pers-sadik",
-      desc: "Kulüp adamı: uzun sözleşmeyi sever, gidebilme maddesi istemez. Uzatmasız pakete ekstra ister.",
-      chips: ["Uzun sözleşme sever", "Uzatmasız talep artışı", "Göç fikri yok"],
-      demandMul: 1.0, floor: 0.88, serious: 0.85, concession: 0.5,
-      patienceMax: 110, patInsult: 0.9, patRole: 1, patSerious: 1,
-      chanceAmp: { satis: 0.35, cikis: 0.4 }, bonusAmp: {}, penaltyAmp: {},
-      appsAdj: 0,
-      yearsMul: function (y) { return y === 0 ? 1.03 : (y >= 3 ? 0.97 : 1); },
-      refuseQuote: "Şu anki kulübemden daha küçük bir projeye inmem. Görüşmek istemiyorum.",
-      quotes: {
-        counter: "Bu kulübe sadığım — {ask} yeter, uzun imzalayalım.",
-        insult: "Sadakatim ucuz değil, en az {ask}."
-      }
-    },
-    atesli: {
-      key: "atesli", name: "Ateşli", cls: "pers-atesli",
-      desc: "Alev alev bir karakter: sabrı azdır, hakarette masayı savurur ama iyi teklifte çabuk imzalar.",
-      chips: ["Sabır 70", "Hızlı patlama", "Hızlı kabul"],
-      demandMul: 1.05, floor: 0.92, serious: 0.88, concession: 0.5,
-      patienceMax: 70, patInsult: 1.6, patRole: 1.3, patSerious: 1.1,
-      chanceAmp: {}, bonusAmp: {}, penaltyAmp: {},
-      appsAdj: 0,
-      refuseQuote: "Ne?! Beni bu takıma mı çağırdınız?! Konuşacak hiçbir şeyimiz yok!",
-      quotes: {
-        counter: "Yeter! {ask} olursa hemen imzalarım.",
-        insult: "Ona mı diyorsun?! En az {ask}, hemen!"
-      }
-    },
-    bilge: {
-      key: "bilge", name: "Bilge Profesyonel", cls: "pers-bilge",
-      desc: "Soğukkanlı bir profesyonel: sayıları masaya koyar, mantıklı noktada hızla anlaşır.",
-      chips: ["Hızlı yakınsama", "Sağlam sinir", "Mantıklı"],
-      demandMul: 1.0, floor: 0.84, serious: 0.85, concession: 0.70,
-      patienceMax: 130, patInsult: 0.6, patRole: 0.8, patSerious: 0.8,
-      chanceAmp: {}, bonusAmp: {}, penaltyAmp: {},
-      appsAdj: 0,
-      refuseQuote: "Sayılara baktım: bu transfer benim için net bir geri adım. Kusura bakma, görüşmek istemiyorum.",
-      quotes: {
-        counter: "Sayıların ortasında buluşalım: {ask}.",
-        insult: "Soğukkanlı olayım ama {ask}'nin altı olmaz."
-      }
-    },
-    kariyerist: {
-      key: "kariyerist", name: "Kariyerist", cls: "pers-kariyerist",
-      desc: "Kariyer planı olan bir oyuncu: güçlü takımda ucuz, zayıf takımda pahalı; çıkış bedeli şartını arar.",
-      chips: ["Kadro gücüne göre talep", "Çıkış bedeli ister"],
-      demandMul: 1.0, floor: 0.86, serious: 0.82, concession: 0.5,
-      patienceMax: 95, patInsult: 1, patRole: 1, patSerious: 1,
-      chanceAmp: { cikis: 2.0, satis: 1.8 }, bonusAmp: {}, penaltyAmp: { cikis: 1.6 },
-      appsAdj: 0,
-      refuseQuote: "Kariyer planımda böyle bir adım yok — bu proje benim seviyemin altında. Görüşmeye gerek yok.",
-      quotes: {
-        counter: "Projemin bir parçası olmam için {ask} şart.",
-        insult: "Kariyerime küfür ediyorsun — {ask} istiyorum."
-      }
-    }
-  };
+  var CT_PERSONALITIES = (window.OYUN_VERILERI && window.OYUN_VERILERI.CT_PERSONALITIES) || {};
   CT_PERSONALITIES.kariyerist.dynamicDemand = function (teamAvg) {
     return teamAvg >= 72 ? 0.90 : 1.15;
   };
@@ -5007,6 +4970,7 @@
       showToast(p.name + " için satış anlaşıldı — oyuncu kulüpten ayrılmak üzere, sözleşme yenilenemez.");
       return;
     }
+    if (!(p.raiseRequest && p.raiseRequest.status === "pending")) return;
     var lockLeft = ctLockDaysLeft(p);
     if (lockLeft > 0) {
       showToast("Bu oyuncuyle pazarlığa şu an kapalı — " + lockLeft + " gün sonra tekrar görüşebilirsin.");
@@ -5061,6 +5025,8 @@
       salLocked: false
     };
     ct.clauseKeys = ct.clauses.__keys;
+    /* AKTİF ZAM TALEBİ: masa, oyuncunun mesajdaki talebini başlangıç rakamı yapar. */
+    ct.raiseAsk = (p.raiseRequest && p.raiseRequest.status === "pending") ? p.raiseRequest.ask : null;
     /* Varsayılan rol: oyuncunun KENDİ beklentisi. Kural dışıysa beklentiyi
        karşılayan EN DÜŞÜK rol zincirden seçilir (yedek→rot→ilk11→yıldız) —
        açılışta geçersiz bir taahhüt seçili kalmaz */
@@ -5071,6 +5037,32 @@
         ct.role = chain[ci];
         if (!ctRoleIssue()) break;
       }
+    }
+    var ctAgMod = (window.OYUNCU_TEMSILCI && window.OYUNCU_TEMSILCI.getNegotiationModifiers)
+      ? window.OYUNCU_TEMSILCI.getNegotiationModifiers(p, "contract") : null;
+    ct.agentMod = ctAgMod;
+    if (ctAgMod && ctAgMod.wageDemandMult && ctAgMod.wageDemandMult !== 1) {
+      ct.demandMul *= ctAgMod.wageDemandMult;
+    }
+    if (ctAgMod && ctAgMod.note) ctLogAdd(ctAgMod.note, "him");
+    var ctAuthEl = $("ctAuthorityNote");
+    if (window.OTORITE && window.OTORITE.checkContractFriction) {
+      var ctFric = window.OTORITE.checkContractFriction(myClub, p);
+      if (ctFric.demandBump && ctFric.demandBump !== 1) ct.demandMul *= ctFric.demandBump;
+      if (ctFric.patienceDelta) ct.patience = Math.max(25, Math.min(115, ct.patience + ctFric.patienceDelta));
+      if (ctAuthEl) {
+        ctAuthEl.textContent = ctFric.note || "";
+        ctAuthEl.classList.toggle("show", !!ctFric.note);
+      }
+      if (ctFric.triggerDialog) {
+        p.__otCtSeenDay = typeof dayOffset === "number" ? dayOffset : 0;
+        setTimeout(function () {
+          window.OTORITE.openModal({ cat: "sozlesme", player: p, subject: p.name + " ile sözleşme öncesi gerginlik", steps: 1 });
+        }, 180);
+      }
+    } else if (ctAuthEl) {
+      ctAuthEl.textContent = "";
+      ctAuthEl.classList.remove("show");
     }
     ctResetAsk();
     ctRenderSummary();
@@ -5151,7 +5143,7 @@
     var chips = (pers && pers.chips || []).map(function (c) { return "<span>" + c + "</span>"; }).join("");
     $("ctSummary").innerHTML =
       '<div class="ct-photo-wrap">' +
-        '<img class="ct-photo" src="' + (localPlayerPhoto(p) || p.photo_url || "") + '" data-fallback="' + (p.photo_url || "") + '" data-ph-fallback="1" data-ph-name="' + (p.name || "?") + '" data-ph-num="' + (p.jersey_number || "") + '" alt="">' +
+        playerPhotoImg(p, "ct-photo") +
         '<span class="ct-ovr-badge ' + ovrColor(ovr) + '">' + ovr + '</span>' +
       '</div>' +
       '<div class="ct-id"><div class="ct-name">' + p.name + '</div>' +
@@ -5248,7 +5240,11 @@
     /* TRANSFER PUANI: menajerin ikna kabiliyeti talebi küçültür (her puan −%0,5) */
     var raw = wageFor(p) * ym * ct.drift * ctClauseMult() * (ct.demandMul || 1) * ctPersuasionMul();
     var w = wageFor(p);
-    return Math.max(15000, w * 0.75, Math.min(w * 1.35, raw));
+    /* AKTİF ZAM TALEBİ: masa açılırken talep edilen rakam taban olur; normal
+       tavan da bu rakamın altına inemez (yoksa mesajdaki talep masada küçülür). */
+    if (ct.raiseAsk) raw = Math.max(raw, ct.raiseAsk);
+    var cap = Math.max(w * 1.35, ct.raiseAsk || 0);
+    return Math.max(15000, w * 0.75, Math.min(cap, raw));
   }
 
   /* Talebi sıfırla: rol/süre/madde her değiştiğinde taze hesap.
@@ -5258,7 +5254,8 @@
   function ctResetAsk() {
     var d = ctBaseDemand();
     ct.ask0 = ctAskFromDemand(d);
-    var floor = Math.round(ct.ask0 * ((ct.pers && ct.pers.floor) || 0.88) / 10000) * 10000;
+    var ctFlBase = Math.max(0.70, Math.min(0.95, ((ct.pers && ct.pers.floor) || 0.88) + (ct.agentMod ? ct.agentMod.floorBump : 0)));
+    var floor = Math.round(ct.ask0 * ctFlBase / 10000) * 10000;
     ct.ask = Math.max(Math.round(d * (ct.concMult || 1) / 10000) * 10000, floor);
   }
 
@@ -5438,9 +5435,22 @@
       var pAmp = pers && pers.penaltyAmp ? pers.penaltyAmp[k] : null;
       if (pAmp) map[k].multOff = 1 + (map[k].multOff - 1) * pAmp;
     });
-    /* Kaleciler gol/asist primiyle ilgilenmez — madde listesinden çıkar */
+    /* Gol Yememe Primi: kaleci ve savunmacılar için anlamlı, forvet/kanatta maaş indirimi sağlamaz */
+    map.golyememe = {
+      key: "golyememe", label: "Gol Yememe Primi",
+      desc: "Gol yenmeyen her resmi maç için ödenir",
+      multOn: 0.96, multOff: 1.04,
+      demanded: (kind === "gk" || kind === "df") && Math.random() < 0.28, on: false,
+      amount: r5k(wage * (kind === "gk" ? 0.012 : kind === "df" ? 0.008 : 0.004))
+    };
+    if (window.PAZARLIK_MOTORU && window.PAZARLIK_MOTORU.applyPositionBonusWeights) {
+      window.PAZARLIK_MOTORU.applyPositionBonusWeights(map, kind);
+    }
+    /* Kaleciler gol/asist primiyle, forvet/kanat ise gol yememe primiyle ilgilenmez */
     var keys = ["imza", "maca", "gol", "asist", "samp", "konak", "sadakat", "milli", "reklam", "satis", "cikis"];
-    if (kind === "gk") keys = ["imza", "maca", "samp", "konak", "sadakat", "milli", "reklam", "satis", "cikis"];
+    if (kind === "gk") keys = ["imza", "maca", "golyememe", "samp", "konak", "sadakat", "milli", "reklam", "satis", "cikis"];
+    else if (kind === "df") keys = ["imza", "maca", "golyememe", "gol", "asist", "samp", "konak", "sadakat", "milli", "reklam", "satis", "cikis"];
+    else if (kind === "mf") keys = ["imza", "maca", "gol", "asist", "golyememe", "samp", "konak", "sadakat", "milli", "reklam", "satis", "cikis"];
     map.__keys = keys;
     capBonusCash(map, wageFor(p));
     return map;
@@ -5635,7 +5645,8 @@
     if (offer >= ct.ask) return ctAccept(false);
     if (!ctAnyClauseOn() && offer >= ct.ask0 * 0.96) return ctAccept(true);
     /* 2) ONUR SINIRI — kişiliğe göre değişen kabul eşiği: ilk talebin %72-94'ü */
-    var floor = ct.ask0 * (pers.floor || 0.88);
+    var ctSubFl = Math.max(0.70, Math.min(0.95, (pers.floor || 0.88) + (ct.agentMod ? ct.agentMod.floorBump : 0)));
+    var floor = ct.ask0 * ctSubFl;
     if (offer >= floor) return ctAccept(true);
     /* 2.5) AYNI TEKLİF → OYUNCU ISRAR EDER: talep değişmez, yalnız sabır azalır */
     if (prevOffer !== null && offer <= prevOffer * 1.02) {
@@ -5676,7 +5687,8 @@
         return;
       }
       var gapNow = ct.ask - offer;
-      var mid = ct.ask - gapNow * (pers.concession || 0.5);
+      var ctConc = (pers.concession || 0.5) * (ct.agentMod ? ct.agentMod.concessionMult : 1);
+      var mid = ct.ask - gapNow * ctConc;
       var newAsk = Math.max(Math.round(floor / 10000) * 10000, Math.round(mid / 10000) * 10000);
       ct.concessions++;
       /* TAVİZ HAFIZAYA: madde ekle/çıkar yapılsa da bu rakam korunur */
@@ -5809,6 +5821,21 @@
     p.ctLockUntil = ctGameNowMs() + CT_LOCK_SUCCESS_DAYS * 86400000;
     var name = p.name;
     var sal = ct.salary;
+    /* ZAM TALEBİ KAPANDI + moral: yeni sözleşme güvence demektir. */
+    if (p.raiseRequest && p.raiseRequest.status === "pending") {
+      p.raiseRequest.status = "accepted";
+      p.raiseRequest.resolvedDay = dayOffset;
+      p.raiseRequest.signedSalary = ct.salary;
+      for (var _ri = 0; _ri < gameMessages.length; _ri++) {
+        var _rm = gameMessages[_ri];
+        if (_rm && p.raiseRequest.messageId != null && _rm.id === p.raiseRequest.messageId && _rm.raise) {
+          _rm.raise.state = "accepted";
+          break;
+        }
+      }
+    }
+    p.lastRaiseDay = dayOffset;
+    addMoraleEvent(p, "Sözleşme yenilendi", 8, 21);
     ctSignNews(p, conceded); /* HABER: sözleşme yenilendi → haber akışına makale düşer */
     ctClose();
     showToast(name + (conceded ? " sonunda razı oldu!" : " yeni sözleşmeye imza attı!") + " (" + fmtMoney(sal) + "/yıl" + ytxt + appsTxt + bonusTxt + ")");
@@ -5956,28 +5983,70 @@
   function dbBase() {
     return "veritabani/trendyol-super-lig-2026-27/";
   }
-  /* İKİ LİG: takımın ligine göre doğru paket klasörü (logo/foto yolları) */
+  /* Takımın ligine göre doğru paket klasörü (logo/foto yolları) */
   function dbBaseFor(team) {
+    if (team && team.league === "Serie A") return "veritabani/serie-a-2026-27/";
+    if (team && team.league === "Serie B") return "veritabani/serie-b-2026-27/";
+    if (team && team.league === "Ligue 1") return "veritabani/ligue-1-2026-27/";
+    if (team && team.league === "Ligue 2") return "veritabani/ligue-2-2026-27/";
+    if (team && team.league === "TFF 2. Lig") return "veritabani/tff-2-lig-2026-27/";
+    if (team && team.league === "Serie C") return "veritabani/serie-c-2026-27/";
+    if (team && team.league === "National") return "veritabani/national-2026-27/";
     if (team && team.league === "TFF 1. Lig") return "veritabani/tff-1-lig-2026-27/";
     return "veritabani/trendyol-super-lig-2026-27/";
   }
+  /* Serie A klasörleri kaynak pakette transfermarkt kimliğiyle adlandırılmış
+     (ör. teams/902-frosinone). Diğer liglerde klasör id-slug'dır. */
+  function teamFolderOf(team) {
+    if (team && team.folder) return String(team.folder).replace(/^\/+|\/+$/g, "");
+    return "teams/" + (team ? team.id : "") + "-" + (team ? team.slug : "");
+  }
 
   /* Yerel logo: veritabani/.../teams/{id}-{slug}/logo.*
-     Süper Lig paketinde logo.webp, TFF 1. Lig paketinde logo.png var —
-     ligi kesin kaynak alarak doğru uzantıyı ver (yanlış uzantı 404 →
+     Süper Lig paketinde logo.webp, TFF 1/2. Lig ve Serie A paketinde logo.png
+     var — ligi kesin kaynak alarak doğru uzantıyı ver (yanlış uzantı 404 →
      seçim ekranında logolar başharf kalkanına düşüyordu). */
   function localTeamLogo(team) {
-    var file = (team && team.league === "TFF 1. Lig") ? "logo.png" : "logo.webp";
-    return dbBaseFor(team) + "teams/" + team.id + "-" + team.slug + "/" + file;
+    if (team && team.logo_url && String(team.logo_url).indexOf("data:") === 0) return team.logo_url;
+    var file = team && team.logo_file ? team.logo_file :
+      (team && (team.league === "TFF 1. Lig" || team.league === "TFF 2. Lig" || team.league === "Serie A" || team.league === "Serie B" || team.league === "Serie C" || team.league === "Ligue 1" || team.league === "Ligue 2" || team.league === "National")) ? "logo.png" : "logo.webp";
+    /* Serie A logosu yenilendi: eski logo önbelleğe takılmasın. */
+    var bust = (team && team.league === "Serie A") ? "?v=2" : "";
+    return dbBaseFor(team) + teamFolderOf(team) + "/" + file + bust;
+  }
+
+  var _photoFolderLeagueMap = null;
+  function leagueOfPhotoPath(path) {
+    var m = String(path || "").match(/^(teams\/[^\/]+)/);
+    if (!m) return null;
+    if (!_photoFolderLeagueMap) {
+      _photoFolderLeagueMap = {};
+      var pools = [];
+      if (typeof TEAMS !== "undefined" && Array.isArray(TEAMS)) pools.push(TEAMS);
+      if (typeof ALL_LEAGUES !== "undefined" && ALL_LEAGUES) {
+        Object.keys(ALL_LEAGUES).forEach(function (k) {
+          if (Array.isArray(ALL_LEAGUES[k])) pools.push(ALL_LEAGUES[k]);
+        });
+      }
+      pools.forEach(function (arr) {
+        arr.forEach(function (t) {
+          if (t && t.league) _photoFolderLeagueMap[teamFolderOf(t)] = t.league;
+        });
+      });
+    }
+    return _photoFolderLeagueMap[m[1]] || null;
   }
 
   /* Yerel foto: veritabani/.../{photo_path} (diskte uzantı .webp) */
   function localPlayerPhoto(p) {
     if (!p || !p.photo_path) return "";
-    /* İKİ LİG: üretimde photo_path paket köküyle öneklenir ("veritabani/..."); eski kayıtlar için dbBase yedeği kalır */
+    /* İKİ LİG: üretimde photo_path paket köküyle öneklenir ("veritabani/..."); eski kayıtlar için takım/lig kökü çözülür */
     var path = p.photo_path.replace(/photo\.png$/, "photo.webp");
     if (path.indexOf("veritabani/") === 0) return path;
-    return dbBase() + path;
+    var folderLeague = leagueOfPhotoPath(path);
+    if (folderLeague) return dbBaseFor({ league: folderLeague }) + path;
+    var tm = p._team || (typeof toOriginTeamOf === "function" ? toOriginTeamOf(p) : null);
+    return (tm ? dbBaseFor(tm) : dbBase()) + path;
   }
 
   /* Takım butonunun ÜZERİNDE en iyi 6 oyuncunun foto + isim önizlemesi */
@@ -5995,7 +6064,7 @@
       var row = document.createElement("div");
       row.className = "dtp-row";
       row.innerHTML =
-        '<img class="dtp-photo" src="' + (localPlayerPhoto(p) || p.photo_url || "") + '" data-fallback="' + (p.photo_url || "") + '" alt="' + p.name + '">' +
+        playerPhotoImg(p, "dtp-photo") +
         '<span class="dtp-name">' + p.name + '</span>' +
         '<span class="dtp-ovr ' + ovrBadgeCls(ovrShownVal(p)) + '">' + ovrShownVal(p) + '</span>';
       box.appendChild(row);
@@ -6029,6 +6098,7 @@
     if (m.offer && m.offer.p) return m.offer.p;
     if (m.loanOffer && m.loanOffer.p) return m.loanOffer.p;
     if (m.injury && m.injury.p) return m.injury.p;
+    if (m.raise && m.raise.p) return m.raise.p;
     return null;
   }
 
@@ -6038,7 +6108,7 @@
     if (t) {
       return '<img class="' + cls + ' msg-avatar-img" src="' + localTeamLogo(t) + '" data-fallback="' + (t.logo_url || "") + '" alt="' + mpEsc(t.name) + '">';
     }
-    return '<span class="' + cls + '">' + mpEsc(m.sender.charAt(0)) + '</span>';
+    return '<span class="' + cls + '">' + mpEsc((m.sender || '?').charAt(0)) + '</span>';
   }
   /* Gönderen kulüp adı: alt çizili + tıklanınca kulüp profili. */
   function msgSenderHtml(m, cls) {
@@ -6143,6 +6213,49 @@
           "Kolay gelsin!\n\n— Sportif Direktör"
       }
     ];
+  }
+
+  /* Kulüp değiştirme / kovulma sırasında eski kulübün açık teklif/zam/lisans
+     mesajlarını kapatır — yeni kulüpte gün kilidine veya hatalı karta yol açmasın. */
+  function closeClubActionableMessages(noteText) {
+    if (window.KARIYER_GECIS && window.KARIYER_GECIS.closeActionableMessages) {
+      window.KARIYER_GECIS.closeActionableMessages(gameMessages, noteText);
+    }
+  }
+
+  /* Kulüpsüzden veya başka kulüpten yeni takıma geçildiğinde karşılama mesajları */
+  function pushClubWelcomeMessages(team) {
+    if (!team) return;
+    if (!Array.isArray(gameMessages)) gameMessages = [];
+    var target = trDative(team.name);
+    var dayStr = (typeof gameDateText === "function") ? gameDateText() : ("Gün " + ((typeof dayOffset === "number" ? dayOffset : 0) + 1));
+    gameMessages.unshift(
+      {
+        id: ++messageUid,
+        sender: "Yönetim Kurulu",
+        day: dayStr,
+        unread: true,
+        subject: target + " Hoş Geldiniz!",
+        body:
+          "Sayın Teknik Direktör,\n\n" +
+          team.name + " ailesine hoş geldiniz! Yönetim kurulu olarak sizinle anlaşmaktan mutluluk duyuyoruz.\n\n" +
+          "Lig: " + (team.league || "") + "\n" +
+          "Kulübümüzün hedeflerine ulaşması için yönetim olarak yanınızdayız.\n\n" +
+          "Başarılar dileriz!\n\n— " + team.name + " Yönetim Kurulu"
+      },
+      {
+        id: ++messageUid,
+        sender: "Sportif Direktör",
+        day: dayStr,
+        unread: true,
+        subject: "Görev Devri ve Kadro Özeti",
+        body:
+          "Merhaba hocam,\n\n" +
+          team.name + " tesislerine hoş geldiniz. İlk antrenman programı, taktik tahtası ve kadro raporları hazırlandı.\n\n" +
+          "Önümüzdeki maçlar ve transfer dönemi planlaması için mesaj kutunuzu düzenli takip edebilirsiniz.\n\n" +
+          "Kolay gelsin!\n\n— Sportif Direktör"
+      }
+    );
   }
 
   /* Dashboard kartında son gelen 2 mesajın önizlemesi */
@@ -6265,6 +6378,16 @@
       licBtn.textContent = m.action.label || "TURNUVA LİSANSI";
       licBtn.addEventListener("click", function () { openTourLicenseOverlay(); });
       $("messageDetailBody").appendChild(licBtn);
+    }
+    /* MAAŞ ZAM TALEBİ: 10 faktörlü kart + sözleşme masası kısayolu. */
+    if (m.raise) {
+      var raiseWrap = document.createElement("div");
+      raiseWrap.innerHTML = raiseCardHtml(m);
+      var raiseCard = raiseWrap.firstElementChild;
+      if (raiseCard) {
+        $("messageDetailBody").appendChild(raiseCard);
+        bindRaiseCard(m);
+      }
     }
     /* GELEN TRANSFER TEKLİFİ: mesajın altında teklif kartı —
        KABUL ET / PAZARLIK YAP / REDDET (yanıtlanmadan gün ilerlemez) */
@@ -6958,12 +7081,33 @@
   }
 
   /* REKORLAR — sezonun gol/asist/kaleci/MOTM/reyting krallıkları */
+  var recordsLeagueFilter = null;
   function renderNewsRecords() {
     var box = $("newsRecords");
     if (!box) return;
-    var players = allSeasonPlayers();
+    if (!recordsLeagueFilter) {
+      recordsLeagueFilter = (myClub && myClub.league) ? myClub.league : "Trendyol Süper Lig";
+    }
+    var leagues = [
+      { k: "Trendyol Süper Lig", l: "TR · Süper Lig" },
+      { k: "TFF 1. Lig", l: "TR · 1. Lig" },
+      { k: "Serie A", l: "IT · Serie A" },
+      { k: "Serie B", l: "IT · Serie B" },
+      { k: "Ligue 1", l: "FR · Ligue 1" },
+      { k: "Ligue 2", l: "FR · Ligue 2" }
+    ];
+    var filterHtml = '<div class="rec-league-tabs">' + leagues.map(function (lg) {
+      return '<button type="button" class="ym-filter-pill' + (recordsLeagueFilter === lg.k ? " active" : "") + '" data-rec-lig="' + lg.k + '">' + lg.l + '</button>';
+    }).join("") + '</div>';
+    var players = allSeasonPlayers().filter(function (r) {
+      return r && r.team && (!recordsLeagueFilter || r.team.league === recordsLeagueFilter);
+    });
     if (!players.length) {
-      box.innerHTML = '<p class="news-empty">Henüz rekor verisi yok — maçlar oynandıkça burada dolacak.</p>';
+      box.innerHTML = filterHtml + '<p class="news-empty">' + recordsLeagueFilter + ' için henüz rekor verisi yok — maçlar oynandıkça burada dolacak.</p>';
+      box.onclick = function (e) {
+        var b = e.target.closest ? e.target.closest("[data-rec-lig]") : null;
+        if (b) { recordsLeagueFilter = b.getAttribute("data-rec-lig"); renderNewsRecords(); }
+      };
       return;
     }
     function teamShortOf(r) {
@@ -7011,7 +7155,11 @@
       return r.p.seasonStats.ratingCount >= 5;
     }).sort(function (a, b) { return avgOf(b) - avgOf(a); }).slice(0, 10);
 
-    box.innerHTML =
+    box.onclick = function (e) {
+      var b = e.target.closest ? e.target.closest("[data-rec-lig]") : null;
+      if (b) { recordsLeagueFilter = b.getAttribute("data-rec-lig"); renderNewsRecords(); }
+    };
+    box.innerHTML = filterHtml +
       sec("GOL KRALLIĞI", scorers, function (r) { return r.p.seasonStats.goals + " gol"; },
         function (r) { return r.p.seasonStats.assists ? r.p.seasonStats.assists + " asist" : ""; }) +
       sec("ASİST KRALLIĞI", assists, function (r) { return r.p.seasonStats.assists + " asist"; },
@@ -7087,8 +7235,8 @@
       icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path><rect x="9" y="3" width="6" height="4" rx="1"></rect><path d="M9 12h6M9 16h4"></path></svg>'
     },
     {
-      role: "Kaleci Antrenörü",
-      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="1"></rect><path d="M3 9h18M9 5v15M15 5v15M3 13h18M3 17h18"></path></svg>'
+      role: "Antrenör",
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"></circle><path d="M5.5 21a6.5 6.5 0 0 1 13 0"></path></svg>'
     },
     {
       role: "Doktor",
@@ -7129,11 +7277,22 @@
         grid.appendChild(btn);
         return;
       }
-      btn.innerHTML =
-        '<span class="ts-icon">' + s.icon + '</span>' +
-        '<span class="ts-body"><span class="ts-role">' + s.role + '</span><span class="ts-soon">Profil Yakında</span></span>';
+      var ymKey = s.role === "Doktor" ? "doctor" : s.role === "Antrenör" ? "coach" : s.role === "Yardımcı Antrenör" ? "assistant" : null;
+      var hiredSt = (ymKey && window.YONETIM_MERKEZI) ? window.YONETIM_MERKEZI.getStaff(ymKey) : null;
+      if (hiredSt) {
+        btn.innerHTML =
+          '<span class="ts-icon">' + s.icon + '</span>' +
+          '<span class="ts-body"><span class="ts-role">' + hiredSt.name + '</span>' +
+          '<span class="ts-soon" style="color:#ffd75e;letter-spacing:0.5px">' + hiredSt.stars + '★ ' + s.role + '</span></span>';
+      } else {
+        btn.innerHTML =
+          '<span class="ts-icon">' + s.icon + '</span>' +
+          '<span class="ts-body"><span class="ts-role">' + s.role + ' Yok</span><span class="ts-soon">Yönetim Merkezi\'nden al</span></span>';
+      }
       btn.addEventListener("click", function () {
-        showToast("Çalışan profilleri yakında eklenecek!");
+        if (window.YONETIM_MERKEZI && window.YONETIM_MERKEZI.openStaffScreen) {
+          window.YONETIM_MERKEZI.openStaffScreen();
+        }
       });
       grid.appendChild(btn);
     });
@@ -7375,8 +7534,215 @@
     goBackScreen("setupScreen");
   });
 
+  function setUnemployedMode(on) {
+    if (window.KARIYER_GECIS && window.KARIYER_GECIS.applyUnemployedHeader) {
+      window.KARIYER_GECIS.applyUnemployedHeader(on);
+    }
+  }
+
+  function buildYmBridge() {
+    return {
+      randomStaffPhoto: function () {
+        try {
+          return buildAvatarUrl({
+            skin: pick(skinOptions),
+            eyes: pick(eyeOptions),
+            head: pick(headOptions),
+            hairColor: pick(hairColorOptions),
+            hair: pick(YOUTH_HAIR_OPTIONS),
+            brow: pick(browOptions),
+            facialHair: Math.random() < 0.5 ? pick(facialHairOptions) : "none",
+            accessories: Math.random() < 0.25 ? pick(accessoriesOptions) : "none",
+            clothes: pick(clothesOptions),
+            clothesColor: pick(clothesColorOptions)
+          });
+        } catch (e) { return ""; }
+      },
+      myClub: function () { return myClub; },
+      allTeams: function () { return allTeams; },
+      teamAverageOvr: teamAverageOvr,
+      localTeamLogo: function (t) { return t ? localTeamLogo(t) : ""; },
+      dayOffset: function () { return typeof dayOffset === "number" ? dayOffset : 0; },
+      hireAI: function (t) { return aiBoardHireManager(t); },
+      boardTrust: function () { return myClub && typeof myClub.tdDanger === "number" ? myClub.tdDanger : 100; },
+      switchMyClubTo: switchMyClubTo,
+      advanceDays: function (days) {
+        if (typeof advanceDays === "function") {
+          advanceDays(days, function () {
+            if (window.YONETIM_MERKEZI && window.YONETIM_MERKEZI.renderUnemployedHub) {
+              window.YONETIM_MERKEZI.renderUnemployedHub();
+            }
+          });
+        }
+      },
+      getManagerName: function () { return (manager && manager.name) ? manager.name : "Menajer"; },
+      getClubSituation: function (club) {
+        try {
+          if (!club) return null;
+          var snap = aiLeagueSnapshot(null);
+          var row = snap && snap.byCode ? snap.byCode[fxTeamCode(club)] : null;
+          if (!row) return null;
+          var target = club.__aiBoardTarget || aiBoardTargetRankFor(club);
+          var totalInLeague = snap.rows.filter(function (r) { return r && r.t && r.t.league === club.league; }).length || 18;
+          return {
+            rank: row.rank,
+            total: totalInLeague,
+            target: target,
+            gap: row.rank - target,
+            played: row.o || 0,
+            winless: aiRowWinlessOf(row)
+          };
+        } catch (e) { return null; }
+      },
+      getManagerProfile: function () {
+        var trophies = (manager && manager.career && manager.career.trophies) || 0;
+        var wins = (manager && manager.career && manager.career.wins) || 0;
+        var played = (manager && manager.career && manager.career.matches) || 0;
+        var winRate = played > 0 ? Math.round((wins / played) * 100) : 45;
+        var auth = (window.OTORITE && window.OTORITE.getScore) ? window.OTORITE.getScore() : 50;
+        var lic = licenseIndexOf((manager && manager.levelCat ? manager.levelCat : "Ulusal") + " " + (manager && manager.levelTier ? manager.levelTier : 1));
+        var ovr = managerRating();
+        var rep = (manager && typeof manager.reputation === "number") ? manager.reputation : Math.min(95, Math.round(35 + trophies * 12 + ovr * 0.3));
+        return { trophies: trophies, reputation: rep, authority: auth, licenseIdx: lic, ovr: ovr, winRate: winRate };
+      },
+      showScreen: showScreen,
+      goBack: function (fallback) { showScreen(fallback || "dashboardScreen"); },
+      fmtMoney: fmtMoney,
+      showToast: showToast,
+      spendBudget: function (club, amt) {
+        if (club) {
+          club.budget = Math.max(0, (club.budget || 0) - amt);
+          if (typeof renderDashMoney === "function") renderDashMoney();
+        }
+      },
+      refreshStaffUI: function () {
+        if (typeof renderStaffCards === "function") renderStaffCards();
+        if (typeof renderDashManagement === "function") renderDashManagement();
+      }
+    };
+  }
+
+  function ensureAgentsInitialized() {
+    if (window.OYUNCU_TEMSILCI && window.OYUNCU_TEMSILCI.initCareer) {
+      window.OYUNCU_TEMSILCI.initCareer({
+        allTeams: function () { return allTeams; },
+        freeAgents: function () { return freeAgents; },
+        myClub: function () { return myClub; },
+        randomStaffPhoto: function () {
+          try {
+            return buildAvatarUrl({
+              skin: pick(skinOptions),
+              eyes: pick(eyeOptions),
+              head: pick(headOptions),
+              hairColor: pick(hairColorOptions),
+              hair: pick(YOUTH_HAIR_OPTIONS),
+              brow: pick(browOptions),
+              facialHair: Math.random() < 0.5 ? pick(facialHairOptions) : "none",
+              accessories: Math.random() < 0.25 ? pick(accessoriesOptions) : "none",
+              clothes: pick(clothesOptions),
+              clothesColor: pick(clothesColorOptions)
+            });
+          } catch (e) { return ""; }
+        },
+        dayOffset: function () { return typeof dayOffset === "number" ? dayOffset : 0; },
+        pushMessage: function (sender, subject, body) {
+          if (!myClub) return; // kulüpsüzken kulüp içi temsilci mesajı düşmesin
+          gameMessages.unshift({
+            id: ++messageUid,
+            sender: sender || "Temsilci İletişimi",
+            day: gameDateText(),
+            unread: true,
+            subject: subject,
+            body: body
+          });
+          renderDashMsgPreview();
+          if ($("messagesScreen") && $("messagesScreen").classList.contains("active")) renderMessageList();
+        },
+        pushNews: function (title, body) {
+          gameNews.unshift({
+            id: ++newsUid,
+            day: gameDateText(),
+            source: "Transfer Piyasası",
+            title: title,
+            body: body
+          });
+          renderDashNewsPreview();
+        }
+      });
+    }
+  }
+
+  function startUnemployedCareer() {
+    resetCareerRuntime();
+    myClub = null;
+    selectedTeam = null;
+    if (manager && typeof manager.reputation !== "number") manager.reputation = 42;
+    try { normalizeContracts(); } catch (eN) {}
+    try { ensureAIManagers(); } catch (e) {}
+    try { buildBasinJournalistsData(); for (var fi = 0; fi < BASIN_POOL_SIZE; fi++) buildBasinJournalistsFace(fi); } catch (eB) {}
+    try { ensureAgentsInitialized(); } catch (eA) {}
+    try { SCOUT_MARKET = buildScoutMarket(); } catch (eS) {}
+    try { applyAITransferLists(true); applyAILoanLists(true); } catch (eT) {}
+    window.__asstSynergyBonus = function () {
+      return window.YONETIM_MERKEZI ? window.YONETIM_MERKEZI.assistantStars() : 0;
+    };
+    if (window.YONETIM_MERKEZI && window.YONETIM_MERKEZI.initCareer) {
+      window.YONETIM_MERKEZI.initCareer(buildYmBridge());
+      // Başlangıçta rastgele kovulma yapılmaz; tüm kulüpler kendi gerçek teknik direktörüyle başlar.
+    }
+    screenHistory.length = 0;
+    setUnemployedMode(true);
+    try { renderDashMsgPreview(); } catch (eMsg) {}
+    try { renderDashNewsPreview(); } catch (eNw) {}
+    try { renderDashProfile(); } catch (ePr) {}
+    try { renderDashCalendar(); } catch (e2) {}
+    try { refreshAdvanceBtn(); } catch (e3) {}
+    showScreen("dashboardScreen");
+    showToast("Kulüpsüz kariyer başladı — açık kulüplere başvurabilirsin!");
+  }
+
   $("noTeamButton").addEventListener("click", function () {
+    startUnemployedCareer();
   });
+
+  function promptReturnToMenuFromUnemployed() {
+    var ds = $("dashboardScreen");
+    if (!ds || !ds.classList.contains("is-unemployed")) return;
+    if (document.querySelector(".unemp-menu-confirm")) return;
+    var ov = document.createElement("div");
+    ov.className = "unemp-menu-confirm";
+    ov.style.cssText = "position:fixed;inset:0;background:rgba(6,10,16,.8);z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px;";
+    var box = document.createElement("div");
+    box.style.cssText = "background:var(--panel,#101822);border:1px solid var(--border,#26334a);border-radius:16px;max-width:380px;width:100%;padding:20px 22px;color:var(--text,#e8eef6);font:600 13.5px/1.5 var(--font-body,sans-serif);box-shadow:0 16px 40px rgba(0,0,0,.55);";
+    box.innerHTML =
+      '<h3 style="margin:0 0 8px;font:800 16px var(--font-head,sans-serif);color:var(--text,#e8eef6);">Ana menüye dönmek istiyor musun?</h3>' +
+      '<p style="margin:0 0 16px;color:var(--muted,#9fb3c8);font-size:13px;">Mevcut kulüpsüz ekranından çıkıp takım seçim menüsüne döneceksin.</p>' +
+      '<div style="display:flex;gap:8px;justify-content:flex-end;">' +
+        '<button type="button" data-act="cancel" style="padding:9px 14px;border-radius:10px;border:1px solid var(--border,#26334a);background:var(--panel-light,#16202e);color:var(--text,#e8eef6);font-weight:700;cursor:pointer;">İptal</button>' +
+        '<button type="button" data-act="go" style="padding:9px 14px;border-radius:10px;border:1px solid rgba(35,203,164,.55);background:rgba(35,203,164,.18);color:var(--teal,#23cba4);font-weight:800;cursor:pointer;">Ana Menüye Dön</button>' +
+      '</div>';
+    ov.appendChild(box);
+    document.body.appendChild(ov);
+    ov.addEventListener("click", function (e) {
+      if (e.target === ov) { ov.remove(); return; }
+      var b = e.target && e.target.closest ? e.target.closest("button") : null;
+      if (!b) return;
+      var act = b.getAttribute("data-act");
+      ov.remove();
+      if (act === "go") {
+        setUnemployedMode(false);
+        showScreen("setupScreen");
+      }
+    });
+  }
+  (function bindUnempHeaderReturn() {
+    var hdr = document.querySelector(".dash-header-left");
+    if (!hdr) return;
+    hdr.addEventListener("click", function (e) {
+      var target = e.target && e.target.closest ? e.target.closest(".dash-team-name, .dash-unemp-badge") : null;
+      if (target) promptReturnToMenuFromUnemployed();
+    });
+  })();
 
   $("seasonReviewContinue").addEventListener("click", closeSeasonReview);
 
@@ -7484,23 +7850,152 @@
        kendi oyuncularımız için son-sezon uyarısı çıkar */
     tasks.push(["Sezon öncesi sözleşme kararları…", function () { aiPreseasonRenewals(); }]);
     tasks.push(["Kulüp ekranı hazırlanıyor…", function () { renderDashTeamPreview(selectedTeam); renderDashTacticsPreview(); renderDashMoney(); }]);
-
-    var stepDelay = careerFastPath() ? 0 : (window.__sdpTest && window.__sdpTest.careerSlow ? 130 : 28);
-    var lbl = document.querySelector("#careerBuildOverlay .mb-sub");
-    var ti = 0;
-    (function runCareerStep() {
-      if (ti >= tasks.length) {
-        welcomeSeeded = true;
-        careerBuilding = false;
-        careerBuildHide();
-        showScreen("dashboardScreen", { noHistory: true });
-        return;
+    tasks.push(["Oyuncu temsilcileri hazırlanıyor…", function () {
+      if (window.OYUNCU_TEMSILCI && window.OYUNCU_TEMSILCI.initCareer) {
+        window.OYUNCU_TEMSILCI.initCareer({
+          allTeams: function () { return allTeams; },
+          freeAgents: function () { return freeAgents; },
+          myClub: function () { return myClub; },
+          randomStaffPhoto: function () {
+            try {
+              return buildAvatarUrl({
+                skin: pick(skinOptions),
+                eyes: pick(eyeOptions),
+                head: pick(headOptions),
+                hairColor: pick(hairColorOptions),
+                hair: pick(YOUTH_HAIR_OPTIONS),
+                brow: pick(browOptions),
+                facialHair: Math.random() < 0.5 ? pick(facialHairOptions) : "none",
+                accessories: Math.random() < 0.25 ? pick(accessoriesOptions) : "none",
+                clothes: pick(clothesOptions),
+                clothesColor: pick(clothesColorOptions)
+              });
+            } catch (e) { return ""; }
+          },
+          dayOffset: function () { return typeof dayOffset === "number" ? dayOffset : 0; },
+          pushMessage: function (sender, subject, body) {
+            gameMessages.unshift({
+              id: ++messageUid,
+              sender: sender || "Temsilci İletişimi",
+              day: gameDateText(),
+              unread: true,
+              subject: subject,
+              body: body
+            });
+            renderDashMsgPreview();
+          },
+          pushNews: function (title, body) {
+            gameNews.unshift({
+              id: ++newsUid,
+              day: gameDateText(),
+              source: "Transfer Piyasası",
+              title: title,
+              body: body
+            });
+            renderDashNewsPreview();
+          }
+        });
       }
-      var t = tasks[ti++];
-      if (lbl && stepDelay > 0) lbl.textContent = t[0];
-      try { t[1](); } catch (e) { /* tek adım hatası kurulumu bloklamaz */ }
-      if (stepDelay > 0) setTimeout(runCareerStep, stepDelay); else runCareerStep();
-    })();
+    }]);
+    tasks.push(["Yetenek avcıları güncelleniyor…", function () { SCOUT_MARKET = buildScoutMarket(); }]);
+    tasks.push(["Yönetim merkezi kuruluyor…", function () {
+      window.__asstSynergyBonus = function () {
+        return window.YONETIM_MERKEZI ? window.YONETIM_MERKEZI.assistantStars() : 0;
+      };
+      if (window.YONETIM_MERKEZI && window.YONETIM_MERKEZI.initCareer) {
+        window.YONETIM_MERKEZI.initCareer({
+          randomStaffPhoto: function () {
+            try {
+              return buildAvatarUrl({
+                skin: pick(skinOptions),
+                eyes: pick(eyeOptions),
+                head: pick(headOptions),
+                hairColor: pick(hairColorOptions),
+                hair: pick(YOUTH_HAIR_OPTIONS),
+                brow: pick(browOptions),
+                facialHair: Math.random() < 0.5 ? pick(facialHairOptions) : "none",
+                accessories: Math.random() < 0.25 ? pick(accessoriesOptions) : "none",
+                clothes: pick(clothesOptions),
+                clothesColor: pick(clothesColorOptions)
+              });
+            } catch (e) { return ""; }
+          },
+          myClub: function () { return myClub; },
+          allTeams: function () { return allTeams; },
+          teamAverageOvr: teamAverageOvr,
+          localTeamLogo: function (t) { return t ? localTeamLogo(t) : ""; },
+          dayOffset: function () { return typeof dayOffset === "number" ? dayOffset : 0; },
+          hireAI: function (t) { return aiBoardHireManager(t); },
+          boardTrust: function () { return myClub && typeof myClub.tdDanger === "number" ? myClub.tdDanger : 100; },
+          switchMyClubTo: switchMyClubTo,
+          advanceDays: function (days) {
+            if (typeof advanceDays === "function") {
+              advanceDays(days, function () {
+                if (window.YONETIM_MERKEZI && window.YONETIM_MERKEZI.renderUnemployedHub) window.YONETIM_MERKEZI.renderUnemployedHub();
+              });
+            }
+          },
+          getManagerName: function () { return (manager && manager.name) ? manager.name : "Menajer"; },
+          getClubSituation: function (club) {
+            try {
+              if (!club) return null;
+              var snap = aiLeagueSnapshot(null);
+              var row = snap && snap.byCode ? snap.byCode[fxTeamCode(club)] : null;
+              if (!row) return null;
+              var target = club.__aiBoardTarget || aiBoardTargetRankFor(club);
+              var totalInLeague = snap.rows.filter(function (r) { return r && r.t && r.t.league === club.league; }).length || 18;
+              return { rank: row.rank, total: totalInLeague, target: target, gap: row.rank - target, played: row.o || 0, winless: aiRowWinlessOf(row) };
+            } catch (e) { return null; }
+          },
+          getManagerProfile: function () {
+            var trophies = (manager && manager.career && manager.career.trophies) || 0;
+            var wins = (manager && manager.career && manager.career.wins) || 0;
+            var played = (manager && manager.career && manager.career.matches) || 0;
+            var winRate = played > 0 ? Math.round((wins / played) * 100) : 45;
+            var auth = (window.OTORITE && window.OTORITE.getScore) ? window.OTORITE.getScore() : 50;
+            var lic = licenseIndexOf((manager && manager.levelCat ? manager.levelCat : "Ulusal") + " " + (manager && manager.levelTier ? manager.levelTier : 1));
+            var ovr = managerRating();
+            var rep = (manager && typeof manager.reputation === "number") ? manager.reputation : Math.min(95, Math.round(35 + trophies * 12 + ovr * 0.3));
+            return { trophies: trophies, reputation: rep, authority: auth, licenseIdx: lic, ovr: ovr, winRate: winRate };
+          },
+          showScreen: showScreen,
+          goBack: function (fallback) { showScreen(fallback || "dashboardScreen"); },
+          fmtMoney: fmtMoney,
+          showToast: showToast,
+          spendBudget: function (club, amt) {
+            if (club) {
+              club.budget = Math.max(0, (club.budget || 0) - amt);
+              renderDashMoney();
+            }
+          },
+          refreshStaffUI: function () { renderStaffCards(); }
+        });
+      }
+    }]);
+    tasks.push(["Moral ve lisans takibi başlatılıyor…", function () {
+      applyDailyMorale();
+      checkTourLicenseWindowMessage();
+      checkTourLicenseLastDayMessage();
+    }]);
+
+    /* Bekleme perdesi sabit metinle ("Kulüp hazırlanıyor") 300 ms sakin kalır;
+       her adımda yazı değiştirip kutunun şekil değiştirmesi engellendi. */
+    var lbl = document.querySelector("#careerBuildOverlay .mb-sub");
+    if (lbl) lbl.textContent = "Kulüp hazırlanıyor";
+    function runAllCareerTasks() {
+      for (var ti = 0; ti < tasks.length; ti++) {
+        try { tasks[ti][1](); } catch (e) { /* tek adım hatası kurulumu bloklamaz */ }
+      }
+      welcomeSeeded = true;
+      careerBuilding = false;
+      careerBuildHide();
+      showScreen("dashboardScreen", { noHistory: true });
+    }
+    if (careerFastPath()) {
+      runAllCareerTasks();
+    } else {
+      setTimeout(runAllCareerTasks, (window.__sdpTest && window.__sdpTest.careerSlow) ? 500 : 300);
+    }
   });
 
   /* ANA MENÜ → TAKIM BUTONU: doğrudan takım menüsünü aç (önizleme kartın ÜZERİNDE) */
@@ -7546,6 +8041,22 @@
       var seg = document.createElement("div");
       seg.className = "license-seg" + (i <= levelIndex ? " filled" : "");
       bar.appendChild(seg);
+    }
+
+    var curLbl = (manager.levelCat || "Ulusal") + " " + (manager.levelTier || 1);
+    var nxt = nextLicenseInfo();
+    if ($("pfCurLicense")) $("pfCurLicense").textContent = curLbl + " (" + levelIndex + "/9)";
+    if ($("pfNextLicense")) $("pfNextLicense").textContent = nxt ? (nxt.cat + " " + nxt.tier) : "Maksimum Seviye";
+    if ($("pfLicenseCost")) $("pfLicenseCost").textContent = nxt ? fmtMoney(nxt.cost) : "—";
+    var upBtn = $("pfUpgradeLicenseBtn");
+    if (upBtn) {
+      if (!nxt) {
+        upBtn.textContent = "MAKSİMUM LİSANS (9/9)";
+        upBtn.disabled = true;
+      } else {
+        upBtn.textContent = "ÜST LİSANS AL (" + fmtMoney(nxt.cost) + ")";
+        upBtn.disabled = false;
+      }
     }
 
     var total = 0;
@@ -7681,8 +8192,8 @@
      10 gün ilerlet → +1 güçlendirme puanı
      Bir yetenek avcısı al → +1 güçlendirme puanı (kullanıcı: "görevlere bir
      yetenek avcısı al koy, 1 puan versin — teknik direktör geliştirme")
-     ZİNCİR GÖREVİ: ilk 2 görev BİTİNCE görünür →
-     Altyapıdan bir oyuncu yükselt → +1 güçlendirme puanı
+     ZİNCİR GÖREVLERİ: 2, 3, 4 ve 5 görev ödülü alınınca sırayla açılır →
+     Altyapı yükselt · 5 maç oyna · ilk galibiyet · 3 galibiyet · 15 maç
      Ödüller Kalan Puan'a eklenir; stat dağıtımında harcanır.
      ========================================= */
 
@@ -7723,7 +8234,52 @@
       target: 1,
       reward: 1,
       rewardTxt: "+1 Güçlendirme Puanı",
+      unlockAt: 2,
       icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V7"></path><polyline points="5 12 12 5 19 12"></polyline><path d="M4 21h16"></path></svg>'
+    },
+    {
+      key: "play5",
+      name: "5 maç oyna",
+      sub: "Kariyerinde toplam 5 maça çık — hazırlık ve lig maçları sayılır",
+      short: "5 Maç",
+      target: 5,
+      reward: 1,
+      rewardTxt: "+1 Güçlendirme Puanı",
+      unlockAt: 2,
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><polyline points="9 16 11 18 15 14"></polyline></svg>'
+    },
+    {
+      key: "firstwin",
+      name: "İlk galibiyetini al",
+      sub: "Bir maçı kazan — kariyer galibiyet sayacına işlenir",
+      short: "İlk Galibiyet",
+      target: 1,
+      reward: 1,
+      rewardTxt: "+1 Güçlendirme Puanı",
+      unlockAt: 3,
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l3 3 5-6"></path></svg>'
+    },
+    {
+      key: "win3",
+      name: "3 maç kazan",
+      sub: "Toplam 3 galibiyet al — kariyer sayacına işlenir",
+      short: "3 Galibiyet",
+      target: 3,
+      reward: 2,
+      rewardTxt: "+2 Güçlendirme Puanı",
+      unlockAt: 4,
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 5 7 7 7 12a7 7 0 0 1-14 0c0-5 4-7 7-12z"></path><path d="M12 12c1.5 2 3 3 3 5a3 3 0 0 1-6 0c0-2 1.5-3 3-5z"></path></svg>'
+    },
+    {
+      key: "play15",
+      name: "15 maç oyna",
+      sub: "Kariyerinde toplam 15 maça çık — istikrarını kanıtla",
+      short: "15 Maç",
+      target: 15,
+      reward: 2,
+      rewardTxt: "+2 Güçlendirme Puanı",
+      unlockAt: 5,
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><path d="M12 13l1.1 2.2 2.4.3-1.7 1.7.4 2.4-2.2-1.1-2.2 1.1.4-2.4-1.7-1.7 2.4-.3z"></path></svg>'
     },
     {
       /* KİLOMETRE TAŞI GÖREVLERİ — menajer OVR'unu 50'nin üzerine çıkarmanın
@@ -7750,10 +8306,16 @@
     }
   ];
 
-  /* ZİNCİR: altyapı görevi yalnız ilk 2 görevin ÖDÜLÜ alınınca listede belirir */
+  /* ZİNCİR: her görev, unlockAt sayısı kadar BAŞKA görevin ödülü alınınca
+     listede belirir. Altyapı + yeni 4 görev: 2, 3, 4, 5 görev sırasıyla. */
   function taskVisible(t) {
-    if (t.key !== "promote") return true;
-    return !!(manager.tasks.signClaimed && manager.tasks.advClaimed);
+    if (!t.unlockAt) return true;
+    var claimed = 0;
+    for (var i = 0; i < TASKS.length; i++) {
+      if (TASKS[i].key === t.key) continue;
+      if (taskClaimed(TASKS[i])) claimed++;
+    }
+    return claimed >= t.unlockAt;
   }
 
   function taskClaimed(t) {
@@ -7762,17 +8324,23 @@
     if (t.key === "scout") return manager.tasks.scoutClaimed;
     if (t.key === "wins") return manager.tasks.winsClaimed;
     if (t.key === "trophy") return manager.tasks.trophyClaimed;
-    return !!manager.tasks.promoteClaimed;
+    if (t.key === "promote") return !!manager.tasks.promoteClaimed;
+    if (t.key === "play5" || t.key === "firstwin" || t.key === "win3" || t.key === "play15") {
+      return !!(manager.tasks.extraClaimed && manager.tasks.extraClaimed[t.key]);
+    }
+    return false;
   }
 
   function taskProgress(t) {
     var val = t.key === "sign" ? Object.keys(manager.tasks.signNames).length
       : t.key === "adv" ? manager.tasks.advDays
       : t.key === "scout" ? (manager.tasks.scoutCount || 0)
+      : (t.key === "play5" || t.key === "play15") ? (manager.career && manager.career.matches || 0)
+      : (t.key === "firstwin" || t.key === "win3") ? (manager.career && manager.career.wins || 0)
       : t.key === "wins" ? (manager.career && manager.career.wins || 0)
       : t.key === "trophy" ? (manager.career && manager.career.trophies || 0)
       : (manager.tasks.promoteCount || 0);
-    return Math.min(t.target, val);
+    return Math.min(t.target, val || 0);
   }
 
   function renderTasksList() {
@@ -7804,7 +8372,7 @@
   }
 
   /* Profil kartındaki GÖREVLER açıcı rozeti — puan penceresi kapalıyken de güncel.
-     TÜM görevler için genel döngü (33: 4 görev oldu — sabit indeks yerine short alanı) */
+     TÜM görevler için genel döngü (sabit indeks yok; short alanı kullanılır). */
   function renderTasksMeta() {
     var sub = $("tasksOpenSub"), badge = $("tasksOpenBadge");
     var parts = [];
@@ -7812,7 +8380,7 @@
       if (!taskVisible(t)) return;
       parts.push((t.short || t.name) + " " + taskProgress(t) + "/" + t.target);
     });
-    var allClaimed = TASKS.filter(taskVisible).every(taskClaimed);
+    var allClaimed = TASKS.every(taskClaimed); /* gizli zincir görevleri de var */
     if (sub) {
       sub.textContent = parts.join(" · ") + (allClaimed ? " — hepsi alındı" : " — ödülleri topla");
     }
@@ -7858,7 +8426,11 @@
     else if (t.key === "scout") manager.tasks.scoutClaimed = true;
     else if (t.key === "wins") manager.tasks.winsClaimed = true;
     else if (t.key === "trophy") manager.tasks.trophyClaimed = true;
-    else manager.tasks.promoteClaimed = true;
+    else if (t.key === "promote") manager.tasks.promoteClaimed = true;
+    else {
+      manager.tasks.extraClaimed = manager.tasks.extraClaimed || {};
+      manager.tasks.extraClaimed[t.key] = true;
+    }
     manager.bonusPoints = (manager.bonusPoints || 0) + t.reward;
     gameNews.unshift({
       id: ++newsUid,
@@ -7873,6 +8445,54 @@
     renderProfileScreen();
     renderTasksList(); /* pencere açıkken satırı 'Alındı'ya çevir */
   });
+
+  (function bindLicenseUpgradeUI() {
+    var btn = $("pfUpgradeLicenseBtn");
+    var modal = $("licenseUpgradeModal");
+    var cancel = $("licUpCancelBtn");
+    var confirm = $("licUpConfirmBtn");
+    if (btn) {
+      btn.addEventListener("click", function () {
+        var nxt = nextLicenseInfo();
+        if (!nxt) { showToast("Zaten en yüksek lisans seviyesindesin!"); return; }
+        var cur = (manager.levelCat || "Ulusal") + " " + (manager.levelTier || 1);
+        var nxtName = nxt.cat + " " + nxt.tier;
+        if ($("licUpPair")) $("licUpPair").textContent = cur + " → " + nxtName;
+        if ($("licUpCost")) $("licUpCost").textContent = fmtMoney(nxt.cost);
+        if ($("licUpBudget")) $("licUpBudget").textContent = myClub ? fmtMoney(myClub.budget || 0) : "-";
+        if ($("licUpConfirmTxt")) $("licUpConfirmTxt").textContent = nxtName + " lisansını " + fmtMoney(nxt.cost) + " karşılığında almayı onaylıyor musunuz?";
+        if (modal) { modal.classList.add("open"); modal.setAttribute("aria-hidden", "false"); }
+      });
+    }
+    if (cancel) {
+      cancel.addEventListener("click", function () {
+        if (modal) { modal.classList.remove("open"); modal.setAttribute("aria-hidden", "true"); }
+      });
+    }
+    if (confirm) {
+      confirm.addEventListener("click", function () {
+        var nxt = nextLicenseInfo();
+        if (!nxt) return;
+        if (!myClub || (myClub.budget || 0) < nxt.cost) {
+          showToast("Yetersiz kasa! Gereken: " + fmtMoney(nxt.cost));
+          return;
+        }
+        myClub.budget = Math.max(0, (myClub.budget || 0) - nxt.cost);
+        manager.levelCat = nxt.cat;
+        manager.levelTier = nxt.tier;
+        manager.license = nxt.cat + " " + nxt.tier;
+        if (window.OTORITE && window.OTORITE.shiftAuthority) {
+          window.OTORITE.shiftAuthority(6, "Lisans Yükseltme (" + nxt.cat + " " + nxt.tier + ")");
+          if (window.OTORITE.refreshDashboardPill) window.OTORITE.refreshDashboardPill();
+        }
+        if (modal) { modal.classList.remove("open"); modal.setAttribute("aria-hidden", "true"); }
+        renderDashMoney();
+        renderDashProfilePreview(myClub);
+        renderProfileScreen();
+        showToast("Yeni menajerlik lisansın: " + nxt.cat + " " + nxt.tier + "!");
+      });
+    }
+  })();
 
   var profileScroll = new CustomScroll(
     $("profileScroll"),
@@ -7949,6 +8569,27 @@
     "Boluspor": 800000,
     "Mardin 1969 Spor": 800000,
     "Sarıyer": 700000,
+    /* Serie A — kulüp büyüklüğüne göre başlangıç kasası */
+    "Inter": 90000000,
+    "Juventus": 80000000,
+    "Milan": 75000000,
+    "Napoli": 70000000,
+    "Roma": 55000000,
+    "Lazio": 45000000,
+    "Atalanta": 45000000,
+    "Bologna": 30000000,
+    "Fiorentina": 30000000,
+    "Como": 30000000,
+    "Torino": 20000000,
+    "Genoa": 18000000,
+    "Udinese": 18000000,
+    "Sassuolo": 15000000,
+    "Parma": 15000000,
+    "Cagliari": 14000000,
+    "Lecce": 13000000,
+    "Venezia": 13000000,
+    "Monza": 12000000,
+    "Frosinone": 12000000,
   };
 
   function fmtMoney(v) {
@@ -7995,10 +8636,7 @@
         var lr = pendingLoanIns[j];
         if (lr && lr.p) sum += (lr.wageTotal || lr.salary || 0);
       }
-      for (var k = 0; k < transferInstallments.length; k++) {
-        var it = transferInstallments[k];
-        if (it && !it.incoming) sum += it.amount || 0;
-      }
+      /* Gelecek sezon taksitleri anlık transfer kasasını eksiltmez */
     }
     return Math.max(0, sum);
   }
@@ -8458,6 +9096,18 @@
     if (!myCode) return 0;
     var today = fixtureISOAt(dayOffset);
     var played = 0;
+    var fillerPlayed = 0;
+    /* Alt lig temsilcisinin kadrosu yok; Ziraat grup maçlarını tarihi
+       gelince burada deterministik sonuçlandırırız. */
+    if (window.ZIRAAT_KUPASI && window.ZIRAAT_KUPASI.settleFillerMatches) {
+      try { fillerPlayed = window.ZIRAAT_KUPASI.settleFillerMatches(today) || 0; } catch (eZF) {}
+    }
+    if (window.COPPA_ITALIA && window.COPPA_ITALIA.settleFillerMatches) {
+      try { fillerPlayed += window.COPPA_ITALIA.settleFillerMatches(today) || 0; } catch (eCF) {}
+    }
+    if (window.COUPE_DE_FRANCE && window.COUPE_DE_FRANCE.settleFillerMatches) {
+      try { fillerPlayed += window.COUPE_DE_FRANCE.settleFillerMatches(today) || 0; } catch (eCDFF) {}
+    }
     for (var i = 0; i < ms.length; i++) {
       var m = ms[i];
       if (!m || m.skor || !m.tarih || m.tarih > today) continue;
@@ -8477,7 +9127,19 @@
       tickSuspensionsForMatch(m, String(m.tarih || "") + "|" + String(m.ev || "") + "|" + String(m.dep || ""));
       played++;
     }
-    if (played > 0) refreshFixtureSurfaces();
+    /* Ziraat Türkiye Kupası: tur tamamlandıysa bir sonraki turu çek.
+       Kupa maçları da AI simülasyonundan geçtiği için burada ilerletilir. */
+    var cupChanged = false;
+    if (window.ZIRAAT_KUPASI && window.ZIRAAT_KUPASI.onDayAdvance) {
+      try { cupChanged = !!window.ZIRAAT_KUPASI.onDayAdvance(); } catch (eZK) {}
+    }
+    if (window.COPPA_ITALIA && window.COPPA_ITALIA.onDayAdvance) {
+      try { if (window.COPPA_ITALIA.onDayAdvance()) cupChanged = true; } catch (eCI) {}
+    }
+    if (window.COUPE_DE_FRANCE && window.COUPE_DE_FRANCE.onDayAdvance) {
+      try { if (window.COUPE_DE_FRANCE.onDayAdvance()) cupChanged = true; } catch (eCDF) {}
+    }
+    if (played > 0 || fillerPlayed > 0 || cupChanged) refreshFixtureSurfaces();
     return played;
   }
   function refreshFixtureSurfaces() {
@@ -8614,6 +9276,615 @@
     return roundWage(baseWageFor(calculateOVRL(p)) * teamWageFactor(team) * ageWageFactor(typeof p.age === "number" ? p.age : 26));
   }
 
+  /* =========================================================
+     MORAL SİSTEMİ — 20 BAĞIMSIZ FAKTÖR
+     Her faktör oyuncunun durumundan AYRI AYRI puan üretir;
+     toplam 0-100 arası moral değerini verir. Yön okları bu değerden
+     seçilir. Aynı faktörler sözleşme reddi ve zam talebini de besler.
+     ========================================================= */
+  var MORALE_CONTRACT_MIN = 40;
+  var MORALE_EVENT_TTL = 21;
+  var MORALE_TIERS = (window.OYUN_VERILERI && window.OYUN_VERILERI.MORALE_TIERS) || [];
+
+  function moraleClamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+  function moraleRound(v) { return Math.round(v * 10) / 10; }
+  function moraleTierOf(v) {
+    var n = moraleClamp(typeof v === "number" ? v : 50, 0, 100);
+    for (var i = 0; i < MORALE_TIERS.length; i++) {
+      if (n >= MORALE_TIERS[i].min && n <= MORALE_TIERS[i].max) return MORALE_TIERS[i];
+    }
+    return MORALE_TIERS[2];
+  }
+  /* EMOJİ YERİNE MORAL YÖNÜ — taktik tahtasının koyu arayüzüne uyumlu,
+     kademe rengiyle çizilen yön okları. Yüz/emoji yok; 5 moral bandı
+     aşağıdan yukarıya tek/çift ok ve nötr çizgiyle okunur. */
+  function moraleMoodSvg(tier) {
+    var t = tier || MORALE_TIERS[2];
+    var c = t.color || "#f4d35e";
+    var k = t.key;
+    var glyph;
+    if (k === "sinirli") {
+      glyph = '<path d="M6.2 6.2 L10 10 L13.8 6.2"/><path d="M6.2 10.2 L10 14 L13.8 10.2"/>';
+    } else if (k === "mutsuz") {
+      glyph = '<path d="M6.2 9.2 L10 13 L13.8 9.2"/>';
+    } else if (k === "mutlu") {
+      glyph = '<path d="M6.2 12.8 L10 9 L13.8 12.8"/>';
+    } else if (k === "cokmutlu") {
+      glyph = '<path d="M6.2 13.8 L10 10 L13.8 13.8"/><path d="M6.2 9.8 L10 6 L13.8 9.8"/>';
+    } else {
+      glyph = '<path d="M6.2 10 H13.8"/>';
+    }
+    return '<svg class="morale-mood-svg" viewBox="0 0 20 20" aria-hidden="true" focusable="false">' +
+      '<circle cx="10" cy="10" r="8.25" fill="#0b131d" stroke="' + c + '" stroke-width="1.25"/>' +
+      '<g fill="none" stroke="' + c + '" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">' +
+      glyph + '</g></svg>';
+  }
+  function moraleMoodSrc(v) {
+    return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(moraleMoodSvg(moraleTierOf(v)));
+  }
+  function moraleStat(p, group, key, d) {
+    try { return statGroupVal(p, group, key, d); } catch (e) { return d; }
+  }
+  function moralePlayerForm(p) {
+    try { var f = playerFormOf(p); return Array.isArray(f) ? f : []; } catch (e) { return []; }
+  }
+  function moraleFormAvg(p) {
+    var f = moralePlayerForm(p);
+    if (!f.length) return 0;
+    var s = 0;
+    for (var i = 0; i < f.length; i++) s += (typeof f[i] === "number" ? f[i] : 0);
+    return s / f.length;
+  }
+  function moraleContractDays(p) {
+    try { return contractDaysLeft(p); } catch (e) { return 999; }
+  }
+  function moralePotential(p) {
+    try { return typeof getEffectivePotential === "function" ? getEffectivePotential(p) : (p.potential || calculateOVRL(p)); }
+    catch (e) { return p.potential || calculateOVRL(p); }
+  }
+  function moralePersonalityKey(p) {
+    try { var pers = ctPersonalityOf(p); return pers && pers.key ? pers.key : "bilge"; }
+    catch (e) { return "bilge"; }
+  }
+  var MORALE_PERSONALITY_BASE = {
+    sadik: 8, alcakgonullu: 6, bilge: 5, kayitsiz: 3, atesli: 1,
+    formaAvcisi: -1, primManyagi: -2, kariyerist: -3, kibirli: -5, paragoz: -6
+  };
+  var RAISE_PERSONALITY = {
+    paragoz: { pct: 12, mul: 1.55, chance: 2.4 },
+    kibirli: { pct: 9, mul: 1.42, chance: 1.9 },
+    kariyerist: { pct: 8, mul: 1.30, chance: 1.6 },
+    primManyagi: { pct: 5, mul: 1.15, chance: 1.4 },
+    formaAvcisi: { pct: 3, mul: 1.10, chance: 1.3 },
+    atesli: { pct: 2, mul: 1.05, chance: 1.1 },
+    bilge: { pct: -2, mul: 0.90, chance: 0.7 },
+    kayitsiz: { pct: -6, mul: 0.65, chance: 0.35 },
+    alcakgonullu: { pct: -7, mul: 0.60, chance: 0.30 },
+    sadik: { pct: -8, mul: 0.50, chance: 0.20 }
+  };
+  function moraleSalaryExpectation(p) {
+    var k = moralePersonalityKey(p);
+    if (k === "paragoz") return 1.15;
+    if (k === "kibirli") return 1.10;
+    if (k === "kariyerist") return 1.05;
+    if (k === "alcakgonullu" || k === "sadik") return 0.90;
+    return 1.00;
+  }
+
+  /* 20 FAKTÖR — sıra ve ağırlıklar sabit; her biri bağımsız hesaplanır */
+  var MORALE_FACTORS = [
+    { key: "form", label: "Son 5 maç formu", calc: function (p) {
+        var f = moralePlayerForm(p);
+        if (!f.length) return { delta: 0, note: "Henüz maç oynanmadı" };
+        var avg = moraleFormAvg(p);
+        return { delta: moraleClamp((avg - 6.5) * 3.2, -12, 12), note: "Ortalama puan " + avg.toFixed(1) };
+      } },
+    { key: "teamForm", label: "Takım formu", calc: function (p, team) {
+        var pts = 7.5;
+        try { pts = teamFormPointsOf(team); } catch (e) {}
+        var avg = pts / 15;
+        return { delta: moraleClamp((avg - 0.5) * 16, -8, 8), note: "Son maçlarda " + (Math.round(pts * 10) / 10) + "/15 puan" };
+      } },
+    { key: "apps", label: "Oynama süresi", calc: function (p) {
+        var st = p.seasonStats || {};
+        var apps = st.apps || 0;
+        if (apps === 0 && (typeof dayOffset !== "number" || dayOffset < 21)) return { delta: 0, note: "Sezon yeni başladı" };
+        var expected = Math.max(3, (p.wantedApps || 20) * Math.min(1, Math.max(0.15, (dayOffset || 0) / 300)));
+        return { delta: moraleClamp((apps - expected) / Math.max(3, expected) * 12, -10, 10), note: apps + " maç · beklenen " + Math.round(expected) };
+      } },
+    { key: "starter", label: "İlk 11 güveni", calc: function (p) {
+        var st = p.seasonStats || {};
+        var apps = st.apps || 0;
+        if (apps < 3) return { delta: 0, note: "Yeterli maç yok" };
+        var rate = (st.starts || 0) / apps;
+        return { delta: moraleClamp((rate - 0.55) * 16, -7, 7), note: "İlk 11 başlama oranı %" + Math.round(rate * 100) };
+      } },
+    { key: "health", label: "Sakatlık ve ceza", calc: function (p) {
+        var d = 0, notes = [];
+        if (p.injury && p.injury.daysLeft > 0) {
+          var sev = p.injury.severity;
+          d -= sev === "heavy" ? 12 : (sev === "moderate" ? 8 : 4);
+          notes.push((p.injury.label || "Sakatlık") + " · " + p.injury.daysLeft + " gün");
+        }
+        if (p.suspension && p.suspension.matches > 0) { d -= 10; notes.push("Ceza: " + p.suspension.matches + " maç"); }
+        return { delta: d, note: notes.length ? notes.join(" · ") : "Sağlıklı ve cezasız" };
+      } },
+    { key: "condition", label: "Kondisyon", calc: function (p) {
+        var c = 100;
+        try { c = conditionOf(p); } catch (e) {}
+        return { delta: moraleClamp((c - 70) / 30 * 8, -8, 8), note: "Kondisyon %" + Math.round(c) };
+      } },
+    { key: "training", label: "Antrenman imkanları", calc: function (p, team) {
+        var lvl = team && typeof team.trainingLevel === "number" ? team.trainingLevel : 1;
+        return { delta: moraleClamp((lvl - 3) * 1.6, -4, 4), note: "Tesis seviyesi " + lvl };
+      } },
+    { key: "personality", label: "Kişilik yapısı", calc: function (p) {
+        var k = moralePersonalityKey(p);
+        var d = MORALE_PERSONALITY_BASE[k];
+        if (typeof d !== "number") d = 0;
+        var nm = "Dengeli";
+        try { var pers = ctPersonalityOf(p); if (pers) nm = pers.name; } catch (e) {}
+        return { delta: d, note: nm };
+      } },
+    { key: "contract", label: "Sözleşme güvencesi", calc: function (p) {
+        var d = moraleContractDays(p);
+        var pts = d <= 0 ? -10 : (d <= 90 ? -7 : (d <= 180 ? -4 : (d <= 365 ? -1 : (d >= 730 ? 3 : 1))));
+        return { delta: pts, note: d <= 0 ? "Sözleşme bitti" : d + " gün kaldı" };
+      } },
+    { key: "salary", label: "Maaş memnuniyeti", calc: function (p, team) {
+        var market = 1;
+        try { market = wageFor(p, team); } catch (e) { market = p.salary_eur || 1; }
+        var cur = p.salary_eur || market;
+        var expected = market * moraleSalaryExpectation(p);
+        var ratio = cur / Math.max(1, expected);
+        return { delta: moraleClamp((ratio - 1) * 30, -10, 10), note: "Maaş piyasanın %" + Math.round(ratio * 100) + "i" };
+      } },
+    { key: "squad", label: "Kadro kalitesi", calc: function (p, team) {
+        var avg = 70;
+        if (team && team.players && team.players.length) {
+          var s = 0;
+          for (var i = 0; i < team.players.length; i++) { try { s += calculateOVRL(team.players[i]); } catch (e) {} }
+          avg = s / team.players.length;
+        }
+        return { delta: moraleClamp((avg - 72) * 0.45, -6, 6), note: "Kadro ortalaması " + Math.round(avg) + " OVR" };
+      } },
+    { key: "fans", label: "Taraftar sevgisi", calc: function (p, team) {
+        var st = p.seasonStats || {};
+        var ovr = 70; try { ovr = calculateOVRL(p); } catch (e) {}
+        var fan = 50 + (st.goals || 0) * 2.2 + (st.assists || 0) * 1.4 + (ovr - 68) * 0.6;
+        if (team && String(team.captainId) === String(p.id)) fan += 8;
+        fan = moraleClamp(fan, 15, 95);
+        return { delta: moraleClamp((fan - 55) / 10, -4, 4), note: "Taraftar puanı " + Math.round(fan) + "/100" };
+      } },
+    { key: "harmony", label: "Kadro uyumu", calc: function (p) {
+        var a = moraleStat(p, "mental", "takim_oyunu", 60);
+        var b = moraleStat(p, "mental", "uyum", 60);
+        return { delta: moraleClamp(((a + b) / 2 - 60) * 0.12, -5, 5), note: "Takım oyunu " + Math.round(a) + " · uyum " + Math.round(b) };
+      } },
+    { key: "manager", label: "Teknik direktör ilişkisi", calc: function (p, team) {
+        var mot = 8;
+        if (team === myClub && manager && manager.attrs && typeof manager.attrs.motivation === "number") mot = manager.attrs.motivation;
+        return { delta: moraleClamp((mot - 8) * 0.45, -5, 5), note: "Motivasyon puanı " + mot + "/20" };
+      } },
+    { key: "listed", label: "Transfer listesi", calc: function (p) {
+        var d = 0, note = "Listede değil";
+        if (p.transferListed) { d = -8; note = "Transfer listesinde"; }
+        else if (p.loanListed) { d = -4; note = "Kiralık listesinde"; }
+        else if (typeof pendingOutgoingFor === "function" && pendingOutgoingFor(p)) { d = -6; note = "Satışı anlaşıldı"; }
+        return { delta: d, note: note };
+      } },
+    { key: "captain", label: "Kaptanlık rolü", calc: function (p, team) {
+        if (!team) return { delta: 0, note: "Kulüp yok" };
+        if (String(team.captainId) === String(p.id)) return { delta: 4, note: "Takım kaptanı" };
+        if (String(team.viceCaptainId) === String(p.id)) return { delta: 2, note: "Kaptan yardımcısı" };
+        return { delta: 0, note: "Kaptanlık yok" };
+      } },
+    { key: "competition", label: "Forma rekabeti", calc: function (p, team) {
+        if (!team || !team.players) return { delta: 0, note: "Kadro bilgisi yok" };
+        function groupOf(q) {
+          var s = String((q && q.positions_playable && q.positions_playable.primary_code) ||
+            (q && q.position_detail) || (q && q.position) || "").toLowerCase();
+          if (/kaleci|gk/.test(s)) return "gk";
+          if (/stoper|cb/.test(s)) return "cb";
+          if (/bek|lb|rb|lwb|rwb/.test(s)) return "fb";
+          if (/on numara|cam|ofansif/.test(s)) return "am";
+          if (/orta saha|cdm|cm|dm/.test(s)) return "cm";
+          if (/kanat|lw|rw|lm|rm/.test(s)) return "w";
+          if (/forvet|santra|cf|st/.test(s)) return "st";
+          return "other";
+        }
+        var mine = groupOf(p);
+        var ovr = 70; try { ovr = calculateOVRL(p); } catch (e) {}
+        var rivals = 0;
+        (team.players || []).forEach(function (q) {
+          if (!q || q === p || groupOf(q) !== mine) return;
+          if (typeof isLoanedPlayer === "function" && isLoanedPlayer(q)) return;
+          var qo = 70; try { qo = calculateOVRL(q); } catch (e) {}
+          if (qo >= ovr - 5) rivals++;
+        });
+        var d = rivals >= 3 ? -4 : (rivals === 2 ? -2 : (rivals === 1 ? 2 : 4));
+        return { delta: d, note: rivals + " yakın rakip" };
+      } },
+    { key: "contribution", label: "Gol ve asist katkısı", calc: function (p) {
+        var st = p.seasonStats || {};
+        var mins = st.minutes || 0;
+        if (mins < 90) return { delta: 0, note: "Yeterli süre yok" };
+        var per90 = ((st.goals || 0) * 1.6 + (st.assists || 0) * 1.1) / (mins / 90);
+        return { delta: moraleClamp(per90 * 4 - 2, -4, 6), note: (st.goals || 0) + " gol · " + (st.assists || 0) + " asist" };
+      } },
+    { key: "events", label: "Son moral olayları", calc: function (p) {
+        var arr = Array.isArray(p.moraleEvents) ? p.moraleEvents : [];
+        var sum = 0, last = "Özel bir olay yok";
+        for (var i = 0; i < arr.length; i++) {
+          var ev = arr[i];
+          if (!ev) continue;
+          if (typeof dayOffset === "number" && typeof ev.day === "number" && dayOffset - ev.day > MORALE_EVENT_TTL) continue;
+          sum += (typeof ev.delta === "number" ? ev.delta : 0);
+          last = ev.label || last;
+        }
+        return { delta: moraleClamp(sum, -10, 10), note: last };
+      } },
+    { key: "stability", label: "Kulüp istikrarı", calc: function (p, team) {
+        if (!team) return { delta: 0, note: "Kulüp yok" };
+        var d = 0, notes = [];
+        if (team === myClub) {
+          var budget = typeof team.budget === "number" ? team.budget : 0;
+          var wages = 0;
+          (team.players || []).forEach(function (q) { wages += (q.salary_eur || 0); });
+          var ratio = budget / Math.max(1, wages);
+          d += moraleClamp((ratio - 1.5) * 2, -3, 3);
+          notes.push("Kasa/maaş dengesi %" + Math.round(ratio * 100));
+          try {
+            var st = tourLicenseStateOf(team);
+            if (st && st.lastSavedDay == null) { d -= 1; notes.push("Lisans kaydı yok"); }
+          } catch (eL) {}
+        }
+        return { delta: moraleClamp(d, -5, 5), note: notes.length ? notes.join(" · ") : "Kulüp düzeni yerinde" };
+      } }
+  ];
+
+  function moraleBreakdown(p, team) {
+    var t = team || myClub || selectedTeam || null;
+    var total = 56;
+    var factors = [];
+    for (var i = 0; i < MORALE_FACTORS.length; i++) {
+      var def = MORALE_FACTORS[i];
+      var r = null;
+      try { r = def.calc(p, t) || {}; } catch (e) { r = {}; }
+      var rawD = typeof r.delta === "number" ? r.delta : 0;
+      var scaledD = rawD < 0 ? rawD * 0.65 : rawD * 1.15;
+      var delta = moraleClamp(scaledD, -12, 16);
+      total += delta;
+      factors.push({ key: def.key, label: def.label, delta: Math.round(delta * 10) / 10, note: r.note || "" });
+    }
+    var value = moraleClamp(Math.round(total), 0, 100);
+    return { value: value, factors: factors };
+  }
+
+  /* Takım nesnesi cache'e YAZILMAZ: oyuncu kaydı JSON'a çevrilirken
+     team -> players -> _moraleCache -> team döngüsü oluşup kaydı kırıyordu.
+     Yalnız kimlik anahtarı tutulur. */
+  function moraleTeamKey(t) {
+    if (!t) return "";
+    return String(t.id != null ? t.id : (t.name || ""));
+  }
+  function playerMoraleOf(p, team) {
+    if (!p) return 50;
+    var teamKey = moraleTeamKey(team || myClub || selectedTeam);
+    if (p._moraleCache && p._moraleCache.day === dayOffset && p._moraleCache.teamKey === teamKey) {
+      return p._moraleCache.value;
+    }
+    var b = moraleBreakdown(p, team);
+    p._moraleCache = { day: dayOffset, teamKey: teamKey, value: b.value, factors: b.factors };
+    return b.value;
+  }
+  function moraleInfoOf(p, team) {
+    var value = playerMoraleOf(p, team);
+    var factors = (p && p._moraleCache && p._moraleCache.day === dayOffset)
+      ? p._moraleCache.factors
+      : moraleBreakdown(p, team).factors;
+    var tier = moraleTierOf(value);
+    return {
+      value: value, tier: tier, label: tier.label, cls: tier.cls,
+      mood: moraleMoodSrc(value), moodSvg: moraleMoodSvg(tier),
+      color: tier.color, factors: factors
+    };
+  }
+  function invalidateMorale(p) { if (p) p._moraleCache = null; }
+  function invalidateAllMorale() {
+    (allTeams || []).forEach(function (t) {
+      (t.players || []).forEach(function (p) { p._moraleCache = null; });
+    });
+  }
+  function addMoraleEvent(p, label, delta, ttl) {
+    if (!p) return;
+    var arr = Array.isArray(p.moraleEvents) ? p.moraleEvents.slice(-7) : [];
+    arr.push({ day: typeof dayOffset === "number" ? dayOffset : 0, label: label, delta: delta });
+    p.moraleEvents = arr;
+    p._moraleCache = null;
+  }
+  function pruneMoraleEvents(p) {
+    if (!p || !Array.isArray(p.moraleEvents)) return;
+    p.moraleEvents = p.moraleEvents.filter(function (ev) {
+      return ev && (typeof dayOffset !== "number" || typeof ev.day !== "number" || dayOffset - ev.day <= MORALE_EVENT_TTL);
+    });
+  }
+  function applyDailyMorale() {
+    if (!myClub || !myClub.players) return;
+    myClub.players.forEach(function (p) {
+      if (!p) return;
+      pruneMoraleEvents(p);
+      p._moraleCache = null;
+      var b = moraleBreakdown(p, myClub);
+      p.morale = b.value;
+      p.moraleFactors = b.factors;
+      p.moraleDay = dayOffset;
+    });
+  }
+  function moraleTipOf(p, team) {
+    var v = playerMoraleOf(p, team);
+    return "MORAL: " + v + "/100 · " + moraleTierOf(v).label;
+  }
+  function moraleContractBlocked(p) {
+    return !!p && playerMoraleOf(p) < MORALE_CONTRACT_MIN;
+  }
+  function moraleContractWarn(p) {
+    var v = playerMoraleOf(p);
+    showToast(p.name + " çok mutsuz (moral " + v + "/100) — moral " + MORALE_CONTRACT_MIN + " üzerine çıkana kadar sözleşme yenilemeyi reddediyor.");
+  }
+
+
+
+  /* =========================================================
+     MAAŞ ZAM TALEBİ — 10 AYRI FAKTÖR + KİŞİLİK AĞIRLIĞI
+     En erken 6 ayda (182 gün) bir talep. Talep tutarı; piyasa,
+     form, katkı, süre, moral, sözleşme, yaş, kişilik, takım içi
+     maaş dengesi ve kadro kalitesine göre değişir.
+     ========================================================= */
+  var RAISE_MIN_DAYS = 182;
+  var RAISE_RESPONSE_DAYS = 3; /* maaş talebine yanıt için tanınan gün */
+  function raiseDemandCalc(p) {
+    var team = myClub || selectedTeam;
+    var cur = p.salary_eur || (typeof wageFor === "function" ? wageFor(p, team) : 100000);
+    var market = (typeof wageFor === "function" ? wageFor(p, team) : cur);
+    var persKey = moralePersonalityKey(p);
+    var conf = RAISE_PERSONALITY[persKey] || { pct: 0, mul: 1, chance: 1 };
+    var st = p.seasonStats || {};
+    var factors = [];
+    function add(label, points, note) {
+      factors.push({ label: label, points: Math.round(points * 10) / 10, note: note || "" });
+    }
+    /* 1 — Piyasa altı maaş */
+    var gap = (market - cur) / Math.max(1, market) * 100;
+    add("Piyasa altı maaş", moraleClamp(gap * 0.55, -6, 10), "Piyasa " + fmtMoney(market) + "/yıl");
+    /* 2 — Son 5 maç formu */
+    var formAvg = moraleFormAvg(p);
+    add("Son 5 maç formu", formAvg ? moraleClamp((formAvg - 6.5) * 2.2, -5, 6) : 0, formAvg ? "Ortalama " + formAvg.toFixed(1) : "Henüz maç yok");
+    /* 3 — Gol/asist katkısı */
+    var mins = st.minutes || 0;
+    var ctr = 0;
+    if (mins >= 180) ctr = moraleClamp(((st.goals || 0) * 1.6 + (st.assists || 0) * 1.1) / (mins / 90) * 4 - 1, -3, 7);
+    add("Gol ve asist katkısı", ctr, (st.goals || 0) + " gol · " + (st.assists || 0) + " asist");
+    /* 4 — Oynama süresi */
+    var apps = st.apps || 0;
+    var expected = Math.max(3, (p.wantedApps || 20) * Math.min(1, Math.max(0.15, (dayOffset || 0) / 300)));
+    add("Oynama süresi", apps ? moraleClamp((apps - expected) / Math.max(3, expected) * 8, -4, 7) : 0, apps + " maç · beklenen " + Math.round(expected));
+    /* 5 — Moral: moral düştükçe zam isteği yükselir */
+    var mv = playerMoraleOf(p, team);
+    add("Moral durumu", moraleClamp((55 - mv) * 0.28, -5, 9),
+      mv + "/100 · " + moraleTierOf(mv).label + " · düşük moral talebi artırır");
+    /* 6 — Kalan sözleşme (kaldıraç) */
+    var cd = moraleContractDays(p);
+    var cpts = cd <= 120 ? 10 : (cd <= 240 ? 6 : (cd <= 365 ? 3 : 0));
+    add("Kalan sözleşme", cpts, cd <= 0 ? "Sözleşme bitti" : cd + " gün");
+    /* 7 — Yaş / kariyer zirvesi */
+    var age = p.age || 26;
+    var apts = age <= 20 ? 1 : (age <= 23 ? 2 : (age <= 29 ? 4 : (age <= 32 ? 3 : 1)));
+    add("Yaş ve kariyer zirvesi", apts, age + " yaş");
+    /* 8 — KİŞİLİK: en etkili faktör */
+    add("Kişilik yapısı", conf.pct, persKey === "paragoz" ? "Paragöz — her kuruşu ister" : "Kişilik çarpanı x" + conf.mul.toFixed(2));
+    /* 9 — Takım içi maaş dengesi */
+    var sum = 0, n = 0;
+    ((team && team.players) || []).forEach(function (q) { if (q && typeof q.salary_eur === "number") { sum += q.salary_eur; n++; } });
+    var avgSal = n ? sum / n : cur;
+    var wpts = cur < avgSal * 0.8 ? 5 : (cur < avgSal ? 2 : (cur > avgSal * 1.3 ? -2 : 0));
+    add("Takım içi maaş dengesi", wpts, "Kadro ort. " + fmtMoney(avgSal));
+    /* 10 — Kadro kalitesine göre OVR */
+    var teamAvg = 70;
+    if (team && team.players && team.players.length) {
+      var os = 0;
+      team.players.forEach(function (q) { try { os += calculateOVRL(q); } catch (e) {} });
+      teamAvg = os / team.players.length;
+    }
+    var ovr = 70; try { ovr = calculateOVRL(p); } catch (e) {}
+    add("Kadro kalitesi", moraleClamp((ovr - teamAvg) * 0.7, -3, 6), ovr + " OVR · kadro " + Math.round(teamAvg));
+    var sumPts = 0;
+    factors.forEach(function (f) { sumPts += f.points; });
+    var pct = moraleClamp((3 + sumPts * 0.45) * conf.mul, 4, 24);
+    var ask = (typeof roundWage === "function" ? roundWage(cur * (1 + pct / 100)) : cur * (1 + pct / 100));
+    ask = Math.max(ask, (typeof roundWage === "function" ? roundWage(market * 0.88) : market));
+    ask = Math.min(ask, (typeof roundWage === "function" ? roundWage(cur * 1.25) : cur * 1.25));
+    if (ask <= cur) ask = (typeof roundWage === "function" ? roundWage(cur * 1.03) : cur * 1.03);
+    pct = Math.round((ask / Math.max(1, cur) - 1) * 1000) / 10;
+    return {
+      current: cur, market: market, ask: ask, pct: pct,
+      factors: factors, sum: Math.round(sumPts * 10) / 10,
+      score: moraleClamp(25 + sumPts * 2.2, 0, 100),
+      persKey: persKey, chanceMul: conf.chance || 1
+    };
+  }
+  function raiseChanceFor(p, calc) {
+    var c = (0.00045 + Math.pow((calc.score || 0) / 100, 2) * 0.0045) * (calc.chanceMul || 1);
+    if (playerMoraleOf(p) < MORALE_CONTRACT_MIN) c *= 1.5;
+    if ((p.age || 26) >= 35) c *= 0.6;
+    return Math.min(0.025, Math.max(0.0002, c));
+  }
+  function createRaiseRequest(p, calc) {
+    var msg = {
+      id: ++messageUid,
+      sender: "Oyuncu Temsilcisi",
+      day: gameDateText(),
+      unread: true,
+      subject: p.name + " maaş zammı istiyor",
+      body: p.name + " menajeriyle görüştüm. Oyuncu şu an yıllık " + fmtMoney(calc.current) +
+        " kazanıyor; " + fmtMoney(calc.ask) + " (+" + calc.pct.toFixed(1) + "%) talep ediyor.\n\n" +
+        "Sözleşme masasında bu rakam başlangıç talebi olarak açılır.\n\n" +
+        "Not: Aynı oyuncu en erken 6 ay sonra yeni bir zam talebi iletebilir.",
+      raise: { p: p, calc: calc, state: "pending" },
+      action: { type: "raise", label: "SÖZLEŞME MASASI" }
+    };
+    var created = typeof dayOffset === "number" ? dayOffset : 0;
+    /* Kullanıcı: "oyuncular maaş talep edince oyun dursun, 3 gün içinde
+       cevap verilmezse geçilemesin". Talep geldiği gün otomatik ilerleme
+       durur; son yanıt gününe kadar oyuncu bekler, sonrasında gün kilidi. */
+    p.raiseRequest = {
+      day: created,
+      createdDay: created,
+      deadlineDay: created + RAISE_RESPONSE_DAYS,
+      ask: calc.ask, pct: calc.pct, score: calc.score,
+      factors: calc.factors, status: "pending", messageId: msg.id
+    };
+    msg.raise.createdDay = created;
+    msg.raise.deadlineDay = created + RAISE_RESPONSE_DAYS;
+    p.lastRaiseDay = created;
+    gameMessages.unshift(msg);
+    if (typeof renderMessageList === "function") renderMessageList();
+    if (typeof renderDashMsgPreview === "function") renderDashMsgPreview();
+    showToast(p.name + " zam talebini iletti — 3 gün içinde yanıtla; talep kapanmadan gün ilerlemez.");
+    return msg;
+  }
+  function processRaiseRequests() {
+    if (!myClub || !myClub.players) return;
+    if (typeof dayOffset !== "number" || dayOffset < 7) return;
+    var pending = 0;
+    myClub.players.forEach(function (p) {
+      if (p && p.raiseRequest && p.raiseRequest.status === "pending") pending++;
+    });
+    if (pending >= 3) return;
+    myClub.players.forEach(function (p) {
+      if (!p || p.youthAcademy) return;
+      if (p.raiseRequest && p.raiseRequest.status === "pending") return;
+      if (typeof p.lastRaiseDay === "number" && dayOffset - p.lastRaiseDay < RAISE_MIN_DAYS) return;
+      if (isLoanedPlayer(p) || p.transferListed || p.loanListed) return;
+      if (typeof pendingOutgoingFor === "function" && pendingOutgoingFor(p)) return;
+      if (moraleContractDays(p) < 120) return;
+      var calc = raiseDemandCalc(p);
+      if (Math.random() > raiseChanceFor(p, calc)) return;
+      createRaiseRequest(p, calc);
+      pending++;
+    });
+  }
+  function raiseDeadlineOf(st) {
+    if (!st) return 0;
+    if (typeof st.deadlineDay === "number") return st.deadlineDay;
+    var d = typeof st.createdDay === "number" ? st.createdDay : (typeof st.day === "number" ? st.day : 0);
+    return d + RAISE_RESPONSE_DAYS;
+  }
+  /* Bekleyen maaş taleplerini tek noktadan tara. Mesaj kaydı silinmiş olsa
+     bile oyuncudaki raiseRequest kilidi korunur. */
+  function pendingRaiseEvent() {
+    if (!myClub || !Array.isArray(myClub.players)) return null;
+    var best = null;
+    myClub.players.forEach(function (p) {
+      var st = p && p.raiseRequest;
+      if (!st || st.status !== "pending") return;
+      var msg = null;
+      for (var i = 0; i < gameMessages.length; i++) {
+        if (gameMessages[i] && gameMessages[i].id === st.messageId) { msg = gameMessages[i]; break; }
+      }
+      var deadline = raiseDeadlineOf(st);
+      var item = {
+        p: p, req: st, msg: msg,
+        deadlineDay: deadline,
+        left: Math.max(0, deadline - (typeof dayOffset === "number" ? dayOffset : 0)),
+        due: typeof dayOffset === "number" && dayOffset >= deadline,
+        isNew: !!msg && st.createdDay === dayOffset && !msg.__autoStopSeen
+      };
+      if (!best || (!best.due && item.due) || (best.due === item.due && item.isNew && !best.isNew)) best = item;
+    });
+    return best;
+  }
+  /* Otomatik ilerlemeyi durduran olay: talep geldiği gün VEYA son yanıt günü. */
+  function raiseStopEvent() {
+    var ev = pendingRaiseEvent();
+    if (!ev) return null;
+    return (ev.isNew || ev.due) ? ev : null;
+  }
+  function openRaiseContract(p) {
+    if (!p || !isOwnPlayer(p)) { showToast("Bu oyuncu artık kadromuzda değil."); return; }
+    actionsDrawerTarget = p;
+    ctOpen();
+  }
+  function raiseTalk(p, m) {
+    if (!p || !p.raiseRequest || p.raiseRequest.status !== "pending") return;
+    if (m && m.raise && m.raise.talked) { showToast("Bu talep için moral konuşması zaten yapıldı."); return; }
+    addMoraleEvent(p, "Teknik direktörle moral konuşması", 14, 21);
+    p.raiseRequest.talked = true;
+    if (m) m.raise.talked = true;
+    showToast(p.name + " ile moral konuşması yapıldı — moral yükseldi; talep hâlâ yanıt bekliyor.");
+    if (m) openMessageDetail(m.id);
+  }
+  function raiseReject(p, m) {
+    if (!p || !p.raiseRequest || p.raiseRequest.status !== "pending") return;
+    p.raiseRequest.status = "rejected";
+    p.raiseRequest.resolvedDay = dayOffset;
+    addMoraleEvent(p, "Zam talebi reddedildi", -4, 21);
+    if (m) { m.raise.state = "rejected"; m.body += "\n\n— KULÜP: Zam talebi reddedildi. Oyuncu 6 ay boyunca yeni zam talebi iletemez."; }
+    showToast(p.name + " zam talebi reddedildi.");
+    if (m) openMessageDetail(m.id);
+  }
+  function raiseCardHtml(m) {
+    var r = m && m.raise;
+    if (!r || !r.p) return "";
+    var p = r.p;
+    var st = p.raiseRequest;
+    var status = st ? st.status : (r.state || "pending");
+    var done = status === "accepted" || status === "rejected";
+    var calc = r.calc || raiseDemandCalc(p);
+
+    var low = false;
+    var deadline = raiseDeadlineOf(st);
+    var left = Math.max(0, deadline - (typeof dayOffset === "number" ? dayOffset : 0));
+    var deadlineHtml = "";
+    if (!done && st) {
+      deadlineHtml = "<div class=\"raise-deadline" + (left <= 0 ? " due" : "") + "\">" +
+        "<span>YANIT SÜRESİ</span><b>" + (left <= 0 ? "SON GÜN — gün ilerlemez" : left + " GÜN KALDI") + "</b>" +
+        "<i>Moral konuşması talebi kapatmaz; sözleşme masası veya reddet.</i></div>";
+    }
+    var head = "<div class=\"raise-card-head\"><span>MAAŞ ZAM TALEBİ</span><b>" + calc.pct.toFixed(1) + "%</b></div>" +
+      "<div class=\"raise-money-row\"><div><small>MEVCUT MAAŞ</small><b>" + fmtMoney(calc.current) + "</b></div>" +
+      "<span class=\"raise-arrow\">→</span>" +
+      "<div><small>TALEP EDİLEN</small><b>" + fmtMoney(calc.ask) + "</b></div></div>" +
+      deadlineHtml;
+    var foot = "";
+    if (status === "accepted") {
+      foot = "<div class=\"raise-done ok\">Zam talebi sözleşme yenilemesiyle çözüldü.</div>";
+    } else if (status === "rejected") {
+      foot = "<div class=\"raise-done no\">Zam talebi reddedildi — 6 ay boyunca yeni talep yok.</div>";
+    } else if (done) {
+      foot = "<div class=\"raise-done\">Talep kapandı.</div>";
+    } else {
+      foot = "<div class=\"raise-actions\">" +
+        "<button type=\"button\" class=\"raise-btn ok\" id=\"raiseOpenContract\">SÖZLEŞME MASASI</button>" +
+        "<button type=\"button\" class=\"raise-btn mid\" id=\"raiseTalkBtn\"" + (r.talked ? " disabled" : "") + ">" + (r.talked ? "KONUŞMA YAPILDI" : "MORAL KONUŞMASI") + "</button>" +
+        "<button type=\"button\" class=\"raise-btn no\" id=\"raiseRejectBtn\">REDDET</button>" +
+      "</div>" + (low
+        ? "<div class=\"raise-warn\">Oyuncu çok mutsuz (moral " + playerMoraleOf(p) + "/100). Moral " + MORALE_CONTRACT_MIN + " üzerine çıkmadan sözleşme masası açılmaz — önce moral konuşması yap.</div>"
+        : "");
+    }
+    return "<div class=\"msg-raise-card\" data-raise-pid=\"" + p.id + "\">" + head + foot + "</div>";
+  }
+  function bindRaiseCard(m) {
+    var p = m && m.raise && m.raise.p;
+    if (!p) return;
+    var open = $("raiseOpenContract");
+    if (open) open.addEventListener("click", function () { openRaiseContract(p); });
+    var talk = $("raiseTalkBtn");
+    if (talk) talk.addEventListener("click", function () { raiseTalk(p, m); });
+    var rej = $("raiseRejectBtn");
+    if (rej) rej.addEventListener("click", function () { raiseReject(p, m); });
+  }
+
   function multForLevel(level) {
     var tr = manager && manager.attrs && typeof manager.attrs.training === "number" ? manager.attrs.training : 0;
     return 1 + (level - 1) * 0.05 + tr * 0.025;
@@ -8627,7 +9898,9 @@
   function trainingMultiplier() {
     var team = myClub || selectedTeam;
     var lvl = team && typeof team.trainingLevel === "number" ? team.trainingLevel : 1;
-    return multForLevel(lvl);
+    var base = multForLevel(lvl);
+    var coachSt = (window.YONETIM_MERKEZI && team === myClub) ? window.YONETIM_MERKEZI.coachStars() : 0;
+    return coachSt > 0 ? base * (1 + coachSt * 0.01) : base;
   }
 
   function upgradeCost(level) {
@@ -8888,7 +10161,7 @@
       var row = document.createElement("div");
       row.className = "dy-row";
       row.innerHTML =
-        '<img class="dy-photo" src="' + (p.avatar || "") + '" alt="" onerror="this.style.visibility=\'hidden\'">' +
+        playerPhotoImg(p, "dy-photo") +
         '<span class="dy-info">' +
           '<span class="dy-name">' + p.name + '</span>' +
           '<span class="dy-ovr">' + Math.floor(playerDevOvr(p)) + '<i>→</i>' + pot + '</span>' +
@@ -9154,9 +10427,12 @@
     var age = opts.age || ri(15, 19); /* akademide yalnızca U19 */
     var pos = opts.position || pick(YOUTH_POSITIONS);
     var baseYear = typeof gameYear === "function" ? gameYear() : 2026;
+    var yLeague = opts.league || (selectedTeam ? selectedTeam.league : (myClub ? myClub.league : "Trendyol Süper Lig"));
+    var yNat = opts.nationality || (window.MILLIYET_ISIMLERI ? window.MILLIYET_ISIMLERI.pickYouthNationality(yLeague) : "Türkiye");
+    var yName = (window.MILLIYET_ISIMLERI && window.MILLIYET_ISIMLERI.pickName) ? window.MILLIYET_ISIMLERI.pickName(yNat, used) : genTurkishName(used);
     var p = {
       id: opts.id || allocatePlayerId(),
-      name: genTurkishName(used),
+      name: yName,
       age: age,
       position: pos,
       position_detail: opts.positionDetail || pos,
@@ -9166,7 +10442,7 @@
       current_club: opts.teamName || null,
       youthAcademy: opts.youthAcademy !== false,
       /* Profil ekranı için dolu kimlik bilgileri */
-      nationality: "Türkiye",
+      nationality: yNat,
       birth_date: (baseYear - age) + "-" + ("0" + ri(1, 12)).slice(-2) + "-" + ("0" + ri(1, 28)).slice(-2),
       jersey_number: opts.jerseyNumber || ri(2, 45),
       height_cm: ri(168, 196),
@@ -9282,7 +10558,7 @@
       var row = document.createElement("div");
       row.className = "tr-row yt-click";
       row.innerHTML =
-        '<img class="tr-photo" src="' + (p.avatar || "") + '" alt="" onerror="this.style.visibility=\'hidden\'">' +
+        playerPhotoImg(p, "tr-photo") +
         '<div class="tr-name"><span class="tr-nm">' + p.name + '</span><span class="yt-meta">' + positionLabelTr(p) + ' · ' + p.age + ' yaş</span></div>' +
         '<span class="tr-ovr ' + ovrColor(ovr) + '">' + ovr + '</span>' +
         '<span class="tr-pot">' + pot + '</span>' +
@@ -9385,7 +10661,7 @@
       (reserved > 0 ? "\nBekleyen yükümlülükler: " + fmtMoney(reserved) : "");
     ["toKasaVal", "loKasaVal", "ctKasaVal"].forEach(function (id) {
       var el = $(id);
-      if (el) el.textContent = fmtMoney(avail);
+      if (el) el.textContent = fmtMoney(total);
     });
     ["toKasa", "loKasa", "ctKasa"].forEach(function (id) {
       var el = $(id);
@@ -9593,7 +10869,7 @@
     ["Teknik direktörler ve yönetim kurulları değerlendiriliyor…",
       function () { aiManagerDailyReview(); }],
     ["Sezon önü hazırlık turnuvası kontrol ediliyor…",
-      function () { if (window.SEZONONU && window.SEZONONU.onDayAdvance) window.SEZONONU.onDayAdvance(); }],
+      function () { if (window.SEZONONU && window.SEZONONU.onDayAdvance) window.SEZONONU.onDayAdvance(); if (window.OYUNCU_TEMSILCI && window.OYUNCU_TEMSILCI.onDayAdvance) window.OYUNCU_TEMSILCI.onDayAdvance(); if (window.YONETIM_MERKEZI && window.YONETIM_MERKEZI.tickVacancies) window.YONETIM_MERKEZI.tickVacancies(); }],
     ["Antrenman ve altyapı gelişimi uygulanıyor…",
       function () { if (selectedTeam) { applyDailyTraining(); applyDailyYouth(); } }],
     ["Sakatlıklar ve sağlık raporu kontrol ediliyor…",
@@ -9621,7 +10897,9 @@
         applyPendingLoanOfferReturns();  /* reddedilen kiralama teklifine artırılmış destekle dönüş */
       }],
     ["Turnuva lisans kaydı kontrol ediliyor…",
-      function () { checkTourLicenseWindowMessage(); }],
+      function () { checkTourLicenseWindowMessage(); checkTourLicenseLastDayMessage(); }],
+    ["Moral ve maaş talepleri güncelleniyor…",
+      function () { applyDailyMorale(); processRaiseRequests(); }],
     ["Sözleşme bitişleri kontrol ediliyor…",
       function () {
         /* 30 Haziran geçen sözleşmeler — yenilenmeyen oyuncu SERBEST kalır */
@@ -9629,7 +10907,7 @@
         applyScoutContractExpiry();      /* günü gelen izci bedelsiz ayrılır */
       }],
     ["Kulüpler sözleşme yeniliyor…",
-      function () { generateAIRenewals(); }],
+      function () { if ((dayOffset & 1) === 0 || (window.__sdpTest && window.__sdpTest.advFast)) generateAIRenewals(); }],
     ["Teklif süreleri kontrol ediliyor…",
       function () { expireStaleOffers(); }],
     ["Kulüplerden gelen teklifler değerlendiriliyor…",
@@ -9639,18 +10917,18 @@
       }],
     ["Kulüpler transfer/kiralık listelerini kuruyor…",
       function () {
-        applyAITransferLists(false);     /* "Transfer Listesi" şalterinin süzdüğü liste */
-        applyAILoanLists(false);         /* "Kiralık Listesi" şalterinin süzdüğü liste */
+        if ((dayOffset & 1) === 0 || (window.__sdpTest && window.__sdpTest.advFast)) applyAITransferLists(false);
+        else applyAILoanLists(false);
       }],
     ["Serbest oyuncu pazarı hareketleniyor…",
-      function () { generateAIFreeSigns(); }],
+      function () { if ((dayOffset & 1) === 1 || (window.__sdpTest && window.__sdpTest.advFast)) generateAIFreeSigns(); }],
     ["Kulüpler arası transferler görüşülüyor…",
       function () {
         generateAITransfers();
-        generateAITransfers(); /* canlı piyasa: günde 2 deneme */
+        if ((dayOffset & 1) === 0) generateAITransfers();
       }],
     ["Kiralık piyasası hareketleniyor…",
-      function () { generateAILoans(); }],
+      function () { if ((dayOffset & 1) === 1 || (window.__sdpTest && window.__sdpTest.advFast)) generateAILoans(); }],
     ["Basın gündemi kontrol ediliyor…",
       function () { applyPressArrivals(); generateAIPressNews(); }]
   ];
@@ -9662,6 +10940,7 @@
     if (gameMessages.length > 180) {
       var keep = gameMessages.filter(function (m) {
         return (m.offer && !m.offer.resolved) || (m.loanOffer && !m.loanOffer.resolved) ||
+          (m.raise && m.raise.state === "pending") ||
           (m.injury && !m.injury.healed && !m.injury.resolved);
       });
       var latest = gameMessages.slice(0, 90);
@@ -9729,12 +11008,19 @@
       handleImportantEvent("offer");
       return false;
     }
+    /* MAAŞ TALEBİ KİLİDİ: talep geldiği gün (mesajı henüz görülmediyse)
+       ve son yanıt gününde gün ilerlemez. Aradaki günlerde oyuncu
+       sözleşme masasını/reddi değerlendirebilir. */
+    if (raiseStopEvent()) {
+      handleImportantEvent("raise");
+      return false;
+    }
     /* Bugün vadesi gelen varışlar dönem kapanmadan sonuçlandırılır. */
     flushDueArrivalsToday();
     /* SON GÜN LİSANS KİLİDİ: lisans kaydı bekleyen oyuncu varsa gün ilerlemez.
        Kullanıcı: "son günü geçilemez olsun lisanları kaydetmeden geçemeyelim". */
     if (tourLicenseLastDayLock(myClub)) {
-      showToast("Transfer döneminin son günü: en az 12 oyuncu + 2 kaleci lisansını kaydetmeden gün ilerlemez.");
+      showToast("Transfer döneminin son günü: lisansları ONAYLAMADAN gün ilerlemez. Lisans ekranını aç, kontrol et ve onayla.");
       openTourLicenseOverlay();
       return false;
     }
@@ -9744,6 +11030,7 @@
     manager.tasks.advDays++;
     /* Hafta başı: arada sırada farklı konularda genel basın toplantısı planla */
     scheduleWeeklyPressIfNeeded();
+    if (typeof scheduleDerbyOrBigMatchPress === "function") scheduleDerbyOrBigMatchPress();
 
     /* HABER SİSTEMİ 2.0 — GÜN İÇİ RUH HABERLERİ (kullanıcı: "haber sistemini
        oyuna ruh katmalı… haberleri 5'e katla, uzunlukları arttır"):
@@ -9819,6 +11106,8 @@
           try { renderDashCalendar(); } catch (eClose2) {}
           try { renderDashManagement(); } catch (eClose3) {}
           try { renderDashFxPreview(); } catch (eClose4) {}
+          try { if (typeof renderDashNewsPreview === "function") renderDashNewsPreview(); } catch (eClose4b) {}
+          try { if (typeof renderDashMoney === "function") renderDashMoney(); } catch (eClose4c) {}
           try { checkSeasonComplete(); } catch (eClose5) {}
           setTimeout(maybeOpenSeasonReview, 80);
           if (doneCb) { try { doneCb(); } catch (eDone) {} }
@@ -9827,17 +11116,17 @@
         return true;
       }
       advStepIdx = i;
-      if (tipEl) {
-        tipEl.textContent = ADV_STEPS[i][0];
-        if (!fast) {
-          tipEl.style.animation = "none";
-          void tipEl.offsetWidth; /* advTipIn animasyonunu baştan tetikle */
-          tipEl.style.animation = "";
-        }
+      if (tipEl) tipEl.textContent = ADV_STEPS[i][0];
+      if (!fast && typeof requestAnimationFrame === "function") {
+        requestAnimationFrame(function () {
+          try { ADV_STEPS[i][1](); } catch (e) { /* tek adım hatasa da gün ilerler */ }
+          setTimeout(function () { runStep(i + 1); }, stepMs);
+        });
+      } else {
+        try { ADV_STEPS[i][1](); } catch (e) { /* tek adım hatasa da gün ilerler */ }
+        if (stepMs > 0) setTimeout(function () { runStep(i + 1); }, stepMs);
+        else runStep(i + 1);
       }
-      try { ADV_STEPS[i][1](); } catch (e) { /* tek adım hatasa da gün ilerler */ }
-      if (stepMs > 0) setTimeout(function () { runStep(i + 1); }, stepMs);
-      else runStep(i + 1);
     })(0);
     return true;
   }
@@ -9885,7 +11174,12 @@
       var mt = myMatchToday();
       if (mt && !mt.m.skor) { openMatchPreview(mt); return finish(); }
       left--;
-      var started = runDayAdvance({ onDone: function () { advanced++; setTimeout(step, 90); } });
+      var started = runDayAdvance({ onDone: function () {
+        advanced++;
+        /* Maaş talebi geldiyse 1 gün / 1 hafta seçiminde de anında dur. */
+        if (raiseStopEvent()) { handleImportantEvent("raise"); finish(); return; }
+        setTimeout(step, 90);
+      } });
       if (!started) return finish();
     }
     step();
@@ -9930,6 +11224,7 @@
     var mt = myMatchToday();
     if (mt && !mt.m.skor) return "match";
     if (arrivalToday()) return "transfer";
+    if (raiseStopEvent()) return "raise";
     if (newIncomingOfferToday()) return "offer";
     if (isWeekStartDay()) return "week";
     return "";
@@ -9944,6 +11239,17 @@
       renderDashTeamPreview(myClub);
       renderDashMoney();
       showToast("Yeni oyuncu kadroda: " + (an ? an.names.join(", ") : "transfer") + " — otomatik ilerleme durdu.");
+      return;
+    }
+    if (reason === "raise") {
+      var rr = raiseStopEvent();
+      if (!rr) return;
+      if (rr.isNew && rr.msg) rr.msg.__autoStopSeen = true;
+      openMessagesScreen();
+      if (rr.msg) setTimeout(function () { openMessageDetail(rr.msg.id); }, 80);
+      showToast(rr.isNew
+        ? "Yeni maaş talebi — 3 gün içinde yanıtla. Talep kapanmadan gün ilerlemez."
+        : "Maaş talebinin yanıt süresi doldu — sözleşme masası veya REDDET seçmeden gün ilerlemez.");
       return;
     }
     if (reason === "offer") {
@@ -9974,6 +11280,7 @@
     }
     if (reason === "week") {
       showToast("Hafta başı — otomatik ilerleme durdu.");
+      if (window.OTORITE && window.OTORITE.maybeDailyDialogue) window.OTORITE.maybeDailyDialogue();
     }
   }
   /* İLERLE: menü sormadan, sıradaki önemli olaya kadar günleri yürütür. */
@@ -9986,7 +11293,8 @@
       if (steps >= max) return finish();
       var reason = importantEventToday();
       if (reason === "match" || reason === "offer" || reason === "press" ||
-          reason === "cup" || reason === "season" || reason === "transfer") {
+          reason === "cup" || reason === "season" || reason === "transfer" ||
+          reason === "raise") {
         handleImportantEvent(reason);
         return finish();
       }
@@ -10104,7 +11412,10 @@
   /* ---------- 1) İKLİM SİSTEMİ: ülke → iklim (şimdilik yalnız TR ligi).
      Yeni ülkeler eklenince buraya iklim kaydı yeter (iklim adı önizlemede
      gösterilir, hava tipleri iklimin mevsim tablosundan seçilir). ---------- */
-  var MP_CLIMATES = { tr: { ad: "Karasal İklim", ulke: "Türkiye" } };
+  var MP_CLIMATES = {
+    tr: { ad: "Karasal İklim", ulke: "Türkiye" },
+    it: { ad: "Akdeniz İklimi", ulke: "İtalya" }
+  };
   var MP_WIND_DIRS = ["Kuzey", "Kuzeydoğu", "Doğu", "Güneydoğu", "Güney", "Güneybatı", "Batı", "Kuzeybatı"];
 
   /* Tohumlu rastgelelik: aynı maç aynı gün hep AYNI havayı yaşar (yeniden
@@ -10137,7 +11448,15 @@
   function mpWeatherFor(d, m) {
     var seed = mpSeed((m && m.tarih || "") + "|" + (m && m.kod || "") + "|" + (m && m.ev || ""));
     var mo = d.getMonth(), table, tMin, tMax;
-    if (mo === 11 || mo <= 1) { table = [["kar", 22], ["kapali", 26], ["yagmur", 18], ["parcali", 20], ["sis", 14]]; tMin = -6; tMax = 7; }
+    var italy = !!(m && (m.lig === "SA" || m.lig === "SB" || m.lig === "CI"));
+    var clim = italy ? MP_CLIMATES.it : MP_CLIMATES.tr;
+    if (italy) {
+      /* Serie A — Akdeniz iklimi: ılık/yağışlı kış, sıcak ve kurak yaz. */
+      if (mo === 11 || mo <= 1) { table = [["kapali", 28], ["yagmur", 30], ["parcali", 24], ["gunes", 12], ["sis", 6]]; tMin = 2; tMax = 13; }
+      else if (mo <= 4)         { table = [["gunes", 32], ["parcali", 30], ["yagmur", 22], ["saganak", 10], ["kapali", 6]]; tMin = 10; tMax = 24; }
+      else if (mo <= 7)         { table = [["gunes", 55], ["parcali", 28], ["saganak", 10], ["kapali", 7]]; tMin = 22; tMax = 36; }
+      else                      { table = [["parcali", 30], ["yagmur", 28], ["gunes", 22], ["kapali", 14], ["saganak", 6]]; tMin = 12; tMax = 25; }
+    } else if (mo === 11 || mo <= 1) { table = [["kar", 22], ["kapali", 26], ["yagmur", 18], ["parcali", 20], ["sis", 14]]; tMin = -6; tMax = 7; }
     else if (mo <= 4)         { table = [["parcali", 30], ["yagmur", 24], ["gunes", 24], ["kapali", 14], ["saganak", 8]]; tMin = 7; tMax = 20; }
     else if (mo <= 7)         { table = [["gunes", 46], ["parcali", 30], ["saganak", 14], ["kapali", 10]]; tMin = 19; tMax = 35; }
     else                      { table = [["parcali", 30], ["yagmur", 24], ["kapali", 22], ["gunes", 14], ["saganak", 10]]; tMin = 7; tMax = 21; }
@@ -10158,7 +11477,7 @@
     /* key: maç motoru (mac-motoru.js) önizleme havasını motor türüne çevirirken
        kullanır — kar→snow, saganak→heavyRain… böylece ekrandaki hava ile
        motorun fiziği birbirini tutar ("hava durumları aya göre olcak"). */
-    return { ad: wx.ad, icon: wx.icon, key: key, temp: temp, wind: wind, windDir: windDir, nem: nem, saha: saha, iklim: MP_CLIMATES.tr.ad };
+    return { ad: wx.ad, icon: wx.icon, key: key, temp: temp, wind: wind, windDir: windDir, nem: nem, saha: saha, iklim: clim.ad, ulke: clim.ulke };
   }
 
   /* ---------- 2) İLK 11 + YEDEKLER (her iki takım için) ----------
@@ -10339,7 +11658,7 @@
     $("mpHomeName").textContent = home.name;
     $("mpAwayName").textContent = away.name;
     var mpIsCup = !!(m && m.turnuva);
-    var mpMyLeagueName = (myClub && myClub.league === "TFF 1. Lig") ? "TFF 1. Lig" : "Trendyol Süper Lig";
+    var mpMyLeagueName = (myClub && myClub.league) ? myClub.league : "Trendyol Süper Lig";
     var mpCompLabel = mpIsCup ? (m.kupaAdi || "Hazırlık Turnuvası") : mpMyLeagueName;
 
     var H = mpSquadOf(home, away, true, mpIsCup ? 15 : 10), A = mpSquadOf(away, home, false, mpIsCup ? 15 : 10);
@@ -10390,7 +11709,7 @@
       '<div class="mp-wx-name">' + mpEsc(w.ad) + "</div>" +
       '<div class="mp-wx-temp">' + w.temp + "&deg;C</div>" +
       '<div class="mp-wx-wind">' + MP_WIND_ICON + " " + w.wind + ' km/s <span class="mp-wx-dir">' + mpEsc(w.windDir) + "</span></div>" +
-      '<div class="mp-wx-climate">' + mpEsc(w.iklim) + " · " + MP_CLIMATES.tr.ulke + "</div>";
+      '<div class="mp-wx-climate">' + mpEsc(w.iklim) + " · " + mpEsc(w.ulke || MP_CLIMATES.tr.ulke) + "</div>";
 
     var info = [
       ["Stadyum", m.stadyum || "—"],
@@ -10415,14 +11734,48 @@
     showScreen("matchPreviewScreen");
   }
 
-  /* Lig maçında eksik/geçersiz lisansla oynanamaz. Hazırlık ve kupa
-     maçlarında lisans şartı aranmaz (lisanssız oyuncu hazırlıkta oynar). */
+  /* Lig ve Ziraat Türkiye Kupası maçlarında eksik/geçersiz lisansla
+     oynanamaz. Hazırlık turnuvasında lisans şartı aranmaz. */
+  function openJerseyModal(player) {
+    if (window.FORMA_NUMARASI && window.FORMA_NUMARASI.openModal) {
+      window.FORMA_NUMARASI.openModal({
+        player: player,
+        club: myClub,
+        onSave: function (p, chosen) {
+          if (typeof renderTeamMenu === "function") renderTeamMenu();
+          showToast(p.name + " forma numarası: #" + chosen);
+        }
+      });
+    }
+  }
+
+  function mpAssertJerseyNumbers() {
+    if (!myClub) return true;
+    var seen = {};
+    var bad = [];
+    (myClub.players || []).forEach(function (p) {
+      if (!p) return;
+      var n = p.jersey_number;
+      if (typeof n !== "number" || n < 1 || n > 99 || seen[n]) {
+        bad.push(p.name);
+      } else {
+        seen[n] = p.name;
+      }
+    });
+    if (!bad.length) return true;
+    showToast("Forma numarası eksik veya çakışan oyuncu var (" + bad[0] + ") — lütfen numara ayarla!");
+    openTeamMenu();
+    return false;
+  }
+
   function mpAssertLeagueLicense() {
-    if (!myClub || !macCurrentMT || !macCurrentMT.m || macCurrentMT.m.turnuva) return true;
+    if (!myClub || !macCurrentMT || !macCurrentMT.m) return true;
+    var cupMatch = (macCurrentMT.m.turnuva === "ZK" || macCurrentMT.m.turnuva === "CI");
+    if (macCurrentMT.m.turnuva && !cupMatch) return true;
     var check = tourLicenseRosterCheck(myClub, tourLicenseStateOf(myClub).registered);
     if (check.ok) return true;
-    showToast("Lig maçı için lisans şartı: " + check.message);
-    openTourLicenseOverlay();
+    showToast((cupMatch ? "Ziraat Kupası maçı" : "Lig maçı") + " için lisans şartı: " + check.message);
+    openTourLicenseOverlay(cupMatch ? macCurrentMT.m.turnuva : undefined);
     return false;
   }
 
@@ -10444,6 +11797,7 @@
   });
   $("mpSimBtn").addEventListener("click", function () {
     if (mpPreviewIsFuture) { showToast("Bu maçın günü gelmedi — maç gününde simüle edilir."); return; }
+    if (!mpAssertJerseyNumbers()) return;
     if (!mpAssertLeagueLicense()) return;
     if (window.MACMOTORU_UI && window.MACMOTORU_UI.openSimMenu) {
       window.MACMOTORU_UI.openSimMenu("preview");
@@ -10454,6 +11808,7 @@
     }
   });
   $("mpGoBtn").addEventListener("click", function () {
+    if (!mpAssertJerseyNumbers()) return;
     if (mpPreviewIsFuture) { showToast("Bu maçın günü gelmedi — maç gününde oynanır."); return; }
     if (!mpAssertLeagueLicense()) return;
     /* MAÇ MOTORU — maç ekranı (matchRunScreen) açılır: canvas saha +
@@ -10942,18 +12297,23 @@
     return 1;
   }
 
-  /* KARİYER AÇILIŞI — YAZ KARARLARI:
+  /* KARİYER AÇILIŞI — YAZ KARARLARI (yalnız AI kulüpleri):
        1) Kadro fazlası yaşlı yedekler karşılıklı fesihle serbest kalır (açılış
           havuzu: gerçek futbolda da her yaz onlarca serbest oyuncu olur).
        2) Sözleşmesi 1 sezon içinde biten AI oyuncuları için yenileme kararı:
           önemli oyuncular bağlanır, yenilenmeyenler sezon sonunda (30 Haziran)
           serbest piyasaya düşer.
-       3) KENDİ kulübümüzde sözleşmesi son sezonuna girenler için uyarı haberi. */
+       3) KENDİ kulübümüzde sözleşmesi son sezonuna girenler için yalnız uyarı
+          haberi çıkar; oyuncu hakkında AI kararı verilmez. */
   function aiPreseasonRenewals() {
     var freed = [];
     for (var ti = 0; ti < allTeams.length; ti++) {
       var t = allTeams[ti];
       if (!t || !t.players || t.players.length < 19) continue;
+      /* KULLANICININ KADROSU: açılışta AI serbest bırakma/yenileme kararı
+         uygulanmaz. Aksi halde rastgele bazı kayıtlarda kullanıcının oyuncusu
+         (ör. yedek kaleci) sessizce kadrodan düşüyordu. */
+      if (t === myClub || (myClub && String(t.id) === String(myClub.id))) continue;
       /* 1) SERBEST BIRAKMALAR — yedek bandı, çoğunlukla 27+ yaş, kulüp başına ≤2 */
       var rel = 0;
       for (var i = t.players.length - 1; i >= 0 && rel < 2; i--) {
@@ -11206,6 +12566,52 @@
       flat.push({ p: p, team: FREE_AGENT_TEAM });
     });
     return flat;
+  }
+
+  /* ---- ÜLKE / LİG FİLTRESİ ----
+     Yalnız Türkiye'ye sabit değil: Türkiye'deyken İtalya, İtalya'dayken
+     Türkiye ligleri seçilebilir. Lig adı kulüp verisinden türetilir. */
+  var TF_COUNTRIES = [
+    { c: "tr", n: "Türkiye", flag: "tr" },
+    { c: "it", n: "İtalya", flag: "it" },
+    { c: "fr", n: "Fransa", flag: "fr" }
+  ];
+  var TF_LEAGUE_COUNTRY = {
+    "Trendyol Süper Lig": "tr",
+    "TFF 1. Lig": "tr",
+    "TFF 2. Lig": "tr",
+    "Serie A": "it",
+    "Serie B": "it",
+    "Serie C": "it",
+    "Ligue 1": "fr",
+    "Ligue 2": "fr",
+    "National": "fr"
+  };
+  function tfLeagueCountryCode(league) {
+    return TF_LEAGUE_COUNTRY[league] || "tr";
+  }
+  function tfLeagueCountryName(league) {
+    var code = tfLeagueCountryCode(league);
+    for (var i = 0; i < TF_COUNTRIES.length; i++) if (TF_COUNTRIES[i].c === code) return TF_COUNTRIES[i].n;
+    return "Türkiye";
+  }
+  function tfLeaguesOfCountry(code) {
+    var out = [];
+    var seen = {};
+    allTeams.forEach(function (t) {
+      if (!t || !t.league || seen[t.league]) return;
+      if (tfLeagueCountryCode(t.league) !== code) return;
+      seen[t.league] = 1;
+      out.push(t.league);
+    });
+    var order = ["Trendyol Süper Lig", "TFF 1. Lig", "TFF 2. Lig", "Serie A", "Serie B", "Serie C", "Ligue 1", "Ligue 2", "National"];
+    out.sort(function (a, b) { return order.indexOf(a) - order.indexOf(b); });
+    return out;
+  }
+  function tfPreferredLeagueForCountry(code) {
+    var leagues = tfLeaguesOfCountry(code);
+    if (myClub && myClub.league && tfLeagueCountryCode(myClub.league) === code && leagues.indexOf(myClub.league) >= 0) return myClub.league;
+    return leagues.length === 1 ? leagues[0] : null;
   }
 
   /* ---- FİLTRE DURUMU ---- */
@@ -11486,7 +12892,8 @@
       var mv = marketValueOf(item.p); /* filtre = ekranda gösterilen (100M tavansız) değer */
       if (tfState.valMin > 0 && mv < tfState.valMin) return false;
       if (tfState.valMax != null && mv > tfState.valMax) return false;
-      if (tfState.country && tfState.league && item.team.league !== tfState.league) return false;
+      if (tfState.country && tfLeagueCountryCode(item.team.league) !== tfState.country.c) return false;
+      if (tfState.league && item.team.league !== tfState.league) return false;
       if (tfState.team && item.team !== tfState.team) return false;
       if (tfState.nations.length) {
         var nat = tfNorm(item.p.nationality);
@@ -11567,7 +12974,7 @@
       html +=
         '<div class="tf-result" data-pid="' + p.id + '">' +
           '<span class="tfr-num">' + (p.jersey_number || "-") + '</span>' +
-          '<img class="tfr-photo" src="' + (localPlayerPhoto(p) || p.photo_url || "") + '" data-fallback="' + (p.photo_url || "") + '" alt="">' +
+          playerPhotoImg(p, "tfr-photo") +
           '<div class="tfr-info">' +
             '<span class="tfr-name">' + p.name + '</span>' +
             '<span class="tfr-meta">' +
@@ -11639,7 +13046,7 @@
       var flag = tfFlagUrl(p.nationality);
       html +=
         '<button type="button" class="tf-suggest-row" data-pid="' + p.id + '">' +
-          '<img class="tfs-photo" src="' + (localPlayerPhoto(p) || p.photo_url || "") + '" data-fallback="' + (p.photo_url || "") + '" alt="">' +
+          playerPhotoImg(p, "tfs-photo") +
           '<span class="tfs-info">' +
             '<span class="tfs-name">' + p.name + '</span>' +
             '<span class="tfs-sub">' + s.item.team.name + " · " + positionLabelTr(p) + '</span>' +
@@ -11670,30 +13077,37 @@
 
   /* ---- POPUP DOLDURMALARI ---- */
 
-  /* Ülke: şimdilik yalnız Türkiye */
+  /* Ülke: Türkiye / İtalya — seçimden sonra o ülkenin ligleri gelir. */
   function tfRenderCountryList() {
     var box = $("tfCountryList");
     box.innerHTML = "";
-    var tr = tfCountryByNorm()["turkiye"] || tfCountryByNorm()["turkiye"] || { c: "tr", n: "Türkiye" };
-    var row = document.createElement("button");
-    row.type = "button";
-    row.className = "tf-item" + (tfState.country && tfState.country.c === "tr" ? " on" : "");
-    row.innerHTML =
-      '<img class="tf-item-img" src="kaynaklar/bayraklar/tr.svg" alt="">' +
-      '<span class="tf-item-name">Türkiye</span>' +
-      '<span class="tf-item-sub">1 lig</span>' +
-      '<span class="tf-item-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>';
-    row.addEventListener("click", function () {
-      tfState.country = { c: "tr", n: "Türkiye" };
-      tfRenderFilterLabels();
-      tfCloseAllPops();
-      tfRunSearch();
+    TF_COUNTRIES.forEach(function (country) {
+      var leagues = tfLeaguesOfCountry(country.c);
+      if (!leagues.length) return;
+      var on = !!(tfState.country && tfState.country.c === country.c);
+      var row = document.createElement("button");
+      row.type = "button";
+      row.className = "tf-item" + (on ? " on" : "");
+      row.innerHTML =
+        '<img class="tf-item-img" src="kaynaklar/bayraklar/' + country.flag + '.svg" alt="">' +
+        '<span class="tf-item-name">' + country.n + '</span>' +
+        '<span class="tf-item-sub">' + leagues.length + ' lig</span>' +
+        '<span class="tf-item-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>';
+      row.addEventListener("click", function () {
+        tfState.country = { c: country.c, n: country.n };
+        /* Ülke değişince eski ligin/takımın seçimi taşınmasın. */
+        tfState.league = tfPreferredLeagueForCountry(country.c);
+        tfState.team = null;
+        tfRenderFilterLabels();
+        tfCloseAllPops();
+        tfRunSearch();
+      });
+      box.appendChild(row);
     });
-    box.appendChild(row);
     tfRefreshPopScroll("tfCountryScroll");
   }
 
-  /* Lig: önce Ülke seçilmeli — kısa geniş pop-up */
+  /* Lig: seçilen ülkenin bütün ligleri — yalnız kendi ligim değil. */
   function tfRenderLeagueList() {
     var box = $("tfLeagueList");
     if (!tfState.country) {
@@ -11701,26 +13115,31 @@
       return;
     }
     box.innerHTML = "";
-    var row = document.createElement("button");
-    row.type = "button";
-    row.className = "tf-item" + (tfState.league ? " on" : "");
-    /* KARİYER LİGİ: 1. Lig'de çalışırken filtre "Trendyol Süper Lig"e
-       sabitleniyordu; alttaki lig ayarı yanlış görünüyor ve 1. Lig
-       oyuncuları hiç listelenmiyordu. */
-    var tfMyLeague = (myClub && myClub.league === "TFF 1. Lig") ? "TFF 1. Lig" : "Trendyol Süper Lig";
-    var tfLeagueName = tfMyLeague === "TFF 1. Lig" ? "TFF 1. Lig • 2026-27" : "Trendyol Süper Lig • 2026-27";
-    row.innerHTML =
-      '<span class="tf-item-img tf-league-cup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"></path><path d="M12 17v4"></path><path d="M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M7 5H4v2a4 4 0 0 0 4 4"></path><path d="M17 5h3v2a4 4 0 0 1-4 4"></path></svg></span>' +
-      '<span class="tf-item-name">' + tfLeagueName + '</span>' +
-      '<span class="tf-item-sub">' + allTeams.filter(function (t) { return t && t.league === tfMyLeague; }).length + " takım</span>" +
-      '<span class="tf-item-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>';
-    row.addEventListener("click", function () {
-      tfState.league = tfMyLeague;
-      tfRenderFilterLabels();
-      tfCloseAllPops();
-      tfRunSearch();
+    var leagues = tfLeaguesOfCountry(tfState.country.c);
+    if (!leagues.length) {
+      box.innerHTML = '<div class="tf-list-hint">Bu ülkede lig bulunamadı.</div>';
+      return;
+    }
+    leagues.forEach(function (league) {
+      var teamCount = allTeams.filter(function (t) { return t && t.league === league; }).length;
+      var on = tfState.league === league;
+      var row = document.createElement("button");
+      row.type = "button";
+      row.className = "tf-item" + (on ? " on" : "");
+      row.innerHTML =
+        '<span class="tf-item-img tf-league-cup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"></path><path d="M12 17v4"></path><path d="M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M7 5H4v2a4 4 0 0 0 4 4"></path><path d="M17 5h3v2a4 4 0 0 1-4 4"></path></svg></span>' +
+        '<span class="tf-item-name">' + league + ' • 2026-27</span>' +
+        '<span class="tf-item-sub">' + teamCount + ' takım</span>' +
+        '<span class="tf-item-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>';
+      row.addEventListener("click", function () {
+        tfState.league = league;
+        tfState.team = null;
+        tfRenderFilterLabels();
+        tfCloseAllPops();
+        tfRunSearch();
+      });
+      box.appendChild(row);
     });
-    box.appendChild(row);
     tfRefreshPopScroll("tfLeagueScroll");
   }
 
@@ -11732,7 +13151,8 @@
       return;
     }
     box.innerHTML = "";
-    var teams = allTeams.slice().sort(function (a, b) { return a.name.localeCompare(b.name, "tr"); });
+    var teams = allTeams.filter(function (t) { return t && t.league === tfState.league; })
+      .sort(function (a, b) { return a.name.localeCompare(b.name, "tr"); });
     teams.forEach(function (team) {
       var on = tfState.team === team;
       var row = document.createElement("button");
@@ -12549,25 +13969,53 @@
     var st = tourLicenseStateOf(myClub);
     return !!(st && st.registered[String(p.id)]);
   }
-  function tourLicenseIsDomestic(p) {
+  function tourLicenseDomesticCountry(team) {
+    return (window.LISANS_KURALLARI && window.LISANS_KURALLARI.domesticCountryOf) ? window.LISANS_KURALLARI.domesticCountryOf(team) : "Türkiye";
+  }
+  function tourLicenseIsDomestic(p, team) {
     if (!p) return false;
-    if (p.nationality === "Türkiye") return true;
-    if (Array.isArray(p.nationalities) && p.nationalities.indexOf("Türkiye") >= 0) return true;
-    return !!TOUR_LICENSE_DOMESTIC_IDS[String(p.id)];
+    var country = tourLicenseDomesticCountry(team || myClub);
+    if (p.nationality === country) return true;
+    if (Array.isArray(p.nationalities) && p.nationalities.indexOf(country) >= 0) return true;
+    /* TFF diaspora istisnası yalnız Türkiye liglerinde geçerli. */
+    return country === "Türkiye" && !!TOUR_LICENSE_DOMESTIC_IDS[String(p.id)];
   }
-  function tourLicenseForeign(p) {
-    return !tourLicenseIsDomestic(p);
+  function tourLicenseForeign(p, team) {
+    return !tourLicenseIsDomestic(p, team);
   }
-  /* TFF 10+4: 14 yabancının en az 4'ü 01.01.2003 veya sonrası doğumlu olmalı.
+  /* 10+4: 14 yabancının en az 4'ü 01.01.2003 veya sonrası doğumlu olmalı.
      Bu nedenle 2003 öncesi doğumlu en fazla 10 yabancı lisanslanabilir. */
-  function tourLicenseIsYoung(p) {
+  function tourLicenseIsYoung(p, team) {
     if (!p) return false;
-    if (p.birth_date_iso) return String(p.birth_date_iso) >= "2003-01-01";
+    var isSA = (team || myClub) && ((team || myClub).league === "Serie A" || (team || myClub).league === "Serie B");
+    if (p.birth_date_iso) return String(p.birth_date_iso) >= (isSA ? "2004-01-01" : "2003-01-01");
     var age = parseInt(p.age, 10);
-    return !isNaN(age) && age <= 23;
+    return !isNaN(age) && age <= (isSA ? 22 : 23);
   }
   function tourLicenseLimits(team) {
-    var isOne = tourLicenseKeyOf(team) === "1L";
+    var key = tourLicenseKeyOf(team);
+    var uiKey = tourLicenseUiLeague || key;
+    var isOne = key === "1L";
+    var isSA = key === "SA" && uiKey !== "CI";
+    var isSB = key === "SB" && uiKey !== "CI";
+    var isL1 = key === "L1";
+    var isL2 = key === "L2";
+    var isCI = uiKey === "CI";
+    if (isCI) {
+      return { squad: 25, minSquad: TOUR_LICENSE_MIN_SQUAD, foreign: 999, seniorForeign: 999, fieldForeign: 999, minHomegrown: 4, u22Unlimited: true, minGK: TOUR_LICENSE_MIN_GK, isOne: false, isSA: false, isSB: false, isCI: true, isL1: false, isL2: false };
+    }
+    if (isSB) {
+      return { squad: 18, minSquad: TOUR_LICENSE_MIN_SQUAD, foreign: 999, seniorForeign: 999, fieldForeign: 999, minHomegrown: 4, u22Unlimited: true, minGK: TOUR_LICENSE_MIN_GK, isOne: false, isSA: false, isSB: true, isCI: false, isL1: false, isL2: false };
+    }
+    if (isL1) {
+      return { squad: 25, minSquad: TOUR_LICENSE_MIN_SQUAD, foreign: 4, seniorForeign: 4, fieldForeign: 4, minHomegrown: 0, u22Unlimited: true, minGK: TOUR_LICENSE_MIN_GK, isOne: false, isSA: false, isSB: false, isCI: false, isL1: true, isL2: false };
+    }
+    if (isL2) {
+      return { squad: 22, minSquad: TOUR_LICENSE_MIN_SQUAD, foreign: 2, seniorForeign: 2, fieldForeign: 2, minHomegrown: 0, u22Unlimited: true, minGK: TOUR_LICENSE_MIN_GK, isOne: false, isSA: false, isSB: false, isCI: false, isL1: false, isL2: true };
+    }
+    if (isSA) {
+      return { squad: 25, minSquad: TOUR_LICENSE_MIN_SQUAD, foreign: 999, seniorForeign: 999, fieldForeign: 999, minHomegrown: 8, u22Unlimited: true, minGK: TOUR_LICENSE_MIN_GK, isOne: false, isSA: true, isSB: false, isCI: false, isL1: false, isL2: false };
+    }
     return {
       squad: TOUR_LICENSE_MAX_SQUAD,
       minSquad: TOUR_LICENSE_MIN_SQUAD,
@@ -12575,7 +14023,8 @@
       seniorForeign: isOne ? 8 : 10,
       fieldForeign: isOne ? 6 : 14,
       minGK: TOUR_LICENSE_MIN_GK,
-      isOne: isOne
+      isOne: isOne,
+      isSA: false
     };
   }
   function tourLicenseIsGK(p) {
@@ -12584,13 +14033,16 @@
     return /kaleci/i.test((p.position_detail || "") + " " + (p.position || ""));
   }
   function tourLicenseCounts(team, map) {
-    var out = { total: 0, foreign: 0, domestic: 0, seniorForeign: 0, youngForeign: 0, gk: 0 };
+    var out = { total: 0, seniorTotal: 0, u22: 0, foreign: 0, domestic: 0, seniorForeign: 0, youngForeign: 0, gk: 0 };
     (team && team.players || []).forEach(function (p) {
       if (!p || !map || !map[String(p.id)]) return;
       out.total++;
-      if (tourLicenseForeign(p)) {
+      var isY = tourLicenseIsYoung(p, team);
+      if (isY) out.u22++;
+      else out.seniorTotal++;
+      if (tourLicenseForeign(p, team)) {
         out.foreign++;
-        if (tourLicenseIsYoung(p)) out.youngForeign++;
+        if (isY) out.youngForeign++;
         else out.seniorForeign++;
       } else {
         out.domestic++;
@@ -12602,14 +14054,42 @@
   function tourLicenseCanAdd(team, p, map) {
     var lim = tourLicenseLimits(team);
     var c = tourLicenseCounts(team, map);
+    if (lim.isCI) {
+      if (!tourLicenseIsYoung(p, team) && c.seniorTotal >= lim.squad) {
+        return { ok: false, reason: "Coppa Italia listesi dolu: en fazla 25 adet 22 yaş üstü oyuncu kaydedilebilir. U22 oyuncular sınırsızdır." };
+      }
+      return { ok: true };
+    }
+    if (lim.isSB) {
+      if (!tourLicenseIsYoung(p, team) && c.seniorTotal >= lim.squad) {
+        return { ok: false, reason: "Serie B A Listesi dolu: en fazla 18 adet 22 yaş üstü oyuncu kaydedilebilir. U22 oyuncular sınırsızdır." };
+      }
+      return { ok: true };
+    }
+    if (lim.isL1 || lim.isL2) {
+      var frLabel = lim.isL2 ? "Ligue 2" : "Ligue 1";
+      if (!tourLicenseIsYoung(p, team) && c.seniorTotal >= lim.squad) {
+        return { ok: false, reason: frLabel + " A Listesi dolu: en fazla " + lim.squad + " oyuncu kaydedilebilir. U21/altyapı oyuncuları sınırsızdır." };
+      }
+      if (tourLicenseForeign(p, team) && c.foreign >= lim.foreign) {
+        return { ok: false, reason: frLabel + " AB dışı (hors UE) limiti dolu: en fazla " + lim.foreign + " oyuncu." };
+      }
+      return { ok: true };
+    }
+    if (lim.isSA) {
+      if (!tourLicenseIsYoung(p, team) && c.seniorTotal >= lim.squad) {
+        return { ok: false, reason: "Serie A A Listesi dolu: en fazla 25 adet 22 yaş üstü (2004 öncesi) oyuncu kaydedilebilir. U22 oyuncular sınırsızdır." };
+      }
+      return { ok: true };
+    }
     if (c.total >= lim.squad) {
       return { ok: false, reason: "Lisans limiti dolu: en fazla " + lim.squad + " oyuncu. Önce birini çıkar." };
     }
-    if (tourLicenseForeign(p)) {
+    if (tourLicenseForeign(p, team)) {
       if (c.foreign >= lim.foreign) {
         return { ok: false, reason: "Yabancı lisans limiti dolu: en fazla " + lim.foreign + " yabancı." };
       }
-      if (!tourLicenseIsYoung(p) && c.seniorForeign >= lim.seniorForeign) {
+      if (!tourLicenseIsYoung(p, team) && c.seniorForeign >= lim.seniorForeign) {
         return { ok: false, reason: lim.isOne
           ? "1. Lig'de en fazla " + lim.foreign + " yabancı lisanslanabilir."
           : "10+4 kuralı: 14 yabancının en fazla 10'u 2003 öncesi doğumlu olabilir." };
@@ -12679,13 +14159,17 @@
     return (d.getMonth() >= 5 && d.getMonth() <= 8) ? "YAZ DÖNEMİ" : "KIŞ DÖNEMİ";
   }
 
-  /* Turnuva seçici: yalnız bu sezon fiilen oynadığımız ligler (kupa yok). */
+  /* Turnuva seçici: lig + Ziraat Türkiye Kupası. Kupa ayrı lisans
+     tutmaz; lig lisansı kupada da geçerlidir. */
   function tourLicenseLeagueOptions() {
     var out = [];
     if (!myClub) return out;
     var own = tourLicenseKeyOf(myClub);
     var labels = (window.FIKSTUR_DATA && window.FIKSTUR_DATA.ligler) || {};
     out.push({ key: own, label: labels[own] || (own === "1L" ? "TFF 1. Lig" : "Trendyol Süper Lig") });
+    /* Serie A kariyerinde Ziraat Türkiye Kupası yok. */
+    if (myClub.league === "Serie A" || myClub.league === "Serie B") out.push({ key: "CI", label: "Coppa Italia" });
+    else out.push({ key: "ZK", label: "Ziraat Türkiye Kupası" });
     return out;
   }
   function tourLicenseNearestLeague() {
@@ -12699,11 +14183,15 @@
     try { activeSeason = (window.FIKSTUR && window.FIKSTUR.activeSeason) ? window.FIKSTUR.activeSeason() : null; } catch (eS) {}
     for (var i = 0; i < ms.length; i++) {
       var m = ms[i];
-      if (!m || !m.tarih || m.skor || m.turnuva) continue; /* kupa maçı lisans turnuvası değil */
+      if (!m || !m.tarih || m.skor) continue;
+      if (m.turnuva && m.turnuva !== "ZK" && m.turnuva !== "CI") continue;
       if (activeSeason && m.sezon && m.sezon !== activeSeason) continue;
       if (m.ev !== code && m.dep !== code) continue;
       var d = dayOffsetOfISO(m.tarih);
-      if (d >= dayOffset && d < best) { best = d; lig = m.lig || own; }
+      if (d >= dayOffset && d < best) {
+        best = d;
+        lig = (m.turnuva === "ZK" || m.turnuva === "CI") ? m.turnuva : (m.lig || own);
+      }
     }
     return lig || own;
   }
@@ -12732,60 +14220,18 @@
   }
 
   function tourLicenseRulesHtml(team, draft, phase, limits, counts) {
-    var rosterN = (team && team.players ? team.players.length : 0);
-    var unlicensed = Math.max(0, rosterN - counts.total);
-    var squadBad = counts.total > limits.squad;
-    var squadLow = counts.total < limits.minSquad;
-    var foreignBad = counts.foreign > limits.foreign;
-    var tenFourBad = !limits.isOne && (counts.seniorForeign > limits.seniorForeign ||
-      (counts.foreign === limits.foreign && counts.youngForeign < 4));
-    var gkBad = counts.gk < limits.minGK;
-    var rows = [];
-    function row(label, value, status, cls, desc) {
-      rows.push('<div class="license-rule-row ' + cls + '">' +
-        '<div class="license-rule-line"><span>' + label + '</span><b>' + value + '</b></div>' +
-        '<span class="license-rule-status ' + cls + '">' + status + '</span>' +
-        '<p>' + desc + '</p></div>');
+    if (window.LISANS_KURALLARI && window.LISANS_KURALLARI.renderRulesHtml) {
+      return window.LISANS_KURALLARI.renderRulesHtml({
+        team: team,
+        uiKey: tourLicenseUiLeague,
+        phase: phase,
+        limits: limits,
+        counts: counts
+      });
     }
-    row("LİSANSLI KADRO", counts.total + " / " + limits.squad,
-      squadBad ? "İHLAL" : (squadLow ? "EKSİK" : "UYGUN"),
-      (squadBad || squadLow) ? "bad" : "ok", squadBad
-        ? "30 oyuncu sınırı aşıldı; en az " + (counts.total - limits.squad) + " lisansı çıkar."
-        : (squadLow
-          ? "Eksik kadro: en az " + limits.minSquad + " oyuncu lisanslanmalı (2 kaleci dahil)."
-          : (limits.squad - counts.total) + " lisans boşta."));
-    row("YABANCI", counts.foreign + " / " + limits.foreign, foreignBad ? "İHLAL" : "UYGUN",
-      foreignBad ? "bad" : "ok", foreignBad
-        ? "En fazla " + limits.foreign + " yabancı lisanslanabilir."
-        : (limits.foreign - counts.foreign) + " yabancı lisans hakkı kaldı.");
-    if (limits.isOne) {
-      row("MAÇ KADROSU", counts.foreign + " / " + limits.foreign,
-        foreignBad ? "İHLAL" : "UYGUN", foreignBad ? "bad" : "ok",
-        "Sahada aynı anda en fazla " + limits.fieldForeign + " yabancı oynayabilir.");
-    } else {
-      row("10 + 4", counts.seniorForeign + " + " + counts.youngForeign,
-        tenFourBad ? "İHLAL" : "UYGUN", tenFourBad ? "bad" : "ok",
-        "14 yabancının en fazla 10'u 2003 öncesi, en az 4'ü 2003 ve sonrası doğumlu olmalı.");
-    }
-    row("KALECİ", counts.gk + " / " + limits.minGK, gkBad ? "EKSİK" : "UYGUN",
-      gkBad ? "bad" : "ok", gkBad
-        ? "En az " + limits.minGK + " kaleci lisanslanmalı; eksik kadroyla lisans kaydedilemez."
-        : "Kaleci şartı tamam.");
-    row("LİSANSSIZ", unlicensed + " OYUNCU", unlicensed ? "BEKLİYOR" : "TAM",
-      unlicensed ? "warn" : "ok", unlicensed
-        ? "Bu oyuncular lig maçında oynayamaz; hazırlık maçında oynayabilir."
-        : "Kadrodaki herkesin lisansı var.");
-    row("DÖNEM", phase.open ? phase.days + " GÜN KALDI" : phase.days + " GÜN SONRA",
-      phase.open ? "AÇIK" : "KAPALI", phase.open ? "ok" : "info",
-      "22 HAZ 2026 – 4 EYL 2026 · 1 OCAK 2027 – 5 ŞUB 2027");
-    row("KAYIT", "KALICI", "BİLGİ", "info",
-      "Değişiklik yapmadıkça lisansları her dönem yeniden kaydetmen gerekmez.");
-    var bad = 0;
-    rows.forEach(function (r) { if (r.indexOf("license-rule-status bad") >= 0) bad++; });
-    var summary = $("licenseRuleSummary");
-    if (summary) summary.textContent = bad ? bad + " KURAL İHLALİ" : "KURALLAR UYGUN";
-    return rows.join("");
+    return "";
   }
+
 
   function openTourLicenseOverlay(leagueKey, keepDraft) {
     if (!myClub) { showToast("Önce bir takım seç."); return; }
@@ -12877,7 +14323,8 @@
     var dl = $("licenseDaysLabel");
     if (dl) dl.textContent = phase.open ? "GÜN KALDI" : "GÜN SONRA";
     var sub = $("licenseSub");
-    if (sub) sub.textContent = tourLicenseWindowDatesText(dayOffset) + " · " + (myClub.league || "");
+    if (sub) sub.textContent = tourLicenseWindowDatesText(dayOffset) + " · " +
+      (tourLicenseUiLeague === "ZK" ? "Ziraat Türkiye Kupası" : tourLicenseUiLeague === "CI" ? "Coppa Italia" : (myClub.league || ""));
     var countsEl = $("licenseCounts");
     if (countsEl) {
       var tenFourBad = !limits.isOne && (counts.seniorForeign > limits.seniorForeign ||
@@ -12896,20 +14343,29 @@
     var rulesEl = $("licenseRulesList");
     if (rulesEl) rulesEl.innerHTML = tourLicenseRulesHtml(myClub, draft, phase, limits, counts);
     var dirty = tourLicenseDirty(myClub);
+    var lastDay = transferWindowOpen() && dayOffset === transferWindowEndOffset();
+    var approvedToday = st.lastSavedDay === dayOffset;
+    var needsLastApprove = lastDay && !approvedToday;
     var saveBtn = $("licenseSaveBtn");
     if (saveBtn) {
-      saveBtn.disabled = !dirty;
-      saveBtn.classList.toggle("clean", !dirty);
-      saveBtn.textContent = dirty ? "LİSANSLARI KAYDET" : "KAYITLI LİSANSLAR GÜNCEL";
+      saveBtn.disabled = !dirty && !needsLastApprove;
+      saveBtn.classList.toggle("clean", !dirty && !needsLastApprove);
+      saveBtn.textContent = lastDay
+        ? (needsLastApprove ? "SON GÜN ONAYINI VER" : "SON GÜN ONAYLANDI")
+        : (dirty ? "LİSANSLARI KAYDET" : "KAYITLI LİSANSLAR GÜNCEL");
     }
     var msg = $("licenseFootMsg");
     if (msg) {
-      msg.textContent = dirty
-        ? "Kaydedilmemiş değişiklik var — son gün geçişi için kaydet."
-        : (st.lastSavedDay != null
-          ? "Son kayıt: " + gameDateAt(st.lastSavedDay).getDate() + " " + TR_MONTHS[gameDateAt(st.lastSavedDay).getMonth()] + " " + gameDateAt(st.lastSavedDay).getFullYear()
-          : "Henüz lisans kaydı yapılmadı — oyuncuları seçip kaydet.");
-      msg.classList.toggle("dirty", dirty);
+      msg.textContent = lastDay
+        ? (needsLastApprove
+          ? "SON GÜN: Lisansları onaylamadan gün ilerlemez. Listeyi kontrol et ve ONAYLA."
+          : "Son gün onayı verildi — gün ilerleyebilir.")
+        : (dirty
+          ? "Kaydedilmemiş değişiklik var — son gün geçişi için kaydet."
+          : (st.lastSavedDay != null
+            ? "Son kayıt: " + gameDateAt(st.lastSavedDay).getDate() + " " + TR_MONTHS[gameDateAt(st.lastSavedDay).getMonth()] + " " + gameDateAt(st.lastSavedDay).getFullYear()
+            : "Henüz lisans kaydı yapılmadı — oyuncuları seçip kaydet."));
+      msg.classList.toggle("dirty", dirty || needsLastApprove);
     }
 
     var listEl = $("licensePlayerList");
@@ -12921,8 +14377,8 @@
     });
     listEl.innerHTML = players.map(function (p) {
       var on = !!draft[String(p.id)];
-      var foreign = tourLicenseForeign(p);
-      var domesticTag = (!foreign && p.nationality !== "Türkiye") ? ' <i class="license-domestic">YERLİ</i>' : '';
+      var foreign = tourLicenseForeign(p, myClub);
+      var domesticTag = (!foreign && p.nationality !== tourLicenseDomesticCountry(myClub)) ? ' <i class="license-domestic">YERLİ</i>' : '';
       var youngTag = (foreign && tourLicenseIsYoung(p)) ? ' <i class="license-young">GENÇ</i>' : '';
       return '<div class="license-row' + (on ? " on" : " off") + '" data-license-row="' + p.id + '">' +
         playerPhotoImg(p, "license-photo") +
@@ -12997,6 +14453,12 @@
     if (c.gk < lim.minGK) {
       return { ok: false, message: "En az " + lim.minGK + " kaleci lisanslanmalı." };
     }
+    if (lim.isSA) {
+      if (c.seniorTotal > lim.squad) {
+        return { ok: false, message: "Serie A A Liste limiti aşıldı: en fazla " + lim.squad + " adet 22 yaş üstü oyuncu lisanslanabilir." };
+      }
+      return { ok: true, message: "" };
+    }
     if (c.total > lim.squad) {
       return { ok: false, message: "Lisans limiti aşıldı: en fazla " + lim.squad + " oyuncu." };
     }
@@ -13025,8 +14487,11 @@
   function tourLicenseSave() {
     if (!myClub) return false;
     var st = tourLicenseStateOf(myClub);
-    if (!tourLicenseDirty(myClub)) {
-      showToast("Lisanslarda değişiklik yok.");
+    var lastDay = transferWindowOpen() && dayOffset === transferWindowEndOffset();
+    var approvedToday = st.lastSavedDay === dayOffset;
+    /* SON GÜN: değişiklik olmasa da "onayla" gerekir — onay olmadan gün geçmez. */
+    if (!tourLicenseDirty(myClub) && !(lastDay && !approvedToday)) {
+      showToast(lastDay ? "Son gün lisansları zaten onaylandı." : "Lisanslarda değişiklik yok.");
       return false;
     }
     if (!tourLicenseValidateDraft()) return false;
@@ -13038,18 +14503,18 @@
     (myClub.players || []).forEach(function (p) { if (p && p.id != null) st.rosterIds[String(p.id)] = 1; });
     tourLicenseSavedThisOpen = true;
     renderTourLicenseOverlay();
-    showToast("Turnuva lisansları kaydedildi.");
+    showToast(lastDay ? "Son gün onayı verildi — turnuva lisansları onaylandı." : "Turnuva lisansları kaydedildi.");
     return true;
   }
 
-  /* Son gün kilidi: kaydedilmemiş değişiklik VEYA geçersiz kayıtlı kadro
-     (eksik kadro / 2 kaleci altı) varsa gün ilerlemez. */
+  /* Son gün kilidi: o gün ONAY (lastSavedDay === bugün) yoksa VEYA kayıtlı
+     kadro geçersizse (eksik kadro / 2 kaleci altı) gün ilerlemez. */
   function tourLicenseLastDayLock(team) {
     if (!team || !transferWindowOpen()) return false;
     if (dayOffset !== transferWindowEndOffset()) return false;
     var st = tourLicenseStateOf(team);
     if (!st) return true;
-    if (tourLicenseDirty(team)) return true;
+    if (st.lastSavedDay !== dayOffset) return true;
     return !tourLicenseRosterCheck(team, st.registered).ok;
   }
 
@@ -13067,7 +14532,7 @@
     var unlicensed = Math.max(0, (myClub.players || []).length - counts.total);
     var msg = {
       id: ++messageUid,
-      sender: "TFF",
+      sender: (myClub && (myClub.league === "Serie A" || myClub.league === "Serie B")) ? "FIGC" : (myClub && (myClub.league === "Ligue 1" || myClub.league === "Ligue 2")) ? "LFP" : "TFF",
       day: gameDateText(),
       unread: true,
       subject: "Turnuva lisans kaydı başladı",
@@ -13082,6 +14547,36 @@
     gameMessages.unshift(msg);
     if (typeof renderMessageList === "function") renderMessageList();
     if (typeof renderDashMsgPreview === "function") renderDashMsgPreview();
+  }
+
+  /* Transfer döneminin SON günü: onay hatırlatması. Onaylanmadan gün geçmez. */
+  function checkTourLicenseLastDayMessage() {
+    if (!myClub) return;
+    if (!transferWindowOpen() || dayOffset !== transferWindowEndOffset()) return;
+    var tag = tourLicenseWindowTag(dayOffset);
+    if (myClub._tourLicenseLastDayMsgTag === tag) return;
+    myClub._tourLicenseLastDayMsgTag = tag;
+    var st = tourLicenseStateOf(myClub);
+    var check = tourLicenseRosterCheck(myClub, st.registered);
+    var counts = tourLicenseCounts(myClub, st.registered);
+    var unlicensed = Math.max(0, (myClub.players || []).length - counts.total);
+    var body = "Bugün transfer döneminin SON GÜNÜ. Turnuva lisanslarını onaylamadan günü ilerletemezsin.\n\n" +
+      "Onaylı oyuncu: " + counts.total + " · Lisanssız: " + unlicensed + "\n" +
+      (check.ok ? "Kayıtlı kadro kurallara uygun görünüyor." : "DİKKAT: " + check.message) + "\n\n" +
+      "Lisans ekranını aç, kontrol et ve son gün onayını ver. Onay verdikten sonra gün ilerleyebilir.";
+    var msg = {
+      id: ++messageUid,
+      sender: (myClub && (myClub.league === "Serie A" || myClub.league === "Serie B")) ? "FIGC" : (myClub && (myClub.league === "Ligue 1" || myClub.league === "Ligue 2")) ? "LFP" : "TFF",
+      day: gameDateText(),
+      unread: true,
+      subject: "Son gün: turnuva lisans onayı bekleniyor",
+      body: body,
+      action: { type: "license", label: "LİSANSLARI AÇ VE ONAYLA" }
+    };
+    gameMessages.unshift(msg);
+    if (typeof renderMessageList === "function") renderMessageList();
+    if (typeof renderDashMsgPreview === "function") renderDashMsgPreview();
+    showToast("Son gün: turnuva lisans onayı bekleniyor — mesajlardan lisans ekranına geç.");
   }
 
   /* Bonservis yuvarlama: 50M+ → 1M · 10M+ → 500K · 1M+ → 250K · altı → 50K */
@@ -13159,6 +14654,10 @@
       }
       base *= toDepthPremium(p, tm);
     } catch (eAsk) {}
+    if (window.OYUNCU_TEMSILCI && window.OYUNCU_TEMSILCI.getNegotiationModifiers) {
+      var agAskMod = window.OYUNCU_TEMSILCI.getNegotiationModifiers(p, "transfer");
+      if (agAskMod && agAskMod.feeDemandMult) base *= agAskMod.feeDemandMult;
+    }
     return toRoundFee(base * (0.98 + Math.random() * 0.04));
   }
 
@@ -13430,6 +14929,9 @@
       loanExtend: !!opts.extend
     };
     to.clauseKeys = to.clauses.__keys;
+    to.agentMod = (window.OYUNCU_TEMSILCI && window.OYUNCU_TEMSILCI.getNegotiationModifiers)
+      ? window.OYUNCU_TEMSILCI.getNegotiationModifiers(p, "transfer") : null;
+    if (to.agentMod && to.agentMod.note) toLogAdd(to.agentMod.note, "him");
     /* TUTARLILIK DÜZELTMESİ: açılış talebi toResetAsk ile hesaplanır —
        kulübün İSTEDİĞİ maddelerin primi (multOff) talebe DAHİL başlar.
        Böylece ilk madde eklenişinde talep sıçramaz; eklenen her madde
@@ -14029,7 +15531,7 @@
       : fmtMoney(demandVal) + (to.stage === "fee" ? '<em>tek sefer</em>' : '<em>/yıl</em>');
     $("toSummary").innerHTML =
       '<div class="ct-photo-wrap">' +
-        '<img class="ct-photo" src="' + (localPlayerPhoto(p) || p.photo_url || "") + '" data-fallback="' + (p.photo_url || "") + '" data-ph-fallback="1" data-ph-name="' + (p.name || "?") + '" data-ph-num="' + (p.jersey_number || "") + '" alt="">' +
+        playerPhotoImg(p, "ct-photo") +
         '<span class="ct-ovr-badge ' + ovrBadgeCls(ovr) + '">' + ovr + '</span>' +
       '</div>' +
       '<div class="ct-id"><div class="ct-name">' + p.name + '</div>' +
@@ -14323,7 +15825,7 @@
     else if (age >= 30) ym = 1 + (to.years - 1) * 0.008;
     else ym = 1 + Math.max(0, to.years - 4) * 0.005;
     if (to.pers && to.pers.yearsMul) ym *= to.pers.yearsMul(to.years);
-    var raw = wageFor(p) * ym * to.drift * toWagePrimMult() * (to.pers.demandMul || 1) * ctPersuasionMul() * leftUsWagePremium(p);
+    var raw = wageFor(p) * ym * to.drift * toWagePrimMult() * (to.pers.demandMul || 1) * ctPersuasionMul() * leftUsWagePremium(p) * (to.agentMod ? (to.agentMod.wageDemandMult || 1) : 1);
     /* Seviyesinin belirgin altındaki kulübe giden oyuncu max maaş ister. */
     var gapLvl = calculateOVRL(p) - (to.teamAvg || 70);
     if (gapLvl > 9) raw *= 1 + Math.min(0.35, (gapLvl - 9) * 0.055);
@@ -14437,55 +15939,62 @@
     /* 4) OPSİYON kontrolü — bedel kulübün minimumunun altındaysa karşı teklif.
        Bedel kilidliyse DEĞİŞTİRİLEMEZ: kulüp ya kabul ya red der */
     var minOpt = toLoanMinOption(p);
-    if (L.opsiyon.on && L.optFee < minOpt) {
-      if (L.opsiyon.locked) {
+    var sup = L.destek;
+    var supAsk = sup ? Math.max(0, Math.min(100, Number(sup.demand) || 0)) : 0;
+    var supFloor = sup ? Math.max(0, Math.min(supAsk, Number(sup.floor) || 0)) : 0;
+    var offeredSup = sup ? Math.max(0, Math.min(100, Number(sup.pct) || 0)) : supAsk;
+    var durMonths = (dur && dur.months) ? dur.months : (dur && dur.key === "6m" ? 6 : dur && dur.key === "2y" ? 24 : 12);
+    var loanEval = (window.PAZARLIK_MOTORU && window.PAZARLIK_MOTORU.evaluateLoanPackage)
+      ? window.PAZARLIK_MOTORU.evaluateLoanPackage({
+          annualWage: wageFor(p),
+          durMonths: durMonths,
+          supAsk: supAsk,
+          supFloor: supFloor,
+          offeredSup: offeredSup,
+          optOn: !!(L.opsiyon && L.opsiyon.on),
+          minOpt: minOpt,
+          offeredOpt: L.optFee || 0,
+          hasMatchBonus: !!(L.maca && L.maca.on),
+          hasGoalBonus: !!(L.gol && L.gol.on),
+          hasPlayGuarantee: !!(L.garanti && L.garanti.on)
+        })
+      : { accepted: (!(L.opsiyon && L.opsiyon.on && L.optFee < minOpt) && offeredSup >= supFloor), acceptedViaTrade: false, neededWagePct: supAsk, neededOptFee: minOpt };
+
+    if (loanEval.accepted) {
+      if (loanEval.acceptedViaTrade) {
+        toLogAdd("Paket takası kabul edildi: maaş desteği %" + offeredSup + (L.opsiyon.on ? " · opsiyon " + fmtMoney(L.optFee) : ""), "him");
+      } else if (sup && offeredSup < supAsk) {
+        sup.demand = Math.max(offeredSup, supFloor);
+        toLogAdd("Kulüp maaş desteğinde indi: %" + offeredSup + " kabul edildi (istediği %" + supAsk + ")", "him");
+      }
+    } else {
+      if ((L.opsiyon.on && L.opsiyon.locked) || (sup && sup.locked)) {
         toSpendPatience(6, "Sabrımız tükendi — başka zaman konuşuruz.");
         if (!to || to.done) return;
-        toLogAdd("Opsiyon bedeli kilitli ve minimumun altında — kulüp reddetti", "him");
-        toFeedback("no", teamName + ": „Opsiyon bedeli kilitli ama " + fmtMoney(minOpt) + "'nin altında. Bu haliyle olmaz.”");
+        toLogAdd("Kilitli şartlarda paket toplam değeri yetersiz — ret", "him");
+        toFeedback("no", teamName + ": „Kilitlediğin şartlarda toplam paket bize yetmiyor. Maaş desteğini %" + loanEval.neededWagePct + " veya opsiyonu " + fmtMoney(loanEval.neededOptFee) + " civarına çek.”");
         return;
       }
       toSpendPatience(6, "Sabrımız tükendi — başka zaman konuşuruz.");
       if (!to || to.done) return;
       to.counterOn = true;
-      L.optFee = minOpt;
+      if (L.opsiyon.on && L.optFee < minOpt && loanEval.neededOptFee < minOpt) {
+        L.optFee = loanEval.neededOptFee;
+        toLogAdd("Karşı teklif (takaslı): opsiyon " + fmtMoney(L.optFee) + " veya maaş desteği %" + loanEval.neededWagePct, "him");
+        toFeedback("warn", teamName + ": „Yüksek maaş desteğini dikkate aldık; opsiyonu " + fmtMoney(L.optFee) + " yaparsan anlaşırız.”");
+      } else if (sup && offeredSup < supFloor) {
+        sup.pct = loanEval.neededWagePct;
+        toLogAdd("Karşı teklif (takaslı): maaş desteği %" + sup.pct + (L.opsiyon.on ? " (opsiyon " + fmtMoney(L.optFee) + ")" : ""), "him");
+        toFeedback("warn", teamName + ": „Mevcut opsiyonla maaş desteği en az %" + sup.pct + " olmalı; ya da opsiyonu yükseltip desteği düşürebilirsin.”");
+      } else {
+        L.optFee = loanEval.neededOptFee || minOpt;
+        toLogAdd("Opsiyon bedeli düşük — takas sonrası gereken: " + fmtMoney(L.optFee), "him");
+        toFeedback("warn", teamName + ": „Opsiyon bedeli " + fmtMoney(L.optFee) + " olmalı ya da maaş desteğini %" + loanEval.neededWagePct + " seviyesine çıkar.”");
+      }
       toRenderLoanPanel();
       toRenderMoney();
       toRenderCounter();
-      toLogAdd("Opsiyon bedeli düşük — kulübün istediği minimum: " + fmtMoney(minOpt), "him");
-      toFeedback("warn", teamName + ": „Opsiyonlu veririz ama bedel " + fmtMoney(minOpt) + "'nin altına düşmez. Şalterdeki bedeli en az bunun gibi yap.”");
       return;
-    }
-    /* 4.5) MAAŞ DESTEĞİ — pazarlık kalemi: pct = BİZİM karşılayacağımız oran.
-       Kulübün istediği oran oyuncunun rolüne göre belirlenir. Altına inersek
-       kulüp karşı teklif verir (oranı yukarı çeker); kilitliyse kabul etmez. */
-    var sup = L.destek;
-    if (sup) {
-      var supAsk = Math.max(0, Math.min(100, Number(sup.demand) || 0));
-      var supFloor = Math.max(0, Math.min(supAsk, Number(sup.floor) || 0));
-      var offeredSup = Math.max(0, Math.min(100, Number(sup.pct) || 0));
-      if (offeredSup < supFloor) {
-        if (sup.locked) {
-          toSpendPatience(7, "Sabrımız tükendi — başka zaman konuşuruz.");
-          if (!to || to.done) return;
-          toLogAdd("Maaş desteği kilitli ve kulübün istediğinin altında — ret", "him");
-          toFeedback("no", teamName + ": „Maaş desteği kilitli ama %" + supAsk + "'nin altında. Bu haliyle anlaşamayız.”");
-          return;
-        }
-        toSpendPatience(7, "Sabrımız tükendi — başka zaman konuşuruz.");
-        if (!to || to.done) return;
-        sup.pct = supAsk;
-        toLogAdd("Maaş desteği düşük — kulüp en az %" + supAsk + " istiyor", "him");
-        toRenderLoanPanel();
-        toRenderMoney();
-        toFeedback("warn", teamName + ": „%" + offeredSup + " maaş desteği bize yetmez. Oyuncunun maaşının en az %" + supAsk + "'ini sizin karşılamanız gerek.”");
-        return;
-      }
-      if (offeredSup < supAsk) {
-        /* Kulüp bir kademe indi — anlaşılan oran kilitlenir */
-        sup.demand = Math.max(offeredSup, supFloor);
-        toLogAdd("Kulüp maaş desteğinde indi: %" + offeredSup + " kabul edildi (istediği %" + supAsk + ")", "him");
-      }
     }
     /* 4.6) GERİ ÇAĞIRMA HAKKI: bazı kulüpler sezon planı bozulur diye karşı çıkar */
     if (L.gerial && L.gerial.on && Math.random() < 0.3) {
@@ -14682,6 +16191,7 @@
       payBudget(myClub, ourPay);
       arrived = true;
       noteArrival(p.name);
+      if (window.OTORITE && window.OTORITE.integrateNewSigning) window.OTORITE.integrateNewSigning(myClub, p);
       var exL = [];
       if (rec.opsiyon) exL.push(fmtMoney(rec.optFee) + " satın alma opsiyonu (sezon sonunda kullanılır)");
       if (rec.primMac) exL.push(fmtMoney(rec.primMac) + " maç başı prim");
@@ -14838,9 +16348,28 @@
       if (offer >= to.ask) return toFeeAccept(false);
       /* 1.5) MADDESİZ TEMİZ TEKLİF — kulüp dürüst talebin %96'sını kabul eder */
       if (!toAnyClauseOn() && offer >= to.ask0 * 0.96) return toFeeAccept(true);
-      /* 2) ONUR SINIRI — açılış talebinin %88'i */
+      /* 2) ONUR SINIRI & PAKET TAKAS DEĞERİ — ek maddeler (satış payı, primler)
+         küçük peşin bonservis açıklarını telafi eder */
       var floor = to.ask0 * 0.88;
-      if (offer >= floor) return toFeeAccept(true);
+      var bonusCredit = 0;
+      if (to.clauses) {
+        var baseRef = to.ask0 || to.feeBase || offer || 1000000;
+        if (to.clauses.satis && to.clauses.satis.on) bonusCredit += baseRef * 0.055;
+        if (to.clauses.maca && to.clauses.maca.on) bonusCredit += baseRef * 0.03;
+        if (to.clauses.gol && to.clauses.gol.on) bonusCredit += baseRef * 0.035;
+        if (to.clauses.samp && to.clauses.samp.on) bonusCredit += baseRef * 0.03;
+        if (to.clauses.avrupa && to.clauses.avrupa.on) bonusCredit += baseRef * 0.025;
+        if (to.clauses.gerial && to.clauses.gerial.on) bonusCredit += baseRef * 0.04;
+      }
+      var txEval = (window.PAZARLIK_MOTORU && window.PAZARLIK_MOTORU.evaluateTransferPackage)
+        ? window.PAZARLIK_MOTORU.evaluateTransferPackage({ offer: offer, ask: to.ask, floor: floor, bonusCredit: bonusCredit })
+        : { acceptedAtFloor: offer >= floor, acceptedViaTrade: false };
+      if (txEval.acceptedAtFloor) {
+        if (txEval.acceptedViaTrade) {
+          toLogAdd("Ek madde/pay değerlemesi bonservis açığını kapattı — kulüp paketi kabul etti", "him");
+        }
+        return toFeeAccept(true);
+      }
       /* 2.5) AYNI TEKLİF → KULÜP ISRAR EDER: talep DEĞİŞMEZ, yalnız sabır azalır.
          (Eskiden her tekrarda "biraz düşüyorlardı" — artık fiyat kilitli.) */
       if (prevOffer !== null && offer <= prevOffer * 1.02) {
@@ -14944,7 +16473,8 @@
       return;
     }
     if (woffer >= to.ask) return toWageAccept(false);
-    var wfloor = to.ask0 * (pers.floor || 0.88);
+    var toFlBase = Math.max(0.70, Math.min(0.95, (pers.floor || 0.88) + (to.agentMod ? to.agentMod.floorBump : 0)));
+    var wfloor = to.ask0 * toFlBase;
     if (woffer >= wfloor) return toWageAccept(true);
     /* AYNI TEKLİF → OYUNCU ISRAR EDER: talep değişmez, sabır azalır */
     if (wprev !== null && woffer <= wprev * 1.02) {
@@ -14983,7 +16513,8 @@
         return;
       }
       var wgap = to.ask - woffer;
-      var wmid = to.ask - wgap * (pers.concession || 0.5);
+      var toConc = (pers.concession || 0.5) * (to.agentMod ? to.agentMod.concessionMult : 1);
+      var wmid = to.ask - wgap * toConc;
       var wNewAsk = Math.max(Math.round(wfloor / 10000) * 10000, Math.round(wmid / 10000) * 10000);
       to.concessions++;
       to.concMult = wNewAsk / toBaseDemand();
@@ -15380,6 +16911,7 @@
       arrived = true;
       var name = p.name;
       noteArrival(name);
+      if (window.OTORITE && window.OTORITE.integrateNewSigning) window.OTORITE.integrateNewSigning(myClub, p);
       var ex = [];
       if (rec.clauses.pesin) ex.push("eski kulüp dayanışma payı ödendi");
       if (rec.clauses.taksit) ex.push("bonservis 2 taksitte (" + fmtMoney(rec.feeFirst) + " + " + fmtMoney(rec.feeRest) + ")");
@@ -16620,7 +18152,7 @@
         var effPot = typeof getEffectivePotential === "function" ? getEffectivePotential(q) : 0;
         if (age <= 22 && effPot && effPot - calculateOVRL(q) >= 8) base *= 0.12; /* genç potansiyel KORUNUR */
         if (age <= 20) base *= 0.5;                       /* en gençler zaten riske girmez */
-        if (calculateOVRL(q) < 55) continue;              /* düşük seviyeli gençler listeye girmez */
+        if (calculateOVRL(q) < 50) continue;              /* düşük seviyeli gençler listeye girmez */
         if (Math.random() < base) {
           q.transferListed = true;
           added++;
@@ -16702,6 +18234,7 @@
     savunma: ["markaj", "top_kapma", "pozisyon_alma", "konsantrasyon", "mucadele_gucu"],
     otobus: ["markaj", "top_kapma", "pozisyon_alma", "konsantrasyon", "mucadele_gucu"],
     uzuntop: ["kafa_vurusu", "hava_mucadelesi", "guc", "bitiricilik"],
+    kanat: ["hiz", "hizlanma", "dripling", "ortalar", "bitiricilik", "bos_alan_bulma"],
     dengeli: []
   };
   function aiTacticPlayerFit(team, p) {
@@ -16743,7 +18276,7 @@
     /* MANTIKLI ALICI SEÇİMİ — rastgele değil, AĞIRLIKLI: kasası geniş ve kadrosunda
        açık (az oyuncu) olan kulüpler transferde daha aktiftir. Çorum FK'nın kasası
        yokken yıldız peşine düşmesi bu sayede kesilir. */
-    var buyers = clubs.filter(function (t) { return (t.budget || 0) > 1200000 && t.players.length < 33; });
+    var buyers = clubs.filter(function (t) { return (t.budget || 0) > 600000 && t.players.length < 33; });
     if (!buyers.length) return;
     var bW = [];
     for (var bi = 0; bi < buyers.length; bi++) {
@@ -17524,9 +19057,12 @@
     var usedNames = {};
     var usedCities = {};
     var market = [];
+    var scLeague = (typeof myClub !== "undefined" && myClub) ? myClub.league : "Trendyol Süper Lig";
     for (var st = 1; st <= 10; st++) {
-      var nm;
-      do { nm = pick(TR_FIRST_NAMES) + " " + pick(TR_LAST_NAMES); } while (usedNames[nm]);
+      var scNat = window.MILLIYET_ISIMLERI ? window.MILLIYET_ISIMLERI.pickStaffNationality(scLeague, st) : "Türkiye";
+      var nm = (window.MILLIYET_ISIMLERI && window.MILLIYET_ISIMLERI.pickName)
+        ? window.MILLIYET_ISIMLERI.pickName(scNat, usedNames)
+        : (pick(TR_FIRST_NAMES) + " " + pick(TR_LAST_NAMES));
       usedNames[nm] = 1;
       var ct;
       do { ct = pick(SCOUT_CITIES); } while (usedCities[ct]);
@@ -17672,7 +19208,15 @@
   var BASIN_OUTLETS = [
     "Spor Manşet", "Gol Postası", "Saha Hattı", "Frikik Köşesi", "Tribün Sesi",
     "Kale Arkası", "Vardyol", "Maç Radarı", "Analiz Spor", "Lig Bülteni",
-    "Deplasman", "Orta Saha Gazetesi"
+    "Deplasman", "Orta Saha Gazetesi",
+    "Socrates Dergi", "FourFourTwo Türkiye", "Fanatik", "Fotomaç", "TRT Spor", "beIN Sports TR", "Goal Türkiye"
+  ];
+  var BASIN_OUTLETS_IT = [
+    "La Gazzetta dello Sport", "Corriere dello Sport", "Tuttosport", "Sky Sport Italia",
+    "Calciomercato", "Guerin Sportivo", "SportMediaset", "Il Tempo Sport", "La Repubblica Sport"
+  ];
+  var BASIN_OUTLETS_INTL = [
+    "L'Équipe", "Kicker", "World Soccer", "FourFourTwo", "Marca", "The Athletic"
   ];
 
   /* Gazeteci havuzu — her oyunda FARKLI isim + yüz (izci piyasası gibi) */
@@ -17684,17 +19228,26 @@
   function buildBasinJournalistsData() {
     basinJournalists = [];
     var usedNames = {};
+    var jLeague = myClub ? myClub.league : "Trendyol Süper Lig";
+    var isItJ = jLeague === "Serie A" || jLeague === "Serie B";
     for (var i = 0; i < BASIN_POOL_SIZE; i++) {
-      var nm;
-      do { nm = pick(TR_FIRST_NAMES) + " " + pick(TR_LAST_NAMES); } while (usedNames[nm]);
+      var jPop = 15 + Math.floor(Math.random() * 81);
+      var jNat = window.MILLIYET_ISIMLERI ? window.MILLIYET_ISIMLERI.pickJournalistNationality(jLeague, jPop) : "Türkiye";
+      var nm = (window.MILLIYET_ISIMLERI && window.MILLIYET_ISIMLERI.pickName)
+        ? window.MILLIYET_ISIMLERI.pickName(jNat, usedNames)
+        : (pick(TR_FIRST_NAMES) + " " + pick(TR_LAST_NAMES));
       usedNames[nm] = 1;
       var jGender = Math.random() < 0.45 ? "kadin" : "erkek";
+      var jOutlet = (jPop >= 72 && Math.random() < 0.35) ? pick(BASIN_OUTLETS_INTL)
+        : (isItJ ? pick(BASIN_OUTLETS_IT) : pick(BASIN_OUTLETS));
       basinJournalists.push({
         key: "gz" + (basinJournalistsSeed + i),
         name: nm,
+        nationality: jNat,
         gender: jGender,
-        outlet: pick(BASIN_OUTLETS),                       /* GİZLİ */
-        pop: 15 + Math.floor(Math.random() * 81),          /* 15-95 GİZLİ popülerlik */
+        outlet: jOutlet,                                   /* GİZLİ */
+        pop: jPop,                                         /* 15-95 GİZLİ popülerlik */
+        abroadInterview: jPop >= 72,
         age: 27 + Math.floor(Math.random() * 33),
         appearance: {
           skin: pick(skinOptions),
@@ -17761,6 +19314,49 @@
 
   /* HAFTALIK GENEL BASIN — transfer dışı konular: form, taktik, rakip,
      taraftar, yönetim, ekonomi, gençler... Her hafta değil, ~%45 olasılıkla. */
+  /* DERBİ & BÜYÜK MAÇ ÖNCESİ BASIN TOPLANTISI */
+  var _derbyPressDone = {};
+  function scheduleDerbyOrBigMatchPress() {
+    if (!myClub || typeof dayOffset !== "number") return;
+    if (pressDueEvent()) return;
+    for (var i = 0; i < basinEvents.length; i++) if (!basinEvents[i].answered) return;
+    var fd = window.FIKSTUR_DATA;
+    if (!fd || !Array.isArray(fd.maclar)) return;
+    var myCode = (window.FIKSTUR && window.FIKSTUR.codeOfTeam) ? window.FIKSTUR.codeOfTeam(myClub) : null;
+    if (!myCode) {
+      var tmap = fd.takimlar || {};
+      Object.keys(tmap).some(function (k) {
+        if (tmap[k] && tmap[k].ad && myClub.name && tmap[k].ad.toLowerCase() === myClub.name.toLowerCase()) { myCode = k; return true; }
+      });
+    }
+    if (!myCode) return;
+    var bigCodes = { GAL:1, FNB:1, BJK:1, TRA:1, INT:1, MIL:1, JUV:1, NAP:1, ROM:1, LAZ:1, PSG:1, OM:1, ASM:1, OL:1, LOS:1 };
+    var d1 = new Date(SEASON_START.getTime()); d1.setDate(d1.getDate() + dayOffset + 1);
+    var d2 = new Date(SEASON_START.getTime()); d2.setDate(d2.getDate() + dayOffset + 2);
+    var iso1 = d1.toISOString().slice(0, 10), iso2 = d2.toISOString().slice(0, 10);
+    for (var m = 0; m < fd.maclar.length; m++) {
+      var mx = fd.maclar[m];
+      if (!mx || mx.skor != null) continue;
+      if (mx.ev !== myCode && mx.dep !== myCode) continue;
+      if (mx.tarih !== iso1 && mx.tarih !== iso2) continue;
+      var opp = mx.ev === myCode ? mx.dep : mx.ev;
+      var isDerby = !!(bigCodes[myCode] && bigCodes[opp]) || !!bigCodes[opp] || !!mx.turnuva;
+      if (!isDerby) continue;
+      var key = (mx.kod || (mx.ev + "-" + mx.dep)) + "@" + mx.tarih;
+      if (_derbyPressDone[key]) return;
+      _derbyPressDone[key] = true;
+      var oppName = (fd.takimlar && fd.takimlar[opp] && fd.takimlar[opp].ad) || opp;
+      schedulePressConference("genel", oppName, {
+        noPlayer: true,
+        when: dayOffset,
+        kind: "prematch",
+        context: ["derbi", "mac_oncesi", "rakip", "taktik", "taraftar", "baski"],
+        focusTopics: ["derbi", "mac_oncesi", "taktik", "rakip", "baski", "taraftar"]
+      });
+      return;
+    }
+  }
+
   function scheduleWeeklyPressIfNeeded() {
     if (!myClub || typeof dayOffset !== "number") return;
     /* İlk maç oynanmadan form/maç soruları gelmesin; basın da başlamasın. */
@@ -18368,7 +19964,7 @@
     var avg = toTeamAvgOf(t);
     var h = Math.abs(fxHashStr("ai-tactics|" + nm)) % 11 - 5;
     var arch = (t && t.aiManagerProfile && t.aiManagerProfile.arch) || "dengeli";
-    var ab = arch === "gegenpress" ? 3 : arch === "hucum" ? 2 : arch === "tikitaka" ? 2 : arch === "savunma" ? 1 : 0;
+    var ab = arch === "gegenpress" ? 3 : (arch === "hucum" || arch === "tikitaka" || arch === "kanat") ? 2 : (arch === "savunma" || arch === "uzuntop") ? 1 : 0;
     return Math.max(50, Math.min(94, Math.round(68 + (avg - 66) * 0.9 + h + ab)));
   }
   function ensureAIManagers() {
@@ -18383,7 +19979,7 @@
     });
     allTeams.forEach(function (t) {
       if (!t || t === myClub || t.aiManagerName) return;
-      var realName = AI_MANAGER_BY_CLUB[t.name];
+      var realName = t.coach || AI_MANAGER_BY_CLUB[t.name];
       var nm = "";
       if (realName && !used[realName]) nm = realName;
       if (!nm) {
@@ -18395,6 +19991,8 @@
       }
       used[nm] = 1;
       t.aiManagerName = nm;
+      /* 2. Lig kulüp profilinde görünen TD adı da aynı kişi olsun. */
+      t.coach = nm; /* görünen TD her zaman AI menajeriyle aynı */
       t.aiManagerStyle = ["sert", "sakin", "vizyoner", "esprili", "mütevazı"][Math.abs(fxHashStr("ai-style|" + nm)) % 5];
       t.aiManagerProfile = aiManagerProfileFor(nm);
       t.aiManagerBaseTactics = aiManagerBaseTacticsFor(t, nm);
@@ -18413,23 +20011,12 @@
   /* BOŞTA GERÇEK TEKNİK DİREKTÖR HAVUZU — kulüpler kovulan TD'nin yerine
      önce bu havuzdan arar. İmza atan havuzdan düşer (kullanan takım
      aiManagerName'ine yazılır), kovulan TD boşta havuzuna geri döner. */
-  var FREE_MANAGER_POOL = [
-    { name: "Fatih Terim", style: "sert", arch: "hucum", tpl: "dtikitaka", forms: ["4-3-3", "4-2-3-1"], adapt: 0.6 },
-    { name: "Abdullah Avcı", style: "sakin", arch: "kontra", tpl: "kontra", forms: ["4-4-2", "4-1-4-1"], adapt: 0.55 },
-    { name: "Sergen Yalçın", style: "esprili", arch: "hucum", tpl: "dtikitaka", forms: ["4-2-3-1", "4-4-2"], adapt: 0.55 },
-    { name: "José Mourinho", style: "sert", arch: "kontra", tpl: "kontra", forms: ["4-2-3-1", "4-4-1-1"], adapt: 0.7 },
-    { name: "Antonio Conte", style: "sert", arch: "gegenpress", tpl: "gegenpress", forms: ["3-5-2", "4-3-3"], adapt: 0.75 },
-    { name: "Massimiliano Allegri", style: "sakin", arch: "savunma", tpl: "otobus", forms: ["5-3-2", "4-4-2"], adapt: 0.6 },
-    { name: "Thomas Tuchel", style: "vizyoner", arch: "gegenpress", tpl: "gegenpress", forms: ["4-2-3-1", "4-1-4-1"], adapt: 0.8 },
-    { name: "Xavi Hernández", style: "vizyoner", arch: "tikitaka", tpl: "tikitaka", forms: ["4-3-3", "4-2-3-1"], adapt: 0.65 },
-    { name: "Zinedine Zidane", style: "sakin", arch: "dengeli", tpl: "dtikitaka", forms: ["4-3-3", "4-2-3-1"], adapt: 0.5 },
-    { name: "Graham Potter", style: "vizyoner", arch: "tikitaka", tpl: "dtikitaka", forms: ["4-2-3-1", "4-3-3"], adapt: 0.7 }
-  ];
+  var FREE_MANAGER_POOL = (window.TEKNIK_DIREKTORLER && window.TEKNIK_DIREKTORLER.FREE_MANAGER_POOL) ? window.TEKNIK_DIREKTORLER.FREE_MANAGER_POOL.slice() : [];
   var unemployedManagers = [];   /* kovulan TD'ler: {name, style, profile, sackedOn} */
 
   /* Kulüp KİŞİLİĞİ → YÖNETİM SABRI: baskıcı başkan hızlı kovar, sabırlı
      kulüp projeye güvenir. Katsayı kovma eşiğini doğrudan ölçekler. */
-  var AI_BOARD_PATIENCE = { sabirli: 1.4, vizyoner: 1.15, ticari: 1.0, taraftar: 0.85, baskici: 0.7 };
+  var AI_BOARD_PATIENCE = (window.TEKNIK_DIREKTORLER && window.TEKNIK_DIREKTORLER.AI_BOARD_PATIENCE) || {};
 
   function aiBoardPatienceOf(t) {
     var pers = (t && t.personality) || "ticari";
@@ -18438,7 +20025,8 @@
 
   /* Kulübün SEZON HEDEFİ — bütçe sırasından (buildSeasonExpectation ile aynı ölçek) */
   function aiBoardTargetRankFor(t) {
-    var sorted = allTeams.slice().sort(function (a, b) { return budgetOf(b) - budgetOf(a); });
+    var pool = (t && (t.league === "Serie A" || t.league === "Serie B")) ? allTeams.filter(function (x) { return x && (x.league === "Serie A" || x.league === "Serie B"); }) : allTeams;
+    var sorted = pool.slice().sort(function (a, b) { return budgetOf(b) - budgetOf(a); });
     var rank = sorted.indexOf(t) + 1;
     if (rank <= 0) rank = 10;
     return rank <= 3 ? 1 : rank <= 6 ? 4 : rank <= 10 ? 8 : rank <= 14 ? 12 : 15;
@@ -18448,6 +20036,13 @@
      SONUÇ SAYMAZ (kullanıcı: "hazırlık maçları sonuç değiştirmez").
      season parametresi verilmezse aktif sezon; form dizisi sıralı sonuçlar. */
   function ligOfTeamOf(team) {
+    if (team && team.league === "Serie A") return "SA";
+    if (team && team.league === "Serie B") return "SB";
+    if (team && team.league === "Ligue 1") return "L1";
+    if (team && team.league === "Ligue 2") return "L2";
+    if (team && team.league === "TFF 2. Lig") return "2L";
+    if (team && team.league === "Serie C") return "SC";
+    if (team && team.league === "National") return "FN";
     return team && team.league === "TFF 1. Lig" ? "1L" : "SL";
   }
   function aiLeagueSnapshot(season) {
@@ -18473,8 +20068,8 @@
     }
     var rows = [];
     for (var k in byCode) if (Object.prototype.hasOwnProperty.call(byCode, k)) rows.push(byCode[k]);
-    /* İKİ LİG: her lig KENDİ içinde sıralanır ve rank lig içindedir */
-    var leagues = { "SL": [], "1L": [] };
+    /* Her lig KENDİ içinde sıralanır ve rank lig içindedir */
+    var leagues = { "SL": [], "1L": [], "SA": [], "SB": [], "2L": [] };
     rows.forEach(function (rw) { (leagues[ligOfTeamOf(rw.t)] || leagues["SL"]).push(rw); });
     var outRows = [];
     Object.keys(leagues).forEach(function (lg) {
@@ -18502,12 +20097,14 @@
      Kötü seri (4+ maç kazanamama) değişimi tetikler; iyi giden sistem
      dokunulmaz. Değişim diziliş havuzunu ve/veya komşu arketipi çevirir. */
   var AI_ADJACENT_ARCH = {
-    hucum: ["dtikitaka", "gegenpress", "tikitaka"],
-    gegenpress: ["hucum", "dtikitaka", "kontra"],
-    tikitaka: ["dtikitaka", "hucum", "dengeli"],
+    hucum: ["gegenpress", "tikitaka", "kanat"],
+    gegenpress: ["hucum", "kontra", "dengeli"],
+    tikitaka: ["hucum", "dengeli", "kontra"],
     kontra: ["savunma", "dengeli", "gegenpress"],
     savunma: ["kontra", "dengeli"],
-    dengeli: ["kontra", "tikitaka", "savunma", "hucum"]
+    dengeli: ["kontra", "tikitaka", "savunma", "hucum"],
+    uzuntop: ["kontra", "savunma", "dengeli"],
+    kanat: ["hucum", "gegenpress", "tikitaka"]
   };
   var AI_EXTRA_FORMS = ["4-1-2-1-2", "3-4-3", "3-5-2", "5-3-2", "4-4-1-1", "4-1-4-1"];
 
@@ -18568,6 +20165,8 @@
               : prof.arch === "tikitaka" || prof.arch === "dtikitaka" ? "kısa paslı, kontrollü oyun kurulacak."
               : prof.arch === "kontra" ? "derin blokta bekleyip hızlı çıkışlar planlanacak."
               : prof.arch === "savunma" ? "temiz savunma ve az gol yeme öncelikli."
+              : prof.arch === "uzuntop" ? "doğrudan uzun topla, ikinci toplara koşan bir plan kurulacak."
+              : prof.arch === "kanat" ? "kanatları geniş kullanıp ceza sahasına çok adamla giren bir düzen denenecek."
               : "dengeli bir oyun planı çizilecek.") + "\n\n" +
             "Teknik heyet, değişimin önümüzdeki haftalarda sonuçlara yansımasını hedefliyor."
         });
@@ -18585,6 +20184,24 @@
     unemployedManagers.push({ name: oldName, style: oldStyle, profile: oldProf, sackedOn: dayOffset });
     t.aiManagerHistory = (t.aiManagerHistory || []);
     t.aiManagerHistory.push({ name: oldName, leftOn: gameDateText(), reason: when });
+    var leaveVacant = (when === "sezonsonu" || when === "kume" || Math.random() < 0.45);
+    if (leaveVacant) {
+      t.tdVacant = true;
+      t.tdVacantUntil = dayOffset + 14;
+      t.aiManagerName = null;
+      t.aiManagerStyle = null;
+      t.aiManagerProfile = null;
+      t.__aiSackedCount = (t.__aiSackedCount || 0) + 1;
+      t.boardPressure = 0;
+      gameNews.unshift({
+        id: ++newsUid,
+        day: gameDateText(),
+        source: "Spor Manşet",
+        title: t.name + " teknik direktör " + oldName + " ile yollarını ayırdı — koltuk boş!",
+        body: t.name + " yönetimi, " + oldName + " ile yollarını ayırdığını duyurdu. Teknik direktörlük koltuğu şu an boş; kulüp yeni adayların başvurularını değerlendirmeye aldı."
+      });
+      return true;
+    }
     if (!aiBoardHireManager(t)) {
       /* işe alım başarısız olursa eski TD kalmalı — havuza yazılan geri alınır */
       unemployedManagers.pop();
@@ -18621,22 +20238,24 @@
     if (!t) return false;
     var used = {};
     allTeams.forEach(function (q) { if (q && q.aiManagerName) used[q.aiManagerName] = 1; });
-    var sorted = allTeams.slice().sort(function (a, b) { return budgetOf(b) - budgetOf(a); });
-    var bRank = sorted.indexOf(t) + 1;
-    if (bRank <= 0) bRank = 10;
+    var clubAvg = typeof teamAverageOvr === "function" ? teamAverageOvr(t) : 66;
+    var clubNat = (t.league === "Serie A" || t.league === "Serie B") ? "İtalya"
+      : (t.league === "Ligue 1" || t.league === "Ligue 2") ? "Fransa" : "Türkiye";
+    var minRep = clubAvg >= 76 ? 78 : clubAvg >= 72 ? 70 : clubAvg >= 68 ? 62 : clubAvg >= 64 ? 54 : 42;
+    var maxRep = clubAvg >= 76 ? 99 : clubAvg >= 72 ? 87 : clubAvg >= 68 ? 78 : clubAvg >= 64 ? 70 : 64;
     var cand = null, candFromPool = false;
-    var pool = [];
+    var freePool = [];
     for (var fi = 0; fi < FREE_MANAGER_POOL.length; fi++) {
-      if (!used[FREE_MANAGER_POOL[fi].name]) pool.push(FREE_MANAGER_POOL[fi]);
+      var m = FREE_MANAGER_POOL[fi];
+      if (!m || !m.name || used[m.name]) continue;
+      var mr = typeof m.rep === "number" ? m.rep : 65;
+      if (mr >= minRep && mr <= maxRep) freePool.push(m);
     }
+    var localPool = freePool.filter(function (m) { return m.nat === clubNat; });
+    var pool = localPool.length ? localPool : freePool;
     if (pool.length) {
-      /* büyük kulüpler havuzun tepesinden (itibar sırası), küçük kulüpler
-         havuzun genişinden kura ile bakar */
-      var start = bRank <= 6 ? 0 : (Math.abs(fxHashStr("hire|" + t.id + "|" + dayOffset)) % pool.length);
-      for (var i = start; i < pool.length; i++) { cand = pool[i]; break; }
-      if (!cand) {
-        for (var j = 0; j < start && j < pool.length; j++) { cand = pool[j]; break; }
-      }
+      var pickIdx = Math.abs(fxHashStr("hire|" + t.id + "|" + dayOffset)) % pool.length;
+      cand = pool[pickIdx];
       if (cand) candFromPool = true;
     }
     var hiredFromPool = candFromPool;
@@ -18656,6 +20275,7 @@
     }
     if (!nm) return false;
     t.aiManagerName = nm;
+    t.coach = nm;
     t.aiManagerStyle = (cand && cand.style) || ["sert", "sakin", "vizyoner", "esprili", "mütevazı"][Math.abs(fxHashStr("ai-style|" + nm)) % 5];
     t.aiManagerProfile = aiManagerProfileFor(nm);
     t.aiManagerBaseTactics = aiManagerBaseTacticsFor(t, nm);
@@ -18755,33 +20375,44 @@
           myClub.__aiBoardSeen = myRow.o;
         }
         myClub.tdDanger = Math.max(0, Math.min(100, 100 - (myClub.boardPressure || 0) * 0.9));
-        if (myClub.tdDanger < 45 && !myClub.tdWarn45) {
+        var mWinless = aiRowWinlessOf(myRow);
+        if (myRow.o >= 8 && mGap >= 4 && myClub.tdDanger < 50 && !myClub.tdWarn45) {
           myClub.tdWarn45 = 1;
           gameNews.unshift({
             id: ++newsUid,
             day: gameDateText(),
             source: "Kulüp Basın",
-            title: "Yönetim kurulundan uyarı geldi",
-            body: myClub.name + " yönetimi, sportif gidişatı değerlendirdi. Açıklamada “beklentilerimizin altındayız; kısa sürede toparlanma bekliyoruz” ifadesi öne çıktı. Koltuğun sallandığı söylenemez — ama sandalye artık sabırlı değil."
+            title: "Yönetim kurulundan ilk uyarı geldi",
+            body: myClub.name + " yönetimi sportif gidişatı masaya yatırdı. Hedef: " + mTarget + ". sıra, mevcut: " + myRow.rank + ". sıra. Açıklamada “kısa sürede toparlanma bekliyoruz” mesajı verildi."
           });
           renderDashNewsPreview();
+          showToast(myClub.name + " yönetiminden uyarı: sonuçlar düzelmeli!");
         }
-        if (myClub.tdDanger < 25 && !myClub.tdWarn25) {
+        if (myRow.o >= 11 && mGap >= 6 && myClub.tdDanger < 25 && !myClub.tdWarn25) {
           myClub.tdWarn25 = 1;
           gameNews.unshift({
             id: ++newsUid,
             day: gameDateText(),
             source: "Kulüp Basın",
-            title: "Kulüp içinde huzursuzluk büyüyor",
-            body: myClub.name + "'da teknik direktörün koltuğu tartışılıyor. İçeride konuşulan isimler var; yönetim “her seçenek masada” diyor. Maçlar düzelmezse karar hızlı gelebilir."
+            title: "SON ŞANS: Koltuk ciddi tehlikede!",
+            body: myClub.name + " içinde kriz büyüyor. Son " + mWinless + " lig maçıdır galibiyet yok ve hedefin " + mGap + " sıra gerisindesiniz. Yönetim yeni adaylarla temas kurmaya başladı."
           });
           renderDashNewsPreview();
+          showToast("KRİTİK: " + myClub.name + " yönetiminden son şans uyarısı!");
         }
-        var mWinless = aiRowWinlessOf(myRow);
-        if (myRow.o >= 12 && mGap >= 5 && (myClub.boardPressure || 0) >= 55 && Math.random() < 0.85) {
-          firePlayerManager("tehlike");
-        } else if (mGap >= 8 && mWinless >= 7 && (myClub.boardPressure || 0) >= 45) {
-          firePlayerManager("tehlike");
+        var extremeFail = (myRow.o >= 14 && mGap >= 7 && (myClub.boardPressure || 0) >= 72);
+        var catastrophicCollapse = (myRow.o >= 10 && mGap >= 9 && mWinless >= 8 && (myClub.boardPressure || 0) >= 60);
+        var zeroTrust = (myRow.o >= 12 && myClub.tdDanger <= 0 && mGap >= 6);
+        if (extremeFail || catastrophicCollapse || zeroTrust) {
+          firePlayerManager("tehlike", {
+            rank: myRow.rank,
+            targetRank: mTarget,
+            gap: mGap,
+            played: myRow.o,
+            points: myRow.p,
+            winless: mWinless,
+            danger: Math.round(myClub.tdDanger || 0)
+          });
         }
       }
     }
@@ -18881,10 +20512,11 @@
       else if (m.skor[0] < m.skor[1]) { A.g++; H.m++; A.p += 3; }
       else { H.b++; A.b++; H.p++; A.p++; }
     });
-    var tables = { SL: [], "1L": [] };
+    var tables = { SL: [], "1L": [], "SA": [], "SB": [], "L1": [], "L2": [], "2L": [], "SC": [], "FN": [] };
     Object.keys(acc).forEach(function (k) {
       var r = acc[k];
       r.av = r.a - r.y;
+      if (!tables[r.lig]) tables[r.lig] = [];
       tables[r.lig].push(r);
     });
     Object.keys(tables).forEach(function (lg) {
@@ -18973,42 +20605,78 @@
   }
 
   /* OYUNCU KOVULDU — gizli tehlike puanı 0'a düştü: yeni kulüp teklifleri */
-  function firePlayerManager(reason) {
+  function firePlayerManager(reason, meta) {
     if (!myClub) return;
     var old = myClub;
-    var candidates = allTeams.filter(function (t) {
-      return t && t !== old && t.league;
-    }).sort(function (a, b) {
-      return (b.tdDanger || 100) - (a.tdDanger || 100) || teamAverageOvr(b) - teamAverageOvr(a);
-    }).slice(0, 10);
-    var offers = [];
-    var rnd = fxRng(fxHashStr("sdp-offer|" + old.id + "|" + activeSeasonLabel() + "|" + dayOffset));
-    while (offers.length < Math.min(3, candidates.length)) {
-      var c = candidates[Math.floor(rnd() * candidates.length)];
-      if (c && offers.indexOf(c) < 0) offers.push(c);
+    meta = meta || {};
+    if (manager) {
+      manager.careerHistory = Array.isArray(manager.careerHistory) ? manager.careerHistory : [];
+      manager.careerHistory.push({
+        clubName: old.name,
+        league: old.league,
+        season: activeSeasonLabel(),
+        reason: reason === "kume" ? "Küme Düşme" : "Beklentilerin Çok Altında",
+        rank: meta.rank || null,
+        targetRank: meta.targetRank || null,
+        points: meta.points || null,
+        played: meta.played || null,
+        day: dayOffset
+      });
+      var curRep = typeof manager.reputation === "number" ? manager.reputation : 45;
+      manager.reputation = Math.max(15, curRep - (reason === "kume" ? 10 : 7));
     }
+
+    var offers = allTeams.filter(function (t) {
+      return t && t !== old && t.league && t.league !== "TFF 2. Lig" && t.league !== "Serie C" && t.league !== "National" && (t.tdCrisisLevel >= 2 || t.tdVacant);
+    }).slice(0, 2);
+
     old.tdDanger = 100; old.boardPressure = 0; old.__aiBoardSeen = 0; old.__aiSackedCount = 0;
-    managerSackNews(old, true, reason === "kume" ?
-      old.name + " küme düştü. Yönetim kurulu değerlendirmesinde teknik direktörle yollar ayrıldı — kararda yeni sezon planı ve kadro bütçesi belirleyici oldu." :
-      "Gizli tehlike puanı sıfırlandı: sezon içindeki gidişat yönetimin sabrını taşırdı ve teknik direktörlük görevi sona erdi.");
-    try { aiBoardHireManager(old); } catch (e) {}
-    if (!offers.length) { myClub = null; showToast("Kovuldunuz — lig ekranından yeni kulüp seçin."); try { showScreen("leagueScreen"); } catch (e) {} return; }
-    showManagerOffersModal(old, offers);
+    old.tdWarn45 = 0; old.tdWarn25 = 0;
+    old.tdVacant = true;
+    old.tdVacantUntil = dayOffset + 12;
+    old.tdCrisisLevel = 2;
+    old.tdVacantReason = "Önceki teknik direktörle yollar ayrıldı";
+
+    var reasonText = reason === "kume"
+      ? old.name + " küme düştü. Yönetim kurulu değerlendirmesinde teknik direktörle yollar ayrıldı — yeni sezon planı belirleyici oldu."
+      : old.name + " yönetimi, beklentilerin aşırı altında kalınan sezon tablosu nedeniyle görevine son verdi." +
+        (meta.rank && meta.targetRank ? " (Hedef: " + meta.targetRank + ". sıra · Gerçekleşen: " + meta.rank + ". sıra · " + (meta.winless || 0) + " maçlık galibiyet hasreti)" : "");
+
+    closeClubActionableMessages(old.name + " görevinden ayrıldığınız için kapatıldı.");
+    managerSackNews(old, true, reasonText);
+    myClub = null;
+    selectedTeam = null;
+    try { renderDashMsgPreview(); } catch (eFm) {}
+    // Sadece gerçek ayrılık / kovulma sonrası boşalan kulüpler iş pazarında görünür.
+    showManagerOffersModal(old, offers, meta, reasonText);
   }
 
-  function showManagerOffersModal(oldClub, offers) {
+  function showManagerOffersModal(oldClub, offers, meta, reasonText) {
+    meta = meta || {};
     var ov = document.createElement("div");
     ov.className = "td-fire-overlay";
-    ov.style.cssText = "position:fixed;inset:0;background:rgba(6,10,16,.82);z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px;";
+    ov.style.cssText = "position:fixed;inset:0;background:rgba(6,10,16,.86);z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px;";
     var box = document.createElement("div");
-    box.style.cssText = "background:var(--panel,#101822);border:1px solid var(--border,#26334a);border-radius:16px;max-width:560px;width:100%;padding:20px;color:var(--text,#e8eef6);font:600 14px/1.5 var(--font-body,sans-serif);";
-    var html = '<h3 style="margin:0 0 8px;font:800 17px var(--font-head,sans-serif);letter-spacing:.5px;">GÖREVDEN ALINDINIZ</h3>' +
-      '<p style="margin:0 0 14px;color:var(--muted,#9fb3c8);">' + oldClub.name + " yönetimi yollarını ayırdı. Masadaki teklifler:</p>";
-    offers.forEach(function (t, i) {
-      html += '<button type="button" class="td-offer-btn" data-i="' + i + '" style="display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border-radius:12px;border:1px solid var(--border,#26334a);background:var(--panel-light,#16202e);color:inherit;cursor:pointer;">' +
-        '<b>' + t.name + '</b><span style="display:block;color:var(--muted,#9fb3c8);font-weight:600;">' + t.league + " · Kadro OVR " + Math.round(teamAverageOvr(t)) + " · Kasa " + fmtMoney(budgetOf(t)) + '</span></button>';
-    });
-    html += '<button type="button" class="td-decline-btn" style="display:block;width:100%;margin-top:12px;padding:10px;border-radius:12px;border:1px solid var(--border,#26334a);background:transparent;color:var(--muted,#9fb3c8);cursor:pointer;">Şimdilik hiçbiri — lig ekranına dön</button>';
+    box.style.cssText = "background:var(--panel,#101822);border:1px solid rgba(255,98,112,.45);border-radius:18px;max-width:560px;width:100%;padding:22px;color:var(--text,#e8eef6);font:600 13.5px/1.5 var(--font-body,sans-serif);box-shadow:0 18px 48px rgba(0,0,0,.6);";
+    var statsHtml = "";
+    if (meta.rank || meta.played) {
+      statsHtml = '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 14px;">' +
+        '<div style="padding:9px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);text-align:center;"><span style="display:block;font-size:10px;color:var(--muted,#9fb3c8);">HEDEF / SIRA</span><b style="font-size:15px;color:#ff8a70;">' + (meta.targetRank || "-") + '. / ' + (meta.rank || "-") + '.</b></div>' +
+        '<div style="padding:9px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);text-align:center;"><span style="display:block;font-size:10px;color:var(--muted,#9fb3c8);">MAÇ / PUAN</span><b style="font-size:15px;">' + (meta.played || 0) + ' / ' + (meta.points || 0) + '</b></div>' +
+        '<div style="padding:9px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);text-align:center;"><span style="display:block;font-size:10px;color:var(--muted,#9fb3c8);">GALİBİYETSİZ</span><b style="font-size:15px;color:#ff8a96;">' + (meta.winless || 0) + ' maç</b></div>' +
+      '</div>';
+    }
+    var html = '<h3 style="margin:0 0 6px;font:900 18px var(--font-head,sans-serif);letter-spacing:.6px;color:#ff8a96;">GÖREVDEN ALINDINIZ</h3>' +
+      '<p style="margin:0 0 10px;color:var(--muted,#9fb3c8);">' + (reasonText || (oldClub.name + " yönetimi yollarını ayırdı.")) + '</p>' +
+      statsHtml;
+    if (offers && offers.length) {
+      html += '<p style="margin:8px 0 6px;font-size:11.5px;color:var(--teal,#23cba4);text-transform:uppercase;letter-spacing:1px;">Acil Teklifler</p>';
+      offers.forEach(function (t, i) {
+        html += '<button type="button" class="td-offer-btn" data-i="' + i + '" style="display:block;width:100%;text-align:left;margin:6px 0;padding:11px 14px;border-radius:12px;border:1px solid var(--border,#26334a);background:var(--panel-light,#16202e);color:inherit;cursor:pointer;">' +
+          '<b>' + t.name + '</b><span style="display:block;color:var(--muted,#9fb3c8);font-weight:600;font-size:12px;">' + t.league + " · Kadro OVR " + Math.round(teamAverageOvr(t)) + " · Kasa " + fmtMoney(budgetOf(t)) + '</span></button>';
+      });
+    }
+    html += '<button type="button" class="td-decline-btn" style="display:block;width:100%;margin-top:12px;padding:11px;border-radius:12px;border:1px solid rgba(46,224,127,.45);background:rgba(46,224,127,.14);color:var(--green,#2ee07f);font-weight:800;cursor:pointer;">Kulüpsüz Kal · İş Pazarına Dön</button>';
     box.innerHTML = html;
     ov.appendChild(box);
     document.body.appendChild(ov);
@@ -19016,95 +20684,235 @@
       var btn = e.target && e.target.closest ? e.target.closest("button") : null;
       if (!btn) return;
       var idx = btn.getAttribute("data-i");
+      ov.remove();
       if (idx !== null) {
         switchMyClubTo(offers[parseInt(idx, 10)]);
       } else {
-        ov.remove();
-        myClub = null;
-        try { showScreen("leagueScreen"); } catch (e2) {}
+        setUnemployedMode(true);
+        try { renderDashMsgPreview(); } catch (eDm) {}
+        try { renderDashCalendar(); } catch (eDc) {}
+        try { refreshAdvanceBtn(); } catch (eRa) {}
+        try { showScreen("dashboardScreen"); } catch (e2) {}
       }
-      ov.remove();
     });
   }
 
   function switchMyClubTo(team) {
     if (!team) return;
+    var wasClub = myClub;
     myClub = team;
+    selectedTeam = team;
+    welcomeSeeded = true;
     team.aiManagerName = null; team.aiManagerStyle = null; team.aiManagerProfile = null;
     team.tdDanger = 100; team.boardPressure = 0; team.__aiBoardSeen = 0; team.__aiSackedCount = 0;
     team.tdWarn45 = 0; team.tdWarn25 = 0;
+    team.tdVacant = false; team.tdVacantUntil = null; team.tdCrisisLevel = 0; team.tdVacantReason = "";
+
+    /* Eski kulübün açık teklif/zam/lisans mesajlarını kapat, yeni kulüp karşılama mesajlarını ekle */
+    closeClubActionableMessages(wasClub ? (wasClub.name + " görevinden ayrıldığınız için kapatıldı.") : "Yeni kulüple anlaşma sağlandı.");
+    pushClubWelcomeMessages(team);
+
     gameNews.unshift({
       id: ++newsUid,
       day: gameDateText(),
       source: "Kulüp Basın",
       title: "Yeni görev: " + team.name,
-      body: "Tecrübeli teknik adam " + team.name + " ile anlaştı. Hedef: " + team.league + "'de kulübün gerçek gücünü sahaya yansıtmak. Yönetim ilk gün tam destek veriyor — gücümüzü sahada göstereceğiz."
+      body: (manager && manager.name ? manager.name : "Teknik direktör") + ", " + team.name + " ile anlaşma sağladı. Hedef: " + team.league + "'de kulübün gerçek gücünü sahaya yansıtmak. Yönetim ilk gün tam destek veriyor — gücümüzü sahada göstereceğiz."
     });
-    screenHistory.length = 0;
-    showToast("Yeni kulübün: " + team.name);
+
+    setUnemployedMode(false);
+    try {
+      var nameEl2 = document.querySelector(".dash-team-name");
+      var logoEl2 = document.querySelector(".dash-team-logo");
+      if (nameEl2) nameEl2.textContent = team.name;
+      if (logoEl2) { logoEl2.src = localTeamLogo(team); logoEl2.style.display = ""; }
+    } catch (eHdr) {}
+
+    /* Kulüpsüzden gelindiyse takıma ait tüm modülleri ve kartları eksiksiz başlat */
+    try { ensureClubMeta(); } catch (eCm) {}
+    try { buildSeasonExpectation(); } catch (eSe) {}
+    try { if (!SCOUT_MARKET || !SCOUT_MARKET.length) SCOUT_MARKET = buildScoutMarket(); } catch (eSm) {}
+    try { initTactics(team); renderDashTacticsPreview(); } catch (eTac) {}
+    try { initTrainingData(team); renderTrainingPreview(team); renderYouthPreview(team); } catch (eTr) {}
+    try { renderDashProfile(); } catch (ePr2) {}
+    try { renderDashTeamPreview(team); } catch (eTp) {}
+    try { renderDashScoutsPreview(); } catch (eSc) {}
+    try { renderDashMoney(); } catch (eM) {}
+    try { renderDashManagement(); } catch (eMg) {}
+    try { if (typeof renderStaffCards === "function") renderStaffCards(); } catch (eSt) {}
+    try { renderDashCalendar(); } catch (eCal) {}
+    try { refreshAdvanceBtn(); } catch (eRa) {}
     try { if (fxModule && fxModule.initCareer) fxModule.initCareer(); } catch (e) {}
     try { if (window.SEZONONU && window.SEZONONU.initCareer) window.SEZONONU.initCareer(); } catch (e2) {}
-    renderDashFxPreview();
-    renderDashNewsPreview();
-    try { showScreen("dashboardScreen"); } catch (e3) {}
+    try { renderDashFxPreview(); } catch (eFx) {}
+    try { renderDashNewsPreview(); } catch (eNw) {}
+    try { renderDashMsgPreview(); } catch (eMp) {}
+    try {
+      var md = $("messageDetail");
+      if (md) md.classList.remove("open");
+      if ($("messagesScreen") && $("messagesScreen").classList.contains("active")) renderMessageList();
+    } catch (eMl) {}
+
+    screenHistory.length = 0;
+    try { showScreen("dashboardScreen", { noHistory: true }); } catch (e3) {}
+    showToast("Yeni kulübün: " + team.name);
   }
 
   /* SEZON SONU KÜME HAREKETLERİ — rollover'da ilk iş */
   function applyLeagueMovements(prevSeason) {
     if (!allTeams || !allTeams.length) return null;
     var tables = finalLeagueTablesForSeason(prevSeason);
-    var sl = tables.SL, l1 = tables["1L"];
-    if (sl.length < 10 || l1.length < 10) return null;
-    var relegated = sl.slice(-3).map(function (r) { return r.team; });
-    var direct = [l1[0].team, l1[1].team];
-    var po = simulateLeaguePlayoff(l1, prevSeason);
-    var promoted = [direct[0], direct[1], po.winner].filter(function (t, i, a) { return t && a.indexOf(t) === i; });
+    var systems = [
+      { key: "TR", upperCode: "SL", lowerCode: "1L", upperName: "Trendyol Süper Lig", lowerName: "TFF 1. Lig", reserveName: "TFF 2. Lig", downCount: 3, lowerDownCount: 3 },
+      { key: "IT", upperCode: "SA", lowerCode: "SB", upperName: "Serie A", lowerName: "Serie B", reserveName: "Serie C", downCount: 3, lowerDownCount: 3 },
+      { key: "FR", upperCode: "L1", lowerCode: "L2", upperName: "Ligue 1", lowerName: "Ligue 2", reserveName: "National", downCount: 3, lowerDownCount: 3 }
+    ];
 
-    /* OYUNCU — küme düşme değerlendirmesi (görevde kalma kuralı) */
-    var myRow = null;
-    sl.forEach(function (r) { if (r.team === myClub) myRow = r; });
+    var allRelegated = [], allPromoted = [], allReservePromoted = [], allLowerRelegated = [];
+    var firstPo = null;
     var iFired = false;
-    if (myClub && myRow) {
-      var keeps = relegatedManagerKeepsJob(myClub, myRow, sl.length, prevSeason);
-      if (keeps) {
-        myClub.tdDanger = Math.max(42, (myClub.tdDanger || 100) - 18);
+    var firedReason = null;
+    var kazancListesi = [];
+    var msgAdded = 0;
+
+    function notifyRelegationDepartures(club, targetLeague) {
+      if (!window.REZERV_LIGLER || !window.REZERV_LIGLER.handleRelegationDepartures) return [];
+      var avg = teamAverageOvr(club);
+      return window.REZERV_LIGLER.handleRelegationDepartures(club, {
+        avgOvr: avg,
+        ovrOf: function (p) { return calculateOVRL(p); },
+        isMyClub: club === myClub,
+        targetLeague: targetLeague,
+        pushMessage: function (m) {
+          if (typeof messages !== "undefined" && Array.isArray(messages)) {
+            messages.unshift({
+              id: ++msgUid,
+              from: m.from,
+              subject: m.subject,
+              date: gameDateText(),
+              unread: true,
+              body: m.body
+            });
+            msgAdded++;
+          }
+        }
+      });
+    }
+
+    var aiKept = 0, aiSacked = 0;
+
+    systems.forEach(function (sys) {
+      var up = tables[sys.upperCode] || [];
+      var lo = tables[sys.lowerCode] || [];
+      if (up.length < 10 || lo.length < 10) return;
+
+      var relegated = up.slice(-sys.downCount).map(function (r) { return r.team; });
+      var direct = [lo[0].team, lo[1].team];
+      var po = simulateLeaguePlayoff(lo, prevSeason);
+      if (!firstPo) firstPo = po;
+      var promoted = [direct[0], direct[1], po.winner].filter(function (t, i, a) { return t && a.indexOf(t) === i; });
+
+      /* En alt oynanabilir ligden (1. Lig / Serie B / Ligue 2) küme düşenler */
+      var lowerRelegated = lo.slice(-sys.lowerDownCount).map(function (r) { return r.team; });
+      var reservePromoted = [];
+      if (window.REZERV_LIGLER && window.REZERV_LIGLER.pickStrongestReserve) {
+        reservePromoted = window.REZERV_LIGLER.pickStrongestReserve(allTeams, sys.reserveName, lowerRelegated.length, teamAverageOvr);
+      }
+
+      /* OYUNCU — üst lig küme düşme değerlendirmesi */
+      var myUpRow = null;
+      up.forEach(function (r) { if (r.team === myClub) myUpRow = r; });
+      if (myClub && myUpRow && relegated.indexOf(myClub) >= 0) {
+        var keeps = relegatedManagerKeepsJob(myClub, myUpRow, up.length, prevSeason);
+        if (keeps) {
+          myClub.tdDanger = Math.max(42, (myClub.tdDanger || 100) - 18);
+          gameNews.unshift({
+            id: ++newsUid,
+            day: gameDateText(),
+            source: "Kulüp Basın",
+            title: "Yönetim güven verdi: " + myClub.name + " yoluna aynı teknik adamla devam ediyor",
+            body: "Küme düşüşü sonrası toplantıda kulübün yeni yükselmiş olması ve dar skorlu maçlar dikkate alındı. Proje aynı teknik direktörle sürecek."
+          });
+        } else {
+          iFired = true;
+          firedReason = sys.upperName + " -> " + sys.lowerName + " küme düşme";
+        }
+      }
+
+      /* OYUNCU — en alt oynanabilir ligden (1. Lig / Serie B / Ligue 2) küme düşme: alt lig yok, otomatik kovulma */
+      if (myClub && lowerRelegated.indexOf(myClub) >= 0) {
+        iFired = true;
+        firedReason = sys.lowerName + " -> " + sys.reserveName + " küme düşme (alt lig oynanabilir değil)";
+      }
+
+      /* LİG DEĞİŞİMLERİ: üst ↔ alt */
+      relegated.forEach(function (t) {
+        t.league = sys.lowerName;
+        t.tdDanger = Math.max(30, (t.tdDanger || 100) - 45);
+        notifyRelegationDepartures(t, sys.lowerName);
+        var cut = Math.round((budgetOf(t) * 0.35) / 100000) * 100000;
+        t.budget = Math.max(400000, budgetOf(t) - cut);
+        t.seasonIncome = (typeof t.seasonIncome === "number" ? t.seasonIncome : 0) - cut;
+        kazancListesi.push(t.name + " -" + fmtMoney(cut));
+      });
+      promoted.forEach(function (t) {
+        t.league = sys.upperName;
+        t.tdPromotedSeason = activeSeasonLabel();
+        var prize = 9000000 + Math.round(Math.random() * 30) * 100000;
+        t.budget = (typeof t.budget === "number" && isFinite(t.budget) ? t.budget : budgetOf(t)) + prize;
+        t.seasonIncome = (typeof t.seasonIncome === "number" ? t.seasonIncome : 0) + prize;
+        kazancListesi.push(t.name + " +" + fmtMoney(prize));
+      });
+
+      /* LİG DEĞİŞİMLERİ: en alt oynanabilir ↔ rezerv havuz (en yüksek OVR'lu rezervler yükselir) */
+      lowerRelegated.forEach(function (t) {
+        t.league = sys.reserveName;
+        t.tdDanger = Math.max(25, (t.tdDanger || 100) - 55);
+        notifyRelegationDepartures(t, sys.reserveName);
+        var cut = Math.round((budgetOf(t) * 0.30) / 100000) * 100000;
+        t.budget = Math.max(350000, budgetOf(t) - cut);
+      });
+      reservePromoted.forEach(function (t) {
+        t.league = sys.lowerName;
+        t.tdPromotedSeason = activeSeasonLabel();
+        var prize = 2200000 + Math.round(Math.random() * 12) * 100000;
+        t.budget = (typeof t.budget === "number" && isFinite(t.budget) ? t.budget : budgetOf(t)) + prize;
+        t.seasonIncome = (typeof t.seasonIncome === "number" ? t.seasonIncome : 0) + prize;
+      });
+
+      if (myClub && promoted.indexOf(myClub) >= 0) {
         gameNews.unshift({
           id: ++newsUid,
           day: gameDateText(),
           source: "Kulüp Basın",
-          title: "Yönetim güven verdi: " + myClub.name + " yoluna aynı teknik adamla devam ediyor",
-          body: "Küme düşüşü sonrası toplantı uzun sürdü ama karar netti: kulüp yeni yükselmişti, kümede kalma beklentisi baştan yoktu ve maçlar çoğunlukla kıl payı kaybedildi. Başkan: “İşler şans yüzünden gitmedi; proje devam ediyor.”"
+          title: sys.upperName + "'e yükseldik: " + myClub.name + " kadro planlamasına hazır!",
+          body: myClub.name + " " + prevSeason + " sezonunda " + sys.upperName + "'e yükselmeyi başardı."
         });
-        renderDashNewsPreview();
-      } else {
-        iFired = true;
       }
-    }
 
-    /* LİG DEĞİŞİMLERİ */
-    relegated.forEach(function (t) {
-      t.league = "TFF 1. Lig";
-      t.tdDanger = Math.max(30, (t.tdDanger || 100) - 45);
-    });
-    promoted.forEach(function (t) {
-      t.league = "Trendyol Süper Lig";
-      t.tdPromotedSeason = activeSeasonLabel(); /* yeni sezon etiketi (rollover sırasında aktif hâlâ eski) */
-    });
+      /* AI kulüpler: düşen AI TD değerlendirmesi */
+      relegated.forEach(function (t) {
+        if (t === myClub || !t.aiManagerName) return;
+        var row = null;
+        up.forEach(function (r) { if (r.team === t) row = r; });
+        if (row && relegatedManagerKeepsJob(t, row, up.length, prevSeason)) { aiKept++; }
+        else if (Math.random() < 0.8) { try { if (aiBoardSackManager(t, "kume")) aiSacked++; } catch (e) {} }
+      });
 
-    /* KADEME FARKI GELİRİ: yükselen kulübe katılım primi + kasa takviyesi
-       (Süper Lig TV/sponsor pastası büyük), düşen kulüp pastadan kaybeder */
-    var kazancListesi = [];
-    promoted.forEach(function (t) {
-      var prize = 9000000 + Math.round(Math.random() * 30) * 100000;
-      t.budget = (typeof t.budget === "number" && isFinite(t.budget) ? t.budget : budgetOf(t)) + prize;
-      t.seasonIncome = (typeof t.seasonIncome === "number" ? t.seasonIncome : 0) + prize;
-      kazancListesi.push(t.name + " +" + fmtMoney(prize));
-    });
-    relegated.forEach(function (t) {
-      var cut = Math.round((budgetOf(t) * 0.35) / 100000) * 100000;
-      t.budget = Math.max(400000, budgetOf(t) - cut);
-      t.seasonIncome = (typeof t.seasonIncome === "number" ? t.seasonIncome : 0) - cut;
-      kazancListesi.push(t.name + " -" + fmtMoney(cut));
+      gameNews.unshift({
+        id: ++newsUid,
+        day: gameDateText(),
+        source: "Spor Manşet",
+        title: sys.upperName + " / " + sys.lowerName + " sezon kapanışı",
+        body: sys.upperName + "'e yükselenler: " + promoted.map(function (t) { return t.name; }).join(", ") +
+          ". " + sys.lowerName + "'e düşenler: " + relegated.map(function (t) { return t.name; }).join(", ") +
+          (reservePromoted.length ? (". " + sys.reserveName + "'den yükselenler (en yüksek OVR): " + reservePromoted.map(function (t) { return t.name; }).join(", ") + ".") : "")
+      });
+
+      allRelegated = allRelegated.concat(relegated);
+      allPromoted = allPromoted.concat(promoted);
+      allLowerRelegated = allLowerRelegated.concat(lowerRelegated);
+      allReservePromoted = allReservePromoted.concat(reservePromoted);
     });
 
     /* FİKSTÜR KODLARI lig etiketlerini güncelle */
@@ -19114,51 +20922,24 @@
         var e = FD.takimlar[kod];
         if (!e || !e.game) return;
         var tm = fxTeamOfCode(kod);
-        if (tm) e.lig = tm.league === "TFF 1. Lig" ? "1L" : "SL";
+        if (tm) e.lig = ligOfTeamOf(tm);
       });
     }
 
-    /* OYUNCUNUN KULÜBÜ TERFİ ETTİYSE özel haber */
-    if (myClub && promoted.indexOf(myClub) >= 0) {
-      gameNews.unshift({
-        id: ++newsUid,
-        day: gameDateText(),
-        source: "Kulüp Basın",
-        title: "SÜPER LİG'E YÜKSELDİK: " + myClub.name + " kadro planlamasına hazır!",
-        body: myClub.name + " " + prevSeason + " sezonunda Süper Lig'e yükselmeyi başardı. Başkan: “Bu başarı teknik kadromuz ve futbolcularımızın ortak eseri. Yeni sezonda Süper Lig'de kulübümüzü gururla temsil edeceğiz.” Transfer bütçesi ve kadro planlaması yönetimle en kısa sürede netleşecek."
-      });
-      renderDashNewsPreview();
-    }
-
-    /* AI kulüpler: düşen AI TD değerlendirmesi (aynı kural) */
-    var aiKept = 0, aiSacked = 0;
-    relegated.forEach(function (t) {
-      if (t === myClub || !t.aiManagerName) return;
-      var row = null;
-      sl.forEach(function (r) { if (r.team === t) row = r; });
-      if (row && relegatedManagerKeepsJob(t, row, sl.length, prevSeason)) { aiKept++; }
-      else if (Math.random() < 0.8) { try { if (aiBoardSackManager(t, "kume")) aiSacked++; } catch (e) {} }
-    });
-
-    /* PLAY-OFF HABERLERİ */
-    (po.matches || []).forEach(function (m) {
-      gameNews.unshift({
-        id: ++newsUid,
-        day: gameDateText(),
-        source: "Spor Manşet",
-        title: "1. Lig Play-Off: " + m.home.name + " " + m.skor[0] + "-" + m.skor[1] + " " + m.away.name + (m.pen ? " (p)" : ""),
-        body: "Play-off " + m.round + " maçında " + m.home.name + ", " + m.away.name + " karşısında " + m.skor[0] + "-" + m.skor[1] + (m.pen ? " kazandı (penaltılarla)." : " kazandı.") + (m.round === "PF" && m.skor[0] > m.skor[1] ? " " + m.home.name + " Süper Lig'e yükseldi!" : (m.round === "PF" ? " " + m.away.name + " Süper Lig'e yükseldi!" : ""))
-      });
-    });
-    gameNews.unshift({
-      id: ++newsUid,
-      day: gameDateText(),
-      source: "Spor Manşet",
-      title: "Sezon kapandı: " + direct[0].name + " ve " + direct[1].name + " direkt Süper Lig'e yükseldi",
-      body: direct[0].name + " ve " + direct[1].name + " 1. Lig'i ilk iki sırada bitirerek direkt Süper Lig biletini aldı. Play-off'ta ise " + po.winner.name + " finali geçip üçüncü yükselen oldu.\n\nSüper Lig'den " + relegated.map(function (t) { return t.name; }).join(", ") + " düştü." + (aiSacked ? " Küme düşen " + aiSacked + " kulüp teknik direktörünü değiştirdi." : "") + "\n\nKademe farkının kasa etkisi: " + kazancListesi.join(" · ") + "."
-    });
-    renderDashNewsPreview();
-    return { relegated: relegated, promoted: promoted, playoff: po, iFired: iFired };
+    if (window.REZERV_LIGLER && window.REZERV_LIGLER.resetCupPoints) { try { window.REZERV_LIGLER.resetCupPoints(); } catch (eCp) {} }
+    if (msgAdded > 0) { try { renderDashMsgPreview(); } catch (eMp) {} }
+    try { renderDashNewsPreview(); } catch (eNw) {}
+    return {
+      relegated: allRelegated,
+      promoted: allPromoted,
+      lowerRelegated: allLowerRelegated,
+      reservePromoted: allReservePromoted,
+      playoff: firstPo,
+      iFired: iFired,
+      firedReason: firedReason,
+      aiKept: aiKept,
+      aiSacked: aiSacked
+    };
   }
 
   function finishBasinConference() {
@@ -20063,7 +21844,17 @@
         team.viceCaptainId = team.captainId;
       }
       team.captainId = p.id;
-      showToast("Kaptan: " + p.name);
+      if (window.OTORITE && window.OTORITE.evaluateCaptaincy && myClub === team) {
+        var capRes = window.OTORITE.evaluateCaptaincy(team, p, "cap");
+        showToast("Kaptan: " + p.name + " · " + capRes.message);
+        if (capRes.risk && capRes.challenger) {
+          setTimeout(function () {
+            window.OTORITE.openModal({ cat: "kaptanlik", player: capRes.challenger, subject: "Kaptanlık Kararı (" + p.name + ")", steps: 1 });
+          }, 220);
+        }
+      } else {
+        showToast("Kaptan: " + p.name);
+      }
     }
     return true;
   }
@@ -20110,6 +21901,9 @@
     armbandHtml: function (team, p, compact) { return armbandBadgeHtml(team || myClub, p, compact); },
     isLicensed: function (team, p) { return tourLicenseIsLicensed(team || myClub, p); },
     openLicense: function () { openTourLicenseOverlay(); },
+    /* MORAL: taktik tahtasındaki yüzler — 5 kademe, 20 faktörlü değer. */
+    moraleInfo: function (p, team) { return moraleInfoOf(p, team || selectedTeam || myClub); },
+    moraleTip: function (p, team) { return moraleTipOf(p); },
     register: function (mod) {
       tacModule = mod;
       renderDashTacticsPreview();
@@ -20148,7 +21942,7 @@
     },
     localTeamLogoPng: function (team) {
       if (!team || !team.logo_file) return "";
-      return dbBaseFor(team) + "teams/" + team.id + "-" + team.slug + "/" + team.logo_file;
+      return dbBaseFor(team) + teamFolderOf(team) + "/" + team.logo_file;
     },
     fmtMoney: fmtMoney,
     register: function (mod) {
@@ -20170,6 +21964,7 @@
     teamCode: function (t) { return fxTeamCode(t); },
     teamOfCode: function (code) { return fxTeamOfCode(code); },
     startBudgetOf: function (t) {
+      if (t && typeof t.budget === "number" && isFinite(t.budget)) return t.budget;
       return TEAM_START_BUDGETS[t && t.name] !== undefined ? TEAM_START_BUDGETS[t.name] : 5000000;
     },
     localTeamLogo: function (t) { return t ? localTeamLogo(t) : ""; },
@@ -20434,18 +22229,22 @@
     },
     localTeamLogoPng: function (team) {
       if (!team || !team.logo_file) return "";
-      return dbBaseFor(team) + "teams/" + team.id + "-" + team.slug + "/" + team.logo_file;
+      return dbBaseFor(team) + teamFolderOf(team) + "/" + team.logo_file;
     },
     localPlayerPhoto: function (p) { return localPlayerPhoto(p); },
     /* MAÇ İÇİ PROFİL — sahadaki oyuncuya tıklayınca salt okunur profil açar;
        geri dönüş maç ekranıdır. Eylem çekmecesi kapalıdır. */
-    openPlayerFromMatch: function (p, team) {
+    openPlayerFromMatch: function (p, team, extraOpts) {
       if (!p) return;
       playerBackTarget = "matchRunScreen";
+      var hasInstr = !!(extraOpts && typeof extraOpts.matchInstr === "function");
       openPlayer(p, team || selectedTeam || myClub, {
         readOnly: true,
-        readOnlyLabel: "SALT OKUNUR · MAÇ MODU",
-        readOnlyTip: "MAÇ MODU\nMaç sırasında oyuncu profili salt okunurdur — eylem yapılamaz."
+        matchInstr: hasInstr ? extraOpts.matchInstr : null,
+        readOnlyLabel: hasInstr ? "MAÇ İÇİ TALİMATLAR" : "SALT OKUNUR · MAÇ MODU",
+        readOnlyTip: hasInstr
+          ? "MAÇ İÇİ TALİMATLAR\nBlokları birleştirerek oyuncuya maç içi talimat ver."
+          : "MAÇ MODU\nRakip oyuncu profili salt okunurdur."
       });
     },
     /* Fikstür satırındaki "MAÇ" düğmesi → maç önizlemesi (Task 51 ekranı) */
@@ -20460,7 +22259,12 @@
     commitMatchResult: function (idx, score, myIdx, info) {
       var ms = window.FIKSTUR_DATA ? window.FIKSTUR_DATA.maclar : null;
       var m = ms ? ms[idx] : null;
-      if (m) m.skor = [score[0], score[1]];
+      if (m) {
+        m.skor = [score[0], score[1]];
+        if (info && info.uzatma) m.uzatma = true;
+        if (info && info.pen) m.pen = info.pen.slice();
+        if (info && info.penWinner) m.penWinner = info.penWinner;
+      }
       if (m && info && info.stats && info.ratings) {
         m.mres = buildMatchDetailFromInfo(info, m, score);
       }
@@ -20491,7 +22295,7 @@
       var isCupMatch = !!(m && m.turnuva);
       var compLabel = isCupMatch
         ? ((m.kupaAdi || "Hazırlık Turnuvası") + " · " + (m.tur || "?") + ". Maç Günü")
-        : ((myClub && myClub.league === "TFF 1. Lig") ? "TFF 1. Lig" : "Trendyol Süper Lig");
+        : ((myClub && myClub.league) ? myClub.league : "Trendyol Süper Lig");
       var scoreTxt = homeName + " " + score[0] + " - " + score[1] + " " + awayName;
       var headline;
       if (isCupMatch) {
@@ -20537,17 +22341,62 @@
           if (hbSeriTxt.length) hbSeriPar = "\n\n" + hbSeriTxt.join(" ");
         }
       } catch (eHb2) { hbSeriPar = ""; }
+      var newsStatPar = "";
+      var newsStarLead = "";
+      try {
+        var st0 = info && info.stats && info.stats[0] ? info.stats[0] : null;
+        var st1 = info && info.stats && info.stats[1] ? info.stats[1] : null;
+        if (st0 && st1) {
+          var ptTot = (st0.possessionTicks || 0) + (st1.possessionTicks || 0);
+          var pos0 = ptTot > 0 ? Math.round((st0.possessionTicks || 0) / ptTot * 100) : 50;
+          var pos1 = 100 - pos0;
+          var xg0 = typeof st0.xg === "number" ? st0.xg.toFixed(2) : "0.00";
+          var xg1 = typeof st1.xg === "number" ? st1.xg.toFixed(2) : "0.00";
+          newsStatPar = "\n\nMaçın istatistik tablosu oyunu net özetledi: Topla oynama %" + pos0 + " - %" + pos1 +
+            ", şutlar " + (st0.shots || 0) + " (" + (st0.onTarget || 0) + " isabet) - " + (st1.shots || 0) + " (" + (st1.onTarget || 0) + " isabet), " +
+            "beklenen gol (xG) " + xg0 + " - " + xg1 + ". Kaleciler toplam " + ((st0.saves || 0) + (st1.saves || 0)) + " kurtarışa imza attı.";
+          if ((st0.redCards || 0) + (st1.redCards || 0) > 0) {
+            newsStatPar += " Karşılaşmada çıkan kırmızı kart oyunun taktik dengesini kökten değiştirdi.";
+          }
+        }
+        var rats = (info && info.ratings ? info.ratings : []).slice().filter(function (rr) { return rr && rr.name && typeof rr.rating === "number"; });
+        rats.sort(function (a, b) { return b.rating - a.rating; });
+        if (rats.length) {
+          var bestP = rats[0];
+          newsStarLead = bestP.name + " (" + bestP.rating.toFixed(1) + " reyting) maçın en etkili ismi oldu.";
+          newsStatPar += " Sahadaki bireysel performanslarda " + bestP.name + " (" + bestP.rating.toFixed(1) + ") öne çıktı.";
+        }
+        if (m && (m.turnuva === "ZK" || m.turnuva === "CI")) {
+          if (m.pen && m.penWinner) {
+            var pwName = (tk[m.penWinner] && tk[m.penWinner].ad) || m.penWinner;
+            newsStatPar += " Normal süresi ve uzatmaları eşitlikle biten mücadelede penaltılarla (" + m.pen[0] + "-" + m.pen[1] + ") turu geçen taraf " + pwName + " oldu.";
+          } else if (m.uzatma) {
+            newsStatPar += " Karşılaşma uzatma devrelerine taşındı ve takımlar +1 ek değişiklik hakkını kullandı.";
+          }
+        }
+      } catch (eNst) {}
+      var hCoach = managerInfoOf((tk[m.ev] && tk[m.ev].t) || { name: homeName });
+      var aCoach = managerInfoOf((tk[m.dep] && tk[m.dep].t) || { name: awayName });
+      var winQuote = score[0] > score[1]
+        ? ((hCoach && hCoach.name ? hCoach.name : "Ev sahibi teknik direktörü") + ": \"Oyun planımıza sadık kaldık ve kritik anlarda doğru tercihleri yaptık.\"")
+        : score[1] > score[0]
+        ? ((aCoach && aCoach.name ? aCoach.name : "Konuk ekip teknik direktörü") + ": \"Deplasmanda disiplinli savunmamız ve geçiş oyunumuz bize üç puanı getirdi.\"")
+        : ("İki teknik adam da maç sonrası dengeli mücadelenin hakkının beraberlik olduğunu vurguladı.");
       gameNews.unshift({
         id: ++newsUid,
         day: gameDateText(),
         source: "Spor Basını",
         title: headline,
+        lead: newsStarLead || (homeName + " " + score[0] + "-" + score[1] + " " + awayName + " — " + compLabel + " raporu."),
         body:
           homeName + " ile " + awayName + " arasındaki " + compLabel + " karşılaşması " + score[0] + "-" + score[1] + " sona erdi.\n\n" +
-          "Goller: " + scorersTxt + ". Karşılaşmanın hava koşulları: " + ((info && info.weather) || "normal") + ".\n\n" +
+          "Goller: " + scorersTxt + ". Karşılaşmanın hava koşulları: " + ((info && info.weather) || "normal") + "." + newsStatPar + "\n\n" +
+          winQuote + " " +
           (isCupMatch
-            ? "Hazırlık turnuvası puan durumu bu sonucu yansıtıyor; lig tablosunda karşılığı yok."
-            : "Lig tablosu bu sonuçla birlikte güncellendi. Takımlar bir sonraki haftaya odaklanmış durumda.") + hbSeriPar
+            ? (m.turnuva === "ZK"
+              ? "Ziraat Türkiye Kupası'nda bu sonucun ardından gözler bir sonraki eleme/tur eşleşmesine çevrildi."
+              : "Hazırlık turnuvası puan durumu güncellendi; bu sonucun lig tablosunda karşılığı yok.")
+            : "Lig tablosu bu sonuçla birlikte güncellendi; sıradaki hafta öncesi takımların form ve yorgunluk dengesi yakından izleniyor.") + hbSeriPar
       });
       /* HABER SİSTEMİ 2.0 — seri bitiş makaleleri (uzun gövde + alt satır) */
       hsItems.forEach(function (it) {
@@ -20562,6 +22411,9 @@
       });
       showToast("Maç sonucu işlendi: " + homeName + " " + score[0] + " - " + score[1] + " " + awayName);
       if (window.SEZONONU && window.SEZONONU.onMatchCommitted) window.SEZONONU.onMatchCommitted(m);
+      if (window.ZIRAAT_KUPASI && window.ZIRAAT_KUPASI.onMatchCommitted) window.ZIRAAT_KUPASI.onMatchCommitted(m);
+      if (window.COPPA_ITALIA && window.COPPA_ITALIA.onMatchCommitted) window.COPPA_ITALIA.onMatchCommitted(m);
+      if (window.COUPE_DE_FRANCE && window.COUPE_DE_FRANCE.onMatchCommitted) window.COUPE_DE_FRANCE.onMatchCommitted(m);
       /* MAÇ SONRASI BASIN — hazırlık/kupa maçlarında YOK; ligde yalnız
          derbi ve zirve maçlarında (rakip ilk 4 / iki takım ilk 6 ve fark ≤6). */
       var oppCode = mySide2 === 0 ? m.dep : m.ev;
@@ -20570,7 +22422,7 @@
         if (gf > ga) pressCtx.push("galibiyet");
         else if (gf < ga) pressCtx.push("maglubiyet");
         else pressCtx.push("beraberlik");
-        if (["GAL", "FNB", "BJK", "TRA"].indexOf(oppCode) >= 0) pressCtx.push("derbi");
+        if (["GAL", "FNB", "BJK", "TRA", "INT", "MIL", "JUV", "NAP", "ROM", "LAZ", "PSG", "OM", "ASM", "OL", "LOS"].indexOf(oppCode) >= 0) pressCtx.push("derbi");
         schedulePressConference("genel", "", {
           noPlayer: true,
           context: pressCtx,
@@ -20582,6 +22434,13 @@
       if (myClub && !isCupMatch) {
         myClub.fanHappiness = clampNum((myClub.fanHappiness != null ? myClub.fanHappiness : 60) +
           (gf > ga ? 2 : gf < ga ? -2 : 0), 0, 100);
+      }
+      if (myClub && window.OTORITE && window.OTORITE.shiftAuthority) {
+        var isBigOpp = ["GAL", "FNB", "BJK", "TRA", "INT", "MIL", "JUV", "NAP", "ROM", "LAZ", "PSG", "OM", "ASM", "OL", "LOS"].indexOf(oppCode) >= 0;
+        if (gf > ga) window.OTORITE.shiftAuthority(isBigOpp ? 4 : 3, isBigOpp ? "Büyük maç galibiyeti" : "Maç galibiyeti");
+        else if (gf === ga && isBigOpp) window.OTORITE.shiftAuthority(1, "Büyük maç beraberliği");
+        else if (gf < ga) window.OTORITE.shiftAuthority(-2, "Maç mağlubiyeti");
+        if (window.OTORITE.refreshDashboardPill) window.OTORITE.refreshDashboardPill();
       }
       renderDashNewsPreview();
       renderDashCalendar();
@@ -20630,6 +22489,18 @@
 
   /* TEST/DEBUG KÖPRÜSÜ — salt okuma erişimciler + kontrollü eylem referansları.
      Oyun durumunu değiştirmez; otomasyon testleri IIFE içini böyle görür. */
+  window.__GAME_BRIDGE = {
+    getManager: function () { return manager; },
+    getMyClub: function () { return myClub; },
+    getDayOffset: function () { return typeof dayOffset === "number" ? dayOffset : 0; },
+    ctPersonalityOf: ctPersonalityOf,
+    calculateOVRL: calculateOVRL,
+    isForeignPlayer: isForeignPlayer,
+    localPlayerPhoto: localPlayerPhoto,
+    captainOf: captainOf,
+    refreshManagerProfileUI: function () { if (typeof renderProfileScreen === "function") renderProfileScreen(); if (typeof renderDashProfile === "function") renderDashProfile(); },
+    showToast: showToast
+  };
   window.__sdpTest = {
     teams: function () { return allTeams; },
     myClub: function () { return myClub; },
@@ -20647,6 +22518,17 @@
     switchMyClubTo: switchMyClubTo,
     advanceDays: advanceDays,
     setDayOffset: function (n) { dayOffset = Math.max(0, Math.floor(n || 0)); renderDashCalendar && renderDashCalendar(); },
+    /* MORAL / ZAM / LİSANS test kancaları */
+    applyDailyMorale: applyDailyMorale,
+    moraleInfoOf: moraleInfoOf,
+    processRaiseRequests: processRaiseRequests,
+    openRaiseContract: openRaiseContract,
+    raiseDemandCalc: raiseDemandCalc,
+    raiseStopEvent: function () { return raiseStopEvent(); },
+    pendingRaiseEvent: function () { return pendingRaiseEvent(); },
+    checkTourLicenseWindowMessage: checkTourLicenseWindowMessage,
+    checkTourLicenseLastDayMessage: checkTourLicenseLastDayMessage,
+    tourLicenseSave: tourLicenseSave,
     /* HABER 2.0 test kancaları */
     newsAll: function () { return gameNews; },
     pressNQ: pressQuestionCount,

@@ -1,0 +1,98 @@
+{
+  "id": 284604,
+  "transfermarkt_id": 284604,
+  "name": "Mattia Finotto",
+  "slug": "mattia-finotto",
+  "jersey_number": 32,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "28.12.1992",
+  "birth_date_iso": "1992-12-28",
+  "age": 33,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/284604-mattia-finotto/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/284604-mattia-finotto/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 58,
+      "uzun_pas": 67,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 66,
+      "dripling": 70,
+      "calim": 58,
+      "sut": 71,
+      "bitiricilik": 62,
+      "ortalar": 48,
+      "kafa_vurusu": 70,
+      "top_kapma": 45,
+      "markaj": 46,
+      "duran_top": 59,
+      "korner": 53,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 66,
+      "dayaniklilik": 58,
+      "guc": 69,
+      "mucadele_gucu": 56,
+      "denge": 58,
+      "esneklik": 62,
+      "ceviklik": 61,
+      "ziplama": 64,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 58,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "saha_okuma": 65,
+      "oyun_gorusu": 53,
+      "karar_alma": 65,
+      "kararlilik": 60,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 62,
+      "liderlik": 49,
+      "caliskanlik": 57,
+      "agresiflik": 48,
+      "cesaret": 61,
+      "onsezi": 67,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 55
+    }
+  }
+}

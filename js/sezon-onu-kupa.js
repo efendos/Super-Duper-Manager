@@ -6,6 +6,7 @@
    · 6 takım, 5 maç günü (20/25/30 Haziran, 5/13 Temmuz), tek devreli.
    · Fikstür ekranında üçüncü sekme; turnuva bitince kaybolur.
    · Şampiyon bizsek kupa ödülü + kariyer kupası; RAM'de tutulur.
+   · Serie A kariyerinde İtalyan kupa adları; ödül havuzu %20 daha yüksek.
    ============================================================ */
 (function () {
   "use strict";
@@ -37,6 +38,26 @@
     "Akdeniz Kupası", "Karadeniz Kupası", "Toros Kupası", "Kapadokya Kupası",
     "Fırat Kupası", "Dicle Kupası", "Sakarya Kupası", "Kızılırmak Kupası",
     "Van Gölü Kupası", "Çanakkale Kupası", "Pamukkale Kupası", "Nemrut Kupası"
+  ];
+  /* Serie A kariyerinde hazırlık turnuvaları İtalyan adlarıyla oynanır. */
+  var NAME_POOL_IT = [
+    "Trofeo San Siro", "Trofeo della Madonnina", "Coppa delle Alpi", "Coppa del Mediterraneo",
+    "Trofeo di Roma", "Coppa Toscana", "Trofeo del Nord", "Coppa Adriatica",
+    "Trofeo Vesuvio", "Coppa delle Dolomiti", "Trofeo di Firenze", "Coppa Sardegna",
+    "Trofeo dell'Etna", "Coppa del Tirreno", "Trofeo di Puglia", "Coppa delle Langhe"
+  ];
+  /* Serie B kariyerine özel İtalyan hazırlık kupaları */
+  var NAME_POOL_FR = [
+    "Trophée de Paris", "Coupe de la Côte d'Azur", "Trophée du Rhône", "Coupe de Bretagne",
+    "Trophée des Alpes", "Coupe de Normandie", "Trophée du Nord", "Coupe d'Aquitaine",
+    "Trophée d'Alsace", "Coupe de Provence", "Trophée de la Loire", "Coupe Occitanie",
+    "Trophée de Bourgogne", "Coupe de Champagne", "Trophée de la Seine", "Coupe des Pyrénées"
+  ];
+  var NAME_POOL_SERIE_B = [
+    "Trofeo Serie B", "Coppa Cadetti", "Trofeo Appennino", "Coppa Emilia-Romagna",
+    "Trofeo della Laguna", "Coppa Sicilia", "Trofeo Lombardo", "Coppa del Po",
+    "Trofeo Adriatico", "Coppa Calabria", "Trofeo delle Mura", "Coppa dell'Umbria",
+    "Trofeo Veneto", "Coppa delle Alpi B", "Trofeo Liguria", "Coppa Magna Grecia"
   ];
   var TIMES = ["17:00", "19:00", "20:00", "21:30"];
 
@@ -104,6 +125,11 @@
        kullanıcı talebiyle %66 daha kısildi (0,5 × 0,34 = 0,17) */
     var club = B.myClub();
     if (club && club.league === "TFF 1. Lig") v *= 0.17;
+    /* Serie A: İtalya'ya özel kupa ödülleri Türk kupa havuzundan %20 yüksek.
+       Serie B: Serie B'ye özel hazırlık kupaları Serie A'dan %50 daha az ödül verir. */
+    if (club && club.league === "Serie A") v *= 1.2;
+    else if (club && club.league === "Serie B") v *= 0.6;
+    else if (club && club.league === "Ligue 1") v *= 1.38; /* +20% Fransa hazirlik kupasi geliri */
     return Math.round(v / 100000) * 100000;
   }
 
@@ -118,13 +144,29 @@
     var teams = (B.allTeams() || []).filter(function (t) {
       return t && B.teamCode(t) && (!t.league || !club.league || t.league === club.league);
     });
+    /* 1. Lig kariyerinde ALT SEVİYE kupası bazen 2. Lig kulüplerini de
+       ağırlar; üst/orta kupalar kendi liginden kalır. 2. Lig kulüpleri
+       seçilebilir lig değil, yalnız bu hazırlık turnuvasında AI olarak yer alır. */
+    var lowerTeams = [];
+    if (club.league === "TFF 1. Lig") {
+      lowerTeams = (B.allTeams() || []).filter(function (t) {
+        return t && t.league === "TFF 2. Lig" && B.teamCode(t);
+      }).sort(function (a, b) {
+        return B.startBudgetOf(b) - B.startBudgetOf(a);
+      });
+    }
     var sorted = teams.slice().sort(function (a, b) {
       var d = B.startBudgetOf(b) - B.startBudgetOf(a);
       return d !== 0 ? d : String(a.name || "").localeCompare(String(b.name || ""), "tr");
     });
     var ranks = {};
     sorted.forEach(function (t, i) { ranks[String(t.id)] = i + 1; });
-    var names = shuffle(NAME_POOL).slice(0, 3);
+    var names = shuffle(
+      club.league === "Serie B" ? NAME_POOL_SERIE_B
+      : club.league === "Serie A" ? NAME_POOL_IT
+      : club.league === "Ligue 1" ? NAME_POOL_FR
+      : NAME_POOL
+    ).slice(0, 3);
     var tiers = ["ust", "orta", "alt"];
     CUPS = tiers.map(function (tier, ti) {
       var pool = sorted.filter(function (t) { return t !== club; });
@@ -136,17 +178,33 @@
       var codes = [code];
       var seen = {};
       seen[code] = 1;
-      for (var i = 0; i < pool.length && codes.length < 6; i++) {
+      var withLower = tier === "alt" && lowerTeams.length >= 2 && Math.random() < 0.62;
+      /* Alt kupada 3 kulüp kendi ligimizden, 2 kulüp 2. Lig'den gelir. */
+      var firstSlots = withLower ? 3 : pool.length;
+      for (var i = 0; i < pool.length && codes.length < 1 + firstSlots && codes.length < 6; i++) {
         var c = B.teamCode(pool[i]);
         if (!c || seen[c]) continue;
         seen[c] = 1;
         codes.push(c);
       }
-      for (var j = 0; j < sorted.length && codes.length < 6; j++) {
-        var c2 = B.teamCode(sorted[j]);
+      if (withLower) {
+        var lows = shuffle(lowerTeams).slice(0, 2);
+        lows.forEach(function (lt) {
+          var lc = B.teamCode(lt);
+          if (lc && !seen[lc] && codes.length < 6) { seen[lc] = 1; codes.push(lc); }
+        });
+      }
+      for (var j = 0; j < pool.length && codes.length < 6; j++) {
+        var c2 = B.teamCode(pool[j]);
         if (!c2 || seen[c2]) continue;
         seen[c2] = 1;
         codes.push(c2);
+      }
+      for (var k = 0; k < sorted.length && codes.length < 6; k++) {
+        var c3 = B.teamCode(sorted[k]);
+        if (!c3 || seen[c3]) continue;
+        seen[c3] = 1;
+        codes.push(c3);
       }
       return {
         id: "ps-" + ti + "-" + Math.random().toString(36).slice(2, 8),

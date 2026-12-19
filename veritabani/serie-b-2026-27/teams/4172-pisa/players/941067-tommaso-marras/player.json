@@ -1,0 +1,98 @@
+{
+  "id": 941067,
+  "transfermarkt_id": 941067,
+  "name": "Tommaso Marras",
+  "slug": "tommaso-marras",
+  "jersey_number": 23,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "23.02.2004",
+  "birth_date_iso": "2004-02-23",
+  "age": 22,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 2800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/941067-tommaso-marras/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/941067-tommaso-marras/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 61,
+      "uzun_pas": 65,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "dripling": 72,
+      "calim": 73,
+      "sut": 73,
+      "bitiricilik": 66,
+      "ortalar": 73,
+      "kafa_vurusu": 61,
+      "top_kapma": 55,
+      "markaj": 60,
+      "duran_top": 72,
+      "korner": 59,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 77,
+      "dayaniklilik": 70,
+      "guc": 71,
+      "mucadele_gucu": 73,
+      "denge": 75,
+      "esneklik": 74,
+      "ceviklik": 66,
+      "ziplama": 63,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 69,
+      "oyun_gorusu": 60,
+      "karar_alma": 69,
+      "kararlilik": 76,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 64,
+      "liderlik": 61,
+      "caliskanlik": 67,
+      "agresiflik": 59,
+      "cesaret": 61,
+      "onsezi": 68,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 67
+    }
+  }
+}

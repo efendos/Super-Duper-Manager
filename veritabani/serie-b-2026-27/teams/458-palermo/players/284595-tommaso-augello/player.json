@@ -1,0 +1,98 @@
+{
+  "id": 284595,
+  "transfermarkt_id": 284595,
+  "name": "Tommaso Augello",
+  "slug": "tommaso-augello",
+  "jersey_number": 3,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "30.08.1994",
+  "birth_date_iso": "1994-08-30",
+  "age": 32,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/284595-tommaso-augello/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/284595-tommaso-augello/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 70,
+      "uzun_pas": 59,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 74,
+      "dripling": 72,
+      "calim": 75,
+      "sut": 64,
+      "bitiricilik": 52,
+      "ortalar": 76,
+      "kafa_vurusu": 64,
+      "top_kapma": 82,
+      "markaj": 77,
+      "duran_top": 58,
+      "korner": 69,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 72,
+      "dayaniklilik": 77,
+      "guc": 59,
+      "mucadele_gucu": 78,
+      "denge": 68,
+      "esneklik": 73,
+      "ceviklik": 73,
+      "ziplama": 69,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 73,
+      "oyun_gorusu": 63,
+      "karar_alma": 62,
+      "kararlilik": 70,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 67,
+      "liderlik": 61,
+      "caliskanlik": 65,
+      "agresiflik": 77,
+      "cesaret": 74,
+      "onsezi": 63,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 73
+    }
+  }
+}

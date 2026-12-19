@@ -1,0 +1,188 @@
+{
+  "id": 14958524,
+  "transfermarkt_id": null,
+  "name": "Bilal Brahimi",
+  "slug": "bilal-brahimi",
+  "jersey_number": 17,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "17.03.2000",
+  "birth_date_iso": "2000-03-17",
+  "age": 26,
+  "height_cm": 177,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Pau FC",
+  "joined": null,
+  "joined_from": "Viborg FF",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Viborg FF",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/r088qr1765810393.jpg",
+  "photo_file": "players/14958524-bilal-brahimi/photo.webp",
+  "photo_path": "teams/706166-pau-fc/players/14958524-bilal-brahimi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Bilal_Brahimi",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 61,
+      "ara_pas": 62,
+      "sut": 58,
+      "bitiricilik": 59,
+      "kafa_vurusu": 60,
+      "vole": 60,
+      "dripling": 66,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 63,
+      "calim": 54,
+      "top_kapma": 55,
+      "markaj": 56,
+      "ortalar": 56,
+      "duran_top": 59,
+      "korner": 50,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 60,
+      "patlayici_guc": 63,
+      "dayaniklilik": 66,
+      "guc": 56,
+      "ziplama": 56,
+      "ceviklik": 63,
+      "denge": 64,
+      "reaksiyon": 63,
+      "esneklik": 57,
+      "koordinasyon": 62,
+      "hava_topu_gucu": 56,
+      "toparlanma": 62,
+      "sprint_dayanikliligi": 64,
+      "mucadele_gucu": 53,
+      "hava_mucadelesi": 50,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 59,
+      "oyun_gorusu": 59,
+      "karar_alma": 61,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 65,
+      "agresiflik": 60,
+      "liderlik": 57,
+      "calisma_azmi": 61,
+      "cesaret": 58,
+      "takim_oyunu": 63,
+      "tutarlilik": 57,
+      "saha_okuma": 63,
+      "kararlilik": 61,
+      "bos_alan_bulma": 60,
+      "baski_yonetimi": 59,
+      "caliskanlik": 63,
+      "onsezi": 64
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 77,
+    "uyum": 53,
+    "baski_direnci": 63,
+    "sadakat": 68,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14958524-bilal-brahimi"
+}

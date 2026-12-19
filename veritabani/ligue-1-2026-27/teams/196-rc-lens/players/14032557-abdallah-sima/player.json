@@ -1,0 +1,202 @@
+{
+  "id": 14032557,
+  "transfermarkt_id": null,
+  "name": "Abdallah Sima",
+  "slug": "abdallah-sima",
+  "jersey_number": 19,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "17.01.2001",
+  "birth_date_iso": "2001-01-17",
+  "age": 25,
+  "height_cm": 188,
+  "birthplace": "Senegal",
+  "nationality": "Senegal",
+  "nationalities": [
+    "Senegal"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Racing Club de Lens",
+  "joined": null,
+  "joined_from": "Brighton & Hove Albion",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3030000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p259816.png?padding=0.7",
+  "photo_file": "players/14032557-abdallah-sima/photo.webp",
+  "photo_path": "teams/196-rc-lens/players/14032557-abdallah-sima/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Abdallah_Sima",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 62,
+      "ara_pas": 70,
+      "sut": 79,
+      "bitiricilik": 79,
+      "kafa_vurusu": 77,
+      "vole": 73,
+      "dripling": 74,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 76,
+      "top_kapma": 40,
+      "markaj": 39,
+      "ortalar": 71,
+      "duran_top": 53,
+      "korner": 70,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 91,
+      "hizlanma": 86,
+      "patlayici_guc": 88,
+      "dayaniklilik": 73,
+      "guc": 76,
+      "ziplama": 90,
+      "ceviklik": 77,
+      "denge": 70,
+      "reaksiyon": 74,
+      "esneklik": 74,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 83,
+      "toparlanma": 73,
+      "sprint_dayanikliligi": 73,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 90,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "oyun_gorusu": 70,
+      "karar_alma": 73,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 73,
+      "agresiflik": 64,
+      "liderlik": 58,
+      "calisma_azmi": 73,
+      "cesaret": 62,
+      "takim_oyunu": 70,
+      "tutarlilik": 73,
+      "saha_okuma": 54,
+      "kararlilik": 74,
+      "bos_alan_bulma": 70,
+      "baski_yonetimi": 73,
+      "caliskanlik": 73,
+      "onsezi": 74
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 73,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 72,
+    "baski_direnci": 49,
+    "sadakat": 74,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14032557-abdallah-sima"
+}

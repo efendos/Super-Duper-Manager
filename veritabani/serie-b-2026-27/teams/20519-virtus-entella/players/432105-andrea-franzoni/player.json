@@ -1,0 +1,98 @@
+{
+  "id": 432105,
+  "transfermarkt_id": 432105,
+  "name": "Andrea Franzoni",
+  "slug": "andrea-franzoni",
+  "jersey_number": 24,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "24.03.1997",
+  "birth_date_iso": "1997-03-24",
+  "age": 29,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/432105-andrea-franzoni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/432105-andrea-franzoni/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 74,
+      "uzun_pas": 73,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 71,
+      "dripling": 74,
+      "calim": 55,
+      "sut": 67,
+      "bitiricilik": 74,
+      "ortalar": 65,
+      "kafa_vurusu": 61,
+      "top_kapma": 50,
+      "markaj": 54,
+      "duran_top": 67,
+      "korner": 60,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 62,
+      "dayaniklilik": 76,
+      "guc": 65,
+      "mucadele_gucu": 61,
+      "denge": 71,
+      "esneklik": 72,
+      "ceviklik": 64,
+      "ziplama": 66,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 59,
+      "oyun_gorusu": 72,
+      "karar_alma": 75,
+      "kararlilik": 64,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 75,
+      "liderlik": 59,
+      "caliskanlik": 72,
+      "agresiflik": 60,
+      "cesaret": 73,
+      "onsezi": 67,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 64
+    }
+  }
+}

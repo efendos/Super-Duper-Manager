@@ -1,0 +1,76 @@
+{
+  "id": 385397,
+  "transfermarkt_id": 385397,
+  "name": "Alessandro Signorini",
+  "slug": "alessandro-signorini",
+  "jersey_number": 16,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "16.08.1999",
+  "birth_date_iso": "1999-08-16",
+  "age": 27,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 50000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/385397-alessandro-signorini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/385397-alessandro-signorini/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 74,
+      "top_tutma": 68,
+      "refleks_kurtaris": 81,
+      "cizgi_kurtarisi": 76,
+      "ortalar_hakimiyeti": 76,
+      "pas": 63,
+      "top_kontrolu": 50,
+      "uzun_pas": 71
+    },
+    "fiziksel": {
+      "hiz": 55,
+      "dayaniklilik": 70,
+      "guc": 77,
+      "mucadele_gucu": 73,
+      "esneklik": 70,
+      "ceviklik": 79,
+      "ziplama": 75,
+      "hava_topu_gucu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "konsantrasyon": 68,
+      "karar_alma": 65,
+      "sogukkanlilik": 76,
+      "liderlik": 60,
+      "cesaret": 63
+    }
+  }
+}

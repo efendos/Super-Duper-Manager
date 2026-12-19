@@ -1,0 +1,98 @@
+{
+  "id": 487829,
+  "transfermarkt_id": 487829,
+  "name": "Christian Dalle Mura",
+  "slug": "christian-dalle-mura",
+  "jersey_number": 15,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "02.02.2002",
+  "birth_date_iso": "2002-02-02",
+  "age": 24,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/487829-christian-dalle-mura/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/487829-christian-dalle-mura/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 62,
+      "uzun_pas": 63,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 64,
+      "dripling": 60,
+      "calim": 53,
+      "sut": 57,
+      "bitiricilik": 51,
+      "ortalar": 56,
+      "kafa_vurusu": 74,
+      "top_kapma": 75,
+      "markaj": 75,
+      "duran_top": 64,
+      "korner": 63,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 56,
+      "dayaniklilik": 59,
+      "guc": 64,
+      "mucadele_gucu": 63,
+      "denge": 64,
+      "esneklik": 61,
+      "ceviklik": 55,
+      "ziplama": 69,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 60
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 60,
+      "oyun_gorusu": 56,
+      "karar_alma": 69,
+      "kararlilik": 63,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 69,
+      "liderlik": 61,
+      "caliskanlik": 72,
+      "agresiflik": 72,
+      "cesaret": 63,
+      "onsezi": 62,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 71
+    }
+  }
+}

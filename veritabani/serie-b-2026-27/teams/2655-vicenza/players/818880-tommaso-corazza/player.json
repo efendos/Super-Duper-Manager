@@ -1,0 +1,100 @@
+{
+  "id": 818880,
+  "transfermarkt_id": 818880,
+  "name": "Tommaso Corazza",
+  "slug": "tommaso-corazza",
+  "jersey_number": 21,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "29.06.2004",
+  "birth_date_iso": "2004-06-29",
+  "age": 22,
+  "height_cm": 174,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Bologna FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/818880-tommaso-corazza/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/818880-tommaso-corazza/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 75,
+      "uzun_pas": 70,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 65,
+      "dripling": 63,
+      "calim": 66,
+      "sut": 58,
+      "bitiricilik": 62,
+      "ortalar": 65,
+      "kafa_vurusu": 67,
+      "top_kapma": 62,
+      "markaj": 57,
+      "duran_top": 63,
+      "korner": 60,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 78,
+      "dayaniklilik": 72,
+      "guc": 60,
+      "mucadele_gucu": 70,
+      "denge": 73,
+      "esneklik": 67,
+      "ceviklik": 73,
+      "ziplama": 74,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 80,
+      "oyun_gorusu": 73,
+      "karar_alma": 71,
+      "kararlilik": 65,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 73,
+      "liderlik": 63,
+      "caliskanlik": 66,
+      "agresiflik": 58,
+      "cesaret": 60,
+      "onsezi": 75,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 64
+    }
+  }
+}

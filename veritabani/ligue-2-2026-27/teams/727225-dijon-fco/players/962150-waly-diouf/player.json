@@ -1,0 +1,170 @@
+{
+  "id": 962150,
+  "transfermarkt_id": null,
+  "name": "Waly Diouf",
+  "slug": "waly-diouf",
+  "jersey_number": 6,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "05.05.1997",
+  "birth_date_iso": "1997-05-05",
+  "age": 29,
+  "height_cm": null,
+  "birthplace": "Senegal",
+  "nationality": "Senegal",
+  "nationalities": [
+    "Senegal"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Dijon FCO",
+  "joined": null,
+  "joined_from": "Nîmes Olympique",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 510000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 61,
+      "uzun_pas": 55,
+      "ara_pas": 48,
+      "sut": 38,
+      "bitiricilik": 31,
+      "kafa_vurusu": 66,
+      "vole": 30,
+      "dripling": 41,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "calim": 42,
+      "top_kapma": 69,
+      "markaj": 63,
+      "ortalar": 36,
+      "duran_top": 33,
+      "korner": 32,
+      "penalti": 41
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 62,
+      "patlayici_guc": 62,
+      "dayaniklilik": 66,
+      "guc": 73,
+      "ziplama": 73,
+      "ceviklik": 42,
+      "denge": 46,
+      "reaksiyon": 60,
+      "esneklik": 44,
+      "koordinasyon": 43,
+      "hava_topu_gucu": 73,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 46
+    },
+    "mental": {
+      "pozisyon_alma": 26,
+      "oyun_gorusu": 36,
+      "karar_alma": 46,
+      "konsantrasyon": 46,
+      "sogukkanlilik": 46,
+      "agresiflik": 65,
+      "liderlik": 62,
+      "calisma_azmi": 66,
+      "cesaret": 64,
+      "takim_oyunu": 48,
+      "tutarlilik": 46,
+      "saha_okuma": 50,
+      "kararlilik": 60,
+      "bos_alan_bulma": 45,
+      "baski_yonetimi": 46,
+      "caliskanlik": 66,
+      "onsezi": 43
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 64 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 55,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 72,
+    "baski_direnci": 48,
+    "sadakat": 57,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "962150-waly-diouf"
+}

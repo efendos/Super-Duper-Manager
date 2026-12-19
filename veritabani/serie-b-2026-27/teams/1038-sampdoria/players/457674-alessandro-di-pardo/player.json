@@ -1,0 +1,98 @@
+{
+  "id": 457674,
+  "transfermarkt_id": 457674,
+  "name": "Alessandro Di Pardo",
+  "slug": "alessandro-di-pardo",
+  "jersey_number": 29,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "18.07.1999",
+  "birth_date_iso": "1999-07-18",
+  "age": 27,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/457674-alessandro-di-pardo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/457674-alessandro-di-pardo/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 74,
+      "uzun_pas": 68,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 73,
+      "dripling": 73,
+      "calim": 75,
+      "sut": 57,
+      "bitiricilik": 60,
+      "ortalar": 71,
+      "kafa_vurusu": 63,
+      "top_kapma": 73,
+      "markaj": 83,
+      "duran_top": 70,
+      "korner": 61,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 71,
+      "dayaniklilik": 78,
+      "guc": 74,
+      "mucadele_gucu": 69,
+      "denge": 74,
+      "esneklik": 66,
+      "ceviklik": 70,
+      "ziplama": 73,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 76,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 72,
+      "oyun_gorusu": 69,
+      "karar_alma": 69,
+      "kararlilik": 73,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 75,
+      "liderlik": 62,
+      "caliskanlik": 80,
+      "agresiflik": 79,
+      "cesaret": 64,
+      "onsezi": 77,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 73
+    }
+  }
+}

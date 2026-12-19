@@ -1,0 +1,98 @@
+{
+  "id": 418884,
+  "transfermarkt_id": 418884,
+  "name": "Andrea Cagnano",
+  "slug": "andrea-cagnano",
+  "jersey_number": 32,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "17.06.1998",
+  "birth_date_iso": "1998-06-17",
+  "age": 28,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/418884-andrea-cagnano/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/418884-andrea-cagnano/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 57,
+      "uzun_pas": 63,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 70,
+      "dripling": 67,
+      "calim": 71,
+      "sut": 56,
+      "bitiricilik": 55,
+      "ortalar": 71,
+      "kafa_vurusu": 62,
+      "top_kapma": 75,
+      "markaj": 74,
+      "duran_top": 65,
+      "korner": 61,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 77,
+      "dayaniklilik": 71,
+      "guc": 67,
+      "mucadele_gucu": 66,
+      "denge": 71,
+      "esneklik": 69,
+      "ceviklik": 67,
+      "ziplama": 67,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 65,
+      "oyun_gorusu": 69,
+      "karar_alma": 67,
+      "kararlilik": 62,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 67,
+      "liderlik": 65,
+      "caliskanlik": 71,
+      "agresiflik": 66,
+      "cesaret": 70,
+      "onsezi": 64,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 68
+    }
+  }
+}

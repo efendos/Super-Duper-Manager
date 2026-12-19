@@ -1,0 +1,98 @@
+{
+  "id": 163582,
+  "transfermarkt_id": 163582,
+  "name": "Salvatore Molina",
+  "slug": "salvatore-molina",
+  "jersey_number": 79,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "01.01.1992",
+  "birth_date_iso": "1992-01-01",
+  "age": 34,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/163582-salvatore-molina/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/163582-salvatore-molina/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 72,
+      "uzun_pas": 69,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 61,
+      "dripling": 64,
+      "calim": 61,
+      "sut": 47,
+      "bitiricilik": 53,
+      "ortalar": 49,
+      "kafa_vurusu": 60,
+      "top_kapma": 53,
+      "markaj": 52,
+      "duran_top": 58,
+      "korner": 65,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 71,
+      "dayaniklilik": 59,
+      "guc": 61,
+      "mucadele_gucu": 68,
+      "denge": 58,
+      "esneklik": 57,
+      "ceviklik": 65,
+      "ziplama": 58,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 67,
+      "oyun_gorusu": 73,
+      "karar_alma": 58,
+      "kararlilik": 62,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 57,
+      "liderlik": 53,
+      "caliskanlik": 72,
+      "agresiflik": 56,
+      "cesaret": 56,
+      "onsezi": 63,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 57
+    }
+  }
+}

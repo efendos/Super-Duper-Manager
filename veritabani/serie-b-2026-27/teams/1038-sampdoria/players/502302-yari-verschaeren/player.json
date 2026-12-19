@@ -1,0 +1,98 @@
+{
+  "id": 502302,
+  "transfermarkt_id": 502302,
+  "name": "Yari Verschaeren",
+  "slug": "yari-verschaeren",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "12.07.2001",
+  "birth_date_iso": "2001-07-12",
+  "age": 25,
+  "height_cm": 170,
+  "nationality": "Belçika",
+  "nationalities": [
+    "Belçika"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/502302-yari-verschaeren/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/502302-yari-verschaeren/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 79,
+      "ara_pas": 75,
+      "uzun_pas": 79,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 76,
+      "dripling": 82,
+      "calim": 69,
+      "sut": 86,
+      "bitiricilik": 71,
+      "ortalar": 60,
+      "kafa_vurusu": 72,
+      "top_kapma": 61,
+      "markaj": 54,
+      "duran_top": 68,
+      "korner": 76,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 81,
+      "dayaniklilik": 71,
+      "guc": 69,
+      "mucadele_gucu": 75,
+      "denge": 77,
+      "esneklik": 72,
+      "ceviklik": 78,
+      "ziplama": 70,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 79,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 70,
+      "oyun_gorusu": 75,
+      "karar_alma": 68,
+      "kararlilik": 77,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 76,
+      "liderlik": 67,
+      "caliskanlik": 80,
+      "agresiflik": 70,
+      "cesaret": 64,
+      "onsezi": 71,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 77
+    }
+  }
+}

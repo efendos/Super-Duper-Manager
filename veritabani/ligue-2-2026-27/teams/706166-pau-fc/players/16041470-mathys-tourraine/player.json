@@ -1,0 +1,191 @@
+{
+  "id": 16041470,
+  "transfermarkt_id": null,
+  "name": "Mathys Tourraine",
+  "slug": "mathys-tourraine",
+  "jersey_number": 39,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "14.01.2001",
+  "birth_date_iso": "2001-01-14",
+  "age": 25,
+  "height_cm": 172,
+  "birthplace": "Marokko",
+  "nationality": "Marokko",
+  "nationalities": [
+    "Marokko"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Pau FC",
+  "joined": null,
+  "joined_from": "Paris FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 910000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p274845.png?padding=0.7",
+  "photo_file": "players/16041470-mathys-tourraine/photo.webp",
+  "photo_path": "teams/706166-pau-fc/players/16041470-mathys-tourraine/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mathys_Tourraine",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 69,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 63,
+      "uzun_pas": 62,
+      "ara_pas": 61,
+      "sut": 45,
+      "bitiricilik": 37,
+      "kafa_vurusu": 56,
+      "vole": 45,
+      "dripling": 68,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "calim": 68,
+      "top_kapma": 64,
+      "markaj": 64,
+      "ortalar": 66,
+      "duran_top": 36,
+      "korner": 60,
+      "penalti": 42
+    },
+    "fiziksel": {
+      "hiz": 83,
+      "hizlanma": 76,
+      "patlayici_guc": 80,
+      "dayaniklilik": 72,
+      "guc": 64,
+      "ziplama": 69,
+      "ceviklik": 69,
+      "denge": 83,
+      "reaksiyon": 62,
+      "esneklik": 76,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 66,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 72,
+      "mucadele_gucu": 62,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 83
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 59,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 61,
+      "liderlik": 59,
+      "calisma_azmi": 72,
+      "cesaret": 59,
+      "takim_oyunu": 61,
+      "tutarlilik": 65,
+      "saha_okuma": 62,
+      "kararlilik": 62,
+      "bos_alan_bulma": 48,
+      "baski_yonetimi": 65,
+      "caliskanlik": 72,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 67 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 72,
+    "baski_direnci": 46,
+    "sadakat": 53,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16041470-mathys-tourraine"
+}

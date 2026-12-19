@@ -1,0 +1,177 @@
+{
+  "id": 933446,
+  "transfermarkt_id": null,
+  "name": "Louis Mezerette",
+  "slug": "louis-mezerette",
+  "jersey_number": 37,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "30.08.2006",
+  "birth_date_iso": "2006-08-30",
+  "age": 20,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AJ Auxerre",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 63,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 55,
+      "uzun_degaj": 63,
+      "oyun_kurma": 63,
+      "top_tutma": 60,
+      "kurtaris": 63,
+      "yumruklama": 60,
+      "refleks_kurtaris": 66,
+      "cizgi_kurtarisi": 61,
+      "top_kontrolu": 55,
+      "ilk_dokunus": 55,
+      "top_kapma": 61,
+      "markaj": 59,
+      "ortalar_hakimiyeti": 61,
+      "duran_top_kurtarma": 63,
+      "degaj_isabeti": 63,
+      "penalti_kurtarma": 63
+    },
+    "fiziksel": {
+      "hiz": 39,
+      "hizlanma": 40,
+      "patlayici_guc": 64,
+      "dayaniklilik": 67,
+      "guc": 62,
+      "ziplama": 66,
+      "ceviklik": 63,
+      "denge": 63,
+      "reaksiyon": 69,
+      "esneklik": 66,
+      "koordinasyon": 64,
+      "hava_topu_gucu": 64,
+      "toparlanma": 60,
+      "sprint_dayanikliligi": 65,
+      "mucadele_gucu": 62,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 55,
+      "karar_alma": 58,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 58,
+      "agresiflik": 49,
+      "liderlik": 54,
+      "calisma_azmi": 54,
+      "cesaret": 56,
+      "defans_orgutleme": 61,
+      "tutarlilik": 58,
+      "saha_okuma": 59,
+      "kararlilik": 59,
+      "cikis_zamanlamasi": 61,
+      "baski_yonetimi": 54,
+      "caliskanlik": 55,
+      "onsezi": 58
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 60 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 63,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 60,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 60,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 69,
+    "baski_direnci": 62,
+    "sadakat": 68,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "933446-louis-mezerette"
+}

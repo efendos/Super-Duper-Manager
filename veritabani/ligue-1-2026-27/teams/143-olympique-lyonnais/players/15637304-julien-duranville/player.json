@@ -1,0 +1,214 @@
+{
+  "id": 15637304,
+  "transfermarkt_id": null,
+  "name": "Julien Duranville",
+  "slug": "julien-duranville",
+  "jersey_number": 24,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "05.05.2006",
+  "birth_date_iso": "2006-05-05",
+  "age": 20,
+  "height_cm": 173,
+  "birthplace": "Belçika",
+  "nationality": "Belçika",
+  "nationalities": [
+    "Belçika"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique Lyonnais",
+  "joined": null,
+  "joined_from": "Borussia Dortmund",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 2400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p262105.png?padding=0.7",
+  "photo_file": "players/15637304-julien-duranville/photo.webp",
+  "photo_path": "teams/143-olympique-lyonnais/players/15637304-julien-duranville/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Julien_Duranville",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 61,
+      "ara_pas": 65,
+      "sut": 64,
+      "bitiricilik": 63,
+      "kafa_vurusu": 35,
+      "vole": 53,
+      "dripling": 89,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 91,
+      "top_kapma": 30,
+      "markaj": 25,
+      "ortalar": 66,
+      "duran_top": 57,
+      "korner": 66,
+      "penalti": 50
+    },
+    "fiziksel": {
+      "hiz": 88,
+      "hizlanma": 92,
+      "patlayici_guc": 90,
+      "dayaniklilik": 60,
+      "guc": 49,
+      "ziplama": 58,
+      "ceviklik": 93,
+      "denge": 92,
+      "reaksiyon": 71,
+      "esneklik": 92,
+      "koordinasyon": 91,
+      "hava_topu_gucu": 54,
+      "toparlanma": 60,
+      "sprint_dayanikliligi": 60,
+      "mucadele_gucu": 47,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 92
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "oyun_gorusu": 61,
+      "karar_alma": 65,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 65,
+      "agresiflik": 45,
+      "liderlik": 54,
+      "calisma_azmi": 60,
+      "cesaret": 56,
+      "takim_oyunu": 65,
+      "tutarlilik": 65,
+      "saha_okuma": 42,
+      "kararlilik": 71,
+      "bos_alan_bulma": 65,
+      "baski_yonetimi": 65,
+      "caliskanlik": 60,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 72 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Adam Geçen",
+        "ea_playstyle": "Trickster",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Adım",
+        "ea_playstyle": "Quick Step",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 5
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 80,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 80,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 73,
+    "uyum": 72,
+    "baski_direnci": 61,
+    "sadakat": 69,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15637304-julien-duranville"
+}

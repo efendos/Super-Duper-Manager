@@ -1,0 +1,191 @@
+{
+  "id": 346823,
+  "transfermarkt_id": null,
+  "name": "Ousmane Camara",
+  "slug": "ousmane-camara",
+  "jersey_number": 4,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "06.03.2003",
+  "birth_date_iso": "2003-03-06",
+  "age": 23,
+  "height_cm": null,
+  "birthplace": "Mali",
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "Paris FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 4540000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p258439.png?padding=0.7",
+  "photo_file": "players/346823-ousmane-camara/photo.webp",
+  "photo_path": "teams/423-angers-sco/players/346823-ousmane-camara/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ousmane_Camara",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 67,
+      "ara_pas": 67,
+      "sut": 57,
+      "bitiricilik": 49,
+      "kafa_vurusu": 75,
+      "vole": 43,
+      "dripling": 57,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 47,
+      "top_kapma": 79,
+      "markaj": 72,
+      "ortalar": 43,
+      "duran_top": 46,
+      "korner": 47,
+      "penalti": 44
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "hizlanma": 38,
+      "patlayici_guc": 47,
+      "dayaniklilik": 69,
+      "guc": 90,
+      "ziplama": 77,
+      "ceviklik": 38,
+      "denge": 35,
+      "reaksiyon": 71,
+      "esneklik": 37,
+      "koordinasyon": 43,
+      "hava_topu_gucu": 83,
+      "toparlanma": 69,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 83,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 35
+    },
+    "mental": {
+      "pozisyon_alma": 43,
+      "oyun_gorusu": 60,
+      "karar_alma": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "agresiflik": 75,
+      "liderlik": 51,
+      "calisma_azmi": 69,
+      "cesaret": 60,
+      "takim_oyunu": 67,
+      "tutarlilik": 66,
+      "saha_okuma": 66,
+      "kararlilik": 71,
+      "bos_alan_bulma": 52,
+      "baski_yonetimi": 66,
+      "caliskanlik": 69,
+      "onsezi": 57
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 65,
+    "uyum": 72,
+    "baski_direnci": 69,
+    "sadakat": 66,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "346823-ousmane-camara"
+}

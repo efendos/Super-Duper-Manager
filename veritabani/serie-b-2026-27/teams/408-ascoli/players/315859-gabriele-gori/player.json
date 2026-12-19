@@ -1,0 +1,98 @@
+{
+  "id": 315859,
+  "transfermarkt_id": 315859,
+  "name": "Gabriele Gori",
+  "slug": "gabriele-gori",
+  "jersey_number": 35,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "13.02.1999",
+  "birth_date_iso": "1999-02-13",
+  "age": 27,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/315859-gabriele-gori/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/315859-gabriele-gori/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 63,
+      "uzun_pas": 59,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 73,
+      "dripling": 75,
+      "calim": 62,
+      "sut": 70,
+      "bitiricilik": 72,
+      "ortalar": 57,
+      "kafa_vurusu": 68,
+      "top_kapma": 54,
+      "markaj": 45,
+      "duran_top": 71,
+      "korner": 66,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 62,
+      "dayaniklilik": 71,
+      "guc": 68,
+      "mucadele_gucu": 59,
+      "denge": 63,
+      "esneklik": 61,
+      "ceviklik": 66,
+      "ziplama": 67,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 66,
+      "oyun_gorusu": 68,
+      "karar_alma": 74,
+      "kararlilik": 63,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 62,
+      "liderlik": 54,
+      "caliskanlik": 71,
+      "agresiflik": 66,
+      "cesaret": 71,
+      "onsezi": 70,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 71
+    }
+  }
+}

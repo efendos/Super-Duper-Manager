@@ -1,0 +1,98 @@
+{
+  "id": 976145,
+  "transfermarkt_id": 976145,
+  "name": "Antonio Imputato",
+  "slug": "antonio-imputato",
+  "jersey_number": 26,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "02.09.2004",
+  "birth_date_iso": "2004-09-02",
+  "age": 22,
+  "height_cm": 177,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/976145-antonio-imputato/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/976145-antonio-imputato/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 69,
+      "uzun_pas": 59,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 65,
+      "dripling": 60,
+      "calim": 52,
+      "sut": 51,
+      "bitiricilik": 50,
+      "ortalar": 55,
+      "kafa_vurusu": 61,
+      "top_kapma": 52,
+      "markaj": 44,
+      "duran_top": 61,
+      "korner": 64,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 71,
+      "dayaniklilik": 74,
+      "guc": 69,
+      "mucadele_gucu": 62,
+      "denge": 63,
+      "esneklik": 67,
+      "ceviklik": 64,
+      "ziplama": 68,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 73,
+      "oyun_gorusu": 69,
+      "karar_alma": 65,
+      "kararlilik": 71,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 66,
+      "liderlik": 54,
+      "caliskanlik": 73,
+      "agresiflik": 62,
+      "cesaret": 66,
+      "onsezi": 67,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 67
+    }
+  }
+}

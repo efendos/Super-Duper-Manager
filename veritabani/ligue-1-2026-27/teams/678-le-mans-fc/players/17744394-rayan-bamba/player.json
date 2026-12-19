@@ -1,0 +1,191 @@
+{
+  "id": 17744394,
+  "transfermarkt_id": null,
+  "name": "Rayan Bamba",
+  "slug": "rayan-bamba",
+  "jersey_number": 26,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "14.04.2004",
+  "birth_date_iso": "2004-04-14",
+  "age": 22,
+  "height_cm": 185,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Mans FC",
+  "joined": null,
+  "joined_from": "Stade Rennais FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Stade Rennais FC",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p71778.png?padding=0.7",
+  "photo_file": "players/17744394-rayan-bamba/photo.webp",
+  "photo_path": "teams/678-le-mans-fc/players/17744394-rayan-bamba/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Rayan_Bamba",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 60,
+      "ara_pas": 56,
+      "sut": 64,
+      "bitiricilik": 68,
+      "kafa_vurusu": 53,
+      "vole": 56,
+      "dripling": 71,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 63,
+      "calim": 71,
+      "top_kapma": 65,
+      "markaj": 67,
+      "ortalar": 65,
+      "duran_top": 40,
+      "korner": 58,
+      "penalti": 46
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 80,
+      "patlayici_guc": 80,
+      "dayaniklilik": 71,
+      "guc": 76,
+      "ziplama": 76,
+      "ceviklik": 71,
+      "denge": 64,
+      "reaksiyon": 61,
+      "esneklik": 68,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 76,
+      "toparlanma": 71,
+      "sprint_dayanikliligi": 71,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 64
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "oyun_gorusu": 47,
+      "karar_alma": 59,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 59,
+      "agresiflik": 59,
+      "liderlik": 55,
+      "calisma_azmi": 71,
+      "cesaret": 65,
+      "takim_oyunu": 56,
+      "tutarlilik": 59,
+      "saha_okuma": 57,
+      "kararlilik": 61,
+      "bos_alan_bulma": 45,
+      "baski_yonetimi": 59,
+      "caliskanlik": 71,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 57,
+    "baski_direnci": 62,
+    "sadakat": 59,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17744394-rayan-bamba"
+}

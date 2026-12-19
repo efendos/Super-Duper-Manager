@@ -1,0 +1,100 @@
+{
+  "id": 996453,
+  "transfermarkt_id": 996453,
+  "name": "Maat Daniel Caprini",
+  "slug": "maat-daniel-caprini",
+  "jersey_number": 11,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "11.02.2006",
+  "birth_date_iso": "2006-02-11",
+  "age": 20,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1800000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "ACF Fiorentina",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/996453-maat-daniel-caprini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/996453-maat-daniel-caprini/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 73,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 59,
+      "uzun_pas": 60,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 72,
+      "dripling": 77,
+      "calim": 70,
+      "sut": 76,
+      "bitiricilik": 64,
+      "ortalar": 73,
+      "kafa_vurusu": 67,
+      "top_kapma": 54,
+      "markaj": 59,
+      "duran_top": 62,
+      "korner": 60,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 80,
+      "dayaniklilik": 77,
+      "guc": 69,
+      "mucadele_gucu": 62,
+      "denge": 75,
+      "esneklik": 64,
+      "ceviklik": 72,
+      "ziplama": 64,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 68,
+      "oyun_gorusu": 69,
+      "karar_alma": 67,
+      "kararlilik": 71,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 66,
+      "liderlik": 56,
+      "caliskanlik": 73,
+      "agresiflik": 66,
+      "cesaret": 72,
+      "onsezi": 66,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 66
+    }
+  }
+}

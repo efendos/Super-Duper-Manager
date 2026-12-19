@@ -1,0 +1,169 @@
+{
+  "id": 15815235,
+  "transfermarkt_id": null,
+  "name": "Cheick Konaté",
+  "slug": "cheick-konate",
+  "jersey_number": 45,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "10.08.2005",
+  "birth_date_iso": "2005-08-10",
+  "age": 21,
+  "height_cm": 173,
+  "birthplace": "Fildişi Sahili",
+  "nationality": "Fildişi Sahili",
+  "nationalities": [
+    "Fildişi Sahili"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Red Star FC",
+  "joined": null,
+  "joined_from": "JMG Academy",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p81823.png?padding=0.7",
+  "photo_file": "players/15815235-cheick-konate/photo.webp",
+  "photo_path": "teams/764449-red-star-fc/players/15815235-cheick-konate/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Cheick_Konaté",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 61,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 63,
+      "ara_pas": 62,
+      "sut": 45,
+      "bitiricilik": 36,
+      "kafa_vurusu": 47,
+      "vole": 41,
+      "dripling": 62,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 69,
+      "top_kapma": 61,
+      "markaj": 49,
+      "ortalar": 48,
+      "duran_top": 41,
+      "korner": 47,
+      "penalti": 43
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 78,
+      "patlayici_guc": 74,
+      "dayaniklilik": 66,
+      "guc": 49,
+      "ziplama": 51,
+      "ceviklik": 75,
+      "denge": 73,
+      "reaksiyon": 55,
+      "esneklik": 74,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 50,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 55,
+      "hava_mucadelesi": 51,
+      "vucut_kontrolu": 73
+    },
+    "mental": {
+      "pozisyon_alma": 54,
+      "oyun_gorusu": 58,
+      "karar_alma": 51,
+      "konsantrasyon": 51,
+      "sogukkanlilik": 51,
+      "agresiflik": 62,
+      "liderlik": 53,
+      "calisma_azmi": 66,
+      "cesaret": 62,
+      "takim_oyunu": 62,
+      "tutarlilik": 51,
+      "saha_okuma": 53,
+      "kararlilik": 55,
+      "bos_alan_bulma": 37,
+      "baski_yonetimi": 51,
+      "caliskanlik": 66,
+      "onsezi": 55
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 58 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 1,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 50,
+    "uyum": 72,
+    "baski_direnci": 59,
+    "sadakat": 78,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15815235-cheick-konate"
+}

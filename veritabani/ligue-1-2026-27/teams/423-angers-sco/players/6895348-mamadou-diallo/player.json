@@ -1,0 +1,167 @@
+{
+  "id": 6895348,
+  "transfermarkt_id": null,
+  "name": "Mamadou Diallo",
+  "slug": "mamadou-diallo",
+  "jersey_number": 35,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "05.04.2010",
+  "birth_date_iso": "2010-04-05",
+  "age": 16,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1000000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Mamadou_Diallo",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 56,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 46,
+      "uzun_pas": 34,
+      "ara_pas": 44,
+      "sut": 57,
+      "bitiricilik": 58,
+      "kafa_vurusu": 58,
+      "vole": 57,
+      "dripling": 45,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 56,
+      "calim": 45,
+      "top_kapma": 36,
+      "markaj": 34,
+      "ortalar": 41,
+      "duran_top": 49,
+      "korner": 36,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 64,
+      "patlayici_guc": 64,
+      "dayaniklilik": 54,
+      "guc": 58,
+      "ziplama": 55,
+      "ceviklik": 56,
+      "denge": 59,
+      "reaksiyon": 61,
+      "esneklik": 54,
+      "koordinasyon": 60,
+      "hava_topu_gucu": 61,
+      "toparlanma": 57,
+      "sprint_dayanikliligi": 57,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 62
+    },
+    "mental": {
+      "pozisyon_alma": 39,
+      "oyun_gorusu": 41,
+      "karar_alma": 49,
+      "konsantrasyon": 50,
+      "sogukkanlilik": 49,
+      "agresiflik": 57,
+      "liderlik": 51,
+      "calisma_azmi": 44,
+      "cesaret": 67,
+      "takim_oyunu": 41,
+      "tutarlilik": 45,
+      "saha_okuma": 42,
+      "kararlilik": 46,
+      "bos_alan_bulma": 48,
+      "baski_yonetimi": 50,
+      "caliskanlik": 46,
+      "onsezi": 43
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 14,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 63,
+    "uyum": 72,
+    "baski_direnci": 65,
+    "sadakat": 41,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "6895348-mamadou-diallo"
+}

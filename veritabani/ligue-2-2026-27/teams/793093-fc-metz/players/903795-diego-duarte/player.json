@@ -1,0 +1,190 @@
+{
+  "id": 903795,
+  "transfermarkt_id": null,
+  "name": "Diego Duarte",
+  "slug": "diego-duarte",
+  "jersey_number": 23,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": null,
+  "birthplace": "Luxembourg",
+  "nationality": "Luxembourg",
+  "nationalities": [
+    "Luxembourg"
+  ],
+  "foot": null,
+  "current_club": "FC Metz",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 65,
+      "ara_pas": 64,
+      "sut": 56,
+      "bitiricilik": 55,
+      "kafa_vurusu": 62,
+      "vole": 58,
+      "dripling": 63,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 68,
+      "calim": 50,
+      "top_kapma": 64,
+      "markaj": 67,
+      "ortalar": 60,
+      "duran_top": 62,
+      "korner": 53,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 63,
+      "patlayici_guc": 66,
+      "dayaniklilik": 66,
+      "guc": 61,
+      "ziplama": 59,
+      "ceviklik": 64,
+      "denge": 67,
+      "reaksiyon": 65,
+      "esneklik": 59,
+      "koordinasyon": 64,
+      "hava_topu_gucu": 59,
+      "toparlanma": 65,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 62,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "oyun_gorusu": 64,
+      "karar_alma": 65,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 63,
+      "agresiflik": 55,
+      "liderlik": 57,
+      "calisma_azmi": 62,
+      "cesaret": 60,
+      "takim_oyunu": 64,
+      "tutarlilik": 62,
+      "saha_okuma": 66,
+      "kararlilik": 64,
+      "bos_alan_bulma": 59,
+      "baski_yonetimi": 63,
+      "caliskanlik": 65,
+      "onsezi": 67
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 72,
+    "baski_direnci": 46,
+    "sadakat": 72,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "903795-diego-duarte"
+}

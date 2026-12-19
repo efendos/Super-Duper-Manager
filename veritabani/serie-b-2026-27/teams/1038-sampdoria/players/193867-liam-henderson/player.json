@@ -1,0 +1,98 @@
+{
+  "id": 193867,
+  "transfermarkt_id": 193867,
+  "name": "Liam Henderson",
+  "slug": "liam-henderson",
+  "jersey_number": 6,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "25.04.1996",
+  "birth_date_iso": "1996-04-25",
+  "age": 30,
+  "height_cm": 183,
+  "nationality": "İskoçya",
+  "nationalities": [
+    "İskoçya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/193867-liam-henderson/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/193867-liam-henderson/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 75,
+      "uzun_pas": 74,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 75,
+      "dripling": 63,
+      "calim": 57,
+      "sut": 61,
+      "bitiricilik": 57,
+      "ortalar": 52,
+      "kafa_vurusu": 66,
+      "top_kapma": 56,
+      "markaj": 49,
+      "duran_top": 61,
+      "korner": 58,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 73,
+      "dayaniklilik": 77,
+      "guc": 62,
+      "mucadele_gucu": 69,
+      "denge": 70,
+      "esneklik": 63,
+      "ceviklik": 68,
+      "ziplama": 61,
+      "hava_mucadelesi": 57,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 71,
+      "oyun_gorusu": 73,
+      "karar_alma": 73,
+      "kararlilik": 67,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 65,
+      "liderlik": 65,
+      "caliskanlik": 72,
+      "agresiflik": 66,
+      "cesaret": 63,
+      "onsezi": 65,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 70
+    }
+  }
+}

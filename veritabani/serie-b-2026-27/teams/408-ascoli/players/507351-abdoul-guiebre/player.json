@@ -1,0 +1,98 @@
+{
+  "id": 507351,
+  "transfermarkt_id": 507351,
+  "name": "Abdoul Guiebre",
+  "slug": "abdoul-guiebre",
+  "jersey_number": 19,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "17.07.1997",
+  "birth_date_iso": "1997-07-17",
+  "age": 29,
+  "height_cm": 178,
+  "nationality": "Burkina Faso",
+  "nationalities": [
+    "Burkina Faso"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/507351-abdoul-guiebre/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/507351-abdoul-guiebre/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 57,
+      "uzun_pas": 57,
+      "top_kontrolu": 57,
+      "ilk_dokunus": 61,
+      "dripling": 71,
+      "calim": 75,
+      "sut": 56,
+      "bitiricilik": 57,
+      "ortalar": 77,
+      "kafa_vurusu": 58,
+      "top_kapma": 72,
+      "markaj": 80,
+      "duran_top": 59,
+      "korner": 57,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 65,
+      "dayaniklilik": 75,
+      "guc": 69,
+      "mucadele_gucu": 73,
+      "denge": 73,
+      "esneklik": 63,
+      "ceviklik": 65,
+      "ziplama": 65,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 70,
+      "oyun_gorusu": 63,
+      "karar_alma": 68,
+      "kararlilik": 64,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 68,
+      "liderlik": 67,
+      "caliskanlik": 63,
+      "agresiflik": 62,
+      "cesaret": 61,
+      "onsezi": 72,
+      "takim_oyunu": 62,
+      "baski_yonetimi": 61
+    }
+  }
+}

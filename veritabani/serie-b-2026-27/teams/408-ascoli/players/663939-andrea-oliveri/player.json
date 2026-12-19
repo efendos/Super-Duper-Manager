@@ -1,0 +1,100 @@
+{
+  "id": 663939,
+  "transfermarkt_id": 663939,
+  "name": "Andrea Oliveri",
+  "slug": "andrea-oliveri",
+  "jersey_number": 14,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "14.01.2003",
+  "birth_date_iso": "2003-01-14",
+  "age": 23,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Atalanta Bergamo U23",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/663939-andrea-oliveri/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/663939-andrea-oliveri/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 74,
+      "ara_pas": 69,
+      "uzun_pas": 73,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 76,
+      "dripling": 61,
+      "calim": 56,
+      "sut": 56,
+      "bitiricilik": 51,
+      "ortalar": 58,
+      "kafa_vurusu": 67,
+      "top_kapma": 49,
+      "markaj": 59,
+      "duran_top": 65,
+      "korner": 58,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 64,
+      "dayaniklilik": 68,
+      "guc": 71,
+      "mucadele_gucu": 70,
+      "denge": 65,
+      "esneklik": 65,
+      "ceviklik": 67,
+      "ziplama": 66,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 75,
+      "oyun_gorusu": 72,
+      "karar_alma": 70,
+      "kararlilik": 76,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 77,
+      "liderlik": 64,
+      "caliskanlik": 73,
+      "agresiflik": 62,
+      "cesaret": 59,
+      "onsezi": 67,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 77
+    }
+  }
+}

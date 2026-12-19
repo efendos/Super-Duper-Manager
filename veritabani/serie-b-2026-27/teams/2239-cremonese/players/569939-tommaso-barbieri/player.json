@@ -1,0 +1,98 @@
+{
+  "id": 569939,
+  "transfermarkt_id": 569939,
+  "name": "Tommaso Barbieri",
+  "slug": "tommaso-barbieri",
+  "jersey_number": 4,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "26.08.2002",
+  "birth_date_iso": "2002-08-26",
+  "age": 24,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/569939-tommaso-barbieri/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/569939-tommaso-barbieri/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 64,
+      "uzun_pas": 74,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 77,
+      "dripling": 69,
+      "calim": 72,
+      "sut": 54,
+      "bitiricilik": 56,
+      "ortalar": 83,
+      "kafa_vurusu": 58,
+      "top_kapma": 77,
+      "markaj": 84,
+      "duran_top": 63,
+      "korner": 68,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 79,
+      "dayaniklilik": 69,
+      "guc": 68,
+      "mucadele_gucu": 72,
+      "denge": 65,
+      "esneklik": 78,
+      "ceviklik": 69,
+      "ziplama": 66,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 72,
+      "oyun_gorusu": 63,
+      "karar_alma": 78,
+      "kararlilik": 74,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 73,
+      "liderlik": 67,
+      "caliskanlik": 68,
+      "agresiflik": 73,
+      "cesaret": 73,
+      "onsezi": 71,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 70
+    }
+  }
+}

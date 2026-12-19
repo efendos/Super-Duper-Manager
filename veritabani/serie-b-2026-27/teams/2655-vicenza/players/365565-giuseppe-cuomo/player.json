@@ -1,0 +1,98 @@
+{
+  "id": 365565,
+  "transfermarkt_id": 365565,
+  "name": "Giuseppe Cuomo",
+  "slug": "giuseppe-cuomo",
+  "jersey_number": 14,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "02.02.1998",
+  "birth_date_iso": "1998-02-02",
+  "age": 28,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/365565-giuseppe-cuomo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/365565-giuseppe-cuomo/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 65,
+      "uzun_pas": 63,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 67,
+      "dripling": 70,
+      "calim": 61,
+      "sut": 62,
+      "bitiricilik": 53,
+      "ortalar": 63,
+      "kafa_vurusu": 77,
+      "top_kapma": 74,
+      "markaj": 73,
+      "duran_top": 69,
+      "korner": 59,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 67,
+      "dayaniklilik": 67,
+      "guc": 68,
+      "mucadele_gucu": 75,
+      "denge": 71,
+      "esneklik": 69,
+      "ceviklik": 66,
+      "ziplama": 74,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 76,
+      "oyun_gorusu": 65,
+      "karar_alma": 67,
+      "kararlilik": 76,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 72,
+      "liderlik": 60,
+      "caliskanlik": 68,
+      "agresiflik": 68,
+      "cesaret": 75,
+      "onsezi": 75,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 68
+    }
+  }
+}

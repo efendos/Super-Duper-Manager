@@ -1,0 +1,100 @@
+{
+  "id": 988862,
+  "transfermarkt_id": 988862,
+  "name": "Moustapha Cissé",
+  "slug": "moustapha-cisse",
+  "jersey_number": 11,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "14.09.2003",
+  "birth_date_iso": "2003-09-14",
+  "age": 23,
+  "height_cm": 182,
+  "nationality": "Gine",
+  "nationalities": [
+    "Gine"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Atalanta Bergamo U23",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/988862-moustapha-cisse/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/988862-moustapha-cisse/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 58,
+      "uzun_pas": 69,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 71,
+      "dripling": 74,
+      "calim": 54,
+      "sut": 73,
+      "bitiricilik": 73,
+      "ortalar": 56,
+      "kafa_vurusu": 66,
+      "top_kapma": 47,
+      "markaj": 48,
+      "duran_top": 60,
+      "korner": 65,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 68,
+      "dayaniklilik": 71,
+      "guc": 74,
+      "mucadele_gucu": 57,
+      "denge": 71,
+      "esneklik": 68,
+      "ceviklik": 66,
+      "ziplama": 75,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 70,
+      "oyun_gorusu": 65,
+      "karar_alma": 71,
+      "kararlilik": 73,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 60,
+      "liderlik": 58,
+      "caliskanlik": 73,
+      "agresiflik": 53,
+      "cesaret": 70,
+      "onsezi": 67,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 63
+    }
+  }
+}

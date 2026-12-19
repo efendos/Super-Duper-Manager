@@ -1,0 +1,78 @@
+{
+  "id": 357991,
+  "transfermarkt_id": 357991,
+  "name": "Alessandro Plizzari",
+  "slug": "alessandro-plizzari",
+  "jersey_number": 22,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "12.03.2000",
+  "birth_date_iso": "2000-03-12",
+  "age": 26,
+  "height_cm": 194,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Venezia FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/357991-alessandro-plizzari/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/357991-alessandro-plizzari/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 86,
+      "top_tutma": 88,
+      "refleks_kurtaris": 86,
+      "cizgi_kurtarisi": 92,
+      "ortalar_hakimiyeti": 89,
+      "pas": 71,
+      "top_kontrolu": 68,
+      "uzun_pas": 85
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "dayaniklilik": 82,
+      "guc": 90,
+      "mucadele_gucu": 84,
+      "esneklik": 96,
+      "ceviklik": 96,
+      "ziplama": 89,
+      "hava_topu_gucu": 83
+    },
+    "mental": {
+      "pozisyon_alma": 98,
+      "konsantrasyon": 83,
+      "karar_alma": 94,
+      "sogukkanlilik": 86,
+      "liderlik": 58,
+      "cesaret": 67
+    }
+  }
+}

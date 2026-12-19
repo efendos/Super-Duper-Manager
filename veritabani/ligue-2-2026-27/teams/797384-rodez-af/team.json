@@ -1,0 +1,91 @@
+{
+  "id": 797384,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Rodez",
+  "tm_full_name": "Rodez AF",
+  "slug": "rodez-af",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/e8rjka1576848094.png",
+  "squad_size": 25,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 9,
+    "bek": 0,
+    "orta_saha": 7,
+    "kanat": 0,
+    "forvet": 6,
+    "kiralik_oyuncu": 0,
+    "yabanci_uyruklu": 6
+  },
+  "ovr_summary": {
+    "average": 64.8,
+    "top_players": [
+      {
+        "name": "Quentin Braat",
+        "ovr": 73,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Evan's Jean-Lambert",
+        "ovr": 71,
+        "position": "Stoper"
+      },
+      {
+        "name": "Mathis Magnin",
+        "ovr": 70,
+        "position": "Stoper"
+      },
+      {
+        "name": "Raphaël Lipinski",
+        "ovr": 68,
+        "position": "Stoper"
+      },
+      {
+        "name": "Jordan Mendes",
+        "ovr": 68,
+        "position": "Ön Libero"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 64.8,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 7,
+  "loaned_out_players": [],
+  "source_url": "https://fr.wikipedia.org/wiki/Rodez_Aveyron_Football",
+  "player_ids": [
+    10162174,
+    990227,
+    953007,
+    16890987,
+    17430365,
+    2998388,
+    926454,
+    15193410,
+    15011159,
+    17370647,
+    944044,
+    973349,
+    17355051,
+    959922,
+    17780363,
+    5512823,
+    8092081,
+    913544,
+    930360,
+    967333,
+    17590670,
+    989182,
+    16960801,
+    14110436,
+    17403480
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "797384-rodez-af"
+}

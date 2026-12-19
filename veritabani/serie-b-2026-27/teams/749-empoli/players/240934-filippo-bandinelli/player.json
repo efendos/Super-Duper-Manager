@@ -1,0 +1,98 @@
+{
+  "id": 240934,
+  "transfermarkt_id": 240934,
+  "name": "Filippo Bandinelli",
+  "slug": "filippo-bandinelli",
+  "jersey_number": 23,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "29.03.1995",
+  "birth_date_iso": "1995-03-29",
+  "age": 31,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/240934-filippo-bandinelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/240934-filippo-bandinelli/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 74,
+      "uzun_pas": 72,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 73,
+      "dripling": 60,
+      "calim": 66,
+      "sut": 56,
+      "bitiricilik": 59,
+      "ortalar": 66,
+      "kafa_vurusu": 64,
+      "top_kapma": 49,
+      "markaj": 51,
+      "duran_top": 58,
+      "korner": 67,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 73,
+      "dayaniklilik": 74,
+      "guc": 65,
+      "mucadele_gucu": 59,
+      "denge": 72,
+      "esneklik": 68,
+      "ceviklik": 68,
+      "ziplama": 69,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 76,
+      "oyun_gorusu": 72,
+      "karar_alma": 73,
+      "kararlilik": 66,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 75,
+      "liderlik": 58,
+      "caliskanlik": 64,
+      "agresiflik": 59,
+      "cesaret": 62,
+      "onsezi": 73,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 62
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": 618674,
+  "transfermarkt_id": 618674,
+  "name": "Abdullah Laidani",
+  "slug": "abdullah-laidani",
+  "jersey_number": 25,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "26.04.2003",
+  "birth_date_iso": "2003-04-26",
+  "age": 23,
+  "height_cm": 195,
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/618674-abdullah-laidani/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/618674-abdullah-laidani/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 79,
+      "top_tutma": 73,
+      "refleks_kurtaris": 87,
+      "cizgi_kurtarisi": 85,
+      "ortalar_hakimiyeti": 76,
+      "pas": 71,
+      "top_kontrolu": 59,
+      "uzun_pas": 75
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "dayaniklilik": 79,
+      "guc": 81,
+      "mucadele_gucu": 73,
+      "esneklik": 77,
+      "ceviklik": 77,
+      "ziplama": 74,
+      "hava_topu_gucu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 85,
+      "konsantrasyon": 85,
+      "karar_alma": 79,
+      "sogukkanlilik": 78,
+      "liderlik": 59,
+      "cesaret": 67
+    }
+  }
+}

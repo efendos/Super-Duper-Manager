@@ -1,0 +1,210 @@
+{
+  "id": 5520350,
+  "transfermarkt_id": null,
+  "name": "Vincent Sasso",
+  "slug": "vincent-sasso",
+  "jersey_number": 23,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "16.02.1991",
+  "birth_date_iso": "1991-02-16",
+  "age": 35,
+  "height_cm": 190,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Le Havre AC",
+  "joined": null,
+  "joined_from": "USL Dunkerque",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3000000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p188538.png?padding=0.7",
+  "photo_file": "players/5520350-vincent-sasso/photo.webp",
+  "photo_path": "teams/528-le-havre-ac/players/5520350-vincent-sasso/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Vincent_Sasso",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 64,
+      "ara_pas": 52,
+      "sut": 33,
+      "bitiricilik": 25,
+      "kafa_vurusu": 80,
+      "vole": 28,
+      "dripling": 54,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 67,
+      "calim": 44,
+      "top_kapma": 74,
+      "markaj": 77,
+      "ortalar": 49,
+      "duran_top": 28,
+      "korner": 44,
+      "penalti": 43
+    },
+    "fiziksel": {
+      "hiz": 35,
+      "hizlanma": 33,
+      "patlayici_guc": 34,
+      "dayaniklilik": 76,
+      "guc": 88,
+      "ziplama": 79,
+      "ceviklik": 33,
+      "denge": 45,
+      "reaksiyon": 67,
+      "esneklik": 39,
+      "koordinasyon": 44,
+      "hava_topu_gucu": 84,
+      "toparlanma": 76,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 84,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 45
+    },
+    "mental": {
+      "pozisyon_alma": 25,
+      "oyun_gorusu": 34,
+      "karar_alma": 62,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 62,
+      "agresiflik": 80,
+      "liderlik": 66,
+      "calisma_azmi": 76,
+      "cesaret": 66,
+      "takim_oyunu": 52,
+      "tutarlilik": 62,
+      "saha_okuma": 56,
+      "kararlilik": 67,
+      "bos_alan_bulma": 57,
+      "baski_yonetimi": 62,
+      "caliskanlik": 76,
+      "onsezi": 46
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hassas Kafa",
+        "ea_playstyle": "Precision Header",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 60,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 57,
+    "baski_direnci": 63,
+    "sadakat": 69,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "5520350-vincent-sasso"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 297630,
+  "transfermarkt_id": 297630,
+  "name": "Marco Carraro",
+  "slug": "marco-carraro",
+  "jersey_number": 4,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "09.01.1998",
+  "birth_date_iso": "1998-01-09",
+  "age": 28,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/297630-marco-carraro/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/297630-marco-carraro/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 68,
+      "uzun_pas": 68,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 74,
+      "dripling": 63,
+      "calim": 65,
+      "sut": 62,
+      "bitiricilik": 58,
+      "ortalar": 62,
+      "kafa_vurusu": 59,
+      "top_kapma": 76,
+      "markaj": 80,
+      "duran_top": 60,
+      "korner": 62,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 72,
+      "dayaniklilik": 75,
+      "guc": 76,
+      "mucadele_gucu": 66,
+      "denge": 63,
+      "esneklik": 75,
+      "ceviklik": 67,
+      "ziplama": 67,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 73,
+      "oyun_gorusu": 69,
+      "karar_alma": 75,
+      "kararlilik": 68,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 70,
+      "liderlik": 62,
+      "caliskanlik": 67,
+      "agresiflik": 65,
+      "cesaret": 74,
+      "onsezi": 67,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 69
+    }
+  }
+}

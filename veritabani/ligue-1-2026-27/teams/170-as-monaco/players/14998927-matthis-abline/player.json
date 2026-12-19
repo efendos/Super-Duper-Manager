@@ -1,0 +1,202 @@
+{
+  "id": 14998927,
+  "transfermarkt_id": null,
+  "name": "Matthis Abline",
+  "slug": "matthis-abline",
+  "jersey_number": 11,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "28.03.2003",
+  "birth_date_iso": "2003-03-28",
+  "age": 23,
+  "height_cm": 182,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "AS Monaco",
+  "joined": null,
+  "joined_from": "FC Nantes",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 5490000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p264422.png?padding=0.7",
+  "photo_file": "players/14998927-matthis-abline/photo.webp",
+  "photo_path": "teams/170-as-monaco/players/14998927-matthis-abline/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Matthis_Abline",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 77,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 54,
+      "ara_pas": 72,
+      "sut": 77,
+      "bitiricilik": 76,
+      "kafa_vurusu": 69,
+      "vole": 81,
+      "dripling": 84,
+      "top_kontrolu": 80,
+      "ilk_dokunus": 80,
+      "calim": 85,
+      "top_kapma": 25,
+      "markaj": 36,
+      "ortalar": 72,
+      "duran_top": 54,
+      "korner": 71,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 90,
+      "hizlanma": 84,
+      "patlayici_guc": 87,
+      "dayaniklilik": 82,
+      "guc": 70,
+      "ziplama": 81,
+      "ceviklik": 85,
+      "denge": 80,
+      "reaksiyon": 73,
+      "esneklik": 83,
+      "koordinasyon": 83,
+      "hava_topu_gucu": 75,
+      "toparlanma": 82,
+      "sprint_dayanikliligi": 82,
+      "mucadele_gucu": 52,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "oyun_gorusu": 74,
+      "karar_alma": 78,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 78,
+      "agresiflik": 34,
+      "liderlik": 55,
+      "calisma_azmi": 82,
+      "cesaret": 59,
+      "takim_oyunu": 72,
+      "tutarlilik": 78,
+      "saha_okuma": 55,
+      "kararlilik": 73,
+      "bos_alan_bulma": 71,
+      "baski_yonetimi": 78,
+      "caliskanlik": 82,
+      "onsezi": 76
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 76 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 77,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Oyun Değiştirici",
+        "ea_playstyle": "Gamechanger",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 82,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 80,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 77,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 61,
+    "baski_direnci": 66,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14998927-matthis-abline"
+}

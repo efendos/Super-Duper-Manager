@@ -1,0 +1,198 @@
+{
+  "id": 12460248,
+  "transfermarkt_id": null,
+  "name": "Hicham Boudaoui",
+  "slug": "hicham-boudaoui",
+  "jersey_number": 6,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "23.09.1999",
+  "birth_date_iso": "1999-09-23",
+  "age": 27,
+  "height_cm": 175,
+  "birthplace": "Cezayir",
+  "nationality": "Cezayir",
+  "nationalities": [
+    "Cezayir"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "OGC Nice",
+  "joined": null,
+  "joined_from": "Paradou AC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4540000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p253157.png?padding=0.7",
+  "photo_file": "players/12460248-hicham-boudaoui/photo.webp",
+  "photo_path": "teams/655-ogc-nice/players/12460248-hicham-boudaoui/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Hicham_Boudaoui",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 77,
+      "uzun_pas": 74,
+      "ara_pas": 76,
+      "sut": 70,
+      "bitiricilik": 69,
+      "kafa_vurusu": 69,
+      "vole": 52,
+      "dripling": 76,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 77,
+      "calim": 78,
+      "top_kapma": 76,
+      "markaj": 72,
+      "ortalar": 69,
+      "duran_top": 59,
+      "korner": 73,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 75,
+      "patlayici_guc": 74,
+      "dayaniklilik": 90,
+      "guc": 68,
+      "ziplama": 76,
+      "ceviklik": 80,
+      "denge": 78,
+      "reaksiyon": 75,
+      "esneklik": 79,
+      "koordinasyon": 78,
+      "hava_topu_gucu": 72,
+      "toparlanma": 90,
+      "sprint_dayanikliligi": 90,
+      "mucadele_gucu": 72,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "oyun_gorusu": 75,
+      "karar_alma": 76,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 76,
+      "agresiflik": 76,
+      "liderlik": 57,
+      "calisma_azmi": 90,
+      "cesaret": 59,
+      "takim_oyunu": 76,
+      "tutarlilik": 76,
+      "saha_okuma": 73,
+      "kararlilik": 75,
+      "bos_alan_bulma": 71,
+      "baski_yonetimi": 76,
+      "caliskanlik": 90,
+      "onsezi": 74
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 79,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 76,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 58,
+    "uyum": 72,
+    "baski_direnci": 63,
+    "sadakat": 61,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12460248-hicham-boudaoui"
+}

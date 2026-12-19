@@ -1,0 +1,210 @@
+{
+  "id": 13257204,
+  "transfermarkt_id": null,
+  "name": "Jessy Benet",
+  "slug": "jessy-benet",
+  "jersey_number": 21,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "24.06.1995",
+  "birth_date_iso": "1995-06-24",
+  "age": 31,
+  "height_cm": 186,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Pau FC",
+  "joined": null,
+  "joined_from": "Grenoble Foot 38",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3000000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p224590.png?padding=0.7",
+  "photo_file": "players/13257204-jessy-benet/photo.webp",
+  "photo_path": "teams/706166-pau-fc/players/13257204-jessy-benet/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jessy_Benet",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 76,
+      "uzun_pas": 74,
+      "ara_pas": 75,
+      "sut": 73,
+      "bitiricilik": 71,
+      "kafa_vurusu": 68,
+      "vole": 55,
+      "dripling": 72,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 76,
+      "top_kapma": 67,
+      "markaj": 66,
+      "ortalar": 72,
+      "duran_top": 73,
+      "korner": 70,
+      "penalti": 75
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 54,
+      "patlayici_guc": 59,
+      "dayaniklilik": 89,
+      "guc": 80,
+      "ziplama": 74,
+      "ceviklik": 80,
+      "denge": 66,
+      "reaksiyon": 68,
+      "esneklik": 73,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 77,
+      "toparlanma": 89,
+      "sprint_dayanikliligi": 89,
+      "mucadele_gucu": 73,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 74,
+      "karar_alma": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 71,
+      "agresiflik": 66,
+      "liderlik": 62,
+      "calisma_azmi": 89,
+      "cesaret": 56,
+      "takim_oyunu": 75,
+      "tutarlilik": 71,
+      "saha_okuma": 70,
+      "kararlilik": 68,
+      "bos_alan_bulma": 71,
+      "baski_yonetimi": 71,
+      "caliskanlik": 89,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Duran Top Ustası",
+        "ea_playstyle": "Dead Ball",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 80,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 75,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 61,
+    "uyum": 70,
+    "baski_direnci": 57,
+    "sadakat": 61,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13257204-jessy-benet"
+}

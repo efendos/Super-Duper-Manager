@@ -1,0 +1,98 @@
+{
+  "id": 248695,
+  "transfermarkt_id": 248695,
+  "name": "Andrea Tiritiello",
+  "slug": "andrea-tiritiello",
+  "jersey_number": 6,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "28.03.1995",
+  "birth_date_iso": "1995-03-28",
+  "age": 31,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/248695-andrea-tiritiello/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/248695-andrea-tiritiello/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 60,
+      "uzun_pas": 57,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 65,
+      "dripling": 58,
+      "calim": 62,
+      "sut": 57,
+      "bitiricilik": 52,
+      "ortalar": 52,
+      "kafa_vurusu": 68,
+      "top_kapma": 65,
+      "markaj": 77,
+      "duran_top": 57,
+      "korner": 60,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 59,
+      "hizlanma": 60,
+      "dayaniklilik": 64,
+      "guc": 64,
+      "mucadele_gucu": 72,
+      "denge": 60,
+      "esneklik": 65,
+      "ceviklik": 65,
+      "ziplama": 75,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 61
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 67,
+      "oyun_gorusu": 58,
+      "karar_alma": 61,
+      "kararlilik": 67,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 61,
+      "liderlik": 62,
+      "caliskanlik": 64,
+      "agresiflik": 69,
+      "cesaret": 67,
+      "onsezi": 66,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 67
+    }
+  }
+}

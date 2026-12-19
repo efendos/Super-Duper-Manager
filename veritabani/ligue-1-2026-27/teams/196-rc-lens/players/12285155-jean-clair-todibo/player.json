@@ -1,0 +1,187 @@
+{
+  "id": 12285155,
+  "transfermarkt_id": null,
+  "name": "Jean-Clair Todibo",
+  "slug": "jean-clair-todibo",
+  "jersey_number": 20,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "30.12.1999",
+  "birth_date_iso": "1999-12-30",
+  "age": 26,
+  "height_cm": 190,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Racing Club de Lens",
+  "joined": null,
+  "joined_from": "West Ham United",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 15030000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "West Ham United",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/n3vhvw1772134007.jpg",
+  "photo_file": "players/12285155-jean-clair-todibo/photo.webp",
+  "photo_path": "teams/196-rc-lens/players/12285155-jean-clair-todibo/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jean-Clair_Todibo",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 72,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 72,
+      "ara_pas": 55,
+      "sut": 40,
+      "bitiricilik": 41,
+      "kafa_vurusu": 76,
+      "vole": 50,
+      "dripling": 49,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 72,
+      "calim": 43,
+      "top_kapma": 77,
+      "markaj": 78,
+      "ortalar": 56,
+      "duran_top": 63,
+      "korner": 54,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 64,
+      "patlayici_guc": 71,
+      "dayaniklilik": 74,
+      "guc": 73,
+      "ziplama": 72,
+      "ceviklik": 59,
+      "denge": 67,
+      "reaksiyon": 71,
+      "esneklik": 63,
+      "koordinasyon": 68,
+      "hava_topu_gucu": 73,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 69,
+      "mucadele_gucu": 71,
+      "hava_mucadelesi": 80,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 57,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 66,
+      "agresiflik": 63,
+      "liderlik": 56,
+      "calisma_azmi": 69,
+      "cesaret": 65,
+      "takim_oyunu": 70,
+      "tutarlilik": 66,
+      "saha_okuma": 70,
+      "kararlilik": 70,
+      "bos_alan_bulma": 51,
+      "baski_yonetimi": 65,
+      "caliskanlik": 70,
+      "onsezi": 72
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 4,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 77,
+    "uyum": 74,
+    "baski_direnci": 47,
+    "sadakat": 45,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12285155-jean-clair-todibo"
+}

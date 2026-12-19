@@ -1,0 +1,76 @@
+{
+  "id": 564792,
+  "transfermarkt_id": 564792,
+  "name": "Giovanni Garofani",
+  "slug": "giovanni-garofani",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "20.10.2002",
+  "birth_date_iso": "2002-10-20",
+  "age": 24,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/564792-giovanni-garofani/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/564792-giovanni-garofani/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 81,
+      "top_tutma": 80,
+      "refleks_kurtaris": 77,
+      "cizgi_kurtarisi": 70,
+      "ortalar_hakimiyeti": 69,
+      "pas": 62,
+      "top_kontrolu": 67,
+      "uzun_pas": 68
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "dayaniklilik": 78,
+      "guc": 76,
+      "mucadele_gucu": 76,
+      "esneklik": 84,
+      "ceviklik": 77,
+      "ziplama": 84,
+      "hava_topu_gucu": 79
+    },
+    "mental": {
+      "pozisyon_alma": 85,
+      "konsantrasyon": 84,
+      "karar_alma": 73,
+      "sogukkanlilik": 74,
+      "liderlik": 62,
+      "cesaret": 67
+    }
+  }
+}

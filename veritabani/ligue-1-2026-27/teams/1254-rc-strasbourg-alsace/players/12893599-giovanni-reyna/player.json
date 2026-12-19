@@ -1,0 +1,205 @@
+{
+  "id": 12893599,
+  "transfermarkt_id": null,
+  "name": "Giovanni Reyna",
+  "slug": "giovanni-reyna",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "13.11.2002",
+  "birth_date_iso": "2002-11-13",
+  "age": 24,
+  "height_cm": 187,
+  "birthplace": "ABD",
+  "nationality": "ABD",
+  "nationalities": [
+    "ABD"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "RC Strasbourg Alsace",
+  "joined": null,
+  "joined_from": "Borussia 'Gladbach",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 3000000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p245541.png?padding=0.7",
+  "photo_file": "players/12893599-giovanni-reyna/photo.webp",
+  "photo_path": "teams/1254-rc-strasbourg-alsace/players/12893599-giovanni-reyna/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Giovanni_Reyna",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 76,
+      "uzun_pas": 72,
+      "ara_pas": 75,
+      "sut": 75,
+      "bitiricilik": 73,
+      "kafa_vurusu": 51,
+      "vole": 78,
+      "dripling": 79,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 79,
+      "calim": 80,
+      "top_kapma": 39,
+      "markaj": 38,
+      "ortalar": 72,
+      "duran_top": 66,
+      "korner": 76,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 72,
+      "patlayici_guc": 64,
+      "dayaniklilik": 65,
+      "guc": 74,
+      "ziplama": 68,
+      "ceviklik": 80,
+      "denge": 80,
+      "reaksiyon": 74,
+      "esneklik": 80,
+      "koordinasyon": 80,
+      "hava_topu_gucu": 71,
+      "toparlanma": 65,
+      "sprint_dayanikliligi": 65,
+      "mucadele_gucu": 66,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "oyun_gorusu": 74,
+      "karar_alma": 73,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 73,
+      "agresiflik": 57,
+      "liderlik": 52,
+      "calisma_azmi": 65,
+      "cesaret": 57,
+      "takim_oyunu": 75,
+      "tutarlilik": 73,
+      "saha_okuma": 56,
+      "kararlilik": 74,
+      "bos_alan_bulma": 73,
+      "baski_yonetimi": 73,
+      "caliskanlik": 65,
+      "onsezi": 73
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 67,
+    "uyum": 72,
+    "baski_direnci": 64,
+    "sadakat": 43,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12893599-giovanni-reyna"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 277167,
+  "transfermarkt_id": 277167,
+  "name": "Gian Marco Ferrari",
+  "slug": "gian-marco-ferrari",
+  "jersey_number": 67,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "15.05.1992",
+  "birth_date_iso": "1992-05-15",
+  "age": 34,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/277167-gian-marco-ferrari/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/277167-gian-marco-ferrari/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 50,
+      "uzun_pas": 63,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 69,
+      "dripling": 54,
+      "calim": 58,
+      "sut": 49,
+      "bitiricilik": 48,
+      "ortalar": 53,
+      "kafa_vurusu": 73,
+      "top_kapma": 74,
+      "markaj": 75,
+      "duran_top": 51,
+      "korner": 55,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "hizlanma": 54,
+      "dayaniklilik": 68,
+      "guc": 69,
+      "mucadele_gucu": 70,
+      "denge": 65,
+      "esneklik": 59,
+      "ceviklik": 55,
+      "ziplama": 70,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 57,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 69,
+      "oyun_gorusu": 52,
+      "karar_alma": 66,
+      "kararlilik": 64,
+      "konsantrasyon": 57,
+      "sogukkanlilik": 66,
+      "liderlik": 56,
+      "caliskanlik": 67,
+      "agresiflik": 65,
+      "cesaret": 56,
+      "onsezi": 59,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 65
+    }
+  }
+}

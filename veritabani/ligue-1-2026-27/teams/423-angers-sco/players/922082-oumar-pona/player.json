@@ -1,0 +1,177 @@
+{
+  "id": 922082,
+  "transfermarkt_id": null,
+  "name": "Oumar Pona",
+  "slug": "oumar-pona",
+  "jersey_number": 40,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "21.06.2006",
+  "birth_date_iso": "2006-06-21",
+  "age": 20,
+  "height_cm": null,
+  "birthplace": "Mali",
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 57,
+      "uzun_degaj": 60,
+      "oyun_kurma": 60,
+      "top_tutma": 66,
+      "kurtaris": 65,
+      "yumruklama": 66,
+      "refleks_kurtaris": 66,
+      "cizgi_kurtarisi": 65,
+      "top_kontrolu": 57,
+      "ilk_dokunus": 56,
+      "top_kapma": 65,
+      "markaj": 62,
+      "ortalar_hakimiyeti": 62,
+      "duran_top_kurtarma": 64,
+      "degaj_isabeti": 60,
+      "penalti_kurtarma": 65
+    },
+    "fiziksel": {
+      "hiz": 41,
+      "hizlanma": 41,
+      "patlayici_guc": 67,
+      "dayaniklilik": 69,
+      "guc": 64,
+      "ziplama": 68,
+      "ceviklik": 65,
+      "denge": 64,
+      "reaksiyon": 70,
+      "esneklik": 68,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 65,
+      "toparlanma": 63,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 64,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "oyun_gorusu": 58,
+      "karar_alma": 60,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 60,
+      "agresiflik": 51,
+      "liderlik": 58,
+      "calisma_azmi": 57,
+      "cesaret": 52,
+      "defans_orgutleme": 62,
+      "tutarlilik": 60,
+      "saha_okuma": 60,
+      "kararlilik": 61,
+      "cikis_zamanlamasi": 62,
+      "baski_yonetimi": 57,
+      "caliskanlik": 58,
+      "onsezi": 60
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 62 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 62,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 62,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 72,
+    "baski_direnci": 71,
+    "sadakat": 50,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "922082-oumar-pona"
+}

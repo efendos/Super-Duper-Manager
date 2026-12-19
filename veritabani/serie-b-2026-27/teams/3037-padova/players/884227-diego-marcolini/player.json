@@ -1,0 +1,98 @@
+{
+  "id": 884227,
+  "transfermarkt_id": 884227,
+  "name": "Diego Marcolini",
+  "slug": "diego-marcolini",
+  "jersey_number": 74,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "10.01.2005",
+  "birth_date_iso": "2005-01-10",
+  "age": 21,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/884227-diego-marcolini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/884227-diego-marcolini/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 61,
+      "uzun_pas": 54,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 64,
+      "dripling": 52,
+      "calim": 54,
+      "sut": 49,
+      "bitiricilik": 51,
+      "ortalar": 54,
+      "kafa_vurusu": 51,
+      "top_kapma": 63,
+      "markaj": 73,
+      "duran_top": 61,
+      "korner": 64,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 68,
+      "dayaniklilik": 64,
+      "guc": 73,
+      "mucadele_gucu": 63,
+      "denge": 63,
+      "esneklik": 65,
+      "ceviklik": 55,
+      "ziplama": 56,
+      "hava_mucadelesi": 57,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 58,
+      "toparlanma": 58
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 62,
+      "oyun_gorusu": 62,
+      "karar_alma": 66,
+      "kararlilik": 64,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 64,
+      "liderlik": 59,
+      "caliskanlik": 66,
+      "agresiflik": 63,
+      "cesaret": 67,
+      "onsezi": 61,
+      "takim_oyunu": 62,
+      "baski_yonetimi": 67
+    }
+  }
+}

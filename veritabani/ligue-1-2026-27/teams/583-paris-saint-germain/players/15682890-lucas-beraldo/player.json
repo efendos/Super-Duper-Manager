@@ -1,0 +1,204 @@
+{
+  "id": 15682890,
+  "transfermarkt_id": null,
+  "name": "Lucas Beraldo",
+  "slug": "lucas-beraldo",
+  "jersey_number": 4,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "24.11.2003",
+  "birth_date_iso": "2003-11-24",
+  "age": 23,
+  "height_cm": 186,
+  "birthplace": "Brezilya",
+  "nationality": "Brezilya",
+  "nationalities": [
+    "Brezilya"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Paris Saint-Germain FC",
+  "joined": null,
+  "joined_from": "São Paulo FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 10150000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p279709.png?padding=0.7",
+  "photo_file": "players/15682890-lucas-beraldo/photo.webp",
+  "photo_path": "teams/583-paris-saint-germain/players/15682890-lucas-beraldo/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Lucas_Beraldo",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 80,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 81,
+      "uzun_pas": 77,
+      "ara_pas": 79,
+      "sut": 51,
+      "bitiricilik": 46,
+      "kafa_vurusu": 77,
+      "vole": 31,
+      "dripling": 67,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 73,
+      "calim": 64,
+      "top_kapma": 83,
+      "markaj": 82,
+      "ortalar": 60,
+      "duran_top": 35,
+      "korner": 59,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 61,
+      "patlayici_guc": 65,
+      "dayaniklilik": 66,
+      "guc": 76,
+      "ziplama": 80,
+      "ceviklik": 61,
+      "denge": 61,
+      "reaksiyon": 79,
+      "esneklik": 61,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 78,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 83,
+      "hava_mucadelesi": 80,
+      "vucut_kontrolu": 61
+    },
+    "mental": {
+      "pozisyon_alma": 53,
+      "oyun_gorusu": 76,
+      "karar_alma": 76,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 76,
+      "agresiflik": 89,
+      "liderlik": 49,
+      "calisma_azmi": 66,
+      "cesaret": 64,
+      "takim_oyunu": 79,
+      "tutarlilik": 76,
+      "saha_okuma": 79,
+      "kararlilik": 79,
+      "bos_alan_bulma": 57,
+      "baski_yonetimi": 76,
+      "caliskanlik": 66,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 79 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 80,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Tespitli Pas",
+        "ea_playstyle": "Pinged Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Kayan Müdahale",
+        "ea_playstyle": "Slide Tackle",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 71,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 72,
+    "baski_direnci": 57,
+    "sadakat": 71,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15682890-lucas-beraldo"
+}

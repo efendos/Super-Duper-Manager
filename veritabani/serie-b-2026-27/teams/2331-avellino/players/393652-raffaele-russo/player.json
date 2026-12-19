@@ -1,0 +1,98 @@
+{
+  "id": 393652,
+  "transfermarkt_id": 393652,
+  "name": "Raffaele Russo",
+  "slug": "raffaele-russo",
+  "jersey_number": 10,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "25.02.1999",
+  "birth_date_iso": "1999-02-25",
+  "age": 27,
+  "height_cm": 171,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 650000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/393652-raffaele-russo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/393652-raffaele-russo/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 58,
+      "uzun_pas": 63,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 66,
+      "dripling": 69,
+      "calim": 75,
+      "sut": 74,
+      "bitiricilik": 70,
+      "ortalar": 70,
+      "kafa_vurusu": 62,
+      "top_kapma": 45,
+      "markaj": 43,
+      "duran_top": 61,
+      "korner": 64,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 70,
+      "dayaniklilik": 69,
+      "guc": 69,
+      "mucadele_gucu": 70,
+      "denge": 60,
+      "esneklik": 73,
+      "ceviklik": 62,
+      "ziplama": 65,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 70,
+      "oyun_gorusu": 62,
+      "karar_alma": 65,
+      "kararlilik": 60,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 71,
+      "liderlik": 65,
+      "caliskanlik": 65,
+      "agresiflik": 61,
+      "cesaret": 66,
+      "onsezi": 60,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 60
+    }
+  }
+}

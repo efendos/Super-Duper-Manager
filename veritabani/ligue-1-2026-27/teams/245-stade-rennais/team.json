@@ -1,0 +1,110 @@
+{
+  "id": 245,
+  "transfermarkt_id": 245,
+  "name": "Rennes",
+  "tm_full_name": "Stade Rennais FC",
+  "slug": "stade-rennais",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/e/e9/Logo_Stade_Rennais_FC.svg/60px-Logo_Stade_Rennais_FC.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 26,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 4,
+    "bek": 4,
+    "orta_saha": 7,
+    "kanat": 3,
+    "forvet": 5,
+    "kiralik_oyuncu": 0,
+    "yabanci_uyruklu": 15
+  },
+  "ovr_summary": {
+    "average": 74.4,
+    "top_players": [
+      {
+        "name": "Estéban Lepaul",
+        "ovr": 82,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Brice Samba",
+        "ovr": 82,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Adrien Thomasson",
+        "ovr": 82,
+        "position": "Ofansif Orta Saha"
+      },
+      {
+        "name": "Valentin Rongier",
+        "ovr": 81,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Charlie Cresswell",
+        "ovr": 79,
+        "position": "Stoper"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 75.8,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Henrick Do Marcolino",
+        "ovr": 61,
+        "potential": 74,
+        "growth": 13
+      },
+      {
+        "name": "Elías Quiñónez",
+        "ovr": 58,
+        "potential": 71,
+        "growth": 13
+      },
+      {
+        "name": "Kilian Belazzoug",
+        "ovr": 58,
+        "potential": 68,
+        "growth": 10
+      }
+    ]
+  },
+  "budget_million_eur": 130,
+  "loaned_out_players": [],
+  "source_url": "https://fr.wikipedia.org/wiki/Stade_rennais_Football_Club",
+  "player_ids": [
+    16803493,
+    6837949,
+    17078500,
+    15045295,
+    936546,
+    13821898,
+    16614273,
+    14640947,
+    14565293,
+    15658468,
+    9957085,
+    16778971,
+    9947938,
+    12332036,
+    9444582,
+    8736691,
+    13062452,
+    17630282,
+    16336832,
+    12303993,
+    16560055,
+    12505698,
+    934121,
+    10878102,
+    15134739,
+    985259
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "245-stade-rennais"
+}

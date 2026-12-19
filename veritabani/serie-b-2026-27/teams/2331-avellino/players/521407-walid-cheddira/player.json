@@ -1,0 +1,98 @@
+{
+  "id": 521407,
+  "transfermarkt_id": 521407,
+  "name": "Walid Cheddira",
+  "slug": "walid-cheddira",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "22.01.1998",
+  "birth_date_iso": "1998-01-22",
+  "age": 28,
+  "height_cm": 187,
+  "nationality": "Fas",
+  "nationalities": [
+    "Fas"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/521407-walid-cheddira/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/521407-walid-cheddira/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 66,
+      "uzun_pas": 66,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 73,
+      "dripling": 72,
+      "calim": 68,
+      "sut": 68,
+      "bitiricilik": 80,
+      "ortalar": 65,
+      "kafa_vurusu": 78,
+      "top_kapma": 55,
+      "markaj": 51,
+      "duran_top": 66,
+      "korner": 58,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 70,
+      "dayaniklilik": 65,
+      "guc": 82,
+      "mucadele_gucu": 71,
+      "denge": 71,
+      "esneklik": 76,
+      "ceviklik": 67,
+      "ziplama": 76,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 76,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 61,
+      "oyun_gorusu": 63,
+      "karar_alma": 70,
+      "kararlilik": 69,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 75,
+      "liderlik": 58,
+      "caliskanlik": 66,
+      "agresiflik": 70,
+      "cesaret": 71,
+      "onsezi": 72,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 73
+    }
+  }
+}

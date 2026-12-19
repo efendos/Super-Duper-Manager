@@ -1,0 +1,98 @@
+{
+  "id": 287367,
+  "transfermarkt_id": 287367,
+  "name": "Luca Vignali",
+  "slug": "luca-vignali",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "11.01.1996",
+  "birth_date_iso": "1996-01-11",
+  "age": 30,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/287367-luca-vignali/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/287367-luca-vignali/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 76,
+      "uzun_pas": 68,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 65,
+      "dripling": 63,
+      "calim": 57,
+      "sut": 60,
+      "bitiricilik": 55,
+      "ortalar": 55,
+      "kafa_vurusu": 63,
+      "top_kapma": 50,
+      "markaj": 53,
+      "duran_top": 61,
+      "korner": 60,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 70,
+      "dayaniklilik": 72,
+      "guc": 71,
+      "mucadele_gucu": 61,
+      "denge": 70,
+      "esneklik": 70,
+      "ceviklik": 71,
+      "ziplama": 61,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 69,
+      "oyun_gorusu": 76,
+      "karar_alma": 64,
+      "kararlilik": 66,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 72,
+      "liderlik": 61,
+      "caliskanlik": 67,
+      "agresiflik": 58,
+      "cesaret": 61,
+      "onsezi": 61,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 66
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "id": 15680806,
+  "transfermarkt_id": null,
+  "name": "Samuel Yohou",
+  "slug": "samuel-yohou",
+  "jersey_number": 17,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "06.08.1991",
+  "birth_date_iso": "1991-08-06",
+  "age": 35,
+  "height_cm": 190,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Le Mans FC",
+  "joined": null,
+  "joined_from": "OFI Crète",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p229646.png?padding=0.7",
+  "photo_file": "players/15680806-samuel-yohou/photo.webp",
+  "photo_path": "teams/678-le-mans-fc/players/15680806-samuel-yohou/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Samuel_Yohou",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 72,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 62,
+      "uzun_pas": 60,
+      "ara_pas": 47,
+      "sut": 40,
+      "bitiricilik": 30,
+      "kafa_vurusu": 70,
+      "vole": 36,
+      "dripling": 50,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 59,
+      "calim": 60,
+      "top_kapma": 68,
+      "markaj": 78,
+      "ortalar": 55,
+      "duran_top": 28,
+      "korner": 49,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 44,
+      "patlayici_guc": 55,
+      "dayaniklilik": 83,
+      "guc": 94,
+      "ziplama": 77,
+      "ceviklik": 69,
+      "denge": 37,
+      "reaksiyon": 69,
+      "esneklik": 53,
+      "koordinasyon": 52,
+      "hava_topu_gucu": 86,
+      "toparlanma": 83,
+      "sprint_dayanikliligi": 83,
+      "mucadele_gucu": 82,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 37
+    },
+    "mental": {
+      "pozisyon_alma": 47,
+      "oyun_gorusu": 32,
+      "karar_alma": 55,
+      "konsantrasyon": 55,
+      "sogukkanlilik": 55,
+      "agresiflik": 71,
+      "liderlik": 71,
+      "calisma_azmi": 83,
+      "cesaret": 60,
+      "takim_oyunu": 47,
+      "tutarlilik": 55,
+      "saha_okuma": 55,
+      "kararlilik": 69,
+      "bos_alan_bulma": 52,
+      "baski_yonetimi": 55,
+      "caliskanlik": 83,
+      "onsezi": 58
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 70 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 72,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 72,
+    "baski_direnci": 63,
+    "sadakat": 72,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15680806-samuel-yohou"
+}

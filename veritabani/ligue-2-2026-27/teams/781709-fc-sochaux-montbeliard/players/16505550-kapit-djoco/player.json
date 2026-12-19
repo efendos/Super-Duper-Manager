@@ -1,0 +1,198 @@
+{
+  "id": 16505550,
+  "transfermarkt_id": null,
+  "name": "Kapit Djoco",
+  "slug": "kapit-djoco",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "09.10.1995",
+  "birth_date_iso": "1995-10-09",
+  "age": 31,
+  "height_cm": 186,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Sochaux-Montbéliard",
+  "joined": null,
+  "joined_from": "FC Annecy",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 690000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p272809.png?padding=0.7",
+  "photo_file": "players/16505550-kapit-djoco/photo.webp",
+  "photo_path": "teams/781709-fc-sochaux-montbeliard/players/16505550-kapit-djoco/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Kapit_Djoco",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 61,
+      "uzun_pas": 55,
+      "ara_pas": 62,
+      "sut": 68,
+      "bitiricilik": 68,
+      "kafa_vurusu": 69,
+      "vole": 60,
+      "dripling": 67,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 69,
+      "top_kapma": 30,
+      "markaj": 25,
+      "ortalar": 60,
+      "duran_top": 48,
+      "korner": 56,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 60,
+      "patlayici_guc": 64,
+      "dayaniklilik": 71,
+      "guc": 78,
+      "ziplama": 76,
+      "ceviklik": 71,
+      "denge": 54,
+      "reaksiyon": 64,
+      "esneklik": 62,
+      "koordinasyon": 64,
+      "hava_topu_gucu": 77,
+      "toparlanma": 71,
+      "sprint_dayanikliligi": 71,
+      "mucadele_gucu": 56,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 54
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "oyun_gorusu": 63,
+      "karar_alma": 61,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 61,
+      "agresiflik": 33,
+      "liderlik": 66,
+      "calisma_azmi": 71,
+      "cesaret": 66,
+      "takim_oyunu": 62,
+      "tutarlilik": 61,
+      "saha_okuma": 43,
+      "kararlilik": 64,
+      "bos_alan_bulma": 65,
+      "baski_yonetimi": 61,
+      "caliskanlik": 71,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Baskıya Dayanıklı",
+        "ea_playstyle": "Press Proven",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 64,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 73,
+    "uyum": 65,
+    "baski_direnci": 61,
+    "sadakat": 64,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16505550-kapit-djoco"
+}

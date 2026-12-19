@@ -1,0 +1,100 @@
+{
+  "id": 666268,
+  "transfermarkt_id": 666268,
+  "name": "Daniel Fila",
+  "slug": "daniel-fila",
+  "jersey_number": 11,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "21.08.2002",
+  "birth_date_iso": "2002-08-21",
+  "age": 24,
+  "height_cm": 190,
+  "nationality": "Çek Cumhuriyeti",
+  "nationalities": [
+    "Çek Cumhuriyeti"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1600000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Venezia FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/666268-daniel-fila/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/666268-daniel-fila/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 66,
+      "uzun_pas": 64,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 62,
+      "dripling": 76,
+      "calim": 67,
+      "sut": 80,
+      "bitiricilik": 70,
+      "ortalar": 58,
+      "kafa_vurusu": 66,
+      "top_kapma": 57,
+      "markaj": 58,
+      "duran_top": 66,
+      "korner": 68,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 72,
+      "dayaniklilik": 63,
+      "guc": 74,
+      "mucadele_gucu": 70,
+      "denge": 69,
+      "esneklik": 71,
+      "ceviklik": 71,
+      "ziplama": 66,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 66,
+      "oyun_gorusu": 60,
+      "karar_alma": 64,
+      "kararlilik": 62,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 74,
+      "liderlik": 63,
+      "caliskanlik": 77,
+      "agresiflik": 61,
+      "cesaret": 71,
+      "onsezi": 72,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 63
+    }
+  }
+}

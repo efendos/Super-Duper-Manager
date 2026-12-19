@@ -1,0 +1,222 @@
+{
+  "id": 3103710,
+  "transfermarkt_id": null,
+  "name": "Olivier Giroud",
+  "slug": "olivier-giroud",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "30.09.1986",
+  "birth_date_iso": "1986-09-30",
+  "age": 40,
+  "height_cm": 193,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "LOSC Lille",
+  "joined": null,
+  "joined_from": "Los Angeles FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 6770000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p178509.png?padding=0.7",
+  "photo_file": "players/3103710-olivier-giroud/photo.webp",
+  "photo_path": "teams/191-losc-lille/players/3103710-olivier-giroud/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Olivier_Giroud",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 78,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 76,
+      "uzun_pas": 63,
+      "ara_pas": 77,
+      "sut": 81,
+      "bitiricilik": 78,
+      "kafa_vurusu": 87,
+      "vole": 85,
+      "dripling": 72,
+      "top_kontrolu": 80,
+      "ilk_dokunus": 80,
+      "calim": 63,
+      "top_kapma": 38,
+      "markaj": 38,
+      "ortalar": 62,
+      "duran_top": 66,
+      "korner": 68,
+      "penalti": 87
+    },
+    "fiziksel": {
+      "hiz": 50,
+      "hizlanma": 46,
+      "patlayici_guc": 48,
+      "dayaniklilik": 54,
+      "guc": 89,
+      "ziplama": 86,
+      "ceviklik": 55,
+      "denge": 49,
+      "reaksiyon": 81,
+      "esneklik": 52,
+      "koordinasyon": 59,
+      "hava_topu_gucu": 87,
+      "toparlanma": 54,
+      "sprint_dayanikliligi": 54,
+      "mucadele_gucu": 81,
+      "hava_mucadelesi": 86,
+      "vucut_kontrolu": 49
+    },
+    "mental": {
+      "pozisyon_alma": 87,
+      "oyun_gorusu": 79,
+      "karar_alma": 84,
+      "konsantrasyon": 84,
+      "sogukkanlilik": 84,
+      "agresiflik": 74,
+      "liderlik": 76,
+      "calisma_azmi": 54,
+      "cesaret": 65,
+      "takim_oyunu": 77,
+      "tutarlilik": 84,
+      "saha_okuma": 59,
+      "kararlilik": 81,
+      "bos_alan_bulma": 75,
+      "baski_yonetimi": 84,
+      "caliskanlik": 54,
+      "onsezi": 84
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 77 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 78,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hassas Kafa",
+        "ea_playstyle": "Precision Header",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Akrobat",
+        "ea_playstyle": "Acrobatic",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Oyun Değiştirici",
+        "ea_playstyle": "Gamechanger",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Zorlayıcı",
+        "ea_playstyle": "Enforcer",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 76,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 58,
+    "baski_direnci": 67,
+    "sadakat": 52,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "3103710-olivier-giroud"
+}

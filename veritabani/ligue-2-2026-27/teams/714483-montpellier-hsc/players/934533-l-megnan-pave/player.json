@@ -1,0 +1,188 @@
+{
+  "id": 934533,
+  "transfermarkt_id": null,
+  "name": "L. Megnan-Pavé",
+  "slug": "l-megnan-pave",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "07.03.2010",
+  "birth_date_iso": "2010-03-07",
+  "age": 16,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": null,
+  "current_club": "Montpellier HSC",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 490000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 56,
+      "uzun_pas": 44,
+      "ara_pas": 52,
+      "sut": 68,
+      "bitiricilik": 68,
+      "kafa_vurusu": 65,
+      "vole": 67,
+      "dripling": 55,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 69,
+      "calim": 54,
+      "top_kapma": 46,
+      "markaj": 44,
+      "ortalar": 51,
+      "duran_top": 60,
+      "korner": 46,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 74,
+      "patlayici_guc": 75,
+      "dayaniklilik": 64,
+      "guc": 66,
+      "ziplama": 65,
+      "ceviklik": 67,
+      "denge": 70,
+      "reaksiyon": 71,
+      "esneklik": 64,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 72,
+      "toparlanma": 67,
+      "sprint_dayanikliligi": 67,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 50,
+      "oyun_gorusu": 52,
+      "karar_alma": 58,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 61,
+      "agresiflik": 59,
+      "liderlik": 53,
+      "calisma_azmi": 54,
+      "cesaret": 66,
+      "takim_oyunu": 52,
+      "tutarlilik": 55,
+      "saha_okuma": 52,
+      "kararlilik": 55,
+      "bos_alan_bulma": 59,
+      "baski_yonetimi": 60,
+      "caliskanlik": 55,
+      "onsezi": 54
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 64,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 70,
+    "uyum": 67,
+    "baski_direnci": 57,
+    "sadakat": 63,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "934533-l-megnan-pave"
+}

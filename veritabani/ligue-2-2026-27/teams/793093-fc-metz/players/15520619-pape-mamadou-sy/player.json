@@ -1,0 +1,186 @@
+{
+  "id": 15520619,
+  "transfermarkt_id": null,
+  "name": "Pape Mamadou Sy",
+  "slug": "pape-mamadou-sy",
+  "jersey_number": 61,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "02.05.1997",
+  "birth_date_iso": "1997-05-02",
+  "age": 29,
+  "height_cm": 206,
+  "birthplace": "Senegal",
+  "nationality": "Senegal",
+  "nationalities": [
+    "Senegal"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Metz",
+  "joined": null,
+  "joined_from": "RFC Seraing",
+  "transfer_fee": null,
+  "contract_until": "30.06.2026",
+  "market_value_eur": 1110000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p73929.png?padding=0.7",
+  "photo_file": "players/15520619-pape-mamadou-sy/photo.webp",
+  "photo_path": "teams/793093-fc-metz/players/15520619-pape-mamadou-sy/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Pape_Mamadou_Sy",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 66,
+      "uzun_degaj": 66,
+      "oyun_kurma": 66,
+      "top_tutma": 66,
+      "kurtaris": 72,
+      "yumruklama": 66,
+      "refleks_kurtaris": 70,
+      "cizgi_kurtarisi": 73,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 65,
+      "top_kapma": 73,
+      "markaj": 69,
+      "ortalar_hakimiyeti": 67,
+      "duran_top_kurtarma": 68,
+      "degaj_isabeti": 66,
+      "penalti_kurtarma": 72
+    },
+    "fiziksel": {
+      "hiz": 40,
+      "hizlanma": 41,
+      "patlayici_guc": 69,
+      "dayaniklilik": 68,
+      "guc": 72,
+      "ziplama": 73,
+      "ceviklik": 64,
+      "denge": 66,
+      "reaksiyon": 70,
+      "esneklik": 70,
+      "koordinasyon": 69,
+      "hava_topu_gucu": 71,
+      "toparlanma": 65,
+      "sprint_dayanikliligi": 68,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 68
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 67,
+      "karar_alma": 70,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 68,
+      "agresiflik": 49,
+      "liderlik": 71,
+      "calisma_azmi": 65,
+      "cesaret": 59,
+      "defans_orgutleme": 67,
+      "tutarlilik": 68,
+      "saha_okuma": 70,
+      "kararlilik": 67,
+      "cikis_zamanlamasi": 67,
+      "baski_yonetimi": 66,
+      "caliskanlik": 66,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 69,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 68,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 58,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 79,
+    "uyum": 72,
+    "baski_direnci": 65,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15520619-pape-mamadou-sy"
+}

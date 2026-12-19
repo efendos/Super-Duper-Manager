@@ -1,0 +1,98 @@
+{
+  "id": 285754,
+  "transfermarkt_id": 285754,
+  "name": "Pietro Cianci",
+  "slug": "pietro-cianci",
+  "jersey_number": 71,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "02.02.1996",
+  "birth_date_iso": "1996-02-02",
+  "age": 30,
+  "height_cm": 196,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/285754-pietro-cianci/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/285754-pietro-cianci/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 63,
+      "uzun_pas": 66,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 62,
+      "dripling": 72,
+      "calim": 59,
+      "sut": 70,
+      "bitiricilik": 64,
+      "ortalar": 48,
+      "kafa_vurusu": 68,
+      "top_kapma": 48,
+      "markaj": 52,
+      "duran_top": 54,
+      "korner": 65,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 64,
+      "dayaniklilik": 60,
+      "guc": 64,
+      "mucadele_gucu": 66,
+      "denge": 70,
+      "esneklik": 69,
+      "ceviklik": 66,
+      "ziplama": 69,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 64,
+      "oyun_gorusu": 61,
+      "karar_alma": 59,
+      "kararlilik": 58,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 71,
+      "liderlik": 59,
+      "caliskanlik": 61,
+      "agresiflik": 63,
+      "cesaret": 57,
+      "onsezi": 62,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 69
+    }
+  }
+}

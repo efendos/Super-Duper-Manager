@@ -1,0 +1,98 @@
+{
+  "id": 62735,
+  "transfermarkt_id": 62735,
+  "name": "Pietro Iemmello",
+  "slug": "pietro-iemmello",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "06.03.1992",
+  "birth_date_iso": "1992-03-06",
+  "age": 34,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/62735-pietro-iemmello/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/62735-pietro-iemmello/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 62,
+      "uzun_pas": 64,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 72,
+      "dripling": 73,
+      "calim": 63,
+      "sut": 72,
+      "bitiricilik": 76,
+      "ortalar": 64,
+      "kafa_vurusu": 80,
+      "top_kapma": 49,
+      "markaj": 47,
+      "duran_top": 63,
+      "korner": 68,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 69,
+      "dayaniklilik": 76,
+      "guc": 81,
+      "mucadele_gucu": 62,
+      "denge": 70,
+      "esneklik": 73,
+      "ceviklik": 73,
+      "ziplama": 67,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 66,
+      "oyun_gorusu": 63,
+      "karar_alma": 67,
+      "kararlilik": 76,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 66,
+      "liderlik": 62,
+      "caliskanlik": 68,
+      "agresiflik": 64,
+      "cesaret": 72,
+      "onsezi": 72,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 74
+    }
+  }
+}

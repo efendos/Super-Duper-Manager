@@ -1,0 +1,98 @@
+{
+  "id": 617170,
+  "transfermarkt_id": 617170,
+  "name": "Martin Palumbo",
+  "slug": "martin-palumbo",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "05.03.2002",
+  "birth_date_iso": "2002-03-05",
+  "age": 24,
+  "height_cm": 183,
+  "nationality": "Norveç",
+  "nationalities": [
+    "Norveç"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/617170-martin-palumbo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/617170-martin-palumbo/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 71,
+      "uzun_pas": 74,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 78,
+      "dripling": 81,
+      "calim": 57,
+      "sut": 84,
+      "bitiricilik": 70,
+      "ortalar": 65,
+      "kafa_vurusu": 60,
+      "top_kapma": 65,
+      "markaj": 61,
+      "duran_top": 66,
+      "korner": 68,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 76,
+      "dayaniklilik": 81,
+      "guc": 62,
+      "mucadele_gucu": 66,
+      "denge": 74,
+      "esneklik": 68,
+      "ceviklik": 67,
+      "ziplama": 68,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 73,
+      "oyun_gorusu": 73,
+      "karar_alma": 69,
+      "kararlilik": 75,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 71,
+      "liderlik": 57,
+      "caliskanlik": 72,
+      "agresiflik": 66,
+      "cesaret": 63,
+      "onsezi": 69,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 65
+    }
+  }
+}

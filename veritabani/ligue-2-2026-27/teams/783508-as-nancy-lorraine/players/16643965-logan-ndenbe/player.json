@@ -1,0 +1,183 @@
+{
+  "id": 16643965,
+  "transfermarkt_id": null,
+  "name": "Logan Ndenbe",
+  "slug": "logan-ndenbe",
+  "jersey_number": 22,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "09.02.2000",
+  "birth_date_iso": "2000-02-09",
+  "age": 26,
+  "height_cm": 174,
+  "birthplace": "Belçika",
+  "nationality": "Belçika",
+  "nationalities": [
+    "Belçika"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "AS Nancy-Lorraine",
+  "joined": null,
+  "joined_from": "Libre",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 710000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p239269.png?padding=0.7",
+  "photo_file": "players/16643965-logan-ndenbe/photo.webp",
+  "photo_path": "teams/783508-as-nancy-lorraine/players/16643965-logan-ndenbe/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Logan_Ndenbe",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 66,
+      "uzun_pas": 66,
+      "ara_pas": 58,
+      "sut": 34,
+      "bitiricilik": 25,
+      "kafa_vurusu": 55,
+      "vole": 31,
+      "dripling": 67,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 65,
+      "calim": 74,
+      "top_kapma": 63,
+      "markaj": 63,
+      "ortalar": 66,
+      "duran_top": 36,
+      "korner": 54,
+      "penalti": 40
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 85,
+      "patlayici_guc": 82,
+      "dayaniklilik": 72,
+      "guc": 66,
+      "ziplama": 74,
+      "ceviklik": 80,
+      "denge": 83,
+      "reaksiyon": 59,
+      "esneklik": 82,
+      "koordinasyon": 77,
+      "hava_topu_gucu": 70,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 72,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 83
+    },
+    "mental": {
+      "pozisyon_alma": 56,
+      "oyun_gorusu": 51,
+      "karar_alma": 61,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 61,
+      "agresiflik": 72,
+      "liderlik": 55,
+      "calisma_azmi": 72,
+      "cesaret": 57,
+      "takim_oyunu": 58,
+      "tutarlilik": 61,
+      "saha_okuma": 57,
+      "kararlilik": 59,
+      "bos_alan_bulma": 64,
+      "baski_yonetimi": 61,
+      "caliskanlik": 72,
+      "onsezi": 58
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 70,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 69,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 59,
+    "uyum": 72,
+    "baski_direnci": 55,
+    "sadakat": 58,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16643965-logan-ndenbe"
+}

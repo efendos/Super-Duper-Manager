@@ -1,0 +1,98 @@
+{
+  "id": 395089,
+  "transfermarkt_id": 395089,
+  "name": "Hamza El Kaouakibi",
+  "slug": "hamza-el-kaouakibi",
+  "jersey_number": 94,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "22.05.1998",
+  "birth_date_iso": "1998-05-22",
+  "age": 28,
+  "height_cm": 193,
+  "nationality": "Fas",
+  "nationalities": [
+    "Fas"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 650000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/395089-hamza-el-kaouakibi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/395089-hamza-el-kaouakibi/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 57,
+      "uzun_pas": 58,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 73,
+      "dripling": 69,
+      "calim": 75,
+      "sut": 55,
+      "bitiricilik": 50,
+      "ortalar": 73,
+      "kafa_vurusu": 60,
+      "top_kapma": 80,
+      "markaj": 75,
+      "duran_top": 59,
+      "korner": 55,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 72,
+      "dayaniklilik": 67,
+      "guc": 66,
+      "mucadele_gucu": 67,
+      "denge": 70,
+      "esneklik": 73,
+      "ceviklik": 69,
+      "ziplama": 69,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 60,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 71,
+      "oyun_gorusu": 59,
+      "karar_alma": 59,
+      "kararlilik": 65,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 62,
+      "liderlik": 57,
+      "caliskanlik": 66,
+      "agresiflik": 71,
+      "cesaret": 67,
+      "onsezi": 69,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 70
+    }
+  }
+}

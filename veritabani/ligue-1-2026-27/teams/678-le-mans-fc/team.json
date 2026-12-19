@@ -1,0 +1,115 @@
+{
+  "id": 678,
+  "transfermarkt_id": 678,
+  "name": "Le Mans",
+  "tm_full_name": "Le Mans FC",
+  "slug": "le-mans-fc",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/0/06/Logo_Le_Mans_FC_-_2010.svg/60px-Logo_Le_Mans_FC_-_2010.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 28,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 6,
+    "bek": 3,
+    "orta_saha": 7,
+    "kanat": 5,
+    "forvet": 4,
+    "kiralik_oyuncu": 2,
+    "yabanci_uyruklu": 8
+  },
+  "ovr_summary": {
+    "average": 69.2,
+    "top_players": [
+      {
+        "name": "Djibril Sidibé",
+        "ovr": 77,
+        "position": "Sağ Bek"
+      },
+      {
+        "name": "Billal Brahimi",
+        "ovr": 74,
+        "position": "Kanat"
+      },
+      {
+        "name": "Raúl Torrente",
+        "ovr": 74,
+        "position": "Stoper"
+      },
+      {
+        "name": "Louis Mafouta",
+        "ovr": 73,
+        "position": "Santrafor"
+      },
+      {
+        "name": "Lucas Buades",
+        "ovr": 73,
+        "position": "Merkez Orta Saha"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 69.6,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Enzo Vagner",
+        "ovr": 56,
+        "potential": 68,
+        "growth": 12
+      }
+    ]
+  },
+  "budget_million_eur": 25,
+  "loaned_out_players": [
+    {
+      "name": "Izhak Hammoudi",
+      "player_id": 915628,
+      "to_club": "Bourges FC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Nathan Tronchet",
+      "player_id": 914037,
+      "to_club": "FCSR Haguenau",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Le_Mans_Football_Club",
+  "player_ids": [
+    978948,
+    907822,
+    9267735,
+    17599562,
+    14875880,
+    15680806,
+    15224618,
+    6190345,
+    911117,
+    17170586,
+    17744394,
+    17738342,
+    13181540,
+    17414151,
+    17350423,
+    17622186,
+    17578645,
+    15673732,
+    972770,
+    956763,
+    14673351,
+    16576584,
+    10896095,
+    14332908,
+    969503,
+    16722538,
+    17415674,
+    954860
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "678-le-mans-fc"
+}

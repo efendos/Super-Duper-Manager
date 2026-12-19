@@ -1,0 +1,192 @@
+{
+  "id": 16984902,
+  "transfermarkt_id": null,
+  "name": "Anthony Bermont",
+  "slug": "anthony-bermont",
+  "jersey_number": 26,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "10.02.2005",
+  "birth_date_iso": "2005-02-10",
+  "age": 21,
+  "height_cm": 180,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "RC Lens",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1110000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "RC Lens",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p70005.png?padding=0.7",
+  "photo_file": "players/16984902-anthony-bermont/photo.webp",
+  "photo_path": "teams/423-angers-sco/players/16984902-anthony-bermont/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Anthony_Bermont",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 62,
+      "ara_pas": 68,
+      "sut": 54,
+      "bitiricilik": 61,
+      "kafa_vurusu": 51,
+      "vole": 45,
+      "dripling": 74,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 73,
+      "calim": 76,
+      "top_kapma": 58,
+      "markaj": 51,
+      "ortalar": 64,
+      "duran_top": 51,
+      "korner": 61,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 77,
+      "patlayici_guc": 76,
+      "dayaniklilik": 77,
+      "guc": 51,
+      "ziplama": 58,
+      "ceviklik": 78,
+      "denge": 70,
+      "reaksiyon": 65,
+      "esneklik": 74,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 54,
+      "toparlanma": 77,
+      "sprint_dayanikliligi": 77,
+      "mucadele_gucu": 52,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "oyun_gorusu": 67,
+      "karar_alma": 71,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 71,
+      "agresiflik": 52,
+      "liderlik": 55,
+      "calisma_azmi": 77,
+      "cesaret": 58,
+      "takim_oyunu": 68,
+      "tutarlilik": 71,
+      "saha_okuma": 59,
+      "kararlilik": 65,
+      "bos_alan_bulma": 68,
+      "baski_yonetimi": 71,
+      "caliskanlik": 77,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 71,
+    "baski_direnci": 70,
+    "sadakat": 44,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16984902-anthony-bermont"
+}

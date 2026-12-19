@@ -1,0 +1,76 @@
+{
+  "id": 810067,
+  "transfermarkt_id": 810067,
+  "name": "Louis Mouquet",
+  "slug": "louis-mouquet",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "21.07.2004",
+  "birth_date_iso": "2004-07-21",
+  "age": 22,
+  "height_cm": 187,
+  "nationality": "Portekiz",
+  "nationalities": [
+    "Portekiz"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/810067-louis-mouquet/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/810067-louis-mouquet/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 84,
+      "top_tutma": 81,
+      "refleks_kurtaris": 72,
+      "cizgi_kurtarisi": 77,
+      "ortalar_hakimiyeti": 70,
+      "pas": 61,
+      "top_kontrolu": 60,
+      "uzun_pas": 67
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "dayaniklilik": 73,
+      "guc": 77,
+      "mucadele_gucu": 69,
+      "esneklik": 72,
+      "ceviklik": 81,
+      "ziplama": 85,
+      "hava_topu_gucu": 76
+    },
+    "mental": {
+      "pozisyon_alma": 84,
+      "konsantrasyon": 71,
+      "karar_alma": 74,
+      "sogukkanlilik": 79,
+      "liderlik": 62,
+      "cesaret": 65
+    }
+  }
+}

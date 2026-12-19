@@ -1,0 +1,98 @@
+{
+  "id": 805864,
+  "transfermarkt_id": 805864,
+  "name": "Fahem Benaïssa",
+  "slug": "fahem-benaissa",
+  "jersey_number": 50,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "29.04.2002",
+  "birth_date_iso": "2002-04-29",
+  "age": 24,
+  "height_cm": 188,
+  "nationality": "Cezayir",
+  "nationalities": [
+    "Cezayir"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/805864-fahem-benaissa/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/805864-fahem-benaissa/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 68,
+      "uzun_pas": 64,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 70,
+      "dripling": 70,
+      "calim": 77,
+      "sut": 64,
+      "bitiricilik": 48,
+      "ortalar": 69,
+      "kafa_vurusu": 56,
+      "top_kapma": 69,
+      "markaj": 70,
+      "duran_top": 70,
+      "korner": 59,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 70,
+      "dayaniklilik": 71,
+      "guc": 68,
+      "mucadele_gucu": 69,
+      "denge": 62,
+      "esneklik": 61,
+      "ceviklik": 64,
+      "ziplama": 59,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 63,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 69,
+      "oyun_gorusu": 68,
+      "karar_alma": 74,
+      "kararlilik": 65,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 72,
+      "liderlik": 66,
+      "caliskanlik": 73,
+      "agresiflik": 65,
+      "cesaret": 59,
+      "onsezi": 73,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 70
+    }
+  }
+}

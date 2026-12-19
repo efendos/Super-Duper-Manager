@@ -1,0 +1,98 @@
+{
+  "id": 392963,
+  "transfermarkt_id": 392963,
+  "name": "Salvatore Elia",
+  "slug": "salvatore-elia",
+  "jersey_number": 71,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "30.06.1999",
+  "birth_date_iso": "1999-06-30",
+  "age": 27,
+  "height_cm": 183,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/392963-salvatore-elia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/392963-salvatore-elia/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 73,
+      "uzun_pas": 76,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 69,
+      "dripling": 71,
+      "calim": 66,
+      "sut": 59,
+      "bitiricilik": 63,
+      "ortalar": 67,
+      "kafa_vurusu": 63,
+      "top_kapma": 60,
+      "markaj": 58,
+      "duran_top": 78,
+      "korner": 74,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 70,
+      "dayaniklilik": 72,
+      "guc": 64,
+      "mucadele_gucu": 67,
+      "denge": 68,
+      "esneklik": 77,
+      "ceviklik": 70,
+      "ziplama": 73,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 78,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "saha_okuma": 80,
+      "oyun_gorusu": 84,
+      "karar_alma": 79,
+      "kararlilik": 69,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 80,
+      "liderlik": 59,
+      "caliskanlik": 70,
+      "agresiflik": 70,
+      "cesaret": 69,
+      "onsezi": 67,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 68
+    }
+  }
+}

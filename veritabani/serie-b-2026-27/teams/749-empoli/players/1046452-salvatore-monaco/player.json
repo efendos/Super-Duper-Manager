@@ -1,0 +1,98 @@
+{
+  "id": 1046452,
+  "transfermarkt_id": 1046452,
+  "name": "Salvatore Monaco",
+  "slug": "salvatore-monaco",
+  "jersey_number": 17,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "04.01.2007",
+  "birth_date_iso": "2007-01-04",
+  "age": 19,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1046452-salvatore-monaco/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/1046452-salvatore-monaco/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 63,
+      "uzun_pas": 60,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 72,
+      "dripling": 68,
+      "calim": 59,
+      "sut": 65,
+      "bitiricilik": 74,
+      "ortalar": 54,
+      "kafa_vurusu": 67,
+      "top_kapma": 59,
+      "markaj": 56,
+      "duran_top": 68,
+      "korner": 60,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 59,
+      "dayaniklilik": 65,
+      "guc": 70,
+      "mucadele_gucu": 61,
+      "denge": 67,
+      "esneklik": 73,
+      "ceviklik": 58,
+      "ziplama": 67,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 63,
+      "oyun_gorusu": 65,
+      "karar_alma": 69,
+      "kararlilik": 61,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 63,
+      "liderlik": 54,
+      "caliskanlik": 70,
+      "agresiflik": 56,
+      "cesaret": 70,
+      "onsezi": 71,
+      "takim_oyunu": 62,
+      "baski_yonetimi": 64
+    }
+  }
+}

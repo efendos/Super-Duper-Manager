@@ -1,0 +1,200 @@
+{
+  "id": 14921597,
+  "transfermarkt_id": null,
+  "name": "Amir Richardson",
+  "slug": "amir-richardson",
+  "jersey_number": 7,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "24.01.2002",
+  "birth_date_iso": "2002-01-24",
+  "age": 24,
+  "height_cm": 195,
+  "birthplace": "Marokko",
+  "nationality": "Marokko",
+  "nationalities": [
+    "Marokko"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Le Havre AC",
+  "joined": null,
+  "joined_from": "ACF Fiorentina",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1980000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "ACF Fiorentina",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p262236.png?padding=0.7",
+  "photo_file": "players/14921597-amir-richardson/photo.webp",
+  "photo_path": "teams/528-le-havre-ac/players/14921597-amir-richardson/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Amir_Richardson",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 76,
+      "uzun_pas": 72,
+      "ara_pas": 75,
+      "sut": 68,
+      "bitiricilik": 64,
+      "kafa_vurusu": 56,
+      "vole": 57,
+      "dripling": 76,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 77,
+      "calim": 72,
+      "top_kapma": 69,
+      "markaj": 66,
+      "ortalar": 56,
+      "duran_top": 48,
+      "korner": 62,
+      "penalti": 48
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 65,
+      "patlayici_guc": 67,
+      "dayaniklilik": 68,
+      "guc": 73,
+      "ziplama": 69,
+      "ceviklik": 69,
+      "denge": 47,
+      "reaksiyon": 70,
+      "esneklik": 58,
+      "koordinasyon": 64,
+      "hava_topu_gucu": 71,
+      "toparlanma": 68,
+      "sprint_dayanikliligi": 68,
+      "mucadele_gucu": 72,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 47
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "oyun_gorusu": 74,
+      "karar_alma": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 75,
+      "agresiflik": 72,
+      "liderlik": 59,
+      "calisma_azmi": 68,
+      "cesaret": 60,
+      "takim_oyunu": 75,
+      "tutarlilik": 75,
+      "saha_okuma": 70,
+      "kararlilik": 70,
+      "bos_alan_bulma": 67,
+      "baski_yonetimi": 75,
+      "caliskanlik": 68,
+      "onsezi": 71
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 71,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 68,
+    "uyum": 72,
+    "baski_direnci": 45,
+    "sadakat": 67,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14921597-amir-richardson"
+}

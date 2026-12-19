@@ -1,0 +1,98 @@
+{
+  "id": 503619,
+  "transfermarkt_id": 503619,
+  "name": "Andrea Papetti",
+  "slug": "andrea-papetti",
+  "jersey_number": 66,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "03.07.2002",
+  "birth_date_iso": "2002-07-03",
+  "age": 24,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/503619-andrea-papetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/503619-andrea-papetti/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 69,
+      "uzun_pas": 61,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 66,
+      "dripling": 60,
+      "calim": 68,
+      "sut": 55,
+      "bitiricilik": 48,
+      "ortalar": 59,
+      "kafa_vurusu": 69,
+      "top_kapma": 70,
+      "markaj": 70,
+      "duran_top": 68,
+      "korner": 58,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 60,
+      "dayaniklilik": 70,
+      "guc": 70,
+      "mucadele_gucu": 67,
+      "denge": 66,
+      "esneklik": 72,
+      "ceviklik": 65,
+      "ziplama": 72,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 71,
+      "oyun_gorusu": 68,
+      "karar_alma": 74,
+      "kararlilik": 65,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 66,
+      "liderlik": 66,
+      "caliskanlik": 72,
+      "agresiflik": 72,
+      "cesaret": 64,
+      "onsezi": 66,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 69
+    }
+  }
+}

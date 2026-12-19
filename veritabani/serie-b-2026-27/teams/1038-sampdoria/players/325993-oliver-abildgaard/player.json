@@ -1,0 +1,98 @@
+{
+  "id": 325993,
+  "transfermarkt_id": 325993,
+  "name": "Oliver Abildgaard",
+  "slug": "oliver-abildgaard",
+  "jersey_number": 28,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "10.06.1996",
+  "birth_date_iso": "1996-06-10",
+  "age": 30,
+  "height_cm": 192,
+  "nationality": "Danimarka",
+  "nationalities": [
+    "Danimarka"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/325993-oliver-abildgaard/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/325993-oliver-abildgaard/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 56,
+      "uzun_pas": 62,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 61,
+      "dripling": 66,
+      "calim": 54,
+      "sut": 51,
+      "bitiricilik": 48,
+      "ortalar": 58,
+      "kafa_vurusu": 62,
+      "top_kapma": 80,
+      "markaj": 75,
+      "duran_top": 60,
+      "korner": 60,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 73,
+      "dayaniklilik": 65,
+      "guc": 78,
+      "mucadele_gucu": 64,
+      "denge": 72,
+      "esneklik": 64,
+      "ceviklik": 67,
+      "ziplama": 63,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 71,
+      "oyun_gorusu": 68,
+      "karar_alma": 60,
+      "kararlilik": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 74,
+      "liderlik": 55,
+      "caliskanlik": 65,
+      "agresiflik": 73,
+      "cesaret": 66,
+      "onsezi": 73,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 62
+    }
+  }
+}

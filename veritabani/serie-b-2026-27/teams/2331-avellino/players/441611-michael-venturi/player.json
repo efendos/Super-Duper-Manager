@@ -1,0 +1,100 @@
+{
+  "id": 441611,
+  "transfermarkt_id": 441611,
+  "name": "Michael Venturi",
+  "slug": "michael-venturi",
+  "jersey_number": 23,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "23.01.1999",
+  "birth_date_iso": "1999-01-23",
+  "age": 27,
+  "height_cm": 193,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Avellino 1912",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 350000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Venezia FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kibirli",
+  "photo_file": "players/441611-michael-venturi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2331-avellino/players/441611-michael-venturi/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 64,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 53,
+      "ara_pas": 62,
+      "uzun_pas": 60,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 57,
+      "dripling": 57,
+      "calim": 46,
+      "sut": 48,
+      "bitiricilik": 50,
+      "ortalar": 57,
+      "kafa_vurusu": 71,
+      "top_kapma": 69,
+      "markaj": 69,
+      "duran_top": 56,
+      "korner": 59,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 51,
+      "hizlanma": 61,
+      "dayaniklilik": 67,
+      "guc": 70,
+      "mucadele_gucu": 68,
+      "denge": 68,
+      "esneklik": 66,
+      "ceviklik": 52,
+      "ziplama": 59,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 57,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 58,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 58,
+      "oyun_gorusu": 54,
+      "karar_alma": 57,
+      "kararlilik": 64,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 63,
+      "liderlik": 55,
+      "caliskanlik": 56,
+      "agresiflik": 69,
+      "cesaret": 65,
+      "onsezi": 64,
+      "takim_oyunu": 58,
+      "baski_yonetimi": 62
+    }
+  }
+}

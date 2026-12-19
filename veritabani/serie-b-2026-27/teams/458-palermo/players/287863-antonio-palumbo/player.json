@@ -1,0 +1,98 @@
+{
+  "id": 287863,
+  "transfermarkt_id": 287863,
+  "name": "Antonio Palumbo",
+  "slug": "antonio-palumbo",
+  "jersey_number": 5,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "06.08.1996",
+  "birth_date_iso": "1996-08-06",
+  "age": 30,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/287863-antonio-palumbo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/287863-antonio-palumbo/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 76,
+      "uzun_pas": 67,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 63,
+      "dripling": 72,
+      "calim": 66,
+      "sut": 81,
+      "bitiricilik": 77,
+      "ortalar": 61,
+      "kafa_vurusu": 70,
+      "top_kapma": 51,
+      "markaj": 60,
+      "duran_top": 71,
+      "korner": 60,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 70,
+      "dayaniklilik": 66,
+      "guc": 73,
+      "mucadele_gucu": 66,
+      "denge": 69,
+      "esneklik": 68,
+      "ceviklik": 72,
+      "ziplama": 61,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 63,
+      "oyun_gorusu": 79,
+      "karar_alma": 65,
+      "kararlilik": 77,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 74,
+      "liderlik": 61,
+      "caliskanlik": 69,
+      "agresiflik": 64,
+      "cesaret": 72,
+      "onsezi": 61,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 74
+    }
+  }
+}

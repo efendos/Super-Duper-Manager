@@ -1,0 +1,78 @@
+{
+  "id": 956588,
+  "transfermarkt_id": 956588,
+  "name": "Alessandro Nunziante",
+  "slug": "alessandro-nunziante",
+  "jersey_number": 14,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "14.03.2007",
+  "birth_date_iso": "2007-03-14",
+  "age": 19,
+  "height_cm": 195,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1800000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Udinese Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/956588-alessandro-nunziante/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/956588-alessandro-nunziante/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 72,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 94,
+      "top_tutma": 89,
+      "refleks_kurtaris": 87,
+      "cizgi_kurtarisi": 91,
+      "ortalar_hakimiyeti": 84,
+      "pas": 74,
+      "top_kontrolu": 73,
+      "uzun_pas": 86
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "dayaniklilik": 72,
+      "guc": 80,
+      "mucadele_gucu": 85,
+      "esneklik": 82,
+      "ceviklik": 90,
+      "ziplama": 83,
+      "hava_topu_gucu": 93
+    },
+    "mental": {
+      "pozisyon_alma": 94,
+      "konsantrasyon": 92,
+      "karar_alma": 91,
+      "sogukkanlilik": 88,
+      "liderlik": 67,
+      "cesaret": 65
+    }
+  }
+}

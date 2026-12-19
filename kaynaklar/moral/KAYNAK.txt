@@ -1,0 +1,16 @@
+MORAL YUZLERI — KAYNAK VE LISANS
+
+Bu klasordeki PNG yuzler Twemoji (jdecked/twemoji) 15.0.3 surumunden alinmistir.
+Kaynak: https://github.com/jdecked/twemoji
+CDN: https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.0.3/assets/72x72/
+
+Kullanilan emoji kod noktalari:
+  cok-mutlu.png  = 1f604
+  mutlu.png      = 1f642
+  normal.png     = 1f610
+  mutsuz.png     = 1f641
+  sinirli.png    = 1f620
+
+Twemoji gorselleri CC-BY 4.0 lisansi altindadir.
+Lisans: https://creativecommons.org/licenses/by/4.0/
+Copyright 2020 Twitter, Inc and other contributors.

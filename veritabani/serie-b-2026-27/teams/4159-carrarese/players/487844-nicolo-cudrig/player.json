@@ -1,0 +1,100 @@
+{
+  "id": 487844,
+  "transfermarkt_id": 487844,
+  "name": "Nicolò Cudrig",
+  "slug": "nicolo-cudrig",
+  "jersey_number": 70,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "07.08.2002",
+  "birth_date_iso": "2002-08-07",
+  "age": 24,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 125000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Juventus B",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/487844-nicolo-cudrig/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/487844-nicolo-cudrig/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 61,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 68,
+      "uzun_pas": 56,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 64,
+      "dripling": 63,
+      "calim": 49,
+      "sut": 60,
+      "bitiricilik": 42,
+      "ortalar": 57,
+      "kafa_vurusu": 64,
+      "top_kapma": 45,
+      "markaj": 45,
+      "duran_top": 57,
+      "korner": 62,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 60,
+      "dayaniklilik": 60,
+      "guc": 60,
+      "mucadele_gucu": 59,
+      "denge": 57,
+      "esneklik": 61,
+      "ceviklik": 57,
+      "ziplama": 58,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 57,
+      "saha_okuma": 70,
+      "oyun_gorusu": 60,
+      "karar_alma": 61,
+      "kararlilik": 66,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 61,
+      "liderlik": 53,
+      "caliskanlik": 66,
+      "agresiflik": 51,
+      "cesaret": 61,
+      "onsezi": 67,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 58
+    }
+  }
+}

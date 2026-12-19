@@ -1,0 +1,98 @@
+{
+  "id": 337149,
+  "transfermarkt_id": 337149,
+  "name": "Andrea Meroni",
+  "slug": "andrea-meroni",
+  "jersey_number": 13,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "09.01.1997",
+  "birth_date_iso": "1997-01-09",
+  "age": 29,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/337149-andrea-meroni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/337149-andrea-meroni/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 65,
+      "uzun_pas": 68,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 69,
+      "dripling": 66,
+      "calim": 54,
+      "sut": 57,
+      "bitiricilik": 45,
+      "ortalar": 51,
+      "kafa_vurusu": 75,
+      "top_kapma": 71,
+      "markaj": 68,
+      "duran_top": 69,
+      "korner": 60,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 65,
+      "dayaniklilik": 65,
+      "guc": 71,
+      "mucadele_gucu": 67,
+      "denge": 63,
+      "esneklik": 60,
+      "ceviklik": 64,
+      "ziplama": 65,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 61,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 70,
+      "oyun_gorusu": 58,
+      "karar_alma": 61,
+      "kararlilik": 71,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 67,
+      "liderlik": 68,
+      "caliskanlik": 66,
+      "agresiflik": 73,
+      "cesaret": 69,
+      "onsezi": 74,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 66
+    }
+  }
+}

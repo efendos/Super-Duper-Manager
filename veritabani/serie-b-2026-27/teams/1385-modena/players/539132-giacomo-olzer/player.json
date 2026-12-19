@@ -1,0 +1,98 @@
+{
+  "id": 539132,
+  "transfermarkt_id": 539132,
+  "name": "Giacomo Olzer",
+  "slug": "giacomo-olzer",
+  "jersey_number": 72,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "14.04.2001",
+  "birth_date_iso": "2001-04-14",
+  "age": 25,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/539132-giacomo-olzer/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/539132-giacomo-olzer/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 72,
+      "uzun_pas": 69,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 73,
+      "dripling": 78,
+      "calim": 66,
+      "sut": 72,
+      "bitiricilik": 79,
+      "ortalar": 61,
+      "kafa_vurusu": 61,
+      "top_kapma": 59,
+      "markaj": 56,
+      "duran_top": 72,
+      "korner": 70,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 68,
+      "dayaniklilik": 78,
+      "guc": 73,
+      "mucadele_gucu": 67,
+      "denge": 71,
+      "esneklik": 66,
+      "ceviklik": 65,
+      "ziplama": 75,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 64,
+      "oyun_gorusu": 67,
+      "karar_alma": 64,
+      "kararlilik": 65,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 67,
+      "liderlik": 64,
+      "caliskanlik": 71,
+      "agresiflik": 70,
+      "cesaret": 63,
+      "onsezi": 63,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 76
+    }
+  }
+}

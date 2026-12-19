@@ -1,0 +1,98 @@
+{
+  "id": 1083024,
+  "transfermarkt_id": 1083024,
+  "name": "Ichem Ferrah",
+  "slug": "ichem-ferrah",
+  "jersey_number": 11,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "23.09.2005",
+  "birth_date_iso": "2005-09-23",
+  "age": 21,
+  "height_cm": 171,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/1083024-ichem-ferrah/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/1083024-ichem-ferrah/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 76,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 75,
+      "ara_pas": 74,
+      "uzun_pas": 69,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 74,
+      "dripling": 75,
+      "calim": 82,
+      "sut": 78,
+      "bitiricilik": 72,
+      "ortalar": 86,
+      "kafa_vurusu": 69,
+      "top_kapma": 62,
+      "markaj": 55,
+      "duran_top": 63,
+      "korner": 63,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 73,
+      "dayaniklilik": 81,
+      "guc": 64,
+      "mucadele_gucu": 68,
+      "denge": 74,
+      "esneklik": 73,
+      "ceviklik": 75,
+      "ziplama": 68,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 80,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 77,
+      "oyun_gorusu": 72,
+      "karar_alma": 68,
+      "kararlilik": 71,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 76,
+      "liderlik": 63,
+      "caliskanlik": 74,
+      "agresiflik": 65,
+      "cesaret": 75,
+      "onsezi": 75,
+      "takim_oyunu": 80,
+      "baski_yonetimi": 78
+    }
+  }
+}

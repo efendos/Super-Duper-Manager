@@ -1,0 +1,98 @@
+{
+  "id": 167727,
+  "transfermarkt_id": 167727,
+  "name": "Andrea Belotti",
+  "slug": "andrea-belotti",
+  "jersey_number": 11,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "20.12.1993",
+  "birth_date_iso": "1993-12-20",
+  "age": 32,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/167727-andrea-belotti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/167727-andrea-belotti/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 69,
+      "uzun_pas": 76,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 65,
+      "dripling": 74,
+      "calim": 58,
+      "sut": 79,
+      "bitiricilik": 78,
+      "ortalar": 64,
+      "kafa_vurusu": 75,
+      "top_kapma": 64,
+      "markaj": 54,
+      "duran_top": 61,
+      "korner": 70,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 64,
+      "dayaniklilik": 71,
+      "guc": 73,
+      "mucadele_gucu": 69,
+      "denge": 76,
+      "esneklik": 78,
+      "ceviklik": 72,
+      "ziplama": 80,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 70,
+      "oyun_gorusu": 69,
+      "karar_alma": 72,
+      "kararlilik": 77,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 69,
+      "liderlik": 67,
+      "caliskanlik": 71,
+      "agresiflik": 69,
+      "cesaret": 74,
+      "onsezi": 73,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 67
+    }
+  }
+}

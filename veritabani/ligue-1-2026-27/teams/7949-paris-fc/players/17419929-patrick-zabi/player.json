@@ -1,0 +1,191 @@
+{
+  "id": 17419929,
+  "transfermarkt_id": null,
+  "name": "Patrick Zabi",
+  "slug": "patrick-zabi",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "24.09.2006",
+  "birth_date_iso": "2006-09-24",
+  "age": 20,
+  "height_cm": 191,
+  "birthplace": "Fildişi Sahili",
+  "nationality": "Fildişi Sahili",
+  "nationalities": [
+    "Fildişi Sahili"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris FC",
+  "joined": null,
+  "joined_from": "Stade de Reims",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 2020000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p76760.png?padding=0.7",
+  "photo_file": "players/17419929-patrick-zabi/photo.webp",
+  "photo_path": "teams/7949-paris-fc/players/17419929-patrick-zabi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Patrick_Zabi",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 73,
+      "uzun_pas": 68,
+      "ara_pas": 74,
+      "sut": 69,
+      "bitiricilik": 64,
+      "kafa_vurusu": 56,
+      "vole": 50,
+      "dripling": 80,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 72,
+      "top_kapma": 63,
+      "markaj": 64,
+      "ortalar": 58,
+      "duran_top": 46,
+      "korner": 58,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 84,
+      "hizlanma": 77,
+      "patlayici_guc": 80,
+      "dayaniklilik": 81,
+      "guc": 81,
+      "ziplama": 77,
+      "ceviklik": 63,
+      "denge": 47,
+      "reaksiyon": 67,
+      "esneklik": 55,
+      "koordinasyon": 63,
+      "hava_topu_gucu": 79,
+      "toparlanma": 81,
+      "sprint_dayanikliligi": 81,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 77,
+      "vucut_kontrolu": 47
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "oyun_gorusu": 76,
+      "karar_alma": 74,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 74,
+      "agresiflik": 70,
+      "liderlik": 50,
+      "calisma_azmi": 81,
+      "cesaret": 61,
+      "takim_oyunu": 74,
+      "tutarlilik": 74,
+      "saha_okuma": 70,
+      "kararlilik": 67,
+      "bos_alan_bulma": 63,
+      "baski_yonetimi": 74,
+      "caliskanlik": 81,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 76,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 71,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 55,
+    "uyum": 72,
+    "baski_direnci": 55,
+    "sadakat": 80,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17419929-patrick-zabi"
+}

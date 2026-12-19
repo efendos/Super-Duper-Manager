@@ -1,0 +1,191 @@
+{
+  "id": 14323943,
+  "transfermarkt_id": null,
+  "name": "Iron Gomis",
+  "slug": "iron-gomis",
+  "jersey_number": 11,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "09.11.1999",
+  "birth_date_iso": "1999-11-09",
+  "age": 27,
+  "height_cm": 182,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "ESTAC Troyes",
+  "joined": null,
+  "joined_from": "Zirə FK",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1090000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p247758.png?padding=0.7",
+  "photo_file": "players/14323943-iron-gomis/photo.webp",
+  "photo_path": "teams/377-estac-troyes/players/14323943-iron-gomis/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Iron_Gomis",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 70,
+      "ara_pas": 69,
+      "sut": 60,
+      "bitiricilik": 61,
+      "kafa_vurusu": 47,
+      "vole": 55,
+      "dripling": 72,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 74,
+      "calim": 77,
+      "top_kapma": 67,
+      "markaj": 60,
+      "ortalar": 58,
+      "duran_top": 50,
+      "korner": 62,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 77,
+      "patlayici_guc": 76,
+      "dayaniklilik": 80,
+      "guc": 69,
+      "ziplama": 67,
+      "ceviklik": 82,
+      "denge": 70,
+      "reaksiyon": 69,
+      "esneklik": 76,
+      "koordinasyon": 75,
+      "hava_topu_gucu": 68,
+      "toparlanma": 80,
+      "sprint_dayanikliligi": 80,
+      "mucadele_gucu": 67,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 64,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "agresiflik": 65,
+      "liderlik": 58,
+      "calisma_azmi": 80,
+      "cesaret": 55,
+      "takim_oyunu": 69,
+      "tutarlilik": 72,
+      "saha_okuma": 62,
+      "kararlilik": 69,
+      "bos_alan_bulma": 65,
+      "baski_yonetimi": 72,
+      "caliskanlik": 80,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 75,
+    "uyum": 55,
+    "baski_direnci": 56,
+    "sadakat": 57,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14323943-iron-gomis"
+}

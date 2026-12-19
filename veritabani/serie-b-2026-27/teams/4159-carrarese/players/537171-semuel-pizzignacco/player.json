@@ -1,0 +1,78 @@
+{
+  "id": 537171,
+  "transfermarkt_id": 537171,
+  "name": "Semuel Pizzignacco",
+  "slug": "semuel-pizzignacco",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "01.09.2001",
+  "birth_date_iso": "2001-09-01",
+  "age": 25,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AC Monza",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/537171-semuel-pizzignacco/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/537171-semuel-pizzignacco/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 96,
+      "top_tutma": 91,
+      "refleks_kurtaris": 87,
+      "cizgi_kurtarisi": 89,
+      "ortalar_hakimiyeti": 86,
+      "pas": 68,
+      "top_kontrolu": 73,
+      "uzun_pas": 77
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "dayaniklilik": 86,
+      "guc": 91,
+      "mucadele_gucu": 84,
+      "esneklik": 85,
+      "ceviklik": 90,
+      "ziplama": 88,
+      "hava_topu_gucu": 91
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "konsantrasyon": 93,
+      "karar_alma": 86,
+      "sogukkanlilik": 80,
+      "liderlik": 61,
+      "cesaret": 61
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 475410,
+  "transfermarkt_id": 475410,
+  "name": "Matteo Tramoni",
+  "slug": "matteo-tramoni",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "20.01.2000",
+  "birth_date_iso": "2000-01-20",
+  "age": 26,
+  "height_cm": 175,
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 4500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/475410-matteo-tramoni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/475410-matteo-tramoni/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 76,
+  "potential": 76,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 85,
+      "ara_pas": 74,
+      "uzun_pas": 72,
+      "top_kontrolu": 78,
+      "ilk_dokunus": 73,
+      "dripling": 84,
+      "calim": 68,
+      "sut": 81,
+      "bitiricilik": 80,
+      "ortalar": 65,
+      "kafa_vurusu": 64,
+      "top_kapma": 59,
+      "markaj": 64,
+      "duran_top": 79,
+      "korner": 65,
+      "penalti": 78
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 83,
+      "dayaniklilik": 80,
+      "guc": 76,
+      "mucadele_gucu": 69,
+      "denge": 77,
+      "esneklik": 72,
+      "ceviklik": 74,
+      "ziplama": 74,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 75,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 83
+    },
+    "mental": {
+      "pozisyon_alma": 81,
+      "saha_okuma": 71,
+      "oyun_gorusu": 75,
+      "karar_alma": 79,
+      "kararlilik": 75,
+      "konsantrasyon": 80,
+      "sogukkanlilik": 82,
+      "liderlik": 74,
+      "caliskanlik": 84,
+      "agresiflik": 62,
+      "cesaret": 73,
+      "onsezi": 75,
+      "takim_oyunu": 80,
+      "baski_yonetimi": 79
+    }
+  }
+}

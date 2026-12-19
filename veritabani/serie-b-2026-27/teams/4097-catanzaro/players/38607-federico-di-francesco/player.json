@@ -1,0 +1,98 @@
+{
+  "id": 38607,
+  "transfermarkt_id": 38607,
+  "name": "Federico Di Francesco",
+  "slug": "federico-di-francesco",
+  "jersey_number": 29,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "14.06.1994",
+  "birth_date_iso": "1994-06-14",
+  "age": 32,
+  "height_cm": 171,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/38607-federico-di-francesco/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/38607-federico-di-francesco/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 57,
+      "uzun_pas": 57,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 67,
+      "dripling": 64,
+      "calim": 69,
+      "sut": 76,
+      "bitiricilik": 61,
+      "ortalar": 73,
+      "kafa_vurusu": 57,
+      "top_kapma": 56,
+      "markaj": 49,
+      "duran_top": 54,
+      "korner": 63,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 64,
+      "dayaniklilik": 69,
+      "guc": 56,
+      "mucadele_gucu": 65,
+      "denge": 61,
+      "esneklik": 57,
+      "ceviklik": 72,
+      "ziplama": 58,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 60
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "saha_okuma": 60,
+      "oyun_gorusu": 64,
+      "karar_alma": 57,
+      "kararlilik": 67,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 67,
+      "liderlik": 55,
+      "caliskanlik": 62,
+      "agresiflik": 54,
+      "cesaret": 70,
+      "onsezi": 63,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 66
+    }
+  }
+}

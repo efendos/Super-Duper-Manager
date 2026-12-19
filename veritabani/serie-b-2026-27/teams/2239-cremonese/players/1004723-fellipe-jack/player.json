@@ -1,0 +1,100 @@
+{
+  "id": 1004723,
+  "transfermarkt_id": 1004723,
+  "name": "Fellipe Jack",
+  "slug": "fellipe-jack",
+  "jersey_number": 13,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "12.01.2006",
+  "birth_date_iso": "2006-01-12",
+  "age": 20,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Como 1907",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1004723-fellipe-jack/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/1004723-fellipe-jack/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 73,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 67,
+      "uzun_pas": 63,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 62,
+      "dripling": 60,
+      "calim": 58,
+      "sut": 58,
+      "bitiricilik": 60,
+      "ortalar": 55,
+      "kafa_vurusu": 80,
+      "top_kapma": 74,
+      "markaj": 75,
+      "duran_top": 60,
+      "korner": 58,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 59,
+      "dayaniklilik": 71,
+      "guc": 67,
+      "mucadele_gucu": 79,
+      "denge": 62,
+      "esneklik": 68,
+      "ceviklik": 71,
+      "ziplama": 75,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 72,
+      "oyun_gorusu": 57,
+      "karar_alma": 69,
+      "kararlilik": 63,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 67,
+      "liderlik": 64,
+      "caliskanlik": 77,
+      "agresiflik": 71,
+      "cesaret": 67,
+      "onsezi": 70,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 69
+    }
+  }
+}

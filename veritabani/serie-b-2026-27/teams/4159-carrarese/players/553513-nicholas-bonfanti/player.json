@@ -1,0 +1,100 @@
+{
+  "id": 553513,
+  "transfermarkt_id": 553513,
+  "name": "Nicholas Bonfanti",
+  "slug": "nicholas-bonfanti",
+  "jersey_number": 21,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "28.03.2002",
+  "birth_date_iso": "2002-03-28",
+  "age": 24,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Pisa Sporting Club",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/553513-nicholas-bonfanti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/553513-nicholas-bonfanti/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 70,
+      "uzun_pas": 67,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 69,
+      "dripling": 69,
+      "calim": 60,
+      "sut": 70,
+      "bitiricilik": 68,
+      "ortalar": 59,
+      "kafa_vurusu": 72,
+      "top_kapma": 62,
+      "markaj": 53,
+      "duran_top": 72,
+      "korner": 61,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 62,
+      "dayaniklilik": 77,
+      "guc": 78,
+      "mucadele_gucu": 72,
+      "denge": 75,
+      "esneklik": 72,
+      "ceviklik": 63,
+      "ziplama": 77,
+      "hava_mucadelesi": 79,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 67,
+      "oyun_gorusu": 62,
+      "karar_alma": 74,
+      "kararlilik": 75,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 66,
+      "liderlik": 60,
+      "caliskanlik": 65,
+      "agresiflik": 66,
+      "cesaret": 70,
+      "onsezi": 70,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 69
+    }
+  }
+}

@@ -126,6 +126,49 @@
   pointer-events: none;
 }
 
+
+/* ---------- MORAL YÜZÜ — 20 faktörlü değerin 5 kademesi ---------- */
+.tac-morale {
+  position: absolute;
+  top: -4px;
+  left: 12px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #0b131d;
+  border: 1.5px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 6;
+  cursor: help;
+}
+.tac-morale img,
+.tac-morale svg {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.tac-morale img { object-fit: contain; }
+.tac-morale svg { display: block; }
+.tac-b-photo-wrap {
+  position: relative;
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  display: block;
+}
+.tac-b-photo-wrap .tac-morale-sm {
+  top: auto;
+  left: auto;
+  right: -5px;
+  bottom: -5px;
+  width: 18px;
+  height: 18px;
+}
+
 /* CANLI MAÇ — oyuna giren oyuncu: amber halka + kilit rozeti */
 .tac-token.tac-locked .tac-photo {
   border-color: #f4b24a;
@@ -203,6 +246,21 @@
   border-radius: 6px;
   padding: 0 5px;
   line-height: 14px;
+  pointer-events: none;
+}
+
+/* Düzenleme modunda mevki görünür kalsın — tıkla: CM/CDM/CAM döngüsü */
+.tac-token .tac-role-tag {
+  font-family: var(--font-head);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .2px;
+  color: #8be9ff;
+  background: rgba(5, 27, 37, 0.94);
+  border: 1px solid rgba(46, 230, 255, 0.42);
+  border-radius: 6px;
+  padding: 0 4px;
+  line-height: 13px;
   pointer-events: none;
 }
 
@@ -1355,3 +1413,73 @@
 .tac-ctx-item.off { color: #6c7688; cursor: default; }
 .tac-ctx-item.off:hover { background: transparent; }
 .tac-ctx-hint { font-size: 10px; color: #8592a6; white-space: nowrap; max-width: 130px; overflow: hidden; text-overflow: ellipsis; }
+
+/* Enerji barı (saha tokeni + yedek/rezerv satırı) & mobil yedek listesi kaydırma */
+.tac-bench-scroll,
+.tac-bench-content,
+.tac-bench-list,
+.tac-reserve-list,
+.tac-bench-row {
+  touch-action: pan-y;
+}
+.tac-reserve-list {
+  min-height: 54px;
+}
+.tac-energy-bar {
+  display: inline-block;
+  width: 22px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  overflow: hidden;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+.tac-energy-bar > i,
+.tac-b-energy > i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+.tac-b-energy {
+  display: block;
+  width: 58px;
+  height: 4px;
+  margin-top: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+/* FM TARZI OFANSİFLİK DÜZEYİ ÇUBUĞU */
+.tac-ment-bar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin-bottom: 6px;
+}
+.tac-ment-btn {
+  font-family: var(--font-head);
+  font-size: 9px;
+  font-weight: 800;
+  padding: 5px 3px;
+  border-radius: 7px;
+  border: 1px solid rgba(120, 131, 155, 0.25);
+  background: rgba(16, 23, 36, 0.72);
+  color: var(--muted);
+  cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: border-color 0.14s, background 0.14s, color 0.14s;
+}
+.tac-ment-btn.on { color: #061018; border-color: transparent; }
+.tac-ment-btn.m0.on { background: #3b82f6; color: #fff; }
+.tac-ment-btn.m1.on { background: #38bdf8; }
+.tac-ment-btn.m2.on { background: #2dd4bf; }
+.tac-ment-btn.m3.on { background: #2ee6ff; }
+.tac-ment-btn.m4.on { background: #facc15; }
+.tac-ment-btn.m5.on { background: #fb923c; }
+.tac-ment-btn.m6.on { background: #ef4444; color: #fff; }

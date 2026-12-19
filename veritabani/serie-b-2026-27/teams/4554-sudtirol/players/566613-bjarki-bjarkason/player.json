@@ -1,0 +1,98 @@
+{
+  "id": 566613,
+  "transfermarkt_id": 566613,
+  "name": "Bjarki Bjarkason",
+  "slug": "bjarki-bjarkason",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "11.05.2000",
+  "birth_date_iso": "2000-05-11",
+  "age": 26,
+  "height_cm": 180,
+  "nationality": "İzlanda",
+  "nationalities": [
+    "İzlanda"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/566613-bjarki-bjarkason/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/566613-bjarki-bjarkason/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 76,
+      "uzun_pas": 72,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 74,
+      "dripling": 61,
+      "calim": 63,
+      "sut": 66,
+      "bitiricilik": 50,
+      "ortalar": 59,
+      "kafa_vurusu": 72,
+      "top_kapma": 54,
+      "markaj": 53,
+      "duran_top": 63,
+      "korner": 65,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 75,
+      "dayaniklilik": 73,
+      "guc": 62,
+      "mucadele_gucu": 63,
+      "denge": 74,
+      "esneklik": 67,
+      "ceviklik": 65,
+      "ziplama": 75,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 77,
+      "oyun_gorusu": 73,
+      "karar_alma": 70,
+      "kararlilik": 65,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 70,
+      "liderlik": 59,
+      "caliskanlik": 69,
+      "agresiflik": 64,
+      "cesaret": 70,
+      "onsezi": 66,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 77
+    }
+  }
+}

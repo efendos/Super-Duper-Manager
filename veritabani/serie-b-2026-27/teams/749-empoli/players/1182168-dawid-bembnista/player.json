@@ -1,0 +1,98 @@
+{
+  "id": 1182168,
+  "transfermarkt_id": 1182168,
+  "name": "Dawid Bembnista",
+  "slug": "dawid-bembnista",
+  "jersey_number": 36,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "12.01.2007",
+  "birth_date_iso": "2007-01-12",
+  "age": 19,
+  "height_cm": 189,
+  "nationality": "Polonya",
+  "nationalities": [
+    "Polonya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 175000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/1182168-dawid-bembnista/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/1182168-dawid-bembnista/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 63,
+      "ara_pas": 50,
+      "uzun_pas": 59,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 59,
+      "dripling": 50,
+      "calim": 50,
+      "sut": 54,
+      "bitiricilik": 48,
+      "ortalar": 55,
+      "kafa_vurusu": 71,
+      "top_kapma": 70,
+      "markaj": 63,
+      "duran_top": 60,
+      "korner": 49,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 53,
+      "hizlanma": 51,
+      "dayaniklilik": 67,
+      "guc": 66,
+      "mucadele_gucu": 67,
+      "denge": 56,
+      "esneklik": 61,
+      "ceviklik": 54,
+      "ziplama": 57,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 61,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 56,
+      "oyun_gorusu": 53,
+      "karar_alma": 58,
+      "kararlilik": 62,
+      "konsantrasyon": 54,
+      "sogukkanlilik": 55,
+      "liderlik": 57,
+      "caliskanlik": 68,
+      "agresiflik": 55,
+      "cesaret": 67,
+      "onsezi": 69,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 59
+    }
+  }
+}

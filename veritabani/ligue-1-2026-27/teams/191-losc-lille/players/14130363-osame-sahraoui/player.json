@@ -1,0 +1,214 @@
+{
+  "id": 14130363,
+  "transfermarkt_id": null,
+  "name": "Osame Sahraoui",
+  "slug": "osame-sahraoui",
+  "jersey_number": 11,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "11.06.2001",
+  "birth_date_iso": "2001-06-11",
+  "age": 25,
+  "height_cm": 170,
+  "birthplace": "Marokko",
+  "nationality": "Marokko",
+  "nationalities": [
+    "Marokko"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "LOSC Lille",
+  "joined": null,
+  "joined_from": "SC Heerenveen",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 4450000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p246548.png?padding=0.7",
+  "photo_file": "players/14130363-osame-sahraoui/photo.webp",
+  "photo_path": "teams/191-losc-lille/players/14130363-osame-sahraoui/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Osame_Sahraoui",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 71,
+      "uzun_pas": 68,
+      "ara_pas": 72,
+      "sut": 65,
+      "bitiricilik": 67,
+      "kafa_vurusu": 31,
+      "vole": 54,
+      "dripling": 81,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 79,
+      "calim": 87,
+      "top_kapma": 47,
+      "markaj": 46,
+      "ortalar": 69,
+      "duran_top": 45,
+      "korner": 69,
+      "penalti": 52
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 89,
+      "patlayici_guc": 83,
+      "dayaniklilik": 76,
+      "guc": 44,
+      "ziplama": 53,
+      "ceviklik": 94,
+      "denge": 93,
+      "reaksiyon": 73,
+      "esneklik": 93,
+      "koordinasyon": 89,
+      "hava_topu_gucu": 49,
+      "toparlanma": 76,
+      "sprint_dayanikliligi": 76,
+      "mucadele_gucu": 49,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 93
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "oyun_gorusu": 73,
+      "karar_alma": 76,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 76,
+      "agresiflik": 53,
+      "liderlik": 55,
+      "calisma_azmi": 76,
+      "cesaret": 57,
+      "takim_oyunu": 72,
+      "tutarlilik": 76,
+      "saha_okuma": 59,
+      "kararlilik": 73,
+      "bos_alan_bulma": 71,
+      "baski_yonetimi": 76,
+      "caliskanlik": 76,
+      "onsezi": 71
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Yaratıcı",
+        "ea_playstyle": "Inventive",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Adım",
+        "ea_playstyle": "Quick Step",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 5,
+      "skill_moves": 5
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 78,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 73,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 72,
+    "baski_direnci": 66,
+    "sadakat": 72,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14130363-osame-sahraoui"
+}

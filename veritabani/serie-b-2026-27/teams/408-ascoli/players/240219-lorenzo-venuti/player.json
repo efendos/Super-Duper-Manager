@@ -1,0 +1,98 @@
+{
+  "id": 240219,
+  "transfermarkt_id": 240219,
+  "name": "Lorenzo Venuti",
+  "slug": "lorenzo-venuti",
+  "jersey_number": 5,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "12.04.1995",
+  "birth_date_iso": "1995-04-12",
+  "age": 31,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/240219-lorenzo-venuti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/240219-lorenzo-venuti/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 62,
+      "uzun_pas": 69,
+      "top_kontrolu": 56,
+      "ilk_dokunus": 71,
+      "dripling": 65,
+      "calim": 63,
+      "sut": 57,
+      "bitiricilik": 56,
+      "ortalar": 70,
+      "kafa_vurusu": 61,
+      "top_kapma": 64,
+      "markaj": 65,
+      "duran_top": 56,
+      "korner": 55,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 69,
+      "dayaniklilik": 66,
+      "guc": 64,
+      "mucadele_gucu": 69,
+      "denge": 71,
+      "esneklik": 61,
+      "ceviklik": 69,
+      "ziplama": 60,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 61,
+      "oyun_gorusu": 56,
+      "karar_alma": 64,
+      "kararlilik": 71,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 71,
+      "liderlik": 53,
+      "caliskanlik": 63,
+      "agresiflik": 69,
+      "cesaret": 70,
+      "onsezi": 72,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 67
+    }
+  }
+}

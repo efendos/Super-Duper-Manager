@@ -1,0 +1,98 @@
+{
+  "id": 1166095,
+  "transfermarkt_id": 1166095,
+  "name": "Franck Tchaouna",
+  "slug": "franck-tchaouna",
+  "jersey_number": 25,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "19.09.2005",
+  "birth_date_iso": "2005-09-19",
+  "age": 21,
+  "height_cm": 179,
+  "nationality": "Cad",
+  "nationalities": [
+    "Cad"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 125000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/1166095-franck-tchaouna/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/1166095-franck-tchaouna/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 55,
+      "uzun_pas": 61,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 70,
+      "dripling": 66,
+      "calim": 59,
+      "sut": 65,
+      "bitiricilik": 68,
+      "ortalar": 57,
+      "kafa_vurusu": 69,
+      "top_kapma": 56,
+      "markaj": 53,
+      "duran_top": 67,
+      "korner": 67,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 63,
+      "dayaniklilik": 61,
+      "guc": 65,
+      "mucadele_gucu": 57,
+      "denge": 60,
+      "esneklik": 69,
+      "ceviklik": 70,
+      "ziplama": 73,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 66,
+      "oyun_gorusu": 56,
+      "karar_alma": 71,
+      "kararlilik": 60,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 73,
+      "liderlik": 51,
+      "caliskanlik": 64,
+      "agresiflik": 53,
+      "cesaret": 56,
+      "onsezi": 57,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 62
+    }
+  }
+}

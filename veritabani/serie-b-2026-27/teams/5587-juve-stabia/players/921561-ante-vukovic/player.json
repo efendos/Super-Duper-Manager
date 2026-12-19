@@ -1,0 +1,78 @@
+{
+  "id": 921561,
+  "transfermarkt_id": 921561,
+  "name": "Ante Vukovic",
+  "slug": "ante-vukovic",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "10.08.2004",
+  "birth_date_iso": "2004-08-10",
+  "age": 22,
+  "height_cm": 192,
+  "nationality": "Hırvatistan",
+  "nationalities": [
+    "Hırvatistan"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Pisa Sporting Club",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/921561-ante-vukovic/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/921561-ante-vukovic/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 84,
+      "top_tutma": 73,
+      "refleks_kurtaris": 84,
+      "cizgi_kurtarisi": 77,
+      "ortalar_hakimiyeti": 72,
+      "pas": 69,
+      "top_kontrolu": 55,
+      "uzun_pas": 73
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "dayaniklilik": 73,
+      "guc": 67,
+      "mucadele_gucu": 70,
+      "esneklik": 79,
+      "ceviklik": 76,
+      "ziplama": 83,
+      "hava_topu_gucu": 81
+    },
+    "mental": {
+      "pozisyon_alma": 81,
+      "konsantrasyon": 71,
+      "karar_alma": 77,
+      "sogukkanlilik": 67,
+      "liderlik": 53,
+      "cesaret": 67
+    }
+  }
+}

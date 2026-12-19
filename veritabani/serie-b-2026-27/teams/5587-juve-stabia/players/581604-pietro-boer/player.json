@@ -1,0 +1,76 @@
+{
+  "id": 581604,
+  "transfermarkt_id": 581604,
+  "name": "Pietro Boer",
+  "slug": "pietro-boer",
+  "jersey_number": 23,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "12.05.2002",
+  "birth_date_iso": "2002-05-12",
+  "age": 24,
+  "height_cm": 193,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/581604-pietro-boer/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/581604-pietro-boer/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 85,
+      "top_tutma": 91,
+      "refleks_kurtaris": 85,
+      "cizgi_kurtarisi": 83,
+      "ortalar_hakimiyeti": 81,
+      "pas": 64,
+      "top_kontrolu": 75,
+      "uzun_pas": 73
+    },
+    "fiziksel": {
+      "hiz": 56,
+      "dayaniklilik": 78,
+      "guc": 84,
+      "mucadele_gucu": 83,
+      "esneklik": 92,
+      "ceviklik": 79,
+      "ziplama": 83,
+      "hava_topu_gucu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "konsantrasyon": 89,
+      "karar_alma": 83,
+      "sogukkanlilik": 76,
+      "liderlik": 59,
+      "cesaret": 73
+    }
+  }
+}

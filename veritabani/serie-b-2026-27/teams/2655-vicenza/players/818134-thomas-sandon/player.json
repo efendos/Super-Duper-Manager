@@ -1,0 +1,98 @@
+{
+  "id": 818134,
+  "transfermarkt_id": 818134,
+  "name": "Thomas Sandon",
+  "slug": "thomas-sandon",
+  "jersey_number": 27,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "11.07.2003",
+  "birth_date_iso": "2003-07-11",
+  "age": 23,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/818134-thomas-sandon/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/818134-thomas-sandon/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 58,
+      "uzun_pas": 68,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 65,
+      "dripling": 55,
+      "calim": 52,
+      "sut": 56,
+      "bitiricilik": 54,
+      "ortalar": 62,
+      "kafa_vurusu": 71,
+      "top_kapma": 75,
+      "markaj": 68,
+      "duran_top": 68,
+      "korner": 67,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 67,
+      "dayaniklilik": 66,
+      "guc": 68,
+      "mucadele_gucu": 75,
+      "denge": 62,
+      "esneklik": 59,
+      "ceviklik": 56,
+      "ziplama": 64,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 70,
+      "oyun_gorusu": 55,
+      "karar_alma": 66,
+      "kararlilik": 70,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 60,
+      "liderlik": 59,
+      "caliskanlik": 75,
+      "agresiflik": 64,
+      "cesaret": 70,
+      "onsezi": 71,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 72
+    }
+  }
+}

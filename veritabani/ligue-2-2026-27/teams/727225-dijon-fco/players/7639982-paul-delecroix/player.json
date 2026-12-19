@@ -1,0 +1,176 @@
+{
+  "id": 7639982,
+  "transfermarkt_id": null,
+  "name": "Paul Delecroix",
+  "slug": "paul-delecroix",
+  "jersey_number": 16,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "14.10.1988",
+  "birth_date_iso": "1988-10-14",
+  "age": 38,
+  "height_cm": 184,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Dijon FCO",
+  "joined": null,
+  "joined_from": "Chamois niortais",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 700000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p203815.png?padding=0.7",
+  "photo_file": "players/7639982-paul-delecroix/photo.webp",
+  "photo_path": "teams/727225-dijon-fco/players/7639982-paul-delecroix/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Paul_Delecroix",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 68,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 65,
+      "uzun_degaj": 63,
+      "oyun_kurma": 63,
+      "top_tutma": 67,
+      "kurtaris": 68,
+      "yumruklama": 67,
+      "refleks_kurtaris": 69,
+      "cizgi_kurtarisi": 66,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 64,
+      "top_kapma": 66,
+      "markaj": 69,
+      "ortalar_hakimiyeti": 68,
+      "duran_top_kurtarma": 68,
+      "degaj_isabeti": 63,
+      "penalti_kurtarma": 68
+    },
+    "fiziksel": {
+      "hiz": 38,
+      "hizlanma": 40,
+      "patlayici_guc": 61,
+      "dayaniklilik": 57,
+      "guc": 59,
+      "ziplama": 61,
+      "ceviklik": 58,
+      "denge": 58,
+      "reaksiyon": 63,
+      "esneklik": 61,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 59,
+      "toparlanma": 56,
+      "sprint_dayanikliligi": 59,
+      "mucadele_gucu": 58,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 59
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "oyun_gorusu": 67,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 49,
+      "liderlik": 79,
+      "calisma_azmi": 65,
+      "cesaret": 52,
+      "defans_orgutleme": 68,
+      "tutarlilik": 67,
+      "saha_okuma": 69,
+      "kararlilik": 66,
+      "cikis_zamanlamasi": 68,
+      "baski_yonetimi": 65,
+      "caliskanlik": 65,
+      "onsezi": 69
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 66 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 68,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 65,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 65,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 81,
+    "uyum": 55,
+    "baski_direnci": 67,
+    "sadakat": 59,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "7639982-paul-delecroix"
+}

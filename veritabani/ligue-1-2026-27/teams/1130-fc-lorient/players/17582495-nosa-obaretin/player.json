@@ -1,0 +1,188 @@
+{
+  "id": 17582495,
+  "transfermarkt_id": null,
+  "name": "Nosa Obaretin",
+  "slug": "nosa-obaretin",
+  "jersey_number": 55,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "26.01.2003",
+  "birth_date_iso": "2003-01-26",
+  "age": 23,
+  "height_cm": 193,
+  "birthplace": "İtalya",
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "FC Lorient",
+  "joined": null,
+  "joined_from": "SSC Naples",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3020000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "SSC Naples",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Nosa_Obaretin",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 64,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 53,
+      "uzun_pas": 62,
+      "ara_pas": 45,
+      "sut": 31,
+      "bitiricilik": 31,
+      "kafa_vurusu": 66,
+      "vole": 39,
+      "dripling": 38,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 60,
+      "calim": 31,
+      "top_kapma": 68,
+      "markaj": 68,
+      "ortalar": 46,
+      "duran_top": 53,
+      "korner": 43,
+      "penalti": 45
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 56,
+      "patlayici_guc": 63,
+      "dayaniklilik": 65,
+      "guc": 65,
+      "ziplama": 65,
+      "ceviklik": 51,
+      "denge": 61,
+      "reaksiyon": 63,
+      "esneklik": 56,
+      "koordinasyon": 60,
+      "hava_topu_gucu": 65,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 66,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 57
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 49,
+      "karar_alma": 58,
+      "konsantrasyon": 59,
+      "sogukkanlilik": 55,
+      "agresiflik": 64,
+      "liderlik": 57,
+      "calisma_azmi": 59,
+      "cesaret": 67,
+      "takim_oyunu": 59,
+      "tutarlilik": 55,
+      "saha_okuma": 62,
+      "kararlilik": 60,
+      "bos_alan_bulma": 41,
+      "baski_yonetimi": 54,
+      "caliskanlik": 59,
+      "onsezi": 62
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 10,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 55,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 72,
+    "baski_direnci": 46,
+    "sadakat": 62,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta kimliği doğrulanmış bir fotoğraf bulunamadı (EA portresi olmayan akademi/genç oyuncular; yanlış eşleşen görseller temizlendi)",
+  "folder": "17582495-nosa-obaretin"
+}

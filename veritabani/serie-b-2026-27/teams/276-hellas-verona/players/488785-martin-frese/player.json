@@ -1,0 +1,98 @@
+{
+  "id": 488785,
+  "transfermarkt_id": 488785,
+  "name": "Martin Frese",
+  "slug": "martin-frese",
+  "jersey_number": 3,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "04.01.1998",
+  "birth_date_iso": "1998-01-04",
+  "age": 28,
+  "height_cm": 179,
+  "nationality": "Danimarka",
+  "nationalities": [
+    "Danimarka"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/488785-martin-frese/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/488785-martin-frese/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 72,
+      "uzun_pas": 69,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 76,
+      "dripling": 70,
+      "calim": 78,
+      "sut": 63,
+      "bitiricilik": 60,
+      "ortalar": 78,
+      "kafa_vurusu": 66,
+      "top_kapma": 86,
+      "markaj": 73,
+      "duran_top": 62,
+      "korner": 65,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 77,
+      "dayaniklilik": 72,
+      "guc": 75,
+      "mucadele_gucu": 82,
+      "denge": 68,
+      "esneklik": 67,
+      "ceviklik": 78,
+      "ziplama": 74,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 79,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 75,
+      "oyun_gorusu": 62,
+      "karar_alma": 76,
+      "kararlilik": 75,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 77,
+      "liderlik": 68,
+      "caliskanlik": 80,
+      "agresiflik": 68,
+      "cesaret": 71,
+      "onsezi": 76,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 72
+    }
+  }
+}

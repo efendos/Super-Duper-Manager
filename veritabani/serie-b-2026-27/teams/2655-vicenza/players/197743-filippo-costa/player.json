@@ -1,0 +1,98 @@
+{
+  "id": 197743,
+  "transfermarkt_id": 197743,
+  "name": "Filippo Costa",
+  "slug": "filippo-costa",
+  "jersey_number": 32,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "21.05.1995",
+  "birth_date_iso": "1995-05-21",
+  "age": 31,
+  "height_cm": 175,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/197743-filippo-costa/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/197743-filippo-costa/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 62,
+      "uzun_pas": 59,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 69,
+      "dripling": 66,
+      "calim": 65,
+      "sut": 54,
+      "bitiricilik": 51,
+      "ortalar": 76,
+      "kafa_vurusu": 67,
+      "top_kapma": 78,
+      "markaj": 79,
+      "duran_top": 57,
+      "korner": 61,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 76,
+      "dayaniklilik": 72,
+      "guc": 57,
+      "mucadele_gucu": 74,
+      "denge": 71,
+      "esneklik": 66,
+      "ceviklik": 64,
+      "ziplama": 60,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 71,
+      "patlayici_guc": 65,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 69,
+      "oyun_gorusu": 56,
+      "karar_alma": 72,
+      "kararlilik": 61,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 71,
+      "liderlik": 68,
+      "caliskanlik": 74,
+      "agresiflik": 61,
+      "cesaret": 63,
+      "onsezi": 71,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 62
+    }
+  }
+}

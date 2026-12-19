@@ -1,0 +1,100 @@
+{
+  "id": 1015822,
+  "transfermarkt_id": 1015822,
+  "name": "Eman Košpo",
+  "slug": "eman-kospo",
+  "jersey_number": 75,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "17.05.2007",
+  "birth_date_iso": "2007-05-17",
+  "age": 19,
+  "height_cm": 191,
+  "nationality": "Bosna-Hersek",
+  "nationalities": [
+    "Bosna-Hersek"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "ACF Fiorentina",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/1015822-eman-kospo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/1015822-eman-kospo/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 57,
+      "ara_pas": 53,
+      "uzun_pas": 64,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 68,
+      "dripling": 55,
+      "calim": 61,
+      "sut": 58,
+      "bitiricilik": 47,
+      "ortalar": 58,
+      "kafa_vurusu": 73,
+      "top_kapma": 78,
+      "markaj": 70,
+      "duran_top": 55,
+      "korner": 61,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 63,
+      "dayaniklilik": 59,
+      "guc": 68,
+      "mucadele_gucu": 75,
+      "denge": 57,
+      "esneklik": 70,
+      "ceviklik": 55,
+      "ziplama": 72,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 61,
+      "toparlanma": 59
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 60,
+      "oyun_gorusu": 67,
+      "karar_alma": 61,
+      "kararlilik": 61,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 65,
+      "liderlik": 66,
+      "caliskanlik": 63,
+      "agresiflik": 67,
+      "cesaret": 60,
+      "onsezi": 73,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 60
+    }
+  }
+}

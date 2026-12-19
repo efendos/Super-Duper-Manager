@@ -1,0 +1,98 @@
+{
+  "id": 1375418,
+  "transfermarkt_id": 1375418,
+  "name": "Matteo Del Gaudio",
+  "slug": "matteo-del-gaudio",
+  "jersey_number": 28,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.01.2008",
+  "birth_date_iso": "2008-01-28",
+  "age": 18,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 75000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/1375418-matteo-del-gaudio/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/1375418-matteo-del-gaudio/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 59,
+      "uzun_pas": 69,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 64,
+      "dripling": 57,
+      "calim": 59,
+      "sut": 61,
+      "bitiricilik": 53,
+      "ortalar": 51,
+      "kafa_vurusu": 51,
+      "top_kapma": 57,
+      "markaj": 43,
+      "duran_top": 56,
+      "korner": 63,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 60,
+      "dayaniklilik": 60,
+      "guc": 67,
+      "mucadele_gucu": 55,
+      "denge": 66,
+      "esneklik": 67,
+      "ceviklik": 56,
+      "ziplama": 54,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 65,
+      "oyun_gorusu": 74,
+      "karar_alma": 69,
+      "kararlilik": 63,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 65,
+      "liderlik": 49,
+      "caliskanlik": 68,
+      "agresiflik": 63,
+      "cesaret": 66,
+      "onsezi": 68,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 71
+    }
+  }
+}

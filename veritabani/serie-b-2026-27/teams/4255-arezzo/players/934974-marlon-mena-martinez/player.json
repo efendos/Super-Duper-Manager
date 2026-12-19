@@ -1,0 +1,100 @@
+{
+  "id": 934974,
+  "transfermarkt_id": 934974,
+  "name": "Marlon Mena Martinez",
+  "slug": "marlon-mena-martinez",
+  "jersey_number": 2,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "05.10.2006",
+  "birth_date_iso": "2006-10-05",
+  "age": 20,
+  "height_cm": 188,
+  "nationality": "Dominik Cumhuriyeti",
+  "nationalities": [
+    "Dominik Cumhuriyeti"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Parma Calcio",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/934974-marlon-mena-martinez/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/934974-marlon-mena-martinez/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 64,
+      "uzun_pas": 65,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 67,
+      "dripling": 75,
+      "calim": 63,
+      "sut": 62,
+      "bitiricilik": 47,
+      "ortalar": 66,
+      "kafa_vurusu": 65,
+      "top_kapma": 79,
+      "markaj": 67,
+      "duran_top": 59,
+      "korner": 59,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 69,
+      "dayaniklilik": 71,
+      "guc": 64,
+      "mucadele_gucu": 63,
+      "denge": 58,
+      "esneklik": 68,
+      "ceviklik": 64,
+      "ziplama": 58,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 65,
+      "oyun_gorusu": 54,
+      "karar_alma": 70,
+      "kararlilik": 62,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 61,
+      "liderlik": 51,
+      "caliskanlik": 62,
+      "agresiflik": 67,
+      "cesaret": 56,
+      "onsezi": 67,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 68
+    }
+  }
+}

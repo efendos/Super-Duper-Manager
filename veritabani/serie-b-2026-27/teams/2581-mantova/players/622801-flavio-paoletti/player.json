@@ -1,0 +1,98 @@
+{
+  "id": 622801,
+  "transfermarkt_id": 622801,
+  "name": "Flavio Paoletti",
+  "slug": "flavio-paoletti",
+  "jersey_number": 20,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "16.01.2003",
+  "birth_date_iso": "2003-01-16",
+  "age": 23,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 650000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/622801-flavio-paoletti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/622801-flavio-paoletti/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 68,
+      "uzun_pas": 67,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 62,
+      "dripling": 67,
+      "calim": 53,
+      "sut": 58,
+      "bitiricilik": 51,
+      "ortalar": 59,
+      "kafa_vurusu": 69,
+      "top_kapma": 53,
+      "markaj": 57,
+      "duran_top": 66,
+      "korner": 58,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 71,
+      "dayaniklilik": 76,
+      "guc": 66,
+      "mucadele_gucu": 70,
+      "denge": 73,
+      "esneklik": 65,
+      "ceviklik": 69,
+      "ziplama": 65,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 66,
+      "oyun_gorusu": 65,
+      "karar_alma": 69,
+      "kararlilik": 67,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 75,
+      "liderlik": 68,
+      "caliskanlik": 74,
+      "agresiflik": 60,
+      "cesaret": 64,
+      "onsezi": 62,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 66
+    }
+  }
+}

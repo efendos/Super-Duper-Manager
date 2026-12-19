@@ -1,0 +1,192 @@
+{
+  "id": 15101086,
+  "transfermarkt_id": null,
+  "name": "Mamady Diambou",
+  "slug": "mamady-diambou",
+  "jersey_number": 6,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "11.11.2002",
+  "birth_date_iso": "2002-11-11",
+  "age": 24,
+  "height_cm": 176,
+  "birthplace": "Mali",
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "Red Bull Salzburg",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p260235.png?padding=0.7",
+  "photo_file": "players/15101086-mamady-diambou/photo.webp",
+  "photo_path": "teams/240-stade-brestois-29/players/15101086-mamady-diambou/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mamady_Diambou",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 65,
+      "ara_pas": 64,
+      "sut": 60,
+      "bitiricilik": 50,
+      "kafa_vurusu": 58,
+      "vole": 33,
+      "dripling": 65,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 70,
+      "calim": 75,
+      "top_kapma": 67,
+      "markaj": 63,
+      "ortalar": 50,
+      "duran_top": 42,
+      "korner": 45,
+      "penalti": 40
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 80,
+      "patlayici_guc": 76,
+      "dayaniklilik": 78,
+      "guc": 60,
+      "ziplama": 71,
+      "ceviklik": 85,
+      "denge": 84,
+      "reaksiyon": 60,
+      "esneklik": 84,
+      "koordinasyon": 78,
+      "hava_topu_gucu": 66,
+      "toparlanma": 78,
+      "sprint_dayanikliligi": 78,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 84
+    },
+    "mental": {
+      "pozisyon_alma": 38,
+      "oyun_gorusu": 60,
+      "karar_alma": 54,
+      "konsantrasyon": 54,
+      "sogukkanlilik": 54,
+      "agresiflik": 79,
+      "liderlik": 59,
+      "calisma_azmi": 78,
+      "cesaret": 59,
+      "takim_oyunu": 64,
+      "tutarlilik": 54,
+      "saha_okuma": 62,
+      "kararlilik": 60,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 54,
+      "caliskanlik": 78,
+      "onsezi": 49
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 70,
+    "uyum": 72,
+    "baski_direnci": 43,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15101086-mamady-diambou"
+}

@@ -1,0 +1,105 @@
+{
+  "id": 783508,
+  "transfermarkt_id": null,
+  "note_transfermarkt": "Transfermarkt erişilemedi; takım ID'leri deterministik (7xxxxx)",
+  "name": "Nancy",
+  "tm_full_name": "AS Nancy-Lorraine",
+  "slug": "as-nancy-lorraine",
+  "league": "Ligue 2",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://r2.thesportsdb.com/images/media/team/badge/ve39pj1547899643.png",
+  "squad_size": 31,
+  "squad_summary": {
+    "kaleci": 4,
+    "stoper": 6,
+    "bek": 3,
+    "orta_saha": 10,
+    "kanat": 0,
+    "forvet": 8,
+    "kiralik_oyuncu": 1,
+    "yabanci_uyruklu": 5
+  },
+  "ovr_summary": {
+    "average": 65.2,
+    "top_players": [
+      {
+        "name": "Nicolas Saint-Ruf",
+        "ovr": 71,
+        "position": "Stoper"
+      },
+      {
+        "name": "Enzo Basilio",
+        "ovr": 71,
+        "position": "Kaleci"
+      },
+      {
+        "name": "Nordine Kandil",
+        "ovr": 71,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Ilyes Housni",
+        "ovr": 69,
+        "position": "Ofansif Orta Saha"
+      },
+      {
+        "name": "Jérémy Gélin",
+        "ovr": 68,
+        "position": "Stoper"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 65.3,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": []
+  },
+  "budget_million_eur": 10,
+  "loaned_out_players": [
+    {
+      "name": "Matthéo Guendez",
+      "player_id": 970390,
+      "to_club": "Paris 13 Atletico",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Association_sportive_Nancy-Lorraine",
+  "player_ids": [
+    14173173,
+    4926637,
+    991347,
+    912960,
+    909240,
+    17098097,
+    10690443,
+    14961830,
+    17762243,
+    16643965,
+    17760182,
+    17760183,
+    998281,
+    12520149,
+    989279,
+    938410,
+    10160808,
+    902895,
+    923414,
+    980614,
+    905180,
+    14583961,
+    991145,
+    910070,
+    15668409,
+    10886604,
+    983405,
+    942651,
+    980069,
+    951043,
+    15564279
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "783508-as-nancy-lorraine"
+}

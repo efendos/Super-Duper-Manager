@@ -1,0 +1,100 @@
+{
+  "id": 311333,
+  "transfermarkt_id": 311333,
+  "name": "Alessandro Gabrielloni",
+  "slug": "alessandro-gabrielloni",
+  "jersey_number": 99,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "10.07.1994",
+  "birth_date_iso": "1994-07-10",
+  "age": 32,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Palermo FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Como 1907",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "bilge",
+  "photo_file": "players/311333-alessandro-gabrielloni/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/458-palermo/players/311333-alessandro-gabrielloni/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 62,
+      "uzun_pas": 62,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 68,
+      "dripling": 70,
+      "calim": 63,
+      "sut": 69,
+      "bitiricilik": 66,
+      "ortalar": 51,
+      "kafa_vurusu": 74,
+      "top_kapma": 46,
+      "markaj": 53,
+      "duran_top": 68,
+      "korner": 60,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 60,
+      "dayaniklilik": 75,
+      "guc": 64,
+      "mucadele_gucu": 66,
+      "denge": 73,
+      "esneklik": 71,
+      "ceviklik": 61,
+      "ziplama": 73,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 60,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 68,
+      "oyun_gorusu": 66,
+      "karar_alma": 71,
+      "kararlilik": 62,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 60,
+      "liderlik": 63,
+      "caliskanlik": 66,
+      "agresiflik": 65,
+      "cesaret": 57,
+      "onsezi": 57,
+      "takim_oyunu": 62,
+      "baski_yonetimi": 68
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": 16800563,
+  "transfermarkt_id": null,
+  "name": "Yaël Mouanga",
+  "slug": "yael-mouanga",
+  "jersey_number": 6,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "23.07.2005",
+  "birth_date_iso": "2005-07-23",
+  "age": 21,
+  "height_cm": 183,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Montpellier HSC",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 510000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Yaël_Mouanga",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 66,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 63,
+      "uzun_pas": 54,
+      "ara_pas": 46,
+      "sut": 33,
+      "bitiricilik": 25,
+      "kafa_vurusu": 59,
+      "vole": 25,
+      "dripling": 64,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 60,
+      "calim": 53,
+      "top_kapma": 69,
+      "markaj": 66,
+      "ortalar": 33,
+      "duran_top": 30,
+      "korner": 33,
+      "penalti": 37
+    },
+    "fiziksel": {
+      "hiz": 50,
+      "hizlanma": 52,
+      "patlayici_guc": 51,
+      "dayaniklilik": 61,
+      "guc": 74,
+      "ziplama": 67,
+      "ceviklik": 42,
+      "denge": 62,
+      "reaksiyon": 61,
+      "esneklik": 52,
+      "koordinasyon": 56,
+      "hava_topu_gucu": 70,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 71,
+      "hava_mucadelesi": 67,
+      "vucut_kontrolu": 62
+    },
+    "mental": {
+      "pozisyon_alma": 26,
+      "oyun_gorusu": 30,
+      "karar_alma": 60,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 60,
+      "agresiflik": 68,
+      "liderlik": 53,
+      "calisma_azmi": 61,
+      "cesaret": 59,
+      "takim_oyunu": 46,
+      "tutarlilik": 60,
+      "saha_okuma": 48,
+      "kararlilik": 61,
+      "bos_alan_bulma": 42,
+      "baski_yonetimi": 60,
+      "caliskanlik": 61,
+      "onsezi": 44
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 64 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 66,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 57,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 55,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 51,
+    "uyum": 60,
+    "baski_direnci": 68,
+    "sadakat": 75,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "16800563-yael-mouanga"
+}

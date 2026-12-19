@@ -1,0 +1,207 @@
+{
+  "id": 3969368,
+  "transfermarkt_id": null,
+  "name": "Mamadou Samassa",
+  "slug": "mamadou-samassa",
+  "jersey_number": 30,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "16.02.1990",
+  "birth_date_iso": "1990-02-16",
+  "age": 36,
+  "height_cm": null,
+  "birthplace": "Mali",
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Lavallois",
+  "joined": null,
+  "joined_from": "Pahang FA",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1970000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p190195.png?padding=0.7",
+  "photo_file": "players/3969368-mamadou-samassa/photo.webp",
+  "photo_path": "teams/798314-stade-lavallois/players/3969368-mamadou-samassa/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Mamadou_Samassa",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 70,
+      "uzun_degaj": 68,
+      "oyun_kurma": 68,
+      "top_tutma": 70,
+      "kurtaris": 72,
+      "yumruklama": 70,
+      "refleks_kurtaris": 71,
+      "cizgi_kurtarisi": 73,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 69,
+      "top_kapma": 73,
+      "markaj": 74,
+      "ortalar_hakimiyeti": 75,
+      "duran_top_kurtarma": 73,
+      "degaj_isabeti": 68,
+      "penalti_kurtarma": 72
+    },
+    "fiziksel": {
+      "hiz": 42,
+      "hizlanma": 43,
+      "patlayici_guc": 66,
+      "dayaniklilik": 61,
+      "guc": 65,
+      "ziplama": 67,
+      "ceviklik": 64,
+      "denge": 62,
+      "reaksiyon": 65,
+      "esneklik": 66,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 64,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 65,
+      "mucadele_gucu": 63,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 64
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "oyun_gorusu": 71,
+      "karar_alma": 73,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 73,
+      "agresiflik": 54,
+      "liderlik": 74,
+      "calisma_azmi": 71,
+      "cesaret": 55,
+      "defans_orgutleme": 75,
+      "tutarlilik": 74,
+      "saha_okuma": 74,
+      "kararlilik": 71,
+      "cikis_zamanlamasi": 75,
+      "baski_yonetimi": 70,
+      "caliskanlik": 70,
+      "onsezi": 74
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Ayak Oyunu",
+        "ea_playstyle": "Footwork",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Gelen Top Ustası",
+        "ea_playstyle": "Cross Claimer",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 1,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 69,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 69,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 59,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 72,
+    "baski_direnci": 67,
+    "sadakat": 51,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "3969368-mamadou-samassa"
+}

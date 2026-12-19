@@ -1,0 +1,191 @@
+{
+  "id": 15193410,
+  "transfermarkt_id": null,
+  "name": "Evan's Jean-Lambert",
+  "slug": "evans-jean-lambert",
+  "jersey_number": 15,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "17.12.1997",
+  "birth_date_iso": "1997-12-17",
+  "age": 28,
+  "height_cm": 180,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Rodez AF",
+  "joined": null,
+  "joined_from": "Pau FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1310000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p253041.png?padding=0.7",
+  "photo_file": "players/15193410-evans-jean-lambert/photo.webp",
+  "photo_path": "teams/797384-rodez-af/players/15193410-evans-jean-lambert/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Evan's_Jean-Lambert",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 58,
+      "ara_pas": 64,
+      "sut": 62,
+      "bitiricilik": 58,
+      "kafa_vurusu": 66,
+      "vole": 61,
+      "dripling": 69,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 72,
+      "top_kapma": 71,
+      "markaj": 69,
+      "ortalar": 70,
+      "duran_top": 65,
+      "korner": 68,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 88,
+      "patlayici_guc": 78,
+      "dayaniklilik": 72,
+      "guc": 67,
+      "ziplama": 81,
+      "ceviklik": 76,
+      "denge": 65,
+      "reaksiyon": 66,
+      "esneklik": 70,
+      "koordinasyon": 70,
+      "hava_topu_gucu": 74,
+      "toparlanma": 72,
+      "sprint_dayanikliligi": 72,
+      "mucadele_gucu": 66,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 63,
+      "karar_alma": 64,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 64,
+      "agresiflik": 66,
+      "liderlik": 58,
+      "calisma_azmi": 72,
+      "cesaret": 65,
+      "takim_oyunu": 64,
+      "tutarlilik": 64,
+      "saha_okuma": 66,
+      "kararlilik": 66,
+      "bos_alan_bulma": 50,
+      "baski_yonetimi": 64,
+      "caliskanlik": 72,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 62,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 66,
+    "baski_direnci": 56,
+    "sadakat": 59,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15193410-evans-jean-lambert"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 650249,
+  "transfermarkt_id": 650249,
+  "name": "Riccardo Turicchia",
+  "slug": "riccardo-turicchia",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "05.02.2003",
+  "birth_date_iso": "2003-02-05",
+  "age": 23,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/650249-riccardo-turicchia/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/650249-riccardo-turicchia/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 77,
+      "uzun_pas": 67,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 73,
+      "dripling": 63,
+      "calim": 56,
+      "sut": 64,
+      "bitiricilik": 62,
+      "ortalar": 55,
+      "kafa_vurusu": 67,
+      "top_kapma": 53,
+      "markaj": 52,
+      "duran_top": 72,
+      "korner": 62,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 71,
+      "dayaniklilik": 67,
+      "guc": 65,
+      "mucadele_gucu": 65,
+      "denge": 68,
+      "esneklik": 69,
+      "ceviklik": 60,
+      "ziplama": 68,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 66,
+      "oyun_gorusu": 73,
+      "karar_alma": 71,
+      "kararlilik": 68,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 74,
+      "liderlik": 59,
+      "caliskanlik": 66,
+      "agresiflik": 62,
+      "cesaret": 69,
+      "onsezi": 67,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 68
+    }
+  }
+}

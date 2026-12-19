@@ -1,0 +1,226 @@
+{
+  "id": 10486847,
+  "transfermarkt_id": null,
+  "name": "Achraf Hakimi",
+  "slug": "achraf-hakimi",
+  "jersey_number": 2,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "04.11.1998",
+  "birth_date_iso": "1998-11-04",
+  "age": 28,
+  "height_cm": 181,
+  "birthplace": "Marokko",
+  "nationality": "Marokko",
+  "nationalities": [
+    "Marokko"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris Saint-Germain FC",
+  "joined": null,
+  "joined_from": "Inter Milan",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 71240000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p235212.png?padding=0.7",
+  "photo_file": "players/10486847-achraf-hakimi/photo.webp",
+  "photo_path": "teams/583-paris-saint-germain/players/10486847-achraf-hakimi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Achraf_Hakimi",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 88,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 86,
+      "uzun_pas": 73,
+      "ara_pas": 82,
+      "sut": 81,
+      "bitiricilik": 80,
+      "kafa_vurusu": 71,
+      "vole": 74,
+      "dripling": 80,
+      "top_kontrolu": 85,
+      "ilk_dokunus": 85,
+      "calim": 79,
+      "top_kapma": 85,
+      "markaj": 82,
+      "ortalar": 84,
+      "duran_top": 80,
+      "korner": 81,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 95,
+      "hizlanma": 89,
+      "patlayici_guc": 92,
+      "dayaniklilik": 95,
+      "guc": 75,
+      "ziplama": 85,
+      "ceviklik": 78,
+      "denge": 78,
+      "reaksiyon": 90,
+      "esneklik": 78,
+      "koordinasyon": 79,
+      "hava_topu_gucu": 80,
+      "toparlanma": 95,
+      "sprint_dayanikliligi": 95,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 85,
+      "vucut_kontrolu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 84,
+      "oyun_gorusu": 78,
+      "karar_alma": 87,
+      "konsantrasyon": 87,
+      "sogukkanlilik": 87,
+      "agresiflik": 77,
+      "liderlik": 59,
+      "calisma_azmi": 95,
+      "cesaret": 54,
+      "takim_oyunu": 82,
+      "tutarlilik": 87,
+      "saha_okuma": 80,
+      "kararlilik": 90,
+      "bos_alan_bulma": 84,
+      "baski_yonetimi": 87,
+      "caliskanlik": 95,
+      "onsezi": 87
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 88 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 88,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Sert Yerden Şut",
+        "ea_playstyle": "Low Driven Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Fırçalı Orta",
+        "ea_playstyle": "Whipped Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Markajcı",
+        "ea_playstyle": "Jockey",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Öncü",
+        "ea_playstyle": "Anticipate",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Baskıya Dayanıklı",
+        "ea_playstyle": "Press Proven",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Adım",
+        "ea_playstyle": "Quick Step",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless+",
+        "aciklama": "EA FC 27 resmi playstyle+",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 91,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 88,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 71,
+    "uyum": 72,
+    "baski_direnci": 52,
+    "sadakat": 72,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10486847-achraf-hakimi"
+}

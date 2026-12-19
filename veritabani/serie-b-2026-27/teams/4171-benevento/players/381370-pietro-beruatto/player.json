@@ -1,0 +1,98 @@
+{
+  "id": 381370,
+  "transfermarkt_id": 381370,
+  "name": "Pietro Beruatto",
+  "slug": "pietro-beruatto",
+  "jersey_number": 20,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "21.12.1998",
+  "birth_date_iso": "1998-12-21",
+  "age": 27,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/381370-pietro-beruatto/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/381370-pietro-beruatto/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 66,
+      "uzun_pas": 72,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "dripling": 73,
+      "calim": 66,
+      "sut": 55,
+      "bitiricilik": 57,
+      "ortalar": 80,
+      "kafa_vurusu": 63,
+      "top_kapma": 80,
+      "markaj": 70,
+      "duran_top": 63,
+      "korner": 68,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 69,
+      "dayaniklilik": 74,
+      "guc": 59,
+      "mucadele_gucu": 77,
+      "denge": 64,
+      "esneklik": 64,
+      "ceviklik": 78,
+      "ziplama": 73,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 67,
+      "oyun_gorusu": 67,
+      "karar_alma": 71,
+      "kararlilik": 76,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 62,
+      "liderlik": 71,
+      "caliskanlik": 77,
+      "agresiflik": 74,
+      "cesaret": 73,
+      "onsezi": 74,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 70
+    }
+  }
+}

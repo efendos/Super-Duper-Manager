@@ -1,0 +1,98 @@
+{
+  "id": 812654,
+  "transfermarkt_id": 812654,
+  "name": "Rareș Ilie",
+  "slug": "rares-ilie",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "19.04.2003",
+  "birth_date_iso": "2003-04-19",
+  "age": 23,
+  "height_cm": 186,
+  "nationality": "Romanya",
+  "nationalities": [
+    "Romanya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/812654-rares-ilie/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/812654-rares-ilie/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 80,
+      "uzun_pas": 70,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 65,
+      "dripling": 74,
+      "calim": 63,
+      "sut": 77,
+      "bitiricilik": 80,
+      "ortalar": 69,
+      "kafa_vurusu": 59,
+      "top_kapma": 57,
+      "markaj": 59,
+      "duran_top": 65,
+      "korner": 61,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 72,
+      "dayaniklilik": 79,
+      "guc": 63,
+      "mucadele_gucu": 62,
+      "denge": 73,
+      "esneklik": 66,
+      "ceviklik": 74,
+      "ziplama": 63,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 77,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 79,
+      "saha_okuma": 67,
+      "oyun_gorusu": 78,
+      "karar_alma": 79,
+      "kararlilik": 68,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 78,
+      "liderlik": 64,
+      "caliskanlik": 79,
+      "agresiflik": 58,
+      "cesaret": 73,
+      "onsezi": 76,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 72
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "id": 13970091,
+  "transfermarkt_id": null,
+  "name": "Michał Skóraś",
+  "slug": "michal-skoras",
+  "jersey_number": 22,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "15.02.2000",
+  "birth_date_iso": "2000-02-15",
+  "age": 26,
+  "height_cm": 172,
+  "birthplace": "Polonya",
+  "nationality": "Polonya",
+  "nationalities": [
+    "Polonya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Racing Club de Lens",
+  "joined": null,
+  "joined_from": "KAA La Gantoise",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 2030000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p251633.png?padding=0.7",
+  "photo_file": "players/13970091-michal-skoras/photo.webp",
+  "photo_path": "teams/196-rc-lens/players/13970091-michal-skoras/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Michał_Skóraś",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 68,
+      "uzun_pas": 65,
+      "ara_pas": 68,
+      "sut": 67,
+      "bitiricilik": 65,
+      "kafa_vurusu": 50,
+      "vole": 51,
+      "dripling": 75,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 81,
+      "top_kapma": 41,
+      "markaj": 50,
+      "ortalar": 68,
+      "duran_top": 46,
+      "korner": 69,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 81,
+      "hizlanma": 86,
+      "patlayici_guc": 84,
+      "dayaniklilik": 81,
+      "guc": 65,
+      "ziplama": 71,
+      "ceviklik": 87,
+      "denge": 75,
+      "reaksiyon": 71,
+      "esneklik": 81,
+      "koordinasyon": 79,
+      "hava_topu_gucu": 68,
+      "toparlanma": 81,
+      "sprint_dayanikliligi": 81,
+      "mucadele_gucu": 71,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 75
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "oyun_gorusu": 67,
+      "karar_alma": 66,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 66,
+      "agresiflik": 77,
+      "liderlik": 58,
+      "calisma_azmi": 81,
+      "cesaret": 55,
+      "takim_oyunu": 68,
+      "tutarlilik": 66,
+      "saha_okuma": 58,
+      "kararlilik": 71,
+      "bos_alan_bulma": 70,
+      "baski_yonetimi": 66,
+      "caliskanlik": 81,
+      "onsezi": 70
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Yıkıcı Kanat",
+      "fm_role": "Defensive Winger",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Yıkıcı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 72,
+    "baski_direnci": 48,
+    "sadakat": 50,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13970091-michal-skoras"
+}

@@ -1,0 +1,217 @@
+{
+  "id": 10071348,
+  "transfermarkt_id": null,
+  "name": "Aleksandr Golovine",
+  "slug": "aleksandr-golovine",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "30.05.1996",
+  "birth_date_iso": "1996-05-30",
+  "age": 30,
+  "height_cm": 178,
+  "birthplace": "Rusya",
+  "nationality": "Rusya",
+  "nationalities": [
+    "Rusya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AS Monaco",
+  "joined": null,
+  "joined_from": "CSKA Moscou",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 8310000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p225663.png?padding=0.7",
+  "photo_file": "players/10071348-aleksandr-golovine/photo.webp",
+  "photo_path": "teams/170-as-monaco/players/10071348-aleksandr-golovine/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Aleksandr_Golovine",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 79,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 80,
+      "uzun_pas": 74,
+      "ara_pas": 79,
+      "sut": 77,
+      "bitiricilik": 74,
+      "kafa_vurusu": 47,
+      "vole": 69,
+      "dripling": 83,
+      "top_kontrolu": 84,
+      "ilk_dokunus": 84,
+      "calim": 83,
+      "top_kapma": 69,
+      "markaj": 46,
+      "ortalar": 77,
+      "duran_top": 82,
+      "korner": 80,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 74,
+      "patlayici_guc": 73,
+      "dayaniklilik": 77,
+      "guc": 57,
+      "ziplama": 62,
+      "ceviklik": 84,
+      "denge": 78,
+      "reaksiyon": 76,
+      "esneklik": 81,
+      "koordinasyon": 82,
+      "hava_topu_gucu": 59,
+      "toparlanma": 77,
+      "sprint_dayanikliligi": 77,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "oyun_gorusu": 79,
+      "karar_alma": 81,
+      "konsantrasyon": 81,
+      "sogukkanlilik": 81,
+      "agresiflik": 79,
+      "liderlik": 65,
+      "calisma_azmi": 77,
+      "cesaret": 58,
+      "takim_oyunu": 79,
+      "tutarlilik": 81,
+      "saha_okuma": 63,
+      "kararlilik": 76,
+      "bos_alan_bulma": 76,
+      "baski_yonetimi": 81,
+      "caliskanlik": 77,
+      "onsezi": 77
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 78 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 79,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Delici Pas",
+        "ea_playstyle": "Incisive Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "İlk Dokunuş",
+        "ea_playstyle": "First Touch",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 4,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 72,
+    "baski_direnci": 46,
+    "sadakat": 46,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10071348-aleksandr-golovine"
+}

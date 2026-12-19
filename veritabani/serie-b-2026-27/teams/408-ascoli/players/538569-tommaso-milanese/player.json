@@ -1,0 +1,98 @@
+{
+  "id": 538569,
+  "transfermarkt_id": 538569,
+  "name": "Tommaso Milanese",
+  "slug": "tommaso-milanese",
+  "jersey_number": 62,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "31.07.2002",
+  "birth_date_iso": "2002-07-31",
+  "age": 24,
+  "height_cm": 173,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/538569-tommaso-milanese/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/538569-tommaso-milanese/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 74,
+      "uzun_pas": 71,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 74,
+      "dripling": 67,
+      "calim": 61,
+      "sut": 57,
+      "bitiricilik": 60,
+      "ortalar": 62,
+      "kafa_vurusu": 62,
+      "top_kapma": 56,
+      "markaj": 45,
+      "duran_top": 61,
+      "korner": 64,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 72,
+      "dayaniklilik": 77,
+      "guc": 67,
+      "mucadele_gucu": 69,
+      "denge": 72,
+      "esneklik": 70,
+      "ceviklik": 64,
+      "ziplama": 65,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 76,
+      "oyun_gorusu": 72,
+      "karar_alma": 73,
+      "kararlilik": 74,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 69,
+      "liderlik": 58,
+      "caliskanlik": 68,
+      "agresiflik": 58,
+      "cesaret": 72,
+      "onsezi": 68,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 68
+    }
+  }
+}

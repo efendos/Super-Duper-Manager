@@ -1,0 +1,287 @@
+{
+ "league": "Ligue 2",
+ "country": "Fransa",
+ "season": "2026-27",
+ "data_source": "fr.wikipedia kadro tabloları (Feff) + Vikipedi oyuncu infobox'ları; OVR/MV analist kalibrasyonu (SL eğrisi)",
+ "data_retrieved_at": "2026-11-30",
+ "teams_count": 18,
+ "players_count": 492,
+ "player_stats": {
+  "total": 51,
+  "categories": [
+   "teknik",
+   "fiziksel",
+   "mental"
+  ],
+  "per_category": 17,
+  "templates": [
+   "outfield",
+   "goalkeeper"
+  ],
+  "values": "dolduruldu — 1-99 tam sayı (saha 51 + kaleci 50; 25.039 değer. null yok)",
+  "schema_file": "stats_schema.json",
+  "generation": {
+   "method": "SL-kalibrasyonlu arketip motoru: Süper Lig 2026-27 paketinin 540 oyuncusundan ölçülen rol-bazlı gerçek stat sapmaları (sl_offsets) + yaş/boy eğrisi + deterministik md5 tohumlu gürültü; rol ağırlıklı OVR uzlaştırması ve üst uç sıkıştırma Ligue 1 paketiyle aynıdır",
+   "individualization": "yaş eğrisi (≤20 fiziksel +2 / mental −5; 30+ fiziksel −3, 33+ −6), boy düzeltmeleri (≤172 cm ve ≥194 cm), deterministik oyuncu-kimliği gürültüsü (md5 tohumlu)",
+   "ovr_reconciliation": "rol ağırlıklı ortalama OVR çapasına ağırlık-orantılı oturtulur; ardından üst uç sıkıştırması (teknik/fiziksel soft 90 → hard 92, mental soft 87 → hard 90)",
+   "character_stats": "agresiflik/liderlik/cesaret OVR'den bağımsız mutlak tabanda (rol primleri + yaş etkisi; 84 sert kelepçe)",
+   "analist_kalibrasyonu": "Tanınan oyuncular tek tek analist atamasıyla (EXPLICIT tablosu) calibre edildi; AN dışı altyapı/genç oyuncular takım baz + forma no/kaptan/yaş eğrisi + md5 gürültülü formülle (auto_l2) atandı — L1 rötüş yöntemiyle aynı"
+  },
+  "note_gk": "kaleci şablonunda 50 stat (16 teknik); kaleci hız/hızlanma lig bandı ~30-55"
+ },
+ "positions_and_ovr": {
+  "method": "OVR ve statlar EA SPORTS FC 27 resmi player ratings'ına sabitlendi (ea.com ratings veritabanı, sayfalı resmi tablo): eşleşen oyuncularda OVR + ~30 özellik + playstyle rozetleri doğrudan EA değerlerinden alındı (EA kulüp ataması ile Vikipedi kadro kulübü birebir eşleşme şartıyla; ~%84 kapsama, EA'de olmayan akademi/gençlerde analist EXPLICIT/auto katmanı korunur). Transfermarkt/FotMob/FMInside/SoFIFA bu ortamdan erişilemedi (bot koruması) — FM26 verisi ölçülemedi",
+  "ovr_scale": "40-99 (EA FC 27 değerleri: L2 üst bandı 73-76, lig ortalaması ~62-66)",
+  "mv_conversion": "MV ↔ OVR medyan eğrisi SL paketinden: log(MV) = 3.124212 + 0.119340·OVR + 0.000576·OVR² (yaş-medyan düzlemi); MV yeni OVR'a göre eğriden türetildi",
+  "sources_note": "Mevki detayları Vikipedi infobox + analist; oynanabilir mevkiler tek kaynaklı sıralama; playstyle rozetleri EA FC 27 resmi"
+ },
+ "potential": {
+  "method": "MV tavanı + yaş faktörü: potential = OVR + (MV eğrisi tavanı − OVR) × yaş_faktörü",
+  "age_factors": "≤21 %100, 22-23 %80, 24-25 %55, 26-27 %35, 28-29 %15, 30+ %5 (kalecilerde +4 yıl)",
+  "constraints": "potential ≥ OVR; büyüme ≤ +14; potential ≤ 94; 33+ yaşta (kalecide 37+) potential = OVR"
+ },
+ "playstyles_and_roles": {
+  "playstyles": "EA FC 27 resmi playstyle rozetleri (EA'de olmayan oyuncularda SL stat eşiği çıkarımı). fc_abilities weak_foot/skill_moves yıldızları EA verisidir (EA olmayanlarda analist tahmini)",
+  "specialist_roles": "FM rol taksonomisi (24 rol) — her rol için tanımlı stat setinin oyuncu statlarıyla ağırlıklı ortalaması uyum yüzdesi verir; oynanabilir mevkilerle filtrelenir, ilk 3 liste"
+ },
+ "hidden_attributes": {
+  "key": "gizli_statlar",
+  "count": 4,
+  "stats": [
+   "profesyonellik",
+   "uyum",
+   "baski_direnci",
+   "sadakat"
+  ],
+  "scale": "1-99 (FM 1-20 × 5)"
+ },
+ "budgets": {
+  "source": "Analist tahmini bantlar — Ligue 2 kulüplerinin gerçek 2026-27 bütçe yayınları (DNCG) derleme tarihinde doğrulanamadı; küme düşen L1 kulüpleri (Nantes, Metz, Montpellier) ve geleneksel büyükler (Saint-Étienne) üst bantta, diğerleri L2 tipik aralığında (6-15 M€) atandı",
+  "unit": "milyon €",
+  "total": 307,
+  "median": 12.0,
+  "note": "L2 bütçe dağılımı L1'e göre çok dengedir; kadro OVR ortalamaları bu sıralamayla uyumlu üretildi",
+  "teams": {
+   "Saint-Étienne": 40,
+   "Nancy": 10,
+   "Clermont": 12,
+   "Dijon": 15,
+   "Guingamp": 12,
+   "Annecy": 8,
+   "Metz": 35,
+   "Nantes": 45,
+   "Sochaux": 12,
+   "Grenoble": 12,
+   "Montpellier": 32,
+   "Pau": 9,
+   "Red Star": 10,
+   "Rodez": 7,
+   "Reims": 25,
+   "Laval": 7,
+   "Boulogne": 6,
+   "Dunkerque": 10
+  }
+ },
+ "teams": [
+  {
+   "id": 763433,
+   "name": "Saint-Étienne",
+   "slug": "as-saint-etienne",
+   "folder": "teams/763433-as-saint-etienne",
+   "squad_size": 26,
+   "ovr_average": 66.9,
+   "potential_average": 67.3,
+   "budget_million_eur": 40,
+   "logo": "teams/763433-as-saint-etienne/logo.png"
+  },
+  {
+   "id": 783508,
+   "name": "Nancy",
+   "slug": "as-nancy-lorraine",
+   "folder": "teams/783508-as-nancy-lorraine",
+   "squad_size": 31,
+   "ovr_average": 62.8,
+   "potential_average": 62.9,
+   "budget_million_eur": 10,
+   "logo": "teams/783508-as-nancy-lorraine/logo.png"
+  },
+  {
+   "id": 736459,
+   "name": "Clermont",
+   "slug": "clermont-foot-63",
+   "folder": "teams/736459-clermont-foot-63",
+   "squad_size": 31,
+   "ovr_average": 62.3,
+   "potential_average": 62.5,
+   "budget_million_eur": 12,
+   "logo": "teams/736459-clermont-foot-63/logo.png"
+  },
+  {
+   "id": 727225,
+   "name": "Dijon",
+   "slug": "dijon-fco",
+   "folder": "teams/727225-dijon-fco",
+   "squad_size": 32,
+   "ovr_average": 61.5,
+   "potential_average": 61.6,
+   "budget_million_eur": 15,
+   "logo": "teams/727225-dijon-fco/logo.png"
+  },
+  {
+   "id": 721361,
+   "name": "Guingamp",
+   "slug": "ea-guingamp",
+   "folder": "teams/721361-ea-guingamp",
+   "squad_size": 28,
+   "ovr_average": 62.8,
+   "potential_average": 62.8,
+   "budget_million_eur": 12,
+   "logo": "teams/721361-ea-guingamp/logo.png"
+  },
+  {
+   "id": 736056,
+   "name": "Annecy",
+   "slug": "fc-annecy",
+   "folder": "teams/736056-fc-annecy",
+   "squad_size": 26,
+   "ovr_average": 62.9,
+   "potential_average": 62.9,
+   "budget_million_eur": 8,
+   "logo": "teams/736056-fc-annecy/logo.png"
+  },
+  {
+   "id": 793093,
+   "name": "Metz",
+   "slug": "fc-metz",
+   "folder": "teams/793093-fc-metz",
+   "squad_size": 29,
+   "ovr_average": 65.6,
+   "potential_average": 65.8,
+   "budget_million_eur": 35,
+   "logo": "teams/793093-fc-metz/logo.png"
+  },
+  {
+   "id": 778079,
+   "name": "Nantes",
+   "slug": "fc-nantes",
+   "folder": "teams/778079-fc-nantes",
+   "squad_size": 33,
+   "ovr_average": 67.2,
+   "potential_average": 67.7,
+   "budget_million_eur": 45,
+   "logo": "teams/778079-fc-nantes/logo.png"
+  },
+  {
+   "id": 781709,
+   "name": "Sochaux",
+   "slug": "fc-sochaux-montbeliard",
+   "folder": "teams/781709-fc-sochaux-montbeliard",
+   "squad_size": 29,
+   "ovr_average": 62.1,
+   "potential_average": 62.3,
+   "budget_million_eur": 12,
+   "logo": "teams/781709-fc-sochaux-montbeliard/logo.png"
+  },
+  {
+   "id": 779904,
+   "name": "Grenoble",
+   "slug": "grenoble-foot-38",
+   "folder": "teams/779904-grenoble-foot-38",
+   "squad_size": 27,
+   "ovr_average": 63.0,
+   "potential_average": 63.1,
+   "budget_million_eur": 12,
+   "logo": "teams/779904-grenoble-foot-38/logo.png"
+  },
+  {
+   "id": 714483,
+   "name": "Montpellier",
+   "slug": "montpellier-hsc",
+   "folder": "teams/714483-montpellier-hsc",
+   "squad_size": 26,
+   "ovr_average": 63.6,
+   "potential_average": 64.3,
+   "budget_million_eur": 32,
+   "logo": "teams/714483-montpellier-hsc/logo.png"
+  },
+  {
+   "id": 706166,
+   "name": "Pau",
+   "slug": "pau-fc",
+   "folder": "teams/706166-pau-fc",
+   "squad_size": 27,
+   "ovr_average": 63.0,
+   "potential_average": 63.0,
+   "budget_million_eur": 9,
+   "logo": "teams/706166-pau-fc/logo.png"
+  },
+  {
+   "id": 764449,
+   "name": "Red Star",
+   "slug": "red-star-fc",
+   "folder": "teams/764449-red-star-fc",
+   "squad_size": 25,
+   "ovr_average": 63.7,
+   "potential_average": 63.9,
+   "budget_million_eur": 10,
+   "logo": "teams/764449-red-star-fc/logo.png"
+  },
+  {
+   "id": 797384,
+   "name": "Rodez",
+   "slug": "rodez-af",
+   "folder": "teams/797384-rodez-af",
+   "squad_size": 25,
+   "ovr_average": 62.3,
+   "potential_average": 62.4,
+   "budget_million_eur": 7,
+   "logo": "teams/797384-rodez-af/logo.png"
+  },
+  {
+   "id": 725206,
+   "name": "Reims",
+   "slug": "stade-de-reims",
+   "folder": "teams/725206-stade-de-reims",
+   "squad_size": 25,
+   "ovr_average": 65.5,
+   "potential_average": 65.6,
+   "budget_million_eur": 25,
+   "logo": "teams/725206-stade-de-reims/logo.png"
+  },
+  {
+   "id": 798314,
+   "name": "Laval",
+   "slug": "stade-lavallois",
+   "folder": "teams/798314-stade-lavallois",
+   "squad_size": 25,
+   "ovr_average": 62.8,
+   "potential_average": 63.3,
+   "budget_million_eur": 7,
+   "logo": "teams/798314-stade-lavallois/logo.png"
+  },
+  {
+   "id": 792207,
+   "name": "Boulogne",
+   "slug": "us-boulogne",
+   "folder": "teams/792207-us-boulogne",
+   "squad_size": 25,
+   "ovr_average": 63.4,
+   "potential_average": 63.6,
+   "budget_million_eur": 6,
+   "logo": "teams/792207-us-boulogne/logo.png"
+  },
+  {
+   "id": 703598,
+   "name": "Dunkerque",
+   "slug": "usl-dunkerque",
+   "folder": "teams/703598-usl-dunkerque",
+   "squad_size": 22,
+   "ovr_average": 62.3,
+   "potential_average": 62.4,
+   "budget_million_eur": 10,
+   "logo": "teams/703598-usl-dunkerque/logo.png"
+  }
+ ],
+ "transfer_notu": "Kadro listeleri fr.wikipedia kulüp sayfalarındaki effectif tablolarından alınmıştır; kiralık oyuncular ana kadro listesinde yer almaz, kiralık gidenler team.json → loaned_out_players içinde listelenir. Katılım tarihleri sözleşme yılından türetilmiştir (01.07.<başlangıç>); bonservis bilgileri kaynakta yayınlanmadığından null bırakılmıştır.",
+ "logo": "logo.png"
+}

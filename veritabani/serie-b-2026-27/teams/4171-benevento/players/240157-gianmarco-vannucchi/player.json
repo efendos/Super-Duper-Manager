@@ -1,0 +1,76 @@
+{
+  "id": 240157,
+  "transfermarkt_id": 240157,
+  "name": "Gianmarco Vannucchi",
+  "slug": "gianmarco-vannucchi",
+  "jersey_number": 26,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "30.07.1995",
+  "birth_date_iso": "1995-07-30",
+  "age": 31,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 550000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/240157-gianmarco-vannucchi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/240157-gianmarco-vannucchi/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 91,
+      "top_tutma": 93,
+      "refleks_kurtaris": 92,
+      "cizgi_kurtarisi": 79,
+      "ortalar_hakimiyeti": 87,
+      "pas": 70,
+      "top_kontrolu": 74,
+      "uzun_pas": 82
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "dayaniklilik": 82,
+      "guc": 79,
+      "mucadele_gucu": 89,
+      "esneklik": 91,
+      "ceviklik": 89,
+      "ziplama": 92,
+      "hava_topu_gucu": 84
+    },
+    "mental": {
+      "pozisyon_alma": 84,
+      "konsantrasyon": 91,
+      "karar_alma": 89,
+      "sogukkanlilik": 91,
+      "liderlik": 60,
+      "cesaret": 71
+    }
+  }
+}

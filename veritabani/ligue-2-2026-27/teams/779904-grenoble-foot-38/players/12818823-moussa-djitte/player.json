@@ -1,0 +1,191 @@
+{
+  "id": 12818823,
+  "transfermarkt_id": null,
+  "name": "Moussa Djitté",
+  "slug": "moussa-djitte",
+  "jersey_number": 2,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "04.10.1999",
+  "birth_date_iso": "1999-10-04",
+  "age": 27,
+  "height_cm": 180,
+  "birthplace": "Senegal",
+  "nationality": "Senegal",
+  "nationalities": [
+    "Senegal"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Grenoble Foot 38",
+  "joined": null,
+  "joined_from": "Al-Faisaly FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 590000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p244042.png?padding=0.7",
+  "photo_file": "players/12818823-moussa-djitte/photo.webp",
+  "photo_path": "teams/779904-grenoble-foot-38/players/12818823-moussa-djitte/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Moussa_Djitté",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 67,
+      "uzun_pas": 44,
+      "ara_pas": 64,
+      "sut": 68,
+      "bitiricilik": 67,
+      "kafa_vurusu": 66,
+      "vole": 56,
+      "dripling": 69,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "calim": 73,
+      "top_kapma": 25,
+      "markaj": 35,
+      "ortalar": 58,
+      "duran_top": 31,
+      "korner": 53,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 72,
+      "patlayici_guc": 72,
+      "dayaniklilik": 71,
+      "guc": 68,
+      "ziplama": 73,
+      "ceviklik": 77,
+      "denge": 75,
+      "reaksiyon": 61,
+      "esneklik": 76,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 70,
+      "toparlanma": 71,
+      "sprint_dayanikliligi": 71,
+      "mucadele_gucu": 62,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 75
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "oyun_gorusu": 61,
+      "karar_alma": 62,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 62,
+      "agresiflik": 57,
+      "liderlik": 60,
+      "calisma_azmi": 71,
+      "cesaret": 66,
+      "takim_oyunu": 64,
+      "tutarlilik": 62,
+      "saha_okuma": 48,
+      "kararlilik": 61,
+      "bos_alan_bulma": 61,
+      "baski_yonetimi": 62,
+      "caliskanlik": 71,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Akan Forvet",
+      "fm_role": "Complete Forward",
+      "uyum": 64,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Akan Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 63,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 72,
+    "baski_direnci": 50,
+    "sadakat": 55,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "12818823-moussa-djitte"
+}

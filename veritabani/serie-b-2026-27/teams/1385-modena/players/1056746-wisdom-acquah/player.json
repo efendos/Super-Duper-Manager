@@ -1,0 +1,100 @@
+{
+  "id": 1056746,
+  "transfermarkt_id": 1056746,
+  "name": "Wisdom Acquah",
+  "slug": "wisdom-acquah",
+  "jersey_number": 32,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "07.02.2007",
+  "birth_date_iso": "2007-02-07",
+  "age": 19,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Torino FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "sadik",
+  "photo_file": "players/1056746-wisdom-acquah/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/1056746-wisdom-acquah/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 64,
+      "uzun_pas": 66,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 66,
+      "dripling": 64,
+      "calim": 62,
+      "sut": 54,
+      "bitiricilik": 55,
+      "ortalar": 55,
+      "kafa_vurusu": 53,
+      "top_kapma": 63,
+      "markaj": 65,
+      "duran_top": 65,
+      "korner": 53,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 61,
+      "dayaniklilik": 60,
+      "guc": 64,
+      "mucadele_gucu": 61,
+      "denge": 59,
+      "esneklik": 69,
+      "ceviklik": 62,
+      "ziplama": 61,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 64
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 63,
+      "oyun_gorusu": 56,
+      "karar_alma": 63,
+      "kararlilik": 58,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 56,
+      "liderlik": 63,
+      "caliskanlik": 72,
+      "agresiflik": 62,
+      "cesaret": 62,
+      "onsezi": 69,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 69
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 1138971,
+  "transfermarkt_id": 1138971,
+  "name": "Matteo Egan",
+  "slug": "matteo-egan",
+  "jersey_number": 35,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "19.11.2007",
+  "birth_date_iso": "2007-11-19",
+  "age": 19,
+  "height_cm": 185,
+  "nationality": "İrlanda",
+  "nationalities": [
+    "İrlanda"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/1138971-matteo-egan/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/1138971-matteo-egan/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 70,
+      "uzun_pas": 64,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 73,
+      "dripling": 59,
+      "calim": 67,
+      "sut": 55,
+      "bitiricilik": 52,
+      "ortalar": 53,
+      "kafa_vurusu": 58,
+      "top_kapma": 57,
+      "markaj": 52,
+      "duran_top": 59,
+      "korner": 68,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 68,
+      "dayaniklilik": 77,
+      "guc": 70,
+      "mucadele_gucu": 59,
+      "denge": 66,
+      "esneklik": 74,
+      "ceviklik": 68,
+      "ziplama": 73,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 73,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "saha_okuma": 65,
+      "oyun_gorusu": 69,
+      "karar_alma": 74,
+      "kararlilik": 65,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 64,
+      "liderlik": 56,
+      "caliskanlik": 67,
+      "agresiflik": 59,
+      "cesaret": 64,
+      "onsezi": 62,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 65
+    }
+  }
+}

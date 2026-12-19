@@ -1,0 +1,98 @@
+{
+  "id": 931567,
+  "transfermarkt_id": 931567,
+  "name": "Stiven Shpendi",
+  "slug": "stiven-shpendi",
+  "jersey_number": 11,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "19.05.2003",
+  "birth_date_iso": "2003-05-19",
+  "age": 23,
+  "height_cm": 181,
+  "nationality": "Arnavutluk",
+  "nationalities": [
+    "Arnavutluk"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 3000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/931567-stiven-shpendi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/931567-stiven-shpendi/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 64,
+      "uzun_pas": 61,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 74,
+      "dripling": 74,
+      "calim": 63,
+      "sut": 79,
+      "bitiricilik": 77,
+      "ortalar": 56,
+      "kafa_vurusu": 70,
+      "top_kapma": 54,
+      "markaj": 47,
+      "duran_top": 59,
+      "korner": 60,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 73,
+      "dayaniklilik": 77,
+      "guc": 75,
+      "mucadele_gucu": 71,
+      "denge": 71,
+      "esneklik": 63,
+      "ceviklik": 60,
+      "ziplama": 66,
+      "hava_mucadelesi": 81,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 64,
+      "oyun_gorusu": 72,
+      "karar_alma": 69,
+      "kararlilik": 65,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 68,
+      "liderlik": 57,
+      "caliskanlik": 66,
+      "agresiflik": 70,
+      "cesaret": 62,
+      "onsezi": 71,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 73
+    }
+  }
+}

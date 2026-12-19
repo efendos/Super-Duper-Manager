@@ -1,0 +1,98 @@
+{
+  "id": 364278,
+  "transfermarkt_id": 364278,
+  "name": "Joseph Ceesay",
+  "slug": "joseph-ceesay",
+  "jersey_number": 15,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "03.06.1998",
+  "birth_date_iso": "1998-06-03",
+  "age": 28,
+  "height_cm": 184,
+  "nationality": "Gambiya",
+  "nationalities": [
+    "Gambiya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/364278-joseph-ceesay/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/364278-joseph-ceesay/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 65,
+      "uzun_pas": 72,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 72,
+      "dripling": 64,
+      "calim": 62,
+      "sut": 61,
+      "bitiricilik": 57,
+      "ortalar": 66,
+      "kafa_vurusu": 61,
+      "top_kapma": 60,
+      "markaj": 56,
+      "duran_top": 61,
+      "korner": 57,
+      "penalti": 67
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 73,
+      "dayaniklilik": 64,
+      "guc": 62,
+      "mucadele_gucu": 61,
+      "denge": 71,
+      "esneklik": 69,
+      "ceviklik": 63,
+      "ziplama": 67,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 70,
+      "oyun_gorusu": 73,
+      "karar_alma": 63,
+      "kararlilik": 76,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 71,
+      "liderlik": 66,
+      "caliskanlik": 67,
+      "agresiflik": 58,
+      "cesaret": 72,
+      "onsezi": 63,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 70
+    }
+  }
+}

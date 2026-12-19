@@ -1,0 +1,98 @@
+{
+  "id": 899819,
+  "transfermarkt_id": 899819,
+  "name": "Gabriele Parlanti",
+  "slug": "gabriele-parlanti",
+  "jersey_number": 77,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "28.01.2004",
+  "birth_date_iso": "2004-01-28",
+  "age": 22,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/899819-gabriele-parlanti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/899819-gabriele-parlanti/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 80,
+      "uzun_pas": 64,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 66,
+      "dripling": 61,
+      "calim": 70,
+      "sut": 56,
+      "bitiricilik": 55,
+      "ortalar": 64,
+      "kafa_vurusu": 65,
+      "top_kapma": 58,
+      "markaj": 62,
+      "duran_top": 75,
+      "korner": 59,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 71,
+      "dayaniklilik": 67,
+      "guc": 66,
+      "mucadele_gucu": 73,
+      "denge": 76,
+      "esneklik": 66,
+      "ceviklik": 74,
+      "ziplama": 68,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 77,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 78
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 72,
+      "oyun_gorusu": 78,
+      "karar_alma": 74,
+      "kararlilik": 80,
+      "konsantrasyon": 70,
+      "sogukkanlilik": 74,
+      "liderlik": 68,
+      "caliskanlik": 78,
+      "agresiflik": 64,
+      "cesaret": 67,
+      "onsezi": 67,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 67
+    }
+  }
+}

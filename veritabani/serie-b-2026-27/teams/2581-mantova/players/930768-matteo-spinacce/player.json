@@ -1,0 +1,100 @@
+{
+  "id": 930768,
+  "transfermarkt_id": 930768,
+  "name": "Matteo Spinaccè",
+  "slug": "matteo-spinacce",
+  "jersey_number": 7,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "13.07.2006",
+  "birth_date_iso": "2006-07-13",
+  "age": 20,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Inter U23",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/930768-matteo-spinacce/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/930768-matteo-spinacce/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 65,
+      "ara_pas": 63,
+      "uzun_pas": 57,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 67,
+      "dripling": 68,
+      "calim": 51,
+      "sut": 78,
+      "bitiricilik": 78,
+      "ortalar": 57,
+      "kafa_vurusu": 77,
+      "top_kapma": 53,
+      "markaj": 50,
+      "duran_top": 61,
+      "korner": 60,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 72,
+      "dayaniklilik": 65,
+      "guc": 65,
+      "mucadele_gucu": 69,
+      "denge": 62,
+      "esneklik": 73,
+      "ceviklik": 61,
+      "ziplama": 67,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 61,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 70,
+      "oyun_gorusu": 68,
+      "karar_alma": 65,
+      "kararlilik": 74,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 60,
+      "liderlik": 58,
+      "caliskanlik": 71,
+      "agresiflik": 66,
+      "cesaret": 63,
+      "onsezi": 63,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 62
+    }
+  }
+}

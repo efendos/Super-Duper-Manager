@@ -1,0 +1,98 @@
+{
+  "id": 1177045,
+  "transfermarkt_id": 1177045,
+  "name": "Xavello Druiventak",
+  "slug": "xavello-druiventak",
+  "jersey_number": 14,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "03.05.2004",
+  "birth_date_iso": "2004-05-03",
+  "age": 22,
+  "height_cm": 193,
+  "nationality": "Hollanda",
+  "nationalities": [
+    "Hollanda"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/1177045-xavello-druiventak/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/1177045-xavello-druiventak/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 69,
+      "uzun_pas": 70,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 69,
+      "dripling": 65,
+      "calim": 74,
+      "sut": 75,
+      "bitiricilik": 74,
+      "ortalar": 73,
+      "kafa_vurusu": 57,
+      "top_kapma": 54,
+      "markaj": 51,
+      "duran_top": 69,
+      "korner": 54,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 67,
+      "dayaniklilik": 70,
+      "guc": 65,
+      "mucadele_gucu": 68,
+      "denge": 73,
+      "esneklik": 60,
+      "ceviklik": 65,
+      "ziplama": 64,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 69,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 59,
+      "oyun_gorusu": 64,
+      "karar_alma": 70,
+      "kararlilik": 66,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 69,
+      "liderlik": 62,
+      "caliskanlik": 73,
+      "agresiflik": 59,
+      "cesaret": 65,
+      "onsezi": 58,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 72
+    }
+  }
+}

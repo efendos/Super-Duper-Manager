@@ -1,0 +1,195 @@
+{
+  "id": 14673351,
+  "transfermarkt_id": null,
+  "name": "Billal Brahimi",
+  "slug": "billal-brahimi",
+  "jersey_number": 7,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "14.03.2000",
+  "birth_date_iso": "2000-03-14",
+  "age": 26,
+  "height_cm": 183,
+  "birthplace": "Cezayir",
+  "nationality": "Cezayir",
+  "nationalities": [
+    "Cezayir"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Le Mans FC",
+  "joined": null,
+  "joined_from": "Santos FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p257975.png?padding=0.7",
+  "photo_file": "players/14673351-billal-brahimi/photo.webp",
+  "photo_path": "teams/678-le-mans-fc/players/14673351-billal-brahimi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Billal_Brahimi",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 74,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 77,
+      "uzun_pas": 62,
+      "ara_pas": 74,
+      "sut": 74,
+      "bitiricilik": 72,
+      "kafa_vurusu": 53,
+      "vole": 58,
+      "dripling": 78,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 75,
+      "top_kapma": 31,
+      "markaj": 25,
+      "ortalar": 71,
+      "duran_top": 66,
+      "korner": 68,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 77,
+      "patlayici_guc": 77,
+      "dayaniklilik": 67,
+      "guc": 75,
+      "ziplama": 73,
+      "ceviklik": 72,
+      "denge": 72,
+      "reaksiyon": 66,
+      "esneklik": 72,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 74,
+      "toparlanma": 67,
+      "sprint_dayanikliligi": 67,
+      "mucadele_gucu": 66,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "oyun_gorusu": 71,
+      "karar_alma": 69,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 69,
+      "agresiflik": 57,
+      "liderlik": 59,
+      "calisma_azmi": 67,
+      "cesaret": 59,
+      "takim_oyunu": 74,
+      "tutarlilik": 69,
+      "saha_okuma": 46,
+      "kararlilik": 66,
+      "bos_alan_bulma": 69,
+      "baski_yonetimi": 69,
+      "caliskanlik": 67,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 72 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 74,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 73,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 73,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 72,
+    "baski_direnci": 63,
+    "sadakat": 73,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "14673351-billal-brahimi"
+}

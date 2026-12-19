@@ -1,0 +1,190 @@
+{
+  "id": 17176650,
+  "transfermarkt_id": null,
+  "name": "Fábio Baldé",
+  "slug": "fabio-balde",
+  "jersey_number": 19,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "20.07.2005",
+  "birth_date_iso": "2005-07-20",
+  "age": 21,
+  "height_cm": 182,
+  "birthplace": "Portekiz",
+  "nationality": "Portekiz",
+  "nationalities": [
+    "Portekiz"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "RC Strasbourg Alsace",
+  "joined": null,
+  "joined_from": "Hambourg SV",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 1080000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p74102.png?padding=0.7",
+  "photo_file": "players/17176650-fabio-balde/photo.webp",
+  "photo_path": "teams/1254-rc-strasbourg-alsace/players/17176650-fabio-balde/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Fábio_Baldé",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 67,
+      "uzun_pas": 60,
+      "ara_pas": 64,
+      "sut": 65,
+      "bitiricilik": 65,
+      "kafa_vurusu": 47,
+      "vole": 52,
+      "dripling": 72,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 72,
+      "calim": 72,
+      "top_kapma": 37,
+      "markaj": 29,
+      "ortalar": 67,
+      "duran_top": 46,
+      "korner": 66,
+      "penalti": 50
+    },
+    "fiziksel": {
+      "hiz": 91,
+      "hizlanma": 89,
+      "patlayici_guc": 90,
+      "dayaniklilik": 73,
+      "guc": 66,
+      "ziplama": 71,
+      "ceviklik": 72,
+      "denge": 70,
+      "reaksiyon": 57,
+      "esneklik": 71,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 68,
+      "toparlanma": 73,
+      "sprint_dayanikliligi": 73,
+      "mucadele_gucu": 60,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "oyun_gorusu": 60,
+      "karar_alma": 62,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 62,
+      "agresiflik": 54,
+      "liderlik": 52,
+      "calisma_azmi": 73,
+      "cesaret": 58,
+      "takim_oyunu": 64,
+      "tutarlilik": 62,
+      "saha_okuma": 44,
+      "kararlilik": 57,
+      "bos_alan_bulma": 63,
+      "baski_yonetimi": 62,
+      "caliskanlik": 73,
+      "onsezi": 62
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "Sprint hızı öne çıkar",
+        "kaynak": "çıkarım (stat eşiği)"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 72,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 72,
+    "baski_direnci": 67,
+    "sadakat": 48,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17176650-fabio-balde"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 1172235,
+  "transfermarkt_id": 1172235,
+  "name": "Edoardo Lonardo",
+  "slug": "edoardo-lonardo",
+  "jersey_number": 82,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "01.07.2005",
+  "birth_date_iso": "2005-07-01",
+  "age": 21,
+  "height_cm": 193,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/1172235-edoardo-lonardo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/1172235-edoardo-lonardo/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 56,
+      "uzun_pas": 53,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 61,
+      "dripling": 61,
+      "calim": 48,
+      "sut": 65,
+      "bitiricilik": 64,
+      "ortalar": 53,
+      "kafa_vurusu": 72,
+      "top_kapma": 47,
+      "markaj": 53,
+      "duran_top": 53,
+      "korner": 59,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 59,
+      "dayaniklilik": 68,
+      "guc": 66,
+      "mucadele_gucu": 62,
+      "denge": 68,
+      "esneklik": 59,
+      "ceviklik": 52,
+      "ziplama": 69,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "saha_okuma": 65,
+      "oyun_gorusu": 65,
+      "karar_alma": 64,
+      "kararlilik": 61,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 68,
+      "liderlik": 51,
+      "caliskanlik": 68,
+      "agresiflik": 56,
+      "cesaret": 56,
+      "onsezi": 53,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 65
+    }
+  }
+}

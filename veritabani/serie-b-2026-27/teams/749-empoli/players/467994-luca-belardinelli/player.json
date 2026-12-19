@@ -1,0 +1,98 @@
+{
+  "id": 467994,
+  "transfermarkt_id": 467994,
+  "name": "Luca Belardinelli",
+  "slug": "luca-belardinelli",
+  "jersey_number": 57,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "14.03.2001",
+  "birth_date_iso": "2001-03-14",
+  "age": 25,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Empoli FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/467994-luca-belardinelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/749-empoli/players/467994-luca-belardinelli/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 69,
+      "uzun_pas": 75,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 73,
+      "dripling": 68,
+      "calim": 67,
+      "sut": 60,
+      "bitiricilik": 55,
+      "ortalar": 62,
+      "kafa_vurusu": 64,
+      "top_kapma": 51,
+      "markaj": 50,
+      "duran_top": 62,
+      "korner": 70,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 74,
+      "dayaniklilik": 67,
+      "guc": 60,
+      "mucadele_gucu": 72,
+      "denge": 77,
+      "esneklik": 66,
+      "ceviklik": 72,
+      "ziplama": 61,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 75,
+      "oyun_gorusu": 69,
+      "karar_alma": 74,
+      "kararlilik": 72,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 66,
+      "liderlik": 54,
+      "caliskanlik": 77,
+      "agresiflik": 68,
+      "cesaret": 71,
+      "onsezi": 70,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 66
+    }
+  }
+}

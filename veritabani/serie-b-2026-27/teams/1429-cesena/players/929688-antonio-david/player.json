@@ -1,0 +1,98 @@
+{
+  "id": 929688,
+  "transfermarkt_id": 929688,
+  "name": "Antonio David",
+  "slug": "antonio-david",
+  "jersey_number": 3,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "08.01.2004",
+  "birth_date_iso": "2004-01-08",
+  "age": 22,
+  "height_cm": 184,
+  "nationality": "Romanya",
+  "nationalities": [
+    "Romanya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/929688-antonio-david/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/929688-antonio-david/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 70,
+      "ara_pas": 64,
+      "uzun_pas": 58,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 70,
+      "dripling": 67,
+      "calim": 66,
+      "sut": 62,
+      "bitiricilik": 52,
+      "ortalar": 78,
+      "kafa_vurusu": 56,
+      "top_kapma": 78,
+      "markaj": 70,
+      "duran_top": 68,
+      "korner": 60,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 78,
+      "dayaniklilik": 62,
+      "guc": 60,
+      "mucadele_gucu": 68,
+      "denge": 72,
+      "esneklik": 69,
+      "ceviklik": 70,
+      "ziplama": 59,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 70,
+      "oyun_gorusu": 64,
+      "karar_alma": 65,
+      "kararlilik": 74,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 66,
+      "liderlik": 58,
+      "caliskanlik": 69,
+      "agresiflik": 65,
+      "cesaret": 73,
+      "onsezi": 64,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 63
+    }
+  }
+}

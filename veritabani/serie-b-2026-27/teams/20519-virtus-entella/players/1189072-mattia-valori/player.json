@@ -1,0 +1,98 @@
+{
+  "id": 1189072,
+  "transfermarkt_id": 1189072,
+  "name": "Mattia Valori",
+  "slug": "mattia-valori",
+  "jersey_number": 28,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "15.03.2005",
+  "birth_date_iso": "2005-03-15",
+  "age": 21,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/1189072-mattia-valori/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/1189072-mattia-valori/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 61,
+  "potential": 64,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 68,
+      "uzun_pas": 53,
+      "top_kontrolu": 57,
+      "ilk_dokunus": 60,
+      "dripling": 54,
+      "calim": 48,
+      "sut": 57,
+      "bitiricilik": 51,
+      "ortalar": 47,
+      "kafa_vurusu": 54,
+      "top_kapma": 51,
+      "markaj": 48,
+      "duran_top": 63,
+      "korner": 60,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 62,
+      "dayaniklilik": 60,
+      "guc": 60,
+      "mucadele_gucu": 65,
+      "denge": 69,
+      "esneklik": 60,
+      "ceviklik": 64,
+      "ziplama": 57,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 69,
+      "oyun_gorusu": 61,
+      "karar_alma": 65,
+      "kararlilik": 60,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 56,
+      "liderlik": 48,
+      "caliskanlik": 70,
+      "agresiflik": 61,
+      "cesaret": 59,
+      "onsezi": 66,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 67
+    }
+  }
+}

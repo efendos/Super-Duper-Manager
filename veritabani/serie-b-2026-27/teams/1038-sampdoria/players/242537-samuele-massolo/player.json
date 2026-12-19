@@ -1,0 +1,76 @@
+{
+  "id": 242537,
+  "transfermarkt_id": 242537,
+  "name": "Samuele Massolo",
+  "slug": "samuele-massolo",
+  "jersey_number": 96,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "04.05.1996",
+  "birth_date_iso": "1996-05-04",
+  "age": 30,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 150000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/242537-samuele-massolo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/242537-samuele-massolo/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 79,
+      "top_tutma": 82,
+      "refleks_kurtaris": 82,
+      "cizgi_kurtarisi": 71,
+      "ortalar_hakimiyeti": 68,
+      "pas": 58,
+      "top_kontrolu": 55,
+      "uzun_pas": 76
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "dayaniklilik": 63,
+      "guc": 76,
+      "mucadele_gucu": 70,
+      "esneklik": 72,
+      "ceviklik": 70,
+      "ziplama": 76,
+      "hava_topu_gucu": 70
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "konsantrasyon": 81,
+      "karar_alma": 70,
+      "sogukkanlilik": 78,
+      "liderlik": 58,
+      "cesaret": 64
+    }
+  }
+}

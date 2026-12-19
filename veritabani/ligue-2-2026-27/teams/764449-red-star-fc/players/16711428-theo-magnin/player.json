@@ -1,0 +1,169 @@
+{
+  "id": 16711428,
+  "transfermarkt_id": null,
+  "name": "Théo Magnin",
+  "slug": "theo-magnin",
+  "jersey_number": 2,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "09.08.2003",
+  "birth_date_iso": "2003-08-09",
+  "age": 23,
+  "height_cm": 171,
+  "birthplace": "İsviçre",
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Red Star FC",
+  "joined": null,
+  "joined_from": "Servette FC",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p271650.png?padding=0.7",
+  "photo_file": "players/16711428-theo-magnin/photo.webp",
+  "photo_path": "teams/764449-red-star-fc/players/16711428-theo-magnin/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Théo_Magnin",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 57,
+      "ara_pas": 58,
+      "sut": 48,
+      "bitiricilik": 42,
+      "kafa_vurusu": 38,
+      "vole": 38,
+      "dripling": 64,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 66,
+      "calim": 72,
+      "top_kapma": 66,
+      "markaj": 64,
+      "ortalar": 61,
+      "duran_top": 44,
+      "korner": 56,
+      "penalti": 38
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 73,
+      "patlayici_guc": 72,
+      "dayaniklilik": 74,
+      "guc": 41,
+      "ziplama": 44,
+      "ceviklik": 80,
+      "denge": 86,
+      "reaksiyon": 66,
+      "esneklik": 83,
+      "koordinasyon": 77,
+      "hava_topu_gucu": 42,
+      "toparlanma": 74,
+      "sprint_dayanikliligi": 74,
+      "mucadele_gucu": 51,
+      "hava_mucadelesi": 44,
+      "vucut_kontrolu": 86
+    },
+    "mental": {
+      "pozisyon_alma": 42,
+      "oyun_gorusu": 51,
+      "karar_alma": 57,
+      "konsantrasyon": 57,
+      "sogukkanlilik": 57,
+      "agresiflik": 61,
+      "liderlik": 55,
+      "calisma_azmi": 74,
+      "cesaret": 66,
+      "takim_oyunu": 58,
+      "tutarlilik": 57,
+      "saha_okuma": 58,
+      "kararlilik": 66,
+      "bos_alan_bulma": 44,
+      "baski_yonetimi": 57,
+      "caliskanlik": 74,
+      "onsezi": 54
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 59,
+    "uyum": 72,
+    "baski_direnci": 46,
+    "sadakat": 62,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16711428-theo-magnin"
+}

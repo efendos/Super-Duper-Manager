@@ -1,0 +1,200 @@
+{
+  "id": 11538049,
+  "transfermarkt_id": null,
+  "name": "Niklas Schmidt",
+  "slug": "niklas-schmidt",
+  "jersey_number": 31,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "01.03.1998",
+  "birth_date_iso": "1998-03-01",
+  "age": 28,
+  "height_cm": 184,
+  "birthplace": "Almanya",
+  "nationality": "Almanya",
+  "nationalities": [
+    "Almanya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Toulouse FC",
+  "joined": null,
+  "joined_from": "SV Darmstadt",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1980000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p235022.png?padding=0.7",
+  "photo_file": "players/11538049-niklas-schmidt/photo.webp",
+  "photo_path": "teams/219-toulouse-fc/players/11538049-niklas-schmidt/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Niklas_Schmidt",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 73,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 77,
+      "uzun_pas": 74,
+      "ara_pas": 76,
+      "sut": 75,
+      "bitiricilik": 66,
+      "kafa_vurusu": 50,
+      "vole": 58,
+      "dripling": 76,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 77,
+      "calim": 70,
+      "top_kapma": 69,
+      "markaj": 61,
+      "ortalar": 75,
+      "duran_top": 73,
+      "korner": 74,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "hizlanma": 52,
+      "patlayici_guc": 56,
+      "dayaniklilik": 62,
+      "guc": 80,
+      "ziplama": 64,
+      "ceviklik": 64,
+      "denge": 72,
+      "reaksiyon": 72,
+      "esneklik": 68,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 72,
+      "toparlanma": 62,
+      "sprint_dayanikliligi": 62,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 72
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "oyun_gorusu": 75,
+      "karar_alma": 67,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 67,
+      "agresiflik": 55,
+      "liderlik": 61,
+      "calisma_azmi": 62,
+      "cesaret": 57,
+      "takim_oyunu": 76,
+      "tutarlilik": 67,
+      "saha_okuma": 68,
+      "kararlilik": 72,
+      "bos_alan_bulma": 68,
+      "baski_yonetimi": 67,
+      "caliskanlik": 62,
+      "onsezi": 70
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 71 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 73,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Güçlü Şut",
+        "ea_playstyle": "Power Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 5,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 62,
+    "uyum": 72,
+    "baski_direnci": 64,
+    "sadakat": 60,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "11538049-niklas-schmidt"
+}

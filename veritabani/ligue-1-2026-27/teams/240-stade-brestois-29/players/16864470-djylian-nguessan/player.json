@@ -1,0 +1,191 @@
+{
+  "id": 16864470,
+  "transfermarkt_id": null,
+  "name": "Djylian N'Guessan",
+  "slug": "djylian-nguessan",
+  "jersey_number": 39,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "30.08.2008",
+  "birth_date_iso": "2008-08-30",
+  "age": 18,
+  "height_cm": 180,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Stade Brestois 29",
+  "joined": null,
+  "joined_from": "AS Saint-Étienne",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3040000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/ynk6281748684822.jpg",
+  "photo_file": "players/16864470-djylian-nguessan/photo.webp",
+  "photo_path": "teams/240-stade-brestois-29/players/16864470-djylian-nguessan/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Djylian_N'Guessan",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 54,
+      "uzun_pas": 42,
+      "ara_pas": 60,
+      "sut": 57,
+      "bitiricilik": 59,
+      "kafa_vurusu": 41,
+      "vole": 52,
+      "dripling": 59,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 60,
+      "calim": 59,
+      "top_kapma": 36,
+      "markaj": 38,
+      "ortalar": 56,
+      "duran_top": 50,
+      "korner": 49,
+      "penalti": 53
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 65,
+      "patlayici_guc": 69,
+      "dayaniklilik": 61,
+      "guc": 53,
+      "ziplama": 46,
+      "ceviklik": 64,
+      "denge": 66,
+      "reaksiyon": 65,
+      "esneklik": 64,
+      "koordinasyon": 65,
+      "hava_topu_gucu": 43,
+      "toparlanma": 61,
+      "sprint_dayanikliligi": 63,
+      "mucadele_gucu": 51,
+      "hava_mucadelesi": 40,
+      "vucut_kontrolu": 67
+    },
+    "mental": {
+      "pozisyon_alma": 44,
+      "oyun_gorusu": 52,
+      "karar_alma": 51,
+      "konsantrasyon": 48,
+      "sogukkanlilik": 55,
+      "agresiflik": 57,
+      "liderlik": 51,
+      "calisma_azmi": 50,
+      "cesaret": 64,
+      "takim_oyunu": 49,
+      "tutarlilik": 52,
+      "saha_okuma": 49,
+      "kararlilik": 46,
+      "bos_alan_bulma": 54,
+      "baski_yonetimi": 52,
+      "caliskanlik": 52,
+      "onsezi": 49
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 14,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 58,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 57,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 55,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 72,
+    "uyum": 71,
+    "baski_direnci": 69,
+    "sadakat": 42,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16864470-djylian-nguessan"
+}

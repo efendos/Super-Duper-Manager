@@ -1,0 +1,98 @@
+{
+  "id": 896362,
+  "transfermarkt_id": 896362,
+  "name": "David Stückler",
+  "slug": "david-stuckler",
+  "jersey_number": 7,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "07.10.2004",
+  "birth_date_iso": "2004-10-07",
+  "age": 22,
+  "height_cm": 188,
+  "nationality": "Danimarka",
+  "nationalities": [
+    "Danimarka"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/896362-david-stuckler/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/896362-david-stuckler/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 58,
+      "uzun_pas": 71,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 68,
+      "dripling": 70,
+      "calim": 57,
+      "sut": 69,
+      "bitiricilik": 67,
+      "ortalar": 64,
+      "kafa_vurusu": 71,
+      "top_kapma": 61,
+      "markaj": 59,
+      "duran_top": 68,
+      "korner": 65,
+      "penalti": 64
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 62,
+      "dayaniklilik": 66,
+      "guc": 66,
+      "mucadele_gucu": 67,
+      "denge": 75,
+      "esneklik": 69,
+      "ceviklik": 58,
+      "ziplama": 67,
+      "hava_mucadelesi": 80,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 75
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 69,
+      "oyun_gorusu": 61,
+      "karar_alma": 70,
+      "kararlilik": 68,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 64,
+      "liderlik": 63,
+      "caliskanlik": 66,
+      "agresiflik": 54,
+      "cesaret": 67,
+      "onsezi": 69,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 62
+    }
+  }
+}

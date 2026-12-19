@@ -1,0 +1,100 @@
+{
+  "id": 936229,
+  "transfermarkt_id": 936229,
+  "name": "Emanuele Rao",
+  "slug": "emanuele-rao",
+  "jersey_number": 17,
+  "position": "Kanat",
+  "position_detail": "Sol Kanat",
+  "position_full": "Kanat - Sol Kanat",
+  "birth_date": "28.03.2006",
+  "birth_date_iso": "2006-03-28",
+  "age": 20,
+  "height_cm": 181,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 6000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "SSC Napoli",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/936229-emanuele-rao/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/936229-emanuele-rao/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Kanat",
+    "primary_code": "LW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Kanat",
+        "code": "LW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 76,
+  "potential": 78,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 75,
+      "uzun_pas": 73,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 79,
+      "dripling": 74,
+      "calim": 82,
+      "sut": 73,
+      "bitiricilik": 80,
+      "ortalar": 76,
+      "kafa_vurusu": 69,
+      "top_kapma": 52,
+      "markaj": 59,
+      "duran_top": 74,
+      "korner": 60,
+      "penalti": 75
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 78,
+      "dayaniklilik": 81,
+      "guc": 76,
+      "mucadele_gucu": 74,
+      "denge": 76,
+      "esneklik": 66,
+      "ceviklik": 81,
+      "ziplama": 66,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 78,
+      "sprint_dayanikliligi": 81,
+      "toparlanma": 81
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 73,
+      "oyun_gorusu": 68,
+      "karar_alma": 78,
+      "kararlilik": 70,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 79,
+      "liderlik": 63,
+      "caliskanlik": 80,
+      "agresiflik": 61,
+      "cesaret": 79,
+      "onsezi": 72,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 80
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 269870,
+  "transfermarkt_id": 269870,
+  "name": "Mattia Bortolussi",
+  "slug": "mattia-bortolussi",
+  "jersey_number": 20,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "02.05.1996",
+  "birth_date_iso": "1996-05-02",
+  "age": 30,
+  "height_cm": 188,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/269870-mattia-bortolussi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/269870-mattia-bortolussi/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 61,
+      "uzun_pas": 62,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "dripling": 68,
+      "calim": 68,
+      "sut": 68,
+      "bitiricilik": 72,
+      "ortalar": 61,
+      "kafa_vurusu": 73,
+      "top_kapma": 53,
+      "markaj": 47,
+      "duran_top": 72,
+      "korner": 67,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 75,
+      "dayaniklilik": 73,
+      "guc": 73,
+      "mucadele_gucu": 66,
+      "denge": 64,
+      "esneklik": 74,
+      "ceviklik": 59,
+      "ziplama": 67,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 66,
+      "saha_okuma": 62,
+      "oyun_gorusu": 72,
+      "karar_alma": 68,
+      "kararlilik": 74,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 65,
+      "liderlik": 55,
+      "caliskanlik": 65,
+      "agresiflik": 66,
+      "cesaret": 71,
+      "onsezi": 61,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 67
+    }
+  }
+}

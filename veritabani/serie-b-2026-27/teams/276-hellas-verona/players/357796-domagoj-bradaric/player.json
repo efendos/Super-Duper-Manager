@@ -1,0 +1,98 @@
+{
+  "id": 357796,
+  "transfermarkt_id": 357796,
+  "name": "Domagoj Bradarić",
+  "slug": "domagoj-bradaric",
+  "jersey_number": 6,
+  "position": "Bek",
+  "position_detail": "Sol Bek",
+  "position_full": "Bek - Sol Bek",
+  "birth_date": "10.12.1999",
+  "birth_date_iso": "1999-12-10",
+  "age": 26,
+  "height_cm": 178,
+  "nationality": "Hırvatistan",
+  "nationalities": [
+    "Hırvatistan"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/357796-domagoj-bradaric/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/357796-domagoj-bradaric/photo.webp",
+  "positions_playable": {
+    "primary": "Sol Bek",
+    "primary_code": "LB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sol Bek",
+        "code": "LB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 70,
+      "uzun_pas": 63,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 68,
+      "dripling": 79,
+      "calim": 77,
+      "sut": 64,
+      "bitiricilik": 54,
+      "ortalar": 82,
+      "kafa_vurusu": 61,
+      "top_kapma": 73,
+      "markaj": 85,
+      "duran_top": 71,
+      "korner": 60,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 84,
+      "hizlanma": 77,
+      "dayaniklilik": 69,
+      "guc": 64,
+      "mucadele_gucu": 77,
+      "denge": 68,
+      "esneklik": 77,
+      "ceviklik": 78,
+      "ziplama": 71,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 74,
+      "oyun_gorusu": 69,
+      "karar_alma": 67,
+      "kararlilik": 72,
+      "konsantrasyon": 67,
+      "sogukkanlilik": 75,
+      "liderlik": 59,
+      "caliskanlik": 69,
+      "agresiflik": 69,
+      "cesaret": 66,
+      "onsezi": 75,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 68
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 226524,
+  "transfermarkt_id": 226524,
+  "name": "Morten Thorsby",
+  "slug": "morten-thorsby",
+  "jersey_number": 2,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "05.05.1996",
+  "birth_date_iso": "1996-05-05",
+  "age": 30,
+  "height_cm": 188,
+  "nationality": "Norveç",
+  "nationalities": [
+    "Norveç"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/226524-morten-thorsby/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/226524-morten-thorsby/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 81,
+      "ara_pas": 73,
+      "uzun_pas": 67,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 77,
+      "dripling": 64,
+      "calim": 71,
+      "sut": 56,
+      "bitiricilik": 55,
+      "ortalar": 62,
+      "kafa_vurusu": 68,
+      "top_kapma": 61,
+      "markaj": 56,
+      "duran_top": 62,
+      "korner": 69,
+      "penalti": 73
+    },
+    "fiziksel": {
+      "hiz": 79,
+      "hizlanma": 68,
+      "dayaniklilik": 76,
+      "guc": 66,
+      "mucadele_gucu": 74,
+      "denge": 71,
+      "esneklik": 69,
+      "ceviklik": 68,
+      "ziplama": 70,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 79,
+      "sprint_dayanikliligi": 78,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 78,
+      "oyun_gorusu": 83,
+      "karar_alma": 66,
+      "kararlilik": 70,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 72,
+      "liderlik": 58,
+      "caliskanlik": 68,
+      "agresiflik": 67,
+      "cesaret": 69,
+      "onsezi": 64,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 66
+    }
+  }
+}

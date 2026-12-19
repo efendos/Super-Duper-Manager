@@ -1,0 +1,76 @@
+{
+  "id": 238993,
+  "transfermarkt_id": 238993,
+  "name": "Simone Scuffet",
+  "slug": "simone-scuffet",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "31.05.1996",
+  "birth_date_iso": "1996-05-31",
+  "age": 30,
+  "height_cm": 193,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/238993-simone-scuffet/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/238993-simone-scuffet/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 85,
+      "top_tutma": 90,
+      "refleks_kurtaris": 86,
+      "cizgi_kurtarisi": 76,
+      "ortalar_hakimiyeti": 85,
+      "pas": 77,
+      "top_kontrolu": 64,
+      "uzun_pas": 72
+    },
+    "fiziksel": {
+      "hiz": 55,
+      "dayaniklilik": 72,
+      "guc": 88,
+      "mucadele_gucu": 77,
+      "esneklik": 79,
+      "ceviklik": 90,
+      "ziplama": 87,
+      "hava_topu_gucu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 87,
+      "konsantrasyon": 90,
+      "karar_alma": 90,
+      "sogukkanlilik": 90,
+      "liderlik": 56,
+      "cesaret": 71
+    }
+  }
+}

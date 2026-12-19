@@ -1,0 +1,98 @@
+{
+  "id": 708070,
+  "transfermarkt_id": 708070,
+  "name": "Pietro Saio",
+  "slug": "pietro-saio",
+  "jersey_number": 23,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "04.08.2003",
+  "birth_date_iso": "2003-08-04",
+  "age": 23,
+  "height_cm": 193,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Benevento Calcio",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/708070-pietro-saio/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4171-benevento/players/708070-pietro-saio/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 66,
+      "ara_pas": 54,
+      "uzun_pas": 69,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 62,
+      "dripling": 52,
+      "calim": 57,
+      "sut": 47,
+      "bitiricilik": 53,
+      "ortalar": 51,
+      "kafa_vurusu": 73,
+      "top_kapma": 72,
+      "markaj": 73,
+      "duran_top": 64,
+      "korner": 53,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "hizlanma": 66,
+      "dayaniklilik": 67,
+      "guc": 67,
+      "mucadele_gucu": 71,
+      "denge": 68,
+      "esneklik": 67,
+      "ceviklik": 55,
+      "ziplama": 66,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 59,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "saha_okuma": 67,
+      "oyun_gorusu": 61,
+      "karar_alma": 69,
+      "kararlilik": 60,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 62,
+      "liderlik": 64,
+      "caliskanlik": 65,
+      "agresiflik": 72,
+      "cesaret": 67,
+      "onsezi": 70,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 58
+    }
+  }
+}

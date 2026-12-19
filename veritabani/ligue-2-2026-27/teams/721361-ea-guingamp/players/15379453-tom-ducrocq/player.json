@@ -1,0 +1,198 @@
+{
+  "id": 15379453,
+  "transfermarkt_id": null,
+  "name": "Tom Ducrocq",
+  "slug": "tom-ducrocq",
+  "jersey_number": 25,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "25.08.1999",
+  "birth_date_iso": "1999-08-25",
+  "age": 27,
+  "height_cm": 177,
+  "birthplace": "FRA",
+  "nationality": "FRA",
+  "nationalities": [
+    "FRA"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "EA Guingamp",
+  "joined": null,
+  "joined_from": "SC Bastia",
+  "transfer_fee": null,
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1290000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p247369.png?padding=0.7",
+  "photo_file": "players/15379453-tom-ducrocq/photo.webp",
+  "photo_path": "teams/721361-ea-guingamp/players/15379453-tom-ducrocq/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Tom_Ducrocq",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 64,
+      "ara_pas": 71,
+      "sut": 67,
+      "bitiricilik": 66,
+      "kafa_vurusu": 66,
+      "vole": 60,
+      "dripling": 68,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 78,
+      "top_kapma": 72,
+      "markaj": 69,
+      "ortalar": 58,
+      "duran_top": 61,
+      "korner": 58,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 82,
+      "hizlanma": 73,
+      "patlayici_guc": 78,
+      "dayaniklilik": 93,
+      "guc": 67,
+      "ziplama": 75,
+      "ceviklik": 89,
+      "denge": 83,
+      "reaksiyon": 61,
+      "esneklik": 86,
+      "koordinasyon": 80,
+      "hava_topu_gucu": 71,
+      "toparlanma": 93,
+      "sprint_dayanikliligi": 93,
+      "mucadele_gucu": 70,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 83
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 72,
+      "karar_alma": 63,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 63,
+      "agresiflik": 74,
+      "liderlik": 56,
+      "calisma_azmi": 93,
+      "cesaret": 57,
+      "takim_oyunu": 71,
+      "tutarlilik": 63,
+      "saha_okuma": 70,
+      "kararlilik": 61,
+      "bos_alan_bulma": 66,
+      "baski_yonetimi": 63,
+      "caliskanlik": 93,
+      "onsezi": 61
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Kaya",
+        "ea_playstyle": "Intercept",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 76,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 71,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 56,
+    "uyum": 72,
+    "baski_direnci": 67,
+    "sadakat": 52,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15379453-tom-ducrocq"
+}

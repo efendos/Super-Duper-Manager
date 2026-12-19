@@ -1,0 +1,131 @@
+{
+  "id": 423,
+  "transfermarkt_id": 423,
+  "name": "Angers",
+  "tm_full_name": "Angers SCO",
+  "slug": "angers-sco",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/5/59/Logo_Angers_SCO_2021.svg/60px-Logo_Angers_SCO_2021.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 25,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 4,
+    "bek": 4,
+    "orta_saha": 8,
+    "kanat": 3,
+    "forvet": 3,
+    "kiralik_oyuncu": 3,
+    "yabanci_uyruklu": 13
+  },
+  "ovr_summary": {
+    "average": 70.4,
+    "top_players": [
+      {
+        "name": "Jordan Lefort",
+        "ovr": 77,
+        "position": "Sağ Bek"
+      },
+      {
+        "name": "Carlens Arcus",
+        "ovr": 76,
+        "position": "Sağ Bek"
+      },
+      {
+        "name": "Lilian Raolisoa",
+        "ovr": 76,
+        "position": "Sağ Bek"
+      },
+      {
+        "name": "Ousmane Camara",
+        "ovr": 76,
+        "position": "Stoper"
+      },
+      {
+        "name": "Anthony Lopes",
+        "ovr": 76,
+        "position": "Kaleci"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 72.0,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Maël Gernigon",
+        "ovr": 54,
+        "potential": 68,
+        "growth": 14
+      },
+      {
+        "name": "Mamadou Diallo",
+        "ovr": 53,
+        "potential": 67,
+        "growth": 14
+      },
+      {
+        "name": "Jules Bouffandeau",
+        "ovr": 55,
+        "potential": 67,
+        "growth": 12
+      }
+    ]
+  },
+  "budget_million_eur": 30,
+  "loaned_out_players": [
+    {
+      "name": "Dan Sinaté",
+      "player_id": 992031,
+      "to_club": "Amiens SC",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Marius Courcoul",
+      "player_id": 971460,
+      "to_club": "RAAL La Louvière",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Lanroy Machine",
+      "player_id": 966569,
+      "to_club": "sc Heerenveen",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Angers_Sporting_Club_de_l'Ouest",
+  "player_ids": [
+    7301228,
+    977031,
+    922082,
+    10609920,
+    346823,
+    16785180,
+    17588815,
+    11947248,
+    16687662,
+    16509225,
+    972988,
+    15018571,
+    6458695,
+    16688393,
+    917291,
+    925209,
+    9031360,
+    901700,
+    17022044,
+    16247061,
+    17258771,
+    12755837,
+    15735955,
+    16984902,
+    6895348
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "423-angers-sco"
+}

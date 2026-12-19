@@ -1,0 +1,98 @@
+{
+  "id": 393607,
+  "transfermarkt_id": 393607,
+  "name": "Filippo Oliana",
+  "slug": "filippo-oliana",
+  "jersey_number": 6,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "30.06.1999",
+  "birth_date_iso": "1999-06-30",
+  "age": 27,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Carrarese Calcio 1908",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/393607-filippo-oliana/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4159-carrarese/players/393607-filippo-oliana/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 66,
+      "uzun_pas": 71,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 68,
+      "dripling": 63,
+      "calim": 59,
+      "sut": 52,
+      "bitiricilik": 57,
+      "ortalar": 53,
+      "kafa_vurusu": 75,
+      "top_kapma": 78,
+      "markaj": 70,
+      "duran_top": 64,
+      "korner": 60,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 64,
+      "dayaniklilik": 73,
+      "guc": 72,
+      "mucadele_gucu": 71,
+      "denge": 65,
+      "esneklik": 73,
+      "ceviklik": 62,
+      "ziplama": 66,
+      "hava_mucadelesi": 74,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 76,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 78,
+      "oyun_gorusu": 68,
+      "karar_alma": 72,
+      "kararlilik": 65,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 74,
+      "liderlik": 65,
+      "caliskanlik": 77,
+      "agresiflik": 64,
+      "cesaret": 68,
+      "onsezi": 64,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 63
+    }
+  }
+}

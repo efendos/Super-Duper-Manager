@@ -1,0 +1,76 @@
+{
+  "id": 85380,
+  "transfermarkt_id": 85380,
+  "name": "Andrea Seculin",
+  "slug": "andrea-seculin",
+  "jersey_number": 90,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "14.07.1990",
+  "birth_date_iso": "1990-07-14",
+  "age": 36,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Arezzo",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 100000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/85380-andrea-seculin/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4255-arezzo/players/85380-andrea-seculin/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 70,
+      "top_tutma": 68,
+      "refleks_kurtaris": 84,
+      "cizgi_kurtarisi": 81,
+      "ortalar_hakimiyeti": 66,
+      "pas": 63,
+      "top_kontrolu": 65,
+      "uzun_pas": 67
+    },
+    "fiziksel": {
+      "hiz": 46,
+      "dayaniklilik": 69,
+      "guc": 71,
+      "mucadele_gucu": 72,
+      "esneklik": 72,
+      "ceviklik": 69,
+      "ziplama": 81,
+      "hava_topu_gucu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "konsantrasyon": 68,
+      "karar_alma": 72,
+      "sogukkanlilik": 77,
+      "liderlik": 57,
+      "cesaret": 63
+    }
+  }
+}

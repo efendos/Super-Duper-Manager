@@ -1,0 +1,98 @@
+{
+  "id": 199258,
+  "transfermarkt_id": 199258,
+  "name": "Andrea Petagna",
+  "slug": "andrea-petagna",
+  "jersey_number": 37,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "30.06.1995",
+  "birth_date_iso": "1995-06-30",
+  "age": 31,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 700000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/199258-andrea-petagna/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/199258-andrea-petagna/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 57,
+      "uzun_pas": 60,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 68,
+      "dripling": 80,
+      "calim": 60,
+      "sut": 76,
+      "bitiricilik": 82,
+      "ortalar": 66,
+      "kafa_vurusu": 74,
+      "top_kapma": 53,
+      "markaj": 47,
+      "duran_top": 65,
+      "korner": 61,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 63,
+      "dayaniklilik": 70,
+      "guc": 67,
+      "mucadele_gucu": 69,
+      "denge": 72,
+      "esneklik": 64,
+      "ceviklik": 67,
+      "ziplama": 75,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 71,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 60,
+      "oyun_gorusu": 67,
+      "karar_alma": 72,
+      "kararlilik": 65,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 73,
+      "liderlik": 64,
+      "caliskanlik": 68,
+      "agresiflik": 56,
+      "cesaret": 60,
+      "onsezi": 68,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 66
+    }
+  }
+}

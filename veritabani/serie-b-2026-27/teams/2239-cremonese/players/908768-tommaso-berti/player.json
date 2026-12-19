@@ -1,0 +1,98 @@
+{
+  "id": 908768,
+  "transfermarkt_id": 908768,
+  "name": "Tommaso Berti",
+  "slug": "tommaso-berti",
+  "jersey_number": 14,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "07.03.2004",
+  "birth_date_iso": "2004-03-07",
+  "age": 22,
+  "height_cm": 171,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 4000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/908768-tommaso-berti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/908768-tommaso-berti/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 76,
+  "potential": 76,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 78,
+      "ara_pas": 78,
+      "uzun_pas": 69,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 76,
+      "dripling": 76,
+      "calim": 67,
+      "sut": 90,
+      "bitiricilik": 73,
+      "ortalar": 67,
+      "kafa_vurusu": 69,
+      "top_kapma": 68,
+      "markaj": 66,
+      "duran_top": 78,
+      "korner": 68,
+      "penalti": 72
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 72,
+      "dayaniklilik": 73,
+      "guc": 74,
+      "mucadele_gucu": 75,
+      "denge": 77,
+      "esneklik": 77,
+      "ceviklik": 81,
+      "ziplama": 81,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 79,
+      "toparlanma": 80
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "saha_okuma": 82,
+      "oyun_gorusu": 76,
+      "karar_alma": 75,
+      "kararlilik": 73,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 84,
+      "liderlik": 70,
+      "caliskanlik": 78,
+      "agresiflik": 72,
+      "cesaret": 67,
+      "onsezi": 73,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 81
+    }
+  }
+}

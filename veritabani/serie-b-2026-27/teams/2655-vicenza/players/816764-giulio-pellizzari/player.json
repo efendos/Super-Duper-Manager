@@ -1,0 +1,98 @@
+{
+  "id": 816764,
+  "transfermarkt_id": 816764,
+  "name": "Giulio Pellizzari",
+  "slug": "giulio-pellizzari",
+  "jersey_number": 26,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "26.03.2004",
+  "birth_date_iso": "2004-03-26",
+  "age": 22,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/816764-giulio-pellizzari/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/816764-giulio-pellizzari/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 75,
+      "uzun_pas": 59,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 73,
+      "dripling": 58,
+      "calim": 61,
+      "sut": 61,
+      "bitiricilik": 58,
+      "ortalar": 62,
+      "kafa_vurusu": 62,
+      "top_kapma": 52,
+      "markaj": 50,
+      "duran_top": 61,
+      "korner": 56,
+      "penalti": 69
+    },
+    "fiziksel": {
+      "hiz": 65,
+      "hizlanma": 66,
+      "dayaniklilik": 66,
+      "guc": 65,
+      "mucadele_gucu": 66,
+      "denge": 62,
+      "esneklik": 63,
+      "ceviklik": 58,
+      "ziplama": 61,
+      "hava_mucadelesi": 57,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 72
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 62,
+      "oyun_gorusu": 63,
+      "karar_alma": 69,
+      "kararlilik": 63,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 62,
+      "liderlik": 56,
+      "caliskanlik": 72,
+      "agresiflik": 61,
+      "cesaret": 63,
+      "onsezi": 58,
+      "takim_oyunu": 74,
+      "baski_yonetimi": 66
+    }
+  }
+}

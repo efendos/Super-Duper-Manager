@@ -1,0 +1,98 @@
+{
+  "id": 702614,
+  "transfermarkt_id": 702614,
+  "name": "Matteo Guidi",
+  "slug": "matteo-guidi",
+  "jersey_number": 18,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "03.07.2003",
+  "birth_date_iso": "2003-07-03",
+  "age": 23,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2030",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/702614-matteo-guidi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/702614-matteo-guidi/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 60,
+      "ara_pas": 57,
+      "uzun_pas": 69,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 72,
+      "dripling": 63,
+      "calim": 60,
+      "sut": 58,
+      "bitiricilik": 49,
+      "ortalar": 62,
+      "kafa_vurusu": 64,
+      "top_kapma": 79,
+      "markaj": 76,
+      "duran_top": 67,
+      "korner": 63,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 66,
+      "dayaniklilik": 69,
+      "guc": 70,
+      "mucadele_gucu": 71,
+      "denge": 68,
+      "esneklik": 61,
+      "ceviklik": 61,
+      "ziplama": 70,
+      "hava_mucadelesi": 62,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 61,
+      "oyun_gorusu": 59,
+      "karar_alma": 73,
+      "kararlilik": 74,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 62,
+      "liderlik": 59,
+      "caliskanlik": 71,
+      "agresiflik": 62,
+      "cesaret": 66,
+      "onsezi": 71,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 62
+    }
+  }
+}

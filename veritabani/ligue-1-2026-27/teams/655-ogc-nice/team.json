@@ -1,0 +1,142 @@
+{
+  "id": 655,
+  "transfermarkt_id": 655,
+  "name": "Nice",
+  "tm_full_name": "OGC Nice",
+  "slug": "ogc-nice",
+  "league": "Ligue 1",
+  "season": "2026-27",
+  "logo_file": "logo.png",
+  "logo_url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/7/70/Logo_OGC_Nice_-_2013.svg/60px-Logo_OGC_Nice_-_2013.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "squad_size": 29,
+  "squad_summary": {
+    "kaleci": 3,
+    "stoper": 5,
+    "bek": 4,
+    "orta_saha": 12,
+    "kanat": 3,
+    "forvet": 2,
+    "kiralik_oyuncu": 4,
+    "yabanci_uyruklu": 18
+  },
+  "ovr_summary": {
+    "average": 71.8,
+    "top_players": [
+      {
+        "name": "Jonathan Clauss",
+        "ovr": 78,
+        "position": "Sağ Bek"
+      },
+      {
+        "name": "Gauthier Hein",
+        "ovr": 77,
+        "position": "Merkez Orta Saha"
+      },
+      {
+        "name": "Sofiane Diop",
+        "ovr": 77,
+        "position": "Ofansif Orta Saha"
+      },
+      {
+        "name": "Axel Witsel",
+        "ovr": 77,
+        "position": "Ön Libero"
+      },
+      {
+        "name": "Yehvann Diouf",
+        "ovr": 77,
+        "position": "Kaleci"
+      }
+    ]
+  },
+  "potential_summary": {
+    "average": 73.0,
+    "method": "MV tavanı + yaş faktörü; kısıtlar: potential ≥ OVR, büyüme ≤ +14, potential ≤ 94",
+    "top_growth": [
+      {
+        "name": "Nassim Lareej",
+        "ovr": 55,
+        "potential": 68,
+        "growth": 13
+      },
+      {
+        "name": "Elye Wahi",
+        "ovr": 72,
+        "potential": 80,
+        "growth": 8
+      },
+      {
+        "name": "Niels Nkounkou",
+        "ovr": 67,
+        "potential": 71,
+        "growth": 4
+      }
+    ]
+  },
+  "budget_million_eur": 60,
+  "loaned_out_players": [
+    {
+      "name": "Melvin Bard",
+      "player_id": 921652,
+      "to_club": "Leeds United",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Brad-Hamilton Mantsounga",
+      "player_id": 926679,
+      "to_club": "Royal Excelsior Virton",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Victor Orakpo",
+      "player_id": 954775,
+      "to_club": "Gençlerbirliği SK",
+      "transfer_date": null,
+      "fee": "on loan"
+    },
+    {
+      "name": "Kevin Carlos",
+      "player_id": 987443,
+      "to_club": "Cagliari Calcio",
+      "transfer_date": null,
+      "fee": "on loan"
+    }
+  ],
+  "source_url": "https://fr.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice",
+  "player_ids": [
+    15402238,
+    974814,
+    914701,
+    8069058,
+    14697889,
+    14263600,
+    16543741,
+    14831704,
+    15447906,
+    15816841,
+    15660592,
+    13384883,
+    12460248,
+    10519275,
+    7447694,
+    9754250,
+    916580,
+    1414964,
+    981210,
+    17732710,
+    16864518,
+    906516,
+    14464327,
+    14250138,
+    12125931,
+    13980029,
+    13750622,
+    14673021,
+    15011241
+  ],
+  "player_data_dir": "players",
+  "player_data_note": "Oyuncu detayları players/<id>-<slug>/player.json dosyalarında; burada yalnız ID indeksi tutulur.",
+  "folder": "655-ogc-nice"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 221421,
+  "transfermarkt_id": 221421,
+  "name": "Kleis Bozhanaj",
+  "slug": "kleis-bozhanaj",
+  "jersey_number": 17,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "01.03.2001",
+  "birth_date_iso": "2001-03-01",
+  "age": 25,
+  "height_cm": 180,
+  "nationality": "Arnavutluk",
+  "nationalities": [
+    "Arnavutluk"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/221421-kleis-bozhanaj/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/221421-kleis-bozhanaj/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 74,
+      "uzun_pas": 62,
+      "top_kontrolu": 60,
+      "ilk_dokunus": 66,
+      "dripling": 70,
+      "calim": 53,
+      "sut": 69,
+      "bitiricilik": 75,
+      "ortalar": 60,
+      "kafa_vurusu": 63,
+      "top_kapma": 45,
+      "markaj": 43,
+      "duran_top": 68,
+      "korner": 64,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 72,
+      "dayaniklilik": 72,
+      "guc": 62,
+      "mucadele_gucu": 63,
+      "denge": 67,
+      "esneklik": 60,
+      "ceviklik": 69,
+      "ziplama": 64,
+      "hava_mucadelesi": 57,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 68,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 65,
+      "oyun_gorusu": 65,
+      "karar_alma": 72,
+      "kararlilik": 63,
+      "konsantrasyon": 71,
+      "sogukkanlilik": 59,
+      "liderlik": 65,
+      "caliskanlik": 64,
+      "agresiflik": 63,
+      "cesaret": 65,
+      "onsezi": 58,
+      "takim_oyunu": 61,
+      "baski_yonetimi": 59
+    }
+  }
+}

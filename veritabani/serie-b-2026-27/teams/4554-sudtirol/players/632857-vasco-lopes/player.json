@@ -1,0 +1,98 @@
+{
+  "id": 632857,
+  "transfermarkt_id": 632857,
+  "name": "Vasco Lopes",
+  "slug": "vasco-lopes",
+  "jersey_number": 11,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "02.09.1999",
+  "birth_date_iso": "1999-09-02",
+  "age": 27,
+  "height_cm": 186,
+  "nationality": "Yeşil Burun Adaları",
+  "nationalities": [
+    "Yeşil Burun Adaları"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "FC Südtirol",
+  "contract_until": "30.09.2029",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/632857-vasco-lopes/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4554-sudtirol/players/632857-vasco-lopes/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 58,
+      "uzun_pas": 66,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 61,
+      "dripling": 77,
+      "calim": 65,
+      "sut": 75,
+      "bitiricilik": 64,
+      "ortalar": 65,
+      "kafa_vurusu": 60,
+      "top_kapma": 58,
+      "markaj": 53,
+      "duran_top": 61,
+      "korner": 54,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 77,
+      "dayaniklilik": 64,
+      "guc": 60,
+      "mucadele_gucu": 66,
+      "denge": 69,
+      "esneklik": 61,
+      "ceviklik": 77,
+      "ziplama": 64,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 61,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 74
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "saha_okuma": 67,
+      "oyun_gorusu": 57,
+      "karar_alma": 63,
+      "kararlilik": 69,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 68,
+      "liderlik": 57,
+      "caliskanlik": 71,
+      "agresiflik": 62,
+      "cesaret": 66,
+      "onsezi": 67,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 71
+    }
+  }
+}

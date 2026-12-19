@@ -1,0 +1,98 @@
+{
+  "id": 815539,
+  "transfermarkt_id": 815539,
+  "name": "Nicola Patanè",
+  "slug": "nicola-patane",
+  "jersey_number": 7,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "25.03.2004",
+  "birth_date_iso": "2004-03-25",
+  "age": 22,
+  "height_cm": 194,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/815539-nicola-patane/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/815539-nicola-patane/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 59,
+      "uzun_pas": 68,
+      "top_kontrolu": 66,
+      "ilk_dokunus": 67,
+      "dripling": 71,
+      "calim": 67,
+      "sut": 68,
+      "bitiricilik": 70,
+      "ortalar": 71,
+      "kafa_vurusu": 52,
+      "top_kapma": 52,
+      "markaj": 54,
+      "duran_top": 59,
+      "korner": 64,
+      "penalti": 61
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 66,
+      "dayaniklilik": 70,
+      "guc": 64,
+      "mucadele_gucu": 60,
+      "denge": 58,
+      "esneklik": 61,
+      "ceviklik": 60,
+      "ziplama": 64,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 62
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 61,
+      "oyun_gorusu": 60,
+      "karar_alma": 65,
+      "kararlilik": 63,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 64,
+      "liderlik": 56,
+      "caliskanlik": 71,
+      "agresiflik": 63,
+      "cesaret": 68,
+      "onsezi": 67,
+      "takim_oyunu": 68,
+      "baski_yonetimi": 67
+    }
+  }
+}

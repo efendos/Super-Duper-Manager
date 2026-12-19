@@ -1,0 +1,98 @@
+{
+  "id": 390160,
+  "transfermarkt_id": 390160,
+  "name": "Salvatore Esposito",
+  "slug": "salvatore-esposito",
+  "jersey_number": 94,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "07.10.2000",
+  "birth_date_iso": "2000-10-07",
+  "age": 26,
+  "height_cm": 178,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2031",
+  "market_value_eur": 2500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/390160-salvatore-esposito/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/390160-salvatore-esposito/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 69,
+      "uzun_pas": 72,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 68,
+      "dripling": 62,
+      "calim": 68,
+      "sut": 66,
+      "bitiricilik": 54,
+      "ortalar": 59,
+      "kafa_vurusu": 64,
+      "top_kapma": 78,
+      "markaj": 78,
+      "duran_top": 69,
+      "korner": 74,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 76,
+      "dayaniklilik": 75,
+      "guc": 76,
+      "mucadele_gucu": 73,
+      "denge": 74,
+      "esneklik": 77,
+      "ceviklik": 65,
+      "ziplama": 75,
+      "hava_mucadelesi": 75,
+      "vucut_kontrolu": 80,
+      "patlayici_guc": 67,
+      "sprint_dayanikliligi": 71,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 82,
+      "saha_okuma": 81,
+      "oyun_gorusu": 64,
+      "karar_alma": 77,
+      "kararlilik": 67,
+      "konsantrasyon": 76,
+      "sogukkanlilik": 75,
+      "liderlik": 72,
+      "caliskanlik": 82,
+      "agresiflik": 76,
+      "cesaret": 76,
+      "onsezi": 77,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 77
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": 986324,
+  "transfermarkt_id": 986324,
+  "name": "Bodin Tomasevic",
+  "slug": "bodin-tomasevic",
+  "jersey_number": 5,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "12.05.2006",
+  "birth_date_iso": "2006-05-12",
+  "age": 20,
+  "height_cm": 191,
+  "nationality": "Karadağ",
+  "nationalities": [
+    "Karadağ"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Bologna FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/986324-bodin-tomasevic/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/986324-bodin-tomasevic/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 76,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 70,
+      "uzun_pas": 67,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 71,
+      "dripling": 71,
+      "calim": 61,
+      "sut": 65,
+      "bitiricilik": 53,
+      "ortalar": 58,
+      "kafa_vurusu": 70,
+      "top_kapma": 77,
+      "markaj": 79,
+      "duran_top": 75,
+      "korner": 69,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 72,
+      "dayaniklilik": 77,
+      "guc": 84,
+      "mucadele_gucu": 69,
+      "denge": 74,
+      "esneklik": 73,
+      "ceviklik": 66,
+      "ziplama": 79,
+      "hava_mucadelesi": 84,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 80,
+      "sprint_dayanikliligi": 77,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 68,
+      "oyun_gorusu": 74,
+      "karar_alma": 75,
+      "kararlilik": 68,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 77,
+      "liderlik": 70,
+      "caliskanlik": 70,
+      "agresiflik": 77,
+      "cesaret": 78,
+      "onsezi": 79,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 75
+    }
+  }
+}

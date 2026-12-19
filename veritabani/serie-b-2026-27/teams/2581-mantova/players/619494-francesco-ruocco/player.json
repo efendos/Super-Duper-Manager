@@ -1,0 +1,98 @@
+{
+  "id": 619494,
+  "transfermarkt_id": 619494,
+  "name": "Francesco Ruocco",
+  "slug": "francesco-ruocco",
+  "jersey_number": 19,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "23.03.2001",
+  "birth_date_iso": "2001-03-23",
+  "age": 25,
+  "height_cm": 170,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/619494-francesco-ruocco/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/619494-francesco-ruocco/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 74,
+  "potential": 74,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 76,
+      "ara_pas": 83,
+      "uzun_pas": 71,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 81,
+      "dripling": 84,
+      "calim": 60,
+      "sut": 85,
+      "bitiricilik": 81,
+      "ortalar": 59,
+      "kafa_vurusu": 62,
+      "top_kapma": 57,
+      "markaj": 52,
+      "duran_top": 65,
+      "korner": 63,
+      "penalti": 75
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 76,
+      "dayaniklilik": 81,
+      "guc": 72,
+      "mucadele_gucu": 78,
+      "denge": 69,
+      "esneklik": 73,
+      "ceviklik": 72,
+      "ziplama": 72,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 75,
+      "sprint_dayanikliligi": 70,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 78,
+      "saha_okuma": 74,
+      "oyun_gorusu": 78,
+      "karar_alma": 71,
+      "kararlilik": 75,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 70,
+      "liderlik": 63,
+      "caliskanlik": 79,
+      "agresiflik": 59,
+      "cesaret": 68,
+      "onsezi": 67,
+      "takim_oyunu": 81,
+      "baski_yonetimi": 75
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 310527,
+  "transfermarkt_id": 310527,
+  "name": "Paulo Azzi",
+  "slug": "paulo-azzi",
+  "jersey_number": 27,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "15.07.1994",
+  "birth_date_iso": "1994-07-15",
+  "age": 32,
+  "height_cm": 188,
+  "nationality": "Brezilya",
+  "nationalities": [
+    "Brezilya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/310527-paulo-azzi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/310527-paulo-azzi/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 74,
+      "uzun_pas": 72,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 75,
+      "dripling": 60,
+      "calim": 55,
+      "sut": 58,
+      "bitiricilik": 63,
+      "ortalar": 65,
+      "kafa_vurusu": 67,
+      "top_kapma": 61,
+      "markaj": 61,
+      "duran_top": 67,
+      "korner": 65,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 74,
+      "hizlanma": 74,
+      "dayaniklilik": 77,
+      "guc": 60,
+      "mucadele_gucu": 64,
+      "denge": 69,
+      "esneklik": 66,
+      "ceviklik": 62,
+      "ziplama": 70,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 73,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 74,
+      "oyun_gorusu": 67,
+      "karar_alma": 72,
+      "kararlilik": 64,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 69,
+      "liderlik": 61,
+      "caliskanlik": 76,
+      "agresiflik": 57,
+      "cesaret": 66,
+      "onsezi": 64,
+      "takim_oyunu": 66,
+      "baski_yonetimi": 70
+    }
+  }
+}

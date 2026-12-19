@@ -1,0 +1,98 @@
+{
+  "id": 800660,
+  "transfermarkt_id": 800660,
+  "name": "Alejo Garnica",
+  "slug": "alejo-garnica",
+  "jersey_number": 18,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "31.03.2004",
+  "birth_date_iso": "2004-03-31",
+  "age": 22,
+  "height_cm": 187,
+  "nationality": "Arjantin",
+  "nationalities": [
+    "Arjantin"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "US Catanzaro 1929",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 125000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "formaAvcisi",
+  "photo_file": "players/800660-alejo-garnica/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4097-catanzaro/players/800660-alejo-garnica/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 59,
+      "ara_pas": 56,
+      "uzun_pas": 65,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 53,
+      "dripling": 68,
+      "calim": 65,
+      "sut": 60,
+      "bitiricilik": 66,
+      "ortalar": 71,
+      "kafa_vurusu": 60,
+      "top_kapma": 44,
+      "markaj": 38,
+      "duran_top": 51,
+      "korner": 54,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 72,
+      "dayaniklilik": 68,
+      "guc": 50,
+      "mucadele_gucu": 51,
+      "denge": 67,
+      "esneklik": 65,
+      "ceviklik": 61,
+      "ziplama": 56,
+      "hava_mucadelesi": 51,
+      "vucut_kontrolu": 59,
+      "patlayici_guc": 64,
+      "sprint_dayanikliligi": 56,
+      "toparlanma": 69
+    },
+    "mental": {
+      "pozisyon_alma": 53,
+      "saha_okuma": 64,
+      "oyun_gorusu": 54,
+      "karar_alma": 56,
+      "kararlilik": 63,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 61,
+      "liderlik": 59,
+      "caliskanlik": 60,
+      "agresiflik": 62,
+      "cesaret": 60,
+      "onsezi": 65,
+      "takim_oyunu": 56,
+      "baski_yonetimi": 54
+    }
+  }
+}

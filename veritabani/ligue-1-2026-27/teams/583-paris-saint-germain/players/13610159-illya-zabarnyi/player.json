@@ -1,0 +1,210 @@
+{
+  "id": 13610159,
+  "transfermarkt_id": null,
+  "name": "Illya Zabarnyi",
+  "slug": "illya-zabarnyi",
+  "jersey_number": 6,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "01.09.2002",
+  "birth_date_iso": "2002-09-01",
+  "age": 24,
+  "height_cm": 189,
+  "birthplace": "Ukrayna",
+  "nationality": "Ukrayna",
+  "nationalities": [
+    "Ukrayna"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris Saint-Germain FC",
+  "joined": null,
+  "joined_from": "AFC Bournemouth",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 12870000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p258781.png?padding=0.7",
+  "photo_file": "players/13610159-illya-zabarnyi/photo.webp",
+  "photo_path": "teams/583-paris-saint-germain/players/13610159-illya-zabarnyi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Illya_Zabarnyi",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 81,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 78,
+      "uzun_pas": 77,
+      "ara_pas": 68,
+      "sut": 43,
+      "bitiricilik": 34,
+      "kafa_vurusu": 78,
+      "vole": 29,
+      "dripling": 61,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 63,
+      "top_kapma": 83,
+      "markaj": 83,
+      "ortalar": 56,
+      "duran_top": 41,
+      "korner": 47,
+      "penalti": 42
+    },
+    "fiziksel": {
+      "hiz": 85,
+      "hizlanma": 69,
+      "patlayici_guc": 77,
+      "dayaniklilik": 73,
+      "guc": 86,
+      "ziplama": 87,
+      "ceviklik": 64,
+      "denge": 56,
+      "reaksiyon": 81,
+      "esneklik": 60,
+      "koordinasyon": 60,
+      "hava_topu_gucu": 87,
+      "toparlanma": 73,
+      "sprint_dayanikliligi": 73,
+      "mucadele_gucu": 82,
+      "hava_mucadelesi": 87,
+      "vucut_kontrolu": 56
+    },
+    "mental": {
+      "pozisyon_alma": 38,
+      "oyun_gorusu": 58,
+      "karar_alma": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 75,
+      "agresiflik": 78,
+      "liderlik": 58,
+      "calisma_azmi": 73,
+      "cesaret": 64,
+      "takim_oyunu": 68,
+      "tutarlilik": 75,
+      "saha_okuma": 71,
+      "kararlilik": 81,
+      "bos_alan_bulma": 60,
+      "baski_yonetimi": 75,
+      "caliskanlik": 73,
+      "onsezi": 59
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 80 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 81,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Markajcı",
+        "ea_playstyle": "Jockey",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hava Kalesi",
+        "ea_playstyle": "Aerial Fortress",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 70,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 54,
+    "uyum": 72,
+    "baski_direnci": 62,
+    "sadakat": 55,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "13610159-illya-zabarnyi"
+}

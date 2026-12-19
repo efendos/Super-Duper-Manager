@@ -1,0 +1,98 @@
+{
+  "id": 342341,
+  "transfermarkt_id": 342341,
+  "name": "Leonardo Candellone",
+  "slug": "leonardo-candellone",
+  "jersey_number": 27,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "15.09.1997",
+  "birth_date_iso": "1997-09-15",
+  "age": 29,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/342341-leonardo-candellone/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/342341-leonardo-candellone/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 61,
+      "uzun_pas": 70,
+      "top_kontrolu": 77,
+      "ilk_dokunus": 71,
+      "dripling": 72,
+      "calim": 56,
+      "sut": 71,
+      "bitiricilik": 74,
+      "ortalar": 52,
+      "kafa_vurusu": 73,
+      "top_kapma": 62,
+      "markaj": 57,
+      "duran_top": 63,
+      "korner": 62,
+      "penalti": 70
+    },
+    "fiziksel": {
+      "hiz": 76,
+      "hizlanma": 75,
+      "dayaniklilik": 67,
+      "guc": 75,
+      "mucadele_gucu": 65,
+      "denge": 70,
+      "esneklik": 75,
+      "ceviklik": 70,
+      "ziplama": 68,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 66,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 62,
+      "oyun_gorusu": 58,
+      "karar_alma": 75,
+      "kararlilik": 64,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 66,
+      "liderlik": 67,
+      "caliskanlik": 64,
+      "agresiflik": 63,
+      "cesaret": 66,
+      "onsezi": 61,
+      "takim_oyunu": 72,
+      "baski_yonetimi": 70
+    }
+  }
+}

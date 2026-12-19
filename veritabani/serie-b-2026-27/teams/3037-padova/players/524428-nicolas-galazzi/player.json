@@ -1,0 +1,100 @@
+{
+  "id": 524428,
+  "transfermarkt_id": 524428,
+  "name": "Nicolas Galazzi",
+  "slug": "nicolas-galazzi",
+  "jersey_number": 25,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "18.12.2000",
+  "birth_date_iso": "2000-12-18",
+  "age": 25,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Calcio Padova",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AC Monza",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/524428-nicolas-galazzi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/3037-padova/players/524428-nicolas-galazzi/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 67,
+  "potential": 67,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 64,
+      "ara_pas": 65,
+      "uzun_pas": 62,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 69,
+      "dripling": 79,
+      "calim": 67,
+      "sut": 78,
+      "bitiricilik": 76,
+      "ortalar": 65,
+      "kafa_vurusu": 67,
+      "top_kapma": 53,
+      "markaj": 48,
+      "duran_top": 69,
+      "korner": 58,
+      "penalti": 68
+    },
+    "fiziksel": {
+      "hiz": 71,
+      "hizlanma": 74,
+      "dayaniklilik": 76,
+      "guc": 61,
+      "mucadele_gucu": 71,
+      "denge": 64,
+      "esneklik": 69,
+      "ceviklik": 69,
+      "ziplama": 66,
+      "hava_mucadelesi": 66,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 72,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 59,
+      "oyun_gorusu": 75,
+      "karar_alma": 63,
+      "kararlilik": 63,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 72,
+      "liderlik": 56,
+      "caliskanlik": 68,
+      "agresiflik": 57,
+      "cesaret": 64,
+      "onsezi": 62,
+      "takim_oyunu": 73,
+      "baski_yonetimi": 61
+    }
+  }
+}

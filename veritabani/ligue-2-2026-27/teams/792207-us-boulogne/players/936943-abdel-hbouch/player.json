@@ -1,0 +1,191 @@
+{
+  "id": 936943,
+  "transfermarkt_id": null,
+  "name": "Abdel Hbouch",
+  "slug": "abdel-hbouch",
+  "jersey_number": 10,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "25.01.1999",
+  "birth_date_iso": "1999-01-25",
+  "age": 27,
+  "height_cm": null,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "US Boulogne",
+  "joined": null,
+  "joined_from": "FC Annecy",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 600000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p79499.png?padding=0.7",
+  "photo_file": "players/936943-abdel-hbouch/photo.webp",
+  "photo_path": "teams/792207-us-boulogne/players/936943-abdel-hbouch/photo.webp",
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 67,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 70,
+      "uzun_pas": 67,
+      "ara_pas": 68,
+      "sut": 60,
+      "bitiricilik": 57,
+      "kafa_vurusu": 51,
+      "vole": 45,
+      "dripling": 67,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 72,
+      "top_kapma": 51,
+      "markaj": 49,
+      "ortalar": 62,
+      "duran_top": 54,
+      "korner": 58,
+      "penalti": 56
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 84,
+      "patlayici_guc": 77,
+      "dayaniklilik": 66,
+      "guc": 50,
+      "ziplama": 61,
+      "ceviklik": 76,
+      "denge": 71,
+      "reaksiyon": 57,
+      "esneklik": 74,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 56,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 54,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 71
+    },
+    "mental": {
+      "pozisyon_alma": 58,
+      "oyun_gorusu": 66,
+      "karar_alma": 64,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 64,
+      "agresiflik": 59,
+      "liderlik": 59,
+      "calisma_azmi": 66,
+      "cesaret": 60,
+      "takim_oyunu": 68,
+      "tutarlilik": 64,
+      "saha_okuma": 58,
+      "kararlilik": 57,
+      "bos_alan_bulma": 62,
+      "baski_yonetimi": 64,
+      "caliskanlik": 66,
+      "onsezi": 58
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 65 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 67,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hayalet Forvet",
+      "fm_role": "Deep-Lying Forward",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hayalet Forvet rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Bitirici Santrafor",
+      "fm_role": "Poacher",
+      "uyum": 58,
+      "pozisyonlar": [
+        "ST"
+      ],
+      "aciklama": "Bitirici Santrafor rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hedef Adam",
+      "fm_role": "Target Forward",
+      "uyum": 56,
+      "pozisyonlar": [
+        "CF",
+        "ST"
+      ],
+      "aciklama": "Hedef Adam rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 69,
+    "uyum": 59,
+    "baski_direnci": 50,
+    "sadakat": 76,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "936943-abdel-hbouch"
+}

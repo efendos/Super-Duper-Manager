@@ -1,0 +1,98 @@
+{
+  "id": 632482,
+  "transfermarkt_id": 632482,
+  "name": "Bernat Guiu",
+  "slug": "bernat-guiu",
+  "jersey_number": 11,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "20.09.2000",
+  "birth_date_iso": "2000-09-20",
+  "age": 26,
+  "height_cm": 180,
+  "nationality": "İspanya",
+  "nationalities": [
+    "İspanya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/632482-bernat-guiu/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/632482-bernat-guiu/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 77,
+      "ara_pas": 72,
+      "uzun_pas": 66,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 69,
+      "dripling": 78,
+      "calim": 63,
+      "sut": 77,
+      "bitiricilik": 69,
+      "ortalar": 58,
+      "kafa_vurusu": 77,
+      "top_kapma": 52,
+      "markaj": 53,
+      "duran_top": 67,
+      "korner": 61,
+      "penalti": 63
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 64,
+      "dayaniklilik": 65,
+      "guc": 69,
+      "mucadele_gucu": 67,
+      "denge": 66,
+      "esneklik": 67,
+      "ceviklik": 67,
+      "ziplama": 81,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 74,
+      "toparlanma": 79
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "saha_okuma": 72,
+      "oyun_gorusu": 62,
+      "karar_alma": 72,
+      "kararlilik": 71,
+      "konsantrasyon": 74,
+      "sogukkanlilik": 77,
+      "liderlik": 58,
+      "caliskanlik": 72,
+      "agresiflik": 66,
+      "cesaret": 66,
+      "onsezi": 61,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 72
+    }
+  }
+}

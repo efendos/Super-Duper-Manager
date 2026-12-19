@@ -1,0 +1,192 @@
+{
+  "id": 936777,
+  "transfermarkt_id": null,
+  "name": "Anass Benyahya",
+  "slug": "anass-benyahya",
+  "jersey_number": 27,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "23.02.2004",
+  "birth_date_iso": "2004-02-23",
+  "age": 22,
+  "height_cm": null,
+  "birthplace": "Marokko",
+  "nationality": "Marokko",
+  "nationalities": [
+    "Marokko"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Dijon FCO",
+  "joined": null,
+  "joined_from": "ASPTT Dijon",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 61,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 56,
+      "uzun_pas": 45,
+      "ara_pas": 45,
+      "sut": 33,
+      "bitiricilik": 28,
+      "kafa_vurusu": 64,
+      "vole": 30,
+      "dripling": 31,
+      "top_kontrolu": 58,
+      "ilk_dokunus": 58,
+      "calim": 39,
+      "top_kapma": 67,
+      "markaj": 58,
+      "ortalar": 30,
+      "duran_top": 30,
+      "korner": 31,
+      "penalti": 38
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 65,
+      "patlayici_guc": 63,
+      "dayaniklilik": 66,
+      "guc": 71,
+      "ziplama": 71,
+      "ceviklik": 47,
+      "denge": 50,
+      "reaksiyon": 54,
+      "esneklik": 49,
+      "koordinasyon": 43,
+      "hava_topu_gucu": 71,
+      "toparlanma": 66,
+      "sprint_dayanikliligi": 66,
+      "mucadele_gucu": 63,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 50
+    },
+    "mental": {
+      "pozisyon_alma": 30,
+      "oyun_gorusu": 34,
+      "karar_alma": 48,
+      "konsantrasyon": 48,
+      "sogukkanlilik": 48,
+      "agresiflik": 54,
+      "liderlik": 55,
+      "calisma_azmi": 66,
+      "cesaret": 67,
+      "takim_oyunu": 45,
+      "tutarlilik": 48,
+      "saha_okuma": 46,
+      "kararlilik": 54,
+      "bos_alan_bulma": 38,
+      "baski_yonetimi": 48,
+      "caliskanlik": 66,
+      "onsezi": 42
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 58 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 1,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 2,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 52,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 48,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 43,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 51,
+    "uyum": 72,
+    "baski_direnci": 52,
+    "sadakat": 49,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "936777-anass-benyahya"
+}

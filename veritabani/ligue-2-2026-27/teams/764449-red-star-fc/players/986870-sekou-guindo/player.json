@@ -1,0 +1,192 @@
+{
+  "id": 986870,
+  "transfermarkt_id": null,
+  "name": "Sekou Guindo",
+  "slug": "sekou-guindo",
+  "jersey_number": 12,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": "10.01.2004",
+  "birth_date_iso": "2004-01-10",
+  "age": 22,
+  "height_cm": null,
+  "birthplace": "Mali",
+  "nationality": "Mali",
+  "nationalities": [
+    "Mali"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Red Star FC",
+  "joined": null,
+  "joined_from": "JMG Academy",
+  "transfer_fee": null,
+  "contract_until": null,
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": null,
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 55,
+      "uzun_pas": 39,
+      "ara_pas": 47,
+      "sut": 45,
+      "bitiricilik": 52,
+      "kafa_vurusu": 46,
+      "vole": 45,
+      "dripling": 59,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "calim": 68,
+      "top_kapma": 62,
+      "markaj": 52,
+      "ortalar": 52,
+      "duran_top": 38,
+      "korner": 47,
+      "penalti": 45
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 79,
+      "patlayici_guc": 77,
+      "dayaniklilik": 67,
+      "guc": 50,
+      "ziplama": 53,
+      "ceviklik": 77,
+      "denge": 78,
+      "reaksiyon": 50,
+      "esneklik": 77,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 51,
+      "toparlanma": 67,
+      "sprint_dayanikliligi": 67,
+      "mucadele_gucu": 49,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 54,
+      "oyun_gorusu": 39,
+      "karar_alma": 45,
+      "konsantrasyon": 45,
+      "sogukkanlilik": 45,
+      "agresiflik": 49,
+      "liderlik": 52,
+      "calisma_azmi": 67,
+      "cesaret": 63,
+      "takim_oyunu": 47,
+      "tutarlilik": 45,
+      "saha_okuma": 45,
+      "kararlilik": 50,
+      "bos_alan_bulma": 39,
+      "baski_yonetimi": 45,
+      "caliskanlik": 67,
+      "onsezi": 52
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 59 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 50,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 50,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 49,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 58,
+    "uyum": 72,
+    "baski_direnci": 58,
+    "sadakat": 59,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "986870-sekou-guindo"
+}

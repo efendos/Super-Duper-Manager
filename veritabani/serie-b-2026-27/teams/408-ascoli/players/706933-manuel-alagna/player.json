@@ -1,0 +1,98 @@
+{
+  "id": 706933,
+  "transfermarkt_id": 706933,
+  "name": "Manuel Alagna",
+  "slug": "manuel-alagna",
+  "jersey_number": 20,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "23.03.2002",
+  "birth_date_iso": "2002-03-23",
+  "age": 24,
+  "height_cm": 184,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/706933-manuel-alagna/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/706933-manuel-alagna/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 65,
+  "potential": 65,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 57,
+      "uzun_pas": 62,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 65,
+      "dripling": 67,
+      "calim": 66,
+      "sut": 59,
+      "bitiricilik": 49,
+      "ortalar": 63,
+      "kafa_vurusu": 64,
+      "top_kapma": 73,
+      "markaj": 76,
+      "duran_top": 63,
+      "korner": 61,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 67,
+      "dayaniklilik": 70,
+      "guc": 62,
+      "mucadele_gucu": 63,
+      "denge": 68,
+      "esneklik": 62,
+      "ceviklik": 61,
+      "ziplama": 66,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 62,
+      "patlayici_guc": 58,
+      "sprint_dayanikliligi": 66,
+      "toparlanma": 67
+    },
+    "mental": {
+      "pozisyon_alma": 64,
+      "saha_okuma": 64,
+      "oyun_gorusu": 64,
+      "karar_alma": 68,
+      "kararlilik": 64,
+      "konsantrasyon": 57,
+      "sogukkanlilik": 62,
+      "liderlik": 62,
+      "caliskanlik": 65,
+      "agresiflik": 68,
+      "cesaret": 58,
+      "onsezi": 63,
+      "takim_oyunu": 70,
+      "baski_yonetimi": 66
+    }
+  }
+}

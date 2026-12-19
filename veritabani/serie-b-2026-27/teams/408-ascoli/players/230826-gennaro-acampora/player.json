@@ -1,0 +1,98 @@
+{
+  "id": 230826,
+  "transfermarkt_id": 230826,
+  "name": "Gennaro Acampora",
+  "slug": "gennaro-acampora",
+  "jersey_number": 13,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "29.03.1994",
+  "birth_date_iso": "1994-03-29",
+  "age": 32,
+  "height_cm": 174,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 4,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 250000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/230826-gennaro-acampora/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/230826-gennaro-acampora/photo.webp",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 63,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 58,
+      "ara_pas": 62,
+      "uzun_pas": 58,
+      "top_kontrolu": 62,
+      "ilk_dokunus": 70,
+      "dripling": 61,
+      "calim": 60,
+      "sut": 57,
+      "bitiricilik": 47,
+      "ortalar": 61,
+      "kafa_vurusu": 60,
+      "top_kapma": 56,
+      "markaj": 52,
+      "duran_top": 66,
+      "korner": 58,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 64,
+      "hizlanma": 67,
+      "dayaniklilik": 60,
+      "guc": 64,
+      "mucadele_gucu": 54,
+      "denge": 57,
+      "esneklik": 71,
+      "ceviklik": 58,
+      "ziplama": 65,
+      "hava_mucadelesi": 52,
+      "vucut_kontrolu": 58,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "saha_okuma": 64,
+      "oyun_gorusu": 72,
+      "karar_alma": 69,
+      "kararlilik": 71,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 71,
+      "liderlik": 58,
+      "caliskanlik": 67,
+      "agresiflik": 63,
+      "cesaret": 61,
+      "onsezi": 66,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 63
+    }
+  }
+}

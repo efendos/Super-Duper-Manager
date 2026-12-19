@@ -1,0 +1,98 @@
+{
+  "id": 312341,
+  "transfermarkt_id": 312341,
+  "name": "Luca Ravanelli",
+  "slug": "luca-ravanelli",
+  "jersey_number": 13,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "06.01.1997",
+  "birth_date_iso": "1997-01-06",
+  "age": 29,
+  "height_cm": 187,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "UC Sampdoria",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/312341-luca-ravanelli/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1038-sampdoria/players/312341-luca-ravanelli/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 69,
+      "ara_pas": 69,
+      "uzun_pas": 61,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 75,
+      "dripling": 61,
+      "calim": 69,
+      "sut": 58,
+      "bitiricilik": 60,
+      "ortalar": 64,
+      "kafa_vurusu": 69,
+      "top_kapma": 82,
+      "markaj": 74,
+      "duran_top": 68,
+      "korner": 70,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 63,
+      "hizlanma": 60,
+      "dayaniklilik": 73,
+      "guc": 70,
+      "mucadele_gucu": 67,
+      "denge": 75,
+      "esneklik": 70,
+      "ceviklik": 71,
+      "ziplama": 68,
+      "hava_mucadelesi": 80,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 68,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 77
+    },
+    "mental": {
+      "pozisyon_alma": 76,
+      "saha_okuma": 75,
+      "oyun_gorusu": 71,
+      "karar_alma": 68,
+      "kararlilik": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 69,
+      "liderlik": 71,
+      "caliskanlik": 67,
+      "agresiflik": 76,
+      "cesaret": 75,
+      "onsezi": 74,
+      "takim_oyunu": 79,
+      "baski_yonetimi": 63
+    }
+  }
+}

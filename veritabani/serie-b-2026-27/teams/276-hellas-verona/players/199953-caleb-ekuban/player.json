@@ -1,0 +1,98 @@
+{
+  "id": 199953,
+  "transfermarkt_id": 199953,
+  "name": "Caleb Ekuban",
+  "slug": "caleb-ekuban",
+  "jersey_number": 81,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "23.03.1994",
+  "birth_date_iso": "1994-03-23",
+  "age": 32,
+  "height_cm": 182,
+  "nationality": "Gana",
+  "nationalities": [
+    "Gana"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 1200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/199953-caleb-ekuban/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/199953-caleb-ekuban/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 66,
+      "uzun_pas": 65,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 63,
+      "dripling": 67,
+      "calim": 58,
+      "sut": 77,
+      "bitiricilik": 75,
+      "ortalar": 58,
+      "kafa_vurusu": 68,
+      "top_kapma": 52,
+      "markaj": 44,
+      "duran_top": 59,
+      "korner": 55,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 70,
+      "dayaniklilik": 62,
+      "guc": 76,
+      "mucadele_gucu": 67,
+      "denge": 62,
+      "esneklik": 73,
+      "ceviklik": 71,
+      "ziplama": 69,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 68,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 72,
+      "toparlanma": 73
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "saha_okuma": 58,
+      "oyun_gorusu": 70,
+      "karar_alma": 67,
+      "kararlilik": 66,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 73,
+      "liderlik": 66,
+      "caliskanlik": 64,
+      "agresiflik": 64,
+      "cesaret": 65,
+      "onsezi": 66,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 72
+    }
+  }
+}

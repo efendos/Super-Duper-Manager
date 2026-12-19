@@ -1,0 +1,208 @@
+{
+  "id": 9502299,
+  "transfermarkt_id": null,
+  "name": "Jonathan Ikoné",
+  "slug": "jonathan-ikone",
+  "jersey_number": 93,
+  "position": "Kanat",
+  "position_detail": "Kanat",
+  "position_full": "Kanat - Kanat",
+  "birth_date": "02.05.1998",
+  "birth_date_iso": "1998-05-02",
+  "age": 28,
+  "height_cm": 175,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "Paris FC",
+  "joined": null,
+  "joined_from": "ACF Fiorentina",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 4430000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p234612.png?padding=0.7",
+  "photo_file": "players/9502299-jonathan-ikone/photo.webp",
+  "photo_path": "teams/7949-paris-fc/players/9502299-jonathan-ikone/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jonathan_Ikoné",
+  "positions_playable": {
+    "primary": "Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 65,
+      "ara_pas": 74,
+      "sut": 69,
+      "bitiricilik": 65,
+      "kafa_vurusu": 40,
+      "vole": 60,
+      "dripling": 82,
+      "top_kontrolu": 79,
+      "ilk_dokunus": 79,
+      "calim": 85,
+      "top_kapma": 37,
+      "markaj": 33,
+      "ortalar": 73,
+      "duran_top": 73,
+      "korner": 76,
+      "penalti": 71
+    },
+    "fiziksel": {
+      "hiz": 77,
+      "hizlanma": 83,
+      "patlayici_guc": 80,
+      "dayaniklilik": 60,
+      "guc": 51,
+      "ziplama": 59,
+      "ceviklik": 88,
+      "denge": 82,
+      "reaksiyon": 71,
+      "esneklik": 85,
+      "koordinasyon": 84,
+      "hava_topu_gucu": 55,
+      "toparlanma": 60,
+      "sprint_dayanikliligi": 60,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 59,
+      "vucut_kontrolu": 82
+    },
+    "mental": {
+      "pozisyon_alma": 73,
+      "oyun_gorusu": 74,
+      "karar_alma": 77,
+      "konsantrasyon": 77,
+      "sogukkanlilik": 77,
+      "agresiflik": 66,
+      "liderlik": 55,
+      "calisma_azmi": 60,
+      "cesaret": 60,
+      "takim_oyunu": 74,
+      "tutarlilik": 77,
+      "saha_okuma": 53,
+      "kararlilik": 71,
+      "bos_alan_bulma": 72,
+      "baski_yonetimi": 77,
+      "caliskanlik": 60,
+      "onsezi": 72
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 75 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "İlk Dokunuş",
+        "ea_playstyle": "First Touch",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Adım",
+        "ea_playstyle": "Quick Step",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 4
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 79,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 77,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 75,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 76,
+    "uyum": 59,
+    "baski_direnci": 67,
+    "sadakat": 47,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "9502299-jonathan-ikone"
+}

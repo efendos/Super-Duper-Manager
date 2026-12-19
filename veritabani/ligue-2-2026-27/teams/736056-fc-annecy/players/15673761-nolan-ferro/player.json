@@ -1,0 +1,192 @@
+{
+  "id": 15673761,
+  "transfermarkt_id": null,
+  "name": "Nolan Ferro",
+  "slug": "nolan-ferro",
+  "jersey_number": 24,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "18.01.2006",
+  "birth_date_iso": "2006-01-18",
+  "age": 20,
+  "height_cm": 185,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "FC Annecy",
+  "joined": null,
+  "joined_from": "RC Strasbourg",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 200000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p74028.png?padding=0.7",
+  "photo_file": "players/15673761-nolan-ferro/photo.webp",
+  "photo_path": "teams/736056-fc-annecy/players/15673761-nolan-ferro/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Nolan_Ferro",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 62,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 69,
+      "uzun_pas": 66,
+      "ara_pas": 65,
+      "sut": 57,
+      "bitiricilik": 54,
+      "kafa_vurusu": 56,
+      "vole": 39,
+      "dripling": 62,
+      "top_kontrolu": 65,
+      "ilk_dokunus": 65,
+      "calim": 67,
+      "top_kapma": 58,
+      "markaj": 52,
+      "ortalar": 51,
+      "duran_top": 40,
+      "korner": 53,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "hizlanma": 65,
+      "patlayici_guc": 59,
+      "dayaniklilik": 73,
+      "guc": 63,
+      "ziplama": 63,
+      "ceviklik": 71,
+      "denge": 66,
+      "reaksiyon": 50,
+      "esneklik": 69,
+      "koordinasyon": 66,
+      "hava_topu_gucu": 63,
+      "toparlanma": 73,
+      "sprint_dayanikliligi": 73,
+      "mucadele_gucu": 63,
+      "hava_mucadelesi": 63,
+      "vucut_kontrolu": 66
+    },
+    "mental": {
+      "pozisyon_alma": 51,
+      "oyun_gorusu": 60,
+      "karar_alma": 52,
+      "konsantrasyon": 52,
+      "sogukkanlilik": 52,
+      "agresiflik": 63,
+      "liderlik": 47,
+      "calisma_azmi": 73,
+      "cesaret": 59,
+      "takim_oyunu": 65,
+      "tutarlilik": 52,
+      "saha_okuma": 56,
+      "kararlilik": 50,
+      "bos_alan_bulma": 53,
+      "baski_yonetimi": 52,
+      "caliskanlik": 73,
+      "onsezi": 51
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 59 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 62,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 61,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 51,
+    "uyum": 53,
+    "baski_direnci": 65,
+    "sadakat": 49,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "15673761-nolan-ferro"
+}

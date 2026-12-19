@@ -1,0 +1,206 @@
+{
+  "id": 17250510,
+  "transfermarkt_id": null,
+  "name": "Tamar Svetlin",
+  "slug": "tamar-svetlin",
+  "jersey_number": 16,
+  "position": "Orta Saha",
+  "position_detail": "Ofansif Orta Saha",
+  "position_full": "Orta Saha - Ofansif Orta Saha",
+  "birth_date": "30.06.2001",
+  "birth_date_iso": "2001-06-30",
+  "age": 25,
+  "height_cm": 177,
+  "birthplace": "Slovenya",
+  "nationality": "Slovenya",
+  "nationalities": [
+    "Slovenya"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "AS Saint-Étienne",
+  "joined": null,
+  "joined_from": "Korona Kielce",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 1610000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": null,
+  "photo_file": null,
+  "photo_path": null,
+  "profile_url": "https://fr.wikipedia.org/wiki/Tamar_Svetlin",
+  "positions_playable": {
+    "primary": "Ofansif Orta Saha",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ofansif Orta Saha",
+        "code": "CAM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 72,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 74,
+      "uzun_pas": 74,
+      "ara_pas": 70,
+      "sut": 68,
+      "bitiricilik": 68,
+      "kafa_vurusu": 46,
+      "vole": 60,
+      "dripling": 75,
+      "top_kontrolu": 75,
+      "ilk_dokunus": 75,
+      "calim": 71,
+      "top_kapma": 62,
+      "markaj": 62,
+      "ortalar": 67,
+      "duran_top": 60,
+      "korner": 66,
+      "penalti": 55
+    },
+    "fiziksel": {
+      "hiz": 73,
+      "hizlanma": 75,
+      "patlayici_guc": 74,
+      "dayaniklilik": 92,
+      "guc": 60,
+      "ziplama": 60,
+      "ceviklik": 67,
+      "denge": 76,
+      "reaksiyon": 71,
+      "esneklik": 72,
+      "koordinasyon": 73,
+      "hava_topu_gucu": 60,
+      "toparlanma": 92,
+      "sprint_dayanikliligi": 92,
+      "mucadele_gucu": 60,
+      "hava_mucadelesi": 60,
+      "vucut_kontrolu": 76
+    },
+    "mental": {
+      "pozisyon_alma": 68,
+      "oyun_gorusu": 67,
+      "karar_alma": 64,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 64,
+      "agresiflik": 59,
+      "liderlik": 55,
+      "calisma_azmi": 92,
+      "cesaret": 55,
+      "takim_oyunu": 70,
+      "tutarlilik": 64,
+      "saha_okuma": 64,
+      "kararlilik": 71,
+      "bos_alan_bulma": 70,
+      "baski_yonetimi": 64,
+      "caliskanlik": 92,
+      "onsezi": 70
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 70 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 72,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Teknik",
+        "ea_playstyle": "Technical",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 72,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "On Numara",
+      "fm_role": "Shadow Striker",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CAM",
+        "CF"
+      ],
+      "aciklama": "On Numara rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 74,
+    "uyum": 72,
+    "baski_direnci": 44,
+    "sadakat": 66,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "photo_note": "Kaynakta oyuncunun gerçek fotoğrafı yok (yalnız doğrulanmış fotoğraflar pakete alındı)",
+  "folder": "17250510-tamar-svetlin"
+}

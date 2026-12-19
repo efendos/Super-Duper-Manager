@@ -66,28 +66,41 @@
   var crowdAudio = null;
   var goalAudio = null;
   var whistleAudio = null, whistleKisa = null, whistleCift = null, whistleUzun = null;
-  var sfxVurus = null, sfxMudahale = null, sfxKurtaris = null, sfxTouch = null, sfxGoalCrowd = null, sfxNearGoal = null;
+  var sfxGoalCrowd = null, sfxNearGoal = null, sfxTackle = null;
+  var CROWD_EXTRA_PATHS = [
+    "kaynaklar/ses/taraftar-1.mp3?v=1",
+    "kaynaklar/ses/taraftar-2.mp3?v=1",
+    "kaynaklar/ses/taraftar-3.mp3?v=1",
+    "kaynaklar/ses/taraftar-4.mp3?v=1",
+    "kaynaklar/ses/taraftar-5.mp3?v=1"
+  ];
+  var sfxCrowdExtras = [];
   var whistlePlays = 0;
   var soundMuted = false;
   var soundWanted = false;
   var crowdFadeTimer = null;
+  var crowdSwellTimer = null;
+  var CROWD_VOLUME = 0.34; /* tribün arkada sürekli duyulsun */
 
   function initAudio() {
     if (crowdAudio) return;
     try {
       soundMuted = localStorage.getItem("sdp_sound_muted") === "1";
     } catch (e) { soundMuted = false; }
-    try { crowdAudio = new Audio("kaynaklar/ses/taraftar-ambiyans.mp3"); crowdAudio.loop = true; crowdAudio.volume = 0.22; } catch (e) { crowdAudio = null; }
+    try { crowdAudio = new Audio("kaynaklar/ses/taraftar-ambiyans.mp3"); crowdAudio.loop = true; crowdAudio.volume = CROWD_VOLUME; } catch (e) { crowdAudio = null; }
     try { goalAudio = new Audio("kaynaklar/ses/gol-sevinci.mp3"); goalAudio.volume = 0.55; } catch (e) { goalAudio = null; }
     try { whistleKisa = new Audio("kaynaklar/ses/duduk-kisa.mp3?v=2"); whistleKisa.volume = 0.6; } catch (e) { whistleKisa = null; }
     try { whistleCift = new Audio("kaynaklar/ses/duduk-cift.mp3?v=2"); whistleCift.volume = 0.6; } catch (e) { whistleCift = null; }
     try { whistleUzun = new Audio("kaynaklar/ses/duduk-uzun.mp3?v=2"); whistleUzun.volume = 0.62; } catch (e) { whistleUzun = null; }
-    try { sfxVurus = new Audio("kaynaklar/ses/vurus.mp3?v=1"); sfxVurus.volume = 0.4; } catch (e) { sfxVurus = null; }
-    try { sfxMudahale = new Audio("kaynaklar/ses/mudahale.mp3?v=1"); sfxMudahale.volume = 0.38; } catch (e) { sfxMudahale = null; }
-    try { sfxKurtaris = new Audio("kaynaklar/ses/kurtaris.mp3?v=1"); sfxKurtaris.volume = 0.42; } catch (e) { sfxKurtaris = null; }
-    try { sfxTouch = new Audio("kaynaklar/ses/top-taci.mp3?v=1"); sfxTouch.volume = 0.2; } catch (e) { sfxTouch = null; }
+    /* "Punch, slap, n' kick" paketinden gelen vuruş/müdahale/top-tacı
+       dosyaları tokat gibi duyuluyordu — kullanıcı isteğiyle kaldırıldı.
+       Maçta artık yalnız gerçek düdük, tribün ve gol/kurtarış tepkileri var. */
     try { sfxGoalCrowd = new Audio("kaynaklar/ses/gol-crowd.mp3?v=1"); sfxGoalCrowd.volume = 0.55; } catch (e) { sfxGoalCrowd = null; }
-    try { sfxNearGoal = new Audio("kaynaklar/ses/gol-yakin.mp3?v=1"); sfxNearGoal.volume = 0.3; } catch (e) { sfxNearGoal = null; }
+    try { sfxNearGoal = new Audio("kaynaklar/ses/gol-yakin.mp3?v=1"); sfxNearGoal.volume = 0.24; } catch (e) { sfxNearGoal = null; }
+    try { sfxTackle = new Audio("kaynaklar/ses/mudahale.mp3?v=2"); sfxTackle.volume = 0.36; } catch (e) { sfxTackle = null; }
+    sfxCrowdExtras = CROWD_EXTRA_PATHS.map(function (src) {
+      try { var a = new Audio(src); a.volume = 0.28; return a; } catch (e) { return null; }
+    });
     updateSoundBtn();
   }
   function updateSoundBtn() {
@@ -101,22 +114,47 @@
     if (!crowdAudio || soundMuted) return;
     soundWanted = true;
     try {
+      if (crowdAudio.paused) crowdAudio.volume = CROWD_VOLUME;
       var p = crowdAudio.play();
       if (p && p.catch) p.catch(function () { soundWanted = false; });
     } catch (e) {}
   }
   function startCrowd() {
     initAudio();
+    if (!crowdAudio || soundMuted) { soundWanted = false; return; }
     soundWanted = true;
-    if (crowdAudio) {
-      try { crowdAudio.volume = 0.22; crowdAudio.play().catch(function () {}); } catch (e) {}
-    }
+    try {
+      if (crowdFadeTimer) { clearInterval(crowdFadeTimer); crowdFadeTimer = null; }
+      crowdAudio.currentTime = 0;
+      crowdAudio.volume = 0;
+      crowdAudio.play().catch(function () { soundWanted = false; });
+      var t0 = Date.now();
+      crowdFadeTimer = setInterval(function () {
+        if (!crowdAudio || soundMuted || !soundWanted) { clearInterval(crowdFadeTimer); crowdFadeTimer = null; return; }
+        var k = Math.min(1, (Date.now() - t0) / 700);
+        crowdAudio.volume = CROWD_VOLUME * k;
+        if (k >= 1) { clearInterval(crowdFadeTimer); crowdFadeTimer = null; }
+      }, 55);
+    } catch (e) {}
+  }
+  /* Tribün tepkisi: şut/kurtarış gibi anlarda arkadaki ambiyansı kısa süre yükselt. */
+  function crowdSwell(strength, ms) {
+    if (!crowdAudio || soundMuted || !soundWanted) return;
+    try {
+      if (crowdSwellTimer) clearTimeout(crowdSwellTimer);
+      crowdAudio.volume = Math.min(0.62, CROWD_VOLUME + (strength || 0.08));
+      crowdSwellTimer = setTimeout(function () {
+        crowdSwellTimer = null;
+        if (crowdAudio && soundMuted === false && soundWanted) crowdAudio.volume = CROWD_VOLUME;
+      }, ms || 700);
+    } catch (e) {}
   }
   function pauseCrowd() { if (crowdAudio) { try { crowdAudio.pause(); } catch (e) {} } }
   function stopCrowd() {
     soundWanted = false;
     if (crowdFadeTimer) { clearInterval(crowdFadeTimer); crowdFadeTimer = null; }
-    if (crowdAudio) { try { crowdAudio.pause(); crowdAudio.currentTime = 0; crowdAudio.volume = 0.22; } catch (e) {} }
+    if (crowdSwellTimer) { clearTimeout(crowdSwellTimer); crowdSwellTimer = null; }
+    if (crowdAudio) { try { crowdAudio.pause(); crowdAudio.currentTime = 0; crowdAudio.volume = CROWD_VOLUME; } catch (e) {} }
   }
   function fadeOutCrowd(ms) {
     if (!crowdAudio) return;
@@ -137,9 +175,11 @@
       goalAudio.currentTime = 0;
       goalAudio.play().catch(function () {});
       if (crowdAudio && soundWanted) {
-        var old = crowdAudio.volume;
+        if (crowdSwellTimer) { clearTimeout(crowdSwellTimer); crowdSwellTimer = null; }
         crowdAudio.volume = 0.06;
-        setTimeout(function () { if (crowdAudio && soundWanted && !soundMuted) crowdAudio.volume = old; }, 1600);
+        setTimeout(function () {
+          if (crowdAudio && soundWanted && !soundMuted) crowdAudio.volume = CROWD_VOLUME;
+        }, 1600);
       }
     } catch (e) {}
   }
@@ -163,13 +203,28 @@
     if (soundMuted) return;
     if (t === "kickoff") playWhistle(1);
     else if (t === "goal" || t === "penaltyGoal") playGoalCue();
-    else if (t === "shotSaved" || t === "penaltySaved" || t === "gkSmother") playSfxOne(sfxKurtaris);
-    else if (t === "shotPost") { playSfxOne(sfxVurus); setTimeout(function () { playSfxOne(sfxNearGoal); }, 260); }
-    else if (t === "shotOff" || t === "shotBlocked") playSfxOne(sfxVurus);
-    else if (t === "tackle" || t === "foul" || t === "handball") playSfxOne(sfxMudahale);
-    else if (t === "injury") playWhistle(2);
-    else if (t === "varReview") playWhistle(2);
-    else if (t === "throwIn" || t === "goalKick" || t === "corner" || t === "freeKick" || t === "offside") playSfxOne(sfxTouch);
+    else if (t === "shotSaved" || t === "penaltySaved" || t === "gkSmother") {
+      crowdSwell(.10, 700);
+      try { if (sfxNearGoal) { sfxNearGoal.volume = 0.20; sfxNearGoal.currentTime = 0; sfxNearGoal.play().catch(function () {}); } } catch (e) {}
+    }
+    else if (t === "shotPost") {
+      crowdSwell(.14, 900);
+      setTimeout(function () {
+        try { if (sfxNearGoal && !soundMuted) { sfxNearGoal.volume = 0.22; sfxNearGoal.currentTime = 0; sfxNearGoal.play().catch(function () {}); } } catch (e) {}
+      }, 220);
+    }
+    else if (t === "tackle") { playSfxOne(sfxTackle); }
+    else if (t === "corner") {
+      crowdSwell(.09, 650);
+      if (sfxCrowdExtras.length) playSfxOne(sfxCrowdExtras[Math.floor(Math.random() * sfxCrowdExtras.length)]);
+    }
+    else if (t === "shotOff" || t === "shotBlocked") {
+      crowdSwell(.06, 480);
+      if (sfxCrowdExtras.length && Math.random() < 0.45) playSfxOne(sfxCrowdExtras[Math.floor(Math.random() * sfxCrowdExtras.length)]);
+    }
+    else if (t === "foul" || t === "handball") playWhistle(2);
+    else if (t === "injury" || t === "varReview" || t === "offside") playWhistle(2);
+    /* Top taca/kornere gittiğinde "tokat" efekti yok; tribün ambiyansı devam eder. */
   }
   function toggleSound() {
     initAudio();
@@ -231,6 +286,7 @@
       /* Gerçek 2. mevkiler: ovrl.js ile aynı kaynak — motorun roleFit'i
          yalnız doğal rolü biliyordu; ranked mevkiler maçta da tanınsın. */
       mp._dbPos = rp.positions_playable || null;
+      mp.blockRules = Array.isArray(rp._blockRules) ? rp._blockRules.slice() : [];
       mp._raw = rp; /* lisans kontrolü için ham oyuncu referansı */
       return mp;
     });
@@ -560,7 +616,16 @@
     return [12, 32, 50, 68, 88][n - 1];
   }
   function tacLevelInv(v) { return 100 - tacLevel(v); }
-  function convertMainTactics(biz, rak) {
+  var MENTALITY_DELTAS = {
+    cok_savunmaci: { attack: -24, defLine: -18, pressing: -14, tempo: -10, timeWasting: 16 },
+    savunmaci:     { attack: -14, defLine: -10, pressing: -8,  tempo: -5,  timeWasting: 8 },
+    temkinli:      { attack: -7,  defLine: -5,  pressing: -4,  tempo: -2,  timeWasting: 4 },
+    dengeli:       { attack: 0,   defLine: 0,   pressing: 0,   tempo: 0,   timeWasting: 0 },
+    pozitif:       { attack: 8,   defLine: 6,   pressing: 6,   tempo: 4,   timeWasting: -5 },
+    ofansif:       { attack: 16,  defLine: 12,  pressing: 12,  tempo: 8,   timeWasting: -10 },
+    cok_ofansif:   { attack: 26,  defLine: 18,  pressing: 16,  tempo: 14,  timeWasting: -18 }
+  };
+  function convertMainTactics(biz, rak, mentality) {
     var b = biz || {}, r = rak || {};
     function L(k) { return tacLevel(b[k]); }
     function LD(k) { return tacLevel(r[k]); }
@@ -580,7 +645,9 @@
       offsideTrap: 0.40 * L("hat") + 0.40 * LD("hat") + 0.20 * RLD("derinlik"),
       timeWasting: 0.50 * L("zaman") + 0.50 * LD("zaman")
     };
-    for (var k in t) if (Object.prototype.hasOwnProperty.call(t, k)) t[k] = Math.max(0, Math.min(100, Math.round(t[k])));
+    var md = MENTALITY_DELTAS[mentality || "dengeli"] || MENTALITY_DELTAS.dengeli;
+    t.attack += md.attack; t.defLine += md.defLine; t.pressing += md.pressing; t.tempo += md.tempo; t.timeWasting += md.timeWasting;
+    for (var k in t) if (Object.prototype.hasOwnProperty.call(t, k)) t[k] = Math.max(5, Math.min(95, Math.round(t[k])));
     return t;
   }
 
@@ -803,7 +870,7 @@
           players = alignXI(chosen, formObj, teamIdx, pool, byId, team, enforceLicense);
           var benchIds = window.TAKTIK_TAHTASI.benchIds ? window.TAKTIK_TAHTASI.benchIds(team) : null;
           bench = benchOf(pool, byId, players, benchIds, teamIdx, benchCap, team, enforceLicense);
-          tactics = convertMainTactics(plan.bizde && plan.bizde.vals, plan.rakipte && plan.rakipte.vals);
+          tactics = convertMainTactics(plan.bizde && plan.bizde.vals, plan.rakipte && plan.rakipte.vals, team.tactics && team.tactics.mentality);
           tactics = formationShapeMods(pv.slots, tactics);
         }
       }
@@ -889,6 +956,8 @@
       managerScore: mgrInfo ? mgrInfo.score : null,
       managerForm: mgrInfo ? mgrInfo.formSeq.join("") : null,
       managerBonusPct: mgrInfo ? mgrInfo.bonusPct : 0,
+      mgrAuthLevel: (isMine && window.OTORITE && window.OTORITE.ensureAuthority) ? window.OTORITE.ensureAuthority().level : 5,
+      mgrLicenseMismatch: (isMine && window.OTORITE && window.OTORITE.checkLicenseMismatch) ? !!(window.OTORITE.checkLicenseMismatch(team).mismatch) : false,
       players: players, bench: bench,
       logoPath: B.localTeamLogo(team),
       logoFallback: (team.logo_file && B.localTeamLogoPng) ? B.localTeamLogoPng(team) : (team.logo_url || ""),
@@ -901,23 +970,24 @@
   var MR_CSS = [
     "/* MAÇ EKRANI v2 — merkezlenmiş, oranlı saha, kaydırmasız 1920×1080 */",
     "#matchRunScreen .mr-shell{width:100%;margin:0 auto;flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;overflow:hidden}",
-    "#matchRunScreen .mr-scorebar{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:0 8px 2px}",
+    "#matchRunScreen .mr-scorebar{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,auto) minmax(0,1fr);align-items:center;gap:14px;padding:2px 10px 4px}",
     ".mr-team{display:flex;align-items:center;gap:8px;min-width:0}",
     ".mr-team.away{justify-content:flex-end}",
     ".mr-team img{width:38px;height:38px;object-fit:contain;flex-shrink:0}",
     ".mr-team span{font:800 clamp(13px,calc(var(--canvas-w) * 0.01),18px) var(--font-head);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
-    ".mr-scorewrap{display:flex;flex-direction:column;align-items:center;gap:3px}",
-    ".mr-score{font:800 clamp(24px,calc(var(--canvas-w) * 0.019),34px) var(--font-head);background:var(--panel-light);border:1px solid var(--border);border-radius:12px;padding:1px 16px;min-width:92px;text-align:center}",
-    ".mr-meta{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px;align-items:center;width:100%}",
-    ".mr-meta-side{display:flex;align-items:center;gap:6px;min-width:0;overflow:hidden}",
+    ".mr-scorewrap{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:260px;max-width:100%}",
+    ".mr-score{font:800 clamp(24px,calc(var(--canvas-w) * 0.019),34px) var(--font-head);font-variant-numeric:tabular-nums;background:var(--panel-light);border:1px solid var(--border);border-radius:12px;padding:2px 18px;min-width:104px;text-align:center;transition:border-color .22s ease,box-shadow .22s ease,transform .22s ease}",
+    ".mr-score.goal-flash{border-color:#2ee07f;box-shadow:0 0 18px rgba(46,224,127,.45);transform:scale(1.04)}",
+    ".mr-meta{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:nowrap;width:auto;max-width:100%;min-height:22px}",
+    ".mr-meta-side{display:flex;align-items:center;gap:6px;min-width:0;flex:0 0 auto}",
     ".mr-meta-side.left{justify-content:flex-end}",
     ".mr-meta-side.right{justify-content:flex-start}",
-    "#mrMinute{justify-self:center;white-space:nowrap}",
-    ".mr-chip{font:600 10.5px var(--font-body);color:var(--muted);background:var(--panel);border:1px solid var(--border);border-radius:20px;padding:2px 8px;display:inline-flex;gap:4px;align-items:center}",
-    ".mr-chip.wx svg{width:14px;height:14px}",
-    ".mr-chip.phase{color:#ffd75e;border-color:rgba(255,215,94,.4);font-weight:700}",
-    ".mr-chip.auto{color:#2ee6ff;border-color:rgba(46,230,255,.45);font-weight:700;opacity:0;visibility:hidden;transition:opacity .3s ease}",
-    ".mr-chip.auto.on{opacity:1;visibility:visible}",
+    "#mrMinute{flex:0 0 auto;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--text);font-weight:700}",
+    ".mr-chip{font:600 10.5px var(--font-body);color:var(--muted);background:var(--panel);border:1px solid var(--border);border-radius:20px;padding:2px 9px;display:inline-flex;gap:4px;align-items:center;white-space:nowrap;line-height:1.25;flex-shrink:0}",
+    ".mr-chip.wx svg{width:14px;height:14px;flex-shrink:0}",
+    ".mr-chip.phase{color:#ffd75e;border-color:rgba(255,215,94,.45);background:rgba(255,215,94,.1);font-weight:800;letter-spacing:.4px}",
+    ".mr-chip.auto{color:#2ee6ff;border-color:rgba(46,230,255,.45);font-weight:700;white-space:nowrap;display:none;transition:opacity .25s ease}",
+    ".mr-chip.auto.on{display:inline-flex;opacity:1;visibility:visible}",
     ".mr-main{flex:1;min-height:0;display:grid;grid-template-columns:clamp(280px,calc(var(--canvas-w) * 0.17),330px) minmax(0,1fr) clamp(280px,calc(var(--canvas-w) * 0.17),340px);gap:8px;overflow:hidden}",
     ".mr-side{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:9px;display:flex;flex-direction:column;gap:8px;min-height:0;overflow:hidden}",
     ".mr-panel-title{font:800 11px var(--font-head);letter-spacing:1.4px;color:var(--muted);text-transform:uppercase}",
@@ -1009,9 +1079,20 @@
     ".mr-card.empty{opacity:.38;border-style:dashed;align-items:center;justify-content:center;min-height:44px}",
     ".mr-card.empty .nm{opacity:.7}",
     ".mr-empty-slot{font:800 13px var(--font-head);color:var(--muted)}",
-    ".mr-card .nm{font:600 9.5px var(--font-body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:4px;align-items:center}",
+    ".mr-card .nm{font:600 9.5px var(--font-body);min-width:0;display:flex;gap:4px;align-items:center}",
+    ".mr-card .mr-nm-txt{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}",
     ".mr-card .nm i{font:700 9.5px var(--font-head);color:var(--bg);background:var(--muted);border-radius:4px;padding:0 3px;font-style:normal;flex:none}",
-    ".mr-card .rt{font:800 10px var(--font-head);margin-left:auto;flex:none}",
+    ".mr-card .rt{font:800 10px var(--font-head);margin-left:auto;flex:none;white-space:nowrap}",
+    ".mr-kit-swatch{width:10px;height:24px;border-radius:4px;border:1.5px solid rgba(255,255,255,.55);flex:none;box-shadow:0 0 8px rgba(0,0,0,.35)}",
+    ".mr-red-badges{display:inline-flex;align-items:center;gap:3px;flex:none}",
+    ".mr-rc-ic{display:inline-block;width:9px;height:13px;border-radius:2px;background:#ef4444;border:1px solid rgba(255,255,255,.55);box-shadow:0 0 6px rgba(239,68,68,.55)}",
+    ".mr-ev-badges{display:flex;align-items:center;gap:3px;min-height:13px;flex-wrap:wrap}",
+    ".mr-eb{display:inline-flex;align-items:center;gap:1px;font:800 8.5px var(--font-head);padding:1px 4px;border-radius:4px;line-height:1}",
+    ".mr-eb.goal{background:rgba(46,224,127,.18);color:#2ee07f;border:1px solid rgba(46,224,127,.35)}",
+    ".mr-eb.ast{background:rgba(46,230,255,.16);color:#2ee6ff;border:1px solid rgba(46,230,255,.35)}",
+    ".mr-eb.yc{width:7px;height:10px;padding:0;border-radius:1.5px;background:#facc15;border:1px solid rgba(0,0,0,.35)}",
+    ".mr-eb.rc{width:7px;height:10px;padding:0;border-radius:1.5px;background:#ef4444;border:1px solid rgba(255,255,255,.4)}",
+    ".mr-eb.cap{background:rgba(250,204,21,.2);color:#fde047;border:1px solid rgba(250,204,21,.45)}",
     ".mr-bar{height:4px;border-radius:4px;background:var(--panel-light);overflow:hidden;position:relative}",
     ".mr-bar i{position:absolute;inset:0 auto 0 0;border-radius:4px;display:block}",
     ".mr-vrow{display:flex;flex-direction:column;gap:0}",
@@ -1086,12 +1167,14 @@
     "  .mr-side .mr-topbar .mr-btn{padding:8px 6px;font-size:11px;gap:5px}",
     "  .mr-side-summary{flex-direction:row;flex-wrap:wrap;gap:4px 10px;flex:1}",
     "  .mr-side-summary .row{border:0;padding:0}",
-    "  .mr-livestats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px 6px;flex:1;align-content:center}",
-    "  .mr-livestats .mr-statrow{flex:none;min-height:20px;gap:1px}",
+    "  .mr-livestats{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px 10px;flex:1;align-content:center;width:100%}",
+    "  .mr-livestats .mr-statrow{flex:none;min-width:0;min-height:24px;gap:1px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.11);border-radius:7px;padding:3px 8px;overflow:hidden}",
     "  .mr-livestats .mr-statbar{display:none}",
-    "  .mr-livestats .mr-stat-top{grid-template-columns:26px minmax(0,1fr) 26px;gap:2px}",
-    "  .mr-livestats .mr-statrow .k{font-size:9px}",
-    "  .mr-livestats .mr-statrow .v{font-size:10.5px}",
+    "  .mr-livestats .mr-stat-top{display:grid;grid-template-columns:34px minmax(0,1fr) 34px;gap:6px;align-items:center;min-width:0}",
+    "  .mr-livestats .mr-statrow .k{font-size:8.5px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}",
+    "  .mr-livestats .mr-statrow .v{font-size:10.5px;white-space:nowrap;min-width:0}",
+    "  .mr-livestats .mr-statrow .v:first-child{text-align:left}",
+    "  .mr-livestats .mr-statrow .v:last-child{text-align:right}",
     "  .mr-livestats .mr-live-empty{grid-column:1/-1;text-align:center;padding:2px}",
     "  .mr-chart-box,.mr-team-state,.mr-top-players,.mr-tactic-state,.mr-info-list{display:none}",
     "  .mr-eventlist{display:none}",
@@ -1143,24 +1226,21 @@
   var MR_MARKUP =
     '<section id="matchRunScreen" class="screen setup-screen mp-screen">' +
     '  <header class="sub-header">' +
-    '    <button id="mrBackBtn" class="back-btn" aria-label="Maç önizlemesine dön">' +
-    '      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>' +
-    '    </button>' +
     '    <h2 class="sub-title" id="mrTitle">MAÇ</h2>' +
-    '    <span id="mrPill" class="tac-head-pill">Süper Lig</span>' +
+    '    <span id="mrPill" class="tac-head-pill">LİG</span>' +
     '  </header>' +
     '  <div class="mr-shell">' +
     '    <div class="mr-scorebar">' +
-    '      <div class="mr-team" id="mrHomeTeam"><img id="mrHomeLogo" alt=""><span id="mrHomeName">Ev</span></div>' +
+    '      <div class="mr-team" id="mrHomeTeam"><img id="mrHomeLogo" alt=""><span id="mrHomeName">Ev</span><span class="mr-red-badges" id="mrHomeReds"></span><span class="mr-kit-swatch" id="mrHomeKit" title="Ev Sahibi Forma Rengi"></span></div>' +
     '      <div class="mr-scorewrap">' +
     '        <div class="mr-score" id="mrScore">0 - 0</div>' +
     '        <div class="mr-meta">' +
-    '          <span class="mr-meta-side left"><span class="mr-chip phase" id="mrPhase" style="display:none"></span></span>' +
+    '          <span class="mr-meta-side left"><span class="mr-chip phase" id="mrPhase" style="display:none"></span><span class="mr-chip auto" id="mrAutoChip">ÖNEMLİ POZİSYON · 1x</span></span>' +
     '          <span class="mr-chip" id="mrMinute">1\'</span>' +
-    '          <span class="mr-meta-side right"><span class="mr-chip wx" id="mrWx"></span><span class="mr-chip auto" id="mrAutoChip">ÖNEMLİ POZİSYON · 1x</span></span>' +
+    '          <span class="mr-meta-side right"><span class="mr-chip wx" id="mrWx"></span></span>' +
     '        </div>' +
     '      </div>' +
-    '      <div class="mr-team away"><span id="mrAwayName">Dep</span><img id="mrAwayLogo" alt=""></div>' +
+    '      <div class="mr-team away" id="mrAwayTeam"><span class="mr-kit-swatch" id="mrAwayKit" title="Deplasman Forma Rengi"></span><span class="mr-red-badges" id="mrAwayReds"></span><span id="mrAwayName">Dep</span><img id="mrAwayLogo" alt=""></div>' +
     '    </div>' +
     '    <div class="mr-main">' +
     '      <aside class="mr-side">' +
@@ -1257,7 +1337,8 @@
     var idx = mt.idx;
     if (playedCache[idx] && playedCache[idx].phase !== "pre") {
       live = playedCache[idx];
-      if (live.phase === "result") { renderResult(live); return; }
+      live.leftScreen = false;
+      if (live.phase === "result" || live.phase === "ended") { renderResult(live); return; }
       enterRunScreen();
       return;
     }
@@ -1272,7 +1353,8 @@
     if (playedCache[idx]) delete playedCache[idx];
     var m = mt.m;
     /* Yedek sayısı: hazırlık turnuvası maçında 15, ligde 10 (kullanıcı isteği). */
-    var isPre = !!m.turnuva;
+    var isPre = !!(m.turnuva && m.turnuva !== "ZK");
+    var isZiraat = (m.turnuva === "ZK");
     var benchCap = isPre ? 15 : 10;
     var homeTeam = B.teamOfCode(m.ev), awayTeam = B.teamOfCode(m.dep);
     if (!homeTeam || !awayTeam) { B.showToast("Takım verisi eksik — maç açılamadı."); return; }
@@ -1298,9 +1380,11 @@
       idx: idx, mt: mt, seed: seed, kind: kind, wx: wx,
       sheets: sheets, myIdx: myIdx, matchTeam: matchTeam,
       isPreseason: isPre,
+      isZiraat: isZiraat,
       result: null, t: 0, speed: savedMatchSpeed(), paused: true, phase: "pre",
       halfDone: false, atHalf: false, forceSecond: false,
       autoSlow: true, summaryProfile: null, effSpeed: 10, injuryPtr: 0, injuryPause: false,
+      leftScreen: false,
       liveTactics: carryTac, prePlanEdited: !!carryTac, liveTacEngine: null, synthSeq: 0, xgHistory: [], endedAt: 0
     };
     playedCache[idx] = live;
@@ -1339,6 +1423,9 @@
       showScreenRun();
       beginSim(function () {
         live.phase = "live";
+        /* Kullanıcı simülasyon sürerken maçtan çıktıysa ekranı geri açma;
+           sonuç hazır, tekrar girişte doğrudan sonuç ekranı gelir. */
+        if (live.leftScreen) { live.phase = "ended"; live.t = live.result.duration; return; }
         showScreenRun();
         if (mode === "goals") startGoalOnlyPlayback();
         else { live.t = live.result.duration; matchEnded(); }
@@ -1425,7 +1512,7 @@
       rak = { vals: valsOf(rak), slots: null };
     }
     if (!biz.vals && !rak.vals) return null;
-    var t = convertMainTactics(biz.vals, rak.vals);
+    var t = convertMainTactics(biz.vals, rak.vals, tac && tac.mentality);
     var slots = (biz.slots || (rak && rak.slots) || null);
     if (slots) t = formationShapeMods(slots, t);
     return t;
@@ -1795,8 +1882,66 @@
     menu.setAttribute("aria-hidden", "true");
   }
 
+  function hexToRgb(hex) {
+    var h = String(hex || "").replace("#", "").trim();
+    if (h.length === 3) h = h[0]+h[0]+h[1]+h[1]+h[2]+h[2];
+    if (h.length !== 6) return [51, 65, 85];
+    return [parseInt(h.slice(0,2),16)||0, parseInt(h.slice(2,4),16)||0, parseInt(h.slice(4,6),16)||0];
+  }
+  function kitColorDist(a, b) {
+    var r1 = hexToRgb(a), r2 = hexToRgb(b);
+    return Math.sqrt(Math.pow(r1[0]-r2[0],2)*2 + Math.pow(r1[1]-r2[1],2)*4 + Math.pow(r1[2]-r2[2],2)*3);
+  }
+  function kitTextFor(bg) {
+    var c = hexToRgb(bg);
+    return (c[0]*0.299 + c[1]*0.587 + c[2]*0.114) > 155 ? "#0f172a" : "#ffffff";
+  }
+  function resolveMatchKitColors(s0, s1) {
+    var c0 = (s0 && s0.colors) || { primary: "#dc2626", secondary: "#ffffff", text: "#ffffff" };
+    var c1 = (s1 && s1.colors) || { primary: "#2563eb", secondary: "#f8fafc", text: "#ffffff" };
+    var homeFill = c0.primary || "#dc2626";
+    var homeStroke = c0.secondary || kitTextFor(homeFill);
+    var homeText = c0.text || kitTextFor(homeFill);
+
+    var candidates = [c1.primary, c1.secondary, "#f8fafc", "#111827", "#2563eb", "#facc15", "#ef4444", "#10b981", "#f97316"];
+    var awayFill = c1.secondary || "#f8fafc";
+    for (var i = 0; i < candidates.length; i++) {
+      if (candidates[i] && kitColorDist(homeFill, candidates[i]) >= 210) {
+        awayFill = candidates[i];
+        break;
+      }
+    }
+    var awayText = kitTextFor(awayFill);
+    var awayStroke = (c1.primary && kitColorDist(awayFill, c1.primary) >= 130) ? c1.primary : awayText;
+    return [
+      { fill: homeFill, stroke: homeStroke, text: homeText },
+      { fill: awayFill, stroke: awayStroke, text: awayText }
+    ];
+  }
+  function syncScoreboardKitsAndReds(t) {
+    if (!live || !live.sheets) return;
+    var kits = live.resolvedKits || resolveMatchKitColors(live.sheets[0], live.sheets[1]);
+    live.resolvedKits = kits;
+    var hk = $("mrHomeKit"), ak = $("mrAwayKit");
+    if (hk) { hk.style.background = kits[0].fill; hk.style.borderColor = kits[0].stroke; }
+    if (ak) { ak.style.background = kits[1].fill; ak.style.borderColor = kits[1].stroke; }
+    var r0 = 0, r1 = 0;
+    var evs = live.result && live.result.events ? live.result.events : [];
+    for (var i = 0; i < evs.length; i++) {
+      if (evs[i].t > t) break;
+      if (evs[i].type === "redCard") {
+        if (evs[i].team === 0) r0++;
+        else if (evs[i].team === 1) r1++;
+      }
+    }
+    var hr = $("mrHomeReds"), ar = $("mrAwayReds");
+    if (hr) hr.innerHTML = r0 > 0 ? new Array(r0 + 1).join('<i class="mr-rc-ic" title="Kırmızı Kart"></i>') : "";
+    if (ar) ar.innerHTML = r1 > 0 ? new Array(r1 + 1).join('<i class="mr-rc-ic" title="Kırmızı Kart"></i>') : "";
+  }
+
   function enterRunScreen() {
     injectOnce();
+    live.leftScreen = false;
     if (live.result && !live.summaryProfile) live.summaryProfile = MM.buildSummaryProfile(live.result, 44);
     autoSlowBtnSync();
     /* hız butonu hatırlanan hızı göstersin (hız hafızası) */
@@ -1804,14 +1949,18 @@
     var s = live.sheets;
     var mm = live.mt.m || {};
     var isCup = !!mm.turnuva;
+    var ligName = (window.FIKSTUR_DATA && window.FIKSTUR_DATA.ligler && window.FIKSTUR_DATA.ligler[mm.lig]) ||
+      (mm.lig === "SA" ? "Serie A" : mm.lig === "1L" ? "TFF 1. Lig" : mm.lig === "2L" ? "TFF 2. Lig" : "Trendyol Süper Lig");
     $("mrTitle").textContent = isCup
       ? ((mm.kupaAdi || "HAZIRLIK KUPASI") + " · " + (mm.tur || "?") + ". MAÇ GÜNÜ")
       : ((mm.h || "?") + ". HAFTA");
     $("mrPill").textContent = isCup
       ? ((mm.kupaAdi || "Hazırlık Kupası") + " · " + (mm.tur || "?") + ". Maç Günü")
-      : ("Trendyol Süper Lig · " + mm.tarih);
+      : (ligName + " · " + mm.tarih);
     $("mrHomeName").textContent = s[0].name;
     $("mrAwayName").textContent = s[1].name;
+    live.resolvedKits = resolveMatchKitColors(s[0], s[1]);
+    syncScoreboardKitsAndReds(live.phase === "pre" ? 0 : live.t);
     [["mrHomeLogo", s[0]], ["mrAwayLogo", s[1]]].forEach(function (pair) {
       var img = $(pair[0]);
       if (!img) return;
@@ -1836,10 +1985,10 @@
        Sakat oyuncular yedek listesinden de çıkarıldı (benchOf); yönetici
        maç ekranı açılırken sakat kadro üyeleri hakkında bilgilendirilir. */
     if (live.myIdx >= 0 && live.matchTeam) {
-      var injNames = (live.matchTeam.players || []).filter(function (ip) {
-        return ip && ip.injury && typeof ip.injury.daysLeft === "number" && ip.injury.daysLeft > 0;
+      var injOut = (live.matchTeam.players || []).filter(function (ip) {
+        return ip && ip.injury && typeof ip.injury.daysLeft === "number" && ip.injury.daysLeft > 0 && ip.injury.playable === false;
       }).map(function (ip) { return ip.name + " (" + ip.injury.label + ")"; });
-      if (injNames.length) B.showToast("SAKAT UYARISI: " + injNames.join(", ") + " — sakatlıkları nedeniyle bu maçta oynatılamaz.");
+      if (injOut.length) B.showToast("Kadro notu: " + injOut.join(", ") + " sakatlık nedeniyle bu maçta dinlendiriliyor.");
     }
     if (live.phase === "pre") {
       $("mrLiveStats").innerHTML = '<div class="mr-live-empty">Maç başlayınca canlı istatistikler burada dolar.</div>';
@@ -1862,6 +2011,7 @@
   }
 
   function showScreenRun() {
+    if (!live || live.leftScreen) return;
     B.showScreen("matchRunScreen");
     startLoop();
     setTimeout(function () {
@@ -1879,6 +2029,12 @@
     if (live.myIdx >= 0 && !live.result) buildSheetMineAgain();
     /* Önizlemede "tam simüle" için seçilen taktik, motor başlamadan uygulanır. */
     if (live.myIdx >= 0 && live.simTacticKey && !live.result) applyTacticPresetToSheet(live.sheets[live.myIdx], live.simTacticKey);
+    if (live.myIdx >= 0 && !live.result && window.OTORITE && window.OTORITE.maybeDisobeyTactics) {
+      var disob = window.OTORITE.maybeDisobeyTactics(live.sheets[live.myIdx]);
+      if (disob && disob.disobeyed) {
+        B.showToast("Otorite / Lisans Uyarısı: Bazı oyuncular taktiğini dinlemiyor — sahaya kendi bildikleri gibi çıktılar!");
+      }
+    }
     function sheetOk(s) {
       return !!(s && Array.isArray(s.players) && s.players.length === 11 &&
         s.players.every(function (p) { return !!(p && p.stats && p.overall); }) &&
@@ -1922,6 +2078,44 @@
         possessionTimeline: eng.possessionTimeline,
         kickoffTeam: eng.kickoffTeam
       };
+      /* Ziraat Türkiye Kupası: tek maçta veya 2. ayak toplamında beraberlik varsa uzatma (+1 değişiklik) & penaltı */
+      try {
+        var mObj = live.mt && live.mt.m;
+        var Z = window.ZIRAAT_KUPASI;
+        if (mObj && mObj.turnuva === "ZK" && Z && Z.extraTimeSubAllowed && Z.extraTimeSubAllowed(mObj)) {
+          var needEt = false;
+          if (!mObj.ikiAyak) {
+            needEt = (result.score[0] === result.score[1]);
+          } else if (Number(mObj.ayak) === 2 && Z.tieAggregateForMatch) {
+            var tsEt = Z.tieAggregateForMatch(mObj);
+            if (tsEt && tsEt.leg1 && tsEt.leg1.skor) {
+              var aggEv = Number(tsEt.leg1.skor[1]) + result.score[0];
+              var aggDep = Number(tsEt.leg1.skor[0]) + result.score[1];
+              needEt = (aggEv === aggDep);
+            }
+          }
+          if (needEt) {
+            result.extraTime = true;
+            result.et90Score = [result.score[0], result.score[1]];
+            var etH = ((live.seed >>> 0) % 1000) / 1000;
+            if (etH < 0.34) {
+              result.score[0] += 1;
+              var p0 = (result.teams[0].players && result.teams[0].players[9]) || (result.teams[0].players && result.teams[0].players[0]);
+              result.events.push({ type: "goal", team: 0, t: result.duration, minuteLabel: "105'", playerName: p0 ? p0.name : "Forvet", text: "Uzatmalarda gol!" });
+            } else if (etH < 0.66) {
+              result.score[1] += 1;
+              var p1 = (result.teams[1].players && result.teams[1].players[9]) || (result.teams[1].players && result.teams[1].players[0]);
+              result.events.push({ type: "goal", team: 1, t: result.duration, minuteLabel: "112'", playerName: p1 ? p1.name : "Forvet", text: "Uzatmalarda gol!" });
+            } else {
+              var pa = 3 + ((live.seed >>> 3) % 3);
+              var pb = 3 + ((live.seed >>> 6) % 3);
+              if (pa === pb) pa += 1;
+              result.pen = [pa, pb];
+              result.penWinner = pa > pb ? mObj.ev : mObj.dep;
+            }
+          }
+        }
+      } catch (eEt) {}
       live.result = result;
       live.summaryProfile = MM.buildSummaryProfile(result, 44);
       live.running = false;
@@ -2076,17 +2270,18 @@
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
     for (var p = 0; p < 22; p++) {
       var ti = p < 11 ? 0 : 1;
-      var col = live.sheets[ti].colors;
+      var kits = live.resolvedKits || resolveMatchKitColors(live.sheets[0], live.sheets[1]);
+      var rk = kits[ti];
       var px = X(fbuf[p * 2]), py = Y(fbuf[p * 2 + 1]);
       var num = (ti === 0 ? live.sheets[0].players[p] : live.sheets[1].players[p - 11]);
       ctx.beginPath();
       ctx.arc(px, py, rad, 0, Math.PI * 2);
-      ctx.fillStyle = ti === 0 ? col.primary : col.secondary;
+      ctx.fillStyle = rk.fill;
       ctx.fill();
-      ctx.lineWidth = Math.max(1, W * 0.0014);
-      ctx.strokeStyle = ti === 0 ? (col.text || "#fff") : (col.primary || "#111");
+      ctx.lineWidth = Math.max(1.2, W * 0.0016);
+      ctx.strokeStyle = rk.stroke;
       ctx.stroke();
-      ctx.fillStyle = ti === 0 ? (col.text || "#fff") : (col.primary || "#111");
+      ctx.fillStyle = rk.text;
       ctx.font = "700 " + Math.round(rad * 1.05) + "px Sora, Arial";
       ctx.fillText(String(num ? num.number : p), px, py + rad * 0.05);
     }
@@ -2120,16 +2315,17 @@
     var rad = Math.max(5, W * 0.011);
     for (var ti = 0; ti < 2; ti++) {
       var form = MM.FORMATIONS.filter(function (f) { return f.name === sheets[ti].formation; })[0] || MM.FORMATIONS[0];
-      var col = sheets[ti].colors;
+      var kits = (live && live.resolvedKits) || resolveMatchKitColors(sheets[0], sheets[1]);
+      var rk = kits[ti];
       for (var i = 0; i < form.positions.length; i++) {
         var pos = form.positions[i];
         var fx = ti === 0 ? pos.x : 1 - pos.x;
         var px = (0.02 + fx * 0.96) * W, py = (0.05 + pos.y * 0.90) * H;
         ctx.beginPath(); ctx.arc(px, py, rad, 0, Math.PI * 2);
-        ctx.fillStyle = ti === 0 ? col.primary : col.secondary; ctx.fill();
-        ctx.strokeStyle = ti === 0 ? (col.text || "#fff") : (col.primary || "#111");
-        ctx.lineWidth = Math.max(1, W * 0.0014); ctx.stroke();
-        ctx.fillStyle = ti === 0 ? (col.text || "#fff") : (col.primary || "#111");
+        ctx.fillStyle = rk.fill; ctx.fill();
+        ctx.strokeStyle = rk.stroke;
+        ctx.lineWidth = Math.max(1.2, W * 0.0016); ctx.stroke();
+        ctx.fillStyle = rk.text;
         ctx.font = "700 " + Math.round(rad) + "px Sora, Arial";
         ctx.fillText(String(sheets[ti].players[i] ? sheets[ti].players[i].number : i + 1), px, py + rad * 0.05);
       }
@@ -2250,6 +2446,17 @@
           updateAutoSlowChip(false);
           playWhistle(2);
           B.showToast("Devre arası — oyun duraklatıldı.");
+          if (live.myIdx >= 0 && !live.halftimeTalkDone && window.OTORITE && window.OTORITE.openHalftimeTalk) {
+            live.halftimeTalkDone = true;
+            window.OTORITE.openHalftimeTalk(function (reaction) {
+              if (reaction && live && live.matchTeam && Array.isArray(live.matchTeam.players)) {
+                var md = reaction.moraleDelta || 0;
+                live.matchTeam.players.forEach(function (pl) {
+                  if (pl && typeof pl.morale === "number") pl.morale = Math.max(5, Math.min(100, pl.morale + md));
+                });
+              }
+            });
+          }
         } else if (live.goalPlayback && live.t >= live.goalPlayback.endAt) {
           jumpToGoalIndex(live.goalPlayback.idx + 1);
         } else if (live.t >= live.result.duration) matchEnded();
@@ -2372,8 +2579,7 @@
       '<div class="mr-state-row"><span>Enerji</span><b>%' + Math.round(a0.energy) + " · %" + Math.round(a1.energy) + '</b></div>' +
       '<div class="mr-state-bars"><span><i style="width:' + a0.energy + '%"></i></span><span><i class="away" style="width:' + a1.energy + '%"></i></span></div>' +
       '<div class="mr-state-row"><span>Moral</span><b>%' + Math.round(a0.morale) + " · %" + Math.round(a1.morale) + '</b></div>' +
-      '<div class="mr-state-bars"><span><i style="width:' + a0.morale + '%"></i></span><span><i class="away" style="width:' + a1.morale + '%"></i></span></div>' +
-      '<div class="mr-state-row"><span>Topla oynama</span><b>%' + pos + " · %" + (100 - pos) + '</b></div>';
+      '<div class="mr-state-bars"><span><i style="width:' + a0.morale + '%"></i></span><span><i class="away" style="width:' + a1.morale + '%"></i></span></div>';
     var topLive = $("mrTopPlayers");
     if (topLive) topLive.innerHTML = topPlayersHtml(t);
     var tacEl = $("mrTacticState");
@@ -2591,7 +2797,21 @@
     var r = live.result, t = inVar ? live.varPlayback.displayT : live.t;
     $("mrMinute").textContent = MM.minuteLabelAt(t, r.firstHalfEnd);
     var sc = MM.scoreAt(r.events, t);
-    $("mrScore").textContent = sc[0] + " - " + sc[1];
+    var scEl = $("mrScore");
+    var scText = sc[0] + " - " + sc[1];
+    if (scEl.textContent !== scText) {
+      var prevSum = (live.__lastScoreSum || 0);
+      var newSum = sc[0] + sc[1];
+      scEl.textContent = scText;
+      if (newSum > prevSum && t > 1) {
+        scEl.classList.remove("goal-flash");
+        void scEl.offsetWidth;
+        scEl.classList.add("goal-flash");
+        setTimeout(function () { if (scEl) scEl.classList.remove("goal-flash"); }, 1400);
+      }
+      live.__lastScoreSum = newSum;
+    }
+    syncScoreboardKitsAndReds(t);
     var ph = MM.phaseAt(r.events, t);
     var phEl = $("mrPhase");
     if (inVar) {
@@ -2609,7 +2829,7 @@
     /* VAR süresince olay işaretçisi İLERLEMEZ: skor ve karar onaylanmaz. */
     if (inVar) {
       renderSideEvents(t);
-      if (ts - lastVitalsMs > 520) { lastVitalsMs = ts; updateStrip(t); updateLiveStats(t); renderTeamState(t); updateCharts(t); }
+      if (ts - lastVitalsMs > 180) { lastVitalsMs = ts; updateStrip(t); updateLiveStats(t); renderTeamState(t); updateCharts(t); }
       return;
     }
     /* olay akışı — işaretçi ilerledikçe spiker satırı güncellenir */
@@ -2626,7 +2846,7 @@
         $("mrTickText").textContent = e.text || "";
         lastNarrT = t;
       }
-      if (e.type === "goal" || e.type === "penaltyGoal") playGoalCue();
+      /* Gol sesi yalnız playEventSound içinde bir kez çalınır (çift ses düzeltmesi). */
       playEventSound(e.type);
       evPointer++;
     }
@@ -2639,7 +2859,7 @@
       }
     }
     renderSideEvents(t);
-    if (ts - lastVitalsMs > 520) { lastVitalsMs = ts; updateStrip(t); updateLiveStats(t); renderTeamState(t); updateCharts(t); }
+    if (ts - lastVitalsMs > 180) { lastVitalsMs = ts; updateStrip(t); updateLiveStats(t); renderTeamState(t); updateCharts(t); }
   }
 
   function updateLiveStats(t) {
@@ -2672,7 +2892,7 @@
   }
 
   function matchEnded() {
-    if (live.phase !== "live") return;
+    if (!live || live.leftScreen || live.phase !== "live") return;
     live.varPlayback = null;
     hideVarBanner();
     updateAutoSlowChip(false);
@@ -2685,7 +2905,7 @@
     $("mrTickMin").textContent = "MS";
     $("mrTickText").textContent = "Maç sona erdi — istatistikler hazırlanıyor…";
     updateStrip(live.result.duration);
-    setTimeout(function () { if (live && live.phase === "ended") renderResult(live); }, 1300);
+    setTimeout(function () { if (live && !live.leftScreen && live.phase === "ended") renderResult(live); }, 1300);
   }
 
   /* ============================================================
@@ -2774,7 +2994,8 @@
       var series = sp.formSeries || (B.playerFormOf ? B.playerFormOf(sp) : [6, 6, 6, 6, 6]);
       html +=
         '<div class="mr-card" data-pid="' + escHtml(sp.id != null ? sp.id : "") + '" title="Profili aç (salt okunur)" style="cursor:pointer">' +
-          '<div class="nm"><i>' + sp.number + "</i>" + escHtml(sp.name) + '<span class="rt" id="mrRt' + i + '">—</span></div>' +
+          '<div class="nm"><i>' + sp.number + '</i><span class="mr-nm-txt">' + escHtml(sp.name) + '</span><span class="rt" id="mrRt' + i + '">—</span></div>' +
+          '<div class="mr-ev-badges" id="mrEvBadges' + i + '"></div>' +
           sparkSvg(series) +
           '<div class="mr-vrow"><em>YORGUNLUK</em><div class="mr-bar"><i id="mrFat' + i + '" style="width:0%;background:#2ee07f"></i></div></div>' +
           '<div class="mr-vrow"><em>MUTLULUK</em><div class="mr-bar"><i id="mrMor' + i + '" style="width:0%;background:#2ee6ff"></i></div></div>' +
@@ -2809,7 +3030,7 @@
   function effectiveEnergyAt(r, p, t) {
     var v = MM.playerVitalsAt(r, p, t);
     var mins = pitchMinutesAt(r, p, t);
-    var floorFatigue = Math.min(62, mins * 0.52);
+    var floorFatigue = Math.min(72, mins * 0.68);
     return Math.min(v.energy, 100 - floorFatigue);
   }
 
@@ -2830,11 +3051,38 @@
       }
       return;
     }
+    var evStats = {};
+    var evsAll = r.events || [];
+    for (var ei = 0; ei < evsAll.length; ei++) {
+      var ev = evsAll[ei];
+      if (ev.t > t) break;
+      if (ev.type === "goal" || ev.type === "penaltyGoal") {
+        if (ev.playerName) { evStats[ev.playerName] = evStats[ev.playerName] || { g:0, a:0, y:0, r:0 }; evStats[ev.playerName].g++; }
+        if (ev.playerName2) { evStats[ev.playerName2] = evStats[ev.playerName2] || { g:0, a:0, y:0, r:0 }; evStats[ev.playerName2].a++; }
+      } else if (ev.type === "yellowCard" && ev.playerName) {
+        evStats[ev.playerName] = evStats[ev.playerName] || { g:0, a:0, y:0, r:0 }; evStats[ev.playerName].y++;
+      } else if (ev.type === "redCard" && ev.playerName) {
+        evStats[ev.playerName] = evStats[ev.playerName] || { g:0, a:0, y:0, r:0 }; evStats[ev.playerName].r++;
+      }
+    }
+    var myCapId = (live.matchTeam && live.matchTeam.captainId) || null;
     for (var i = 0; i < entries.length; i++) {
       if (!entries[i] || !entries[i].p) continue;
-      var v = MM.playerVitalsAt(r, entries[i].p, t);
-      var en = effectiveEnergyAt(r, entries[i].p, t);
+      var pObj = entries[i].p;
+      var v = MM.playerVitalsAt(r, pObj, t);
+      var en = effectiveEnergyAt(r, pObj, t);
       setBars(i, Math.round(100 - en), Math.round(v.morale), v.rating);
+      var ebEl = $("mrEvBadges" + i);
+      if (ebEl) {
+        var stE = evStats[pObj.name] || { g:0, a:0, y:0, r:0 };
+        var bHtml = "";
+        if (myCapId != null && String(pObj.id) === String(myCapId)) bHtml += '<span class="mr-eb cap" title="Kaptan">K</span>';
+        if (stE.g > 0) bHtml += '<span class="mr-eb goal" title="Gol"><svg viewBox="0 0 16 16" width="9" height="9" fill="currentColor" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><polygon points="8,4.2 10.7,6.2 9.7,9.4 6.3,9.4 5.3,6.2"/></svg>' + (stE.g > 1 ? stE.g : "") + '</span>';
+        if (stE.a > 0) bHtml += '<span class="mr-eb ast" title="Asist">A' + (stE.a > 1 ? stE.a : "") + '</span>';
+        if (stE.y > 0) bHtml += '<span class="mr-eb yc" title="Sarı Kart"></span>';
+        if (stE.r > 0) bHtml += '<span class="mr-eb rc" title="Kırmızı Kart"></span>';
+        ebEl.innerHTML = bHtml;
+      }
     }
   }
 
@@ -2883,16 +3131,48 @@
     live.paused = true;
     if ($("mrPauseBtn")) $("mrPauseBtn").textContent = "▶";
     pauseCrowd();
-    B.openPlayerFromMatch(raw, rawTeam);
+    var isMine = !!(live && live.myIdx >= 0 && rawTeam && B.isMyClub && B.isMyClub(rawTeam));
+    B.openPlayerFromMatch(raw, rawTeam, isMine ? {
+      matchInstr: function () {
+        if (!window.MAC_BLOK_TALIMAT || !window.MAC_BLOK_TALIMAT.open) return;
+        var mySh = live.sheets[live.myIdx];
+        var oppSh = live.sheets[live.myIdx === 0 ? 1 : 0];
+        window.MAC_BLOK_TALIMAT.open({
+          player: raw,
+          myTeam: mySh,
+          oppTeam: oppSh,
+          onApply: function (pl, rules) {
+            if (!live) return;
+            if (live.sheets[live.myIdx]) {
+              var allSh = (live.sheets[live.myIdx].players || []).concat(live.sheets[live.myIdx].bench || []);
+              for (var si = 0; si < allSh.length; si++) {
+                if (allSh[si] && String(allSh[si].id) === String(pl.id)) allSh[si].blockRules = rules.slice();
+              }
+            }
+            if (live.engine && live.engine.slots) {
+              for (var ei2 = 0; ei2 < live.engine.slots.length; ei2++) {
+                if (live.engine.slots[ei2] && String(live.engine.slots[ei2].id) === String(pl.id)) {
+                  live.engine.slots[ei2].blockRules = rules.slice();
+                }
+              }
+            }
+            if (live.result && live.result.teams && live.result.teams[live.myIdx]) {
+              var rAll = (live.result.teams[live.myIdx].players || []).concat(live.result.teams[live.myIdx].bench || []);
+              for (var ri2 = 0; ri2 < rAll.length; ri2++) {
+                if (rAll[ri2] && String(rAll[ri2].id) === String(pl.id)) rAll[ri2].blockRules = rules.slice();
+              }
+            }
+            if (B.showToast) B.showToast(pl.name + " için " + rules.length + " blok talimat uygulandı.");
+          }
+        });
+      }
+    } : null);
     return true;
   }
 
   function bindRunScreen() {
-    var mrBack = $("mrBackBtn");
-    if (mrBack) mrBack.addEventListener("click", function () {
-      B.showScreen("matchPreviewScreen");
-      B.showToast("Maç önizlemesine döndün — maç durumu korunuyor.");
-    });
+    /* Maç motoru ekranında geri/çıkış yok — maç başladıktan sonra buradan
+       çıkılamaz (kullanıcı isteği). */
     $("mrKickBtn").addEventListener("click", function () {
       if (!live || live.phase !== "pre") return;
       startCrowd();
@@ -2996,6 +3276,8 @@
         injuredIds: info ? info.injuredIds : [],
         squadIds: info ? info.squadIds : null,
         maxSub: live.isPreseason ? 15 : 10,   /* yedek: ligde 10, hazırlıkta 15 */
+        extraTimeSub: !!(live.result && live.result.extraTime),
+        subLimit: live.isPreseason ? 15 : (5 + ((live.result && live.result.extraTime) ? 1 : 0)),
         override: live.liveTactics || null,
         onClose: function (res) {
           if (live && live.phase === "pre" && res && res.team) {
@@ -3256,6 +3538,7 @@
   }
 
   function renderResult(live2) {
+    if (!live2 || live2.leftScreen) return;
     injectOnce();
     destroyResultScrolls();
     var r = live2.result;
@@ -3290,9 +3573,11 @@
     var res = my >= 0 ? (r.score[my] > r.score[1 - my] ? "KAZANDIK" : (r.score[my] < r.score[1 - my] ? "KAYBETTİK" : "BERABERE")) : "";
     var resColor = res === "KAZANDIK" ? "var(--green)" : (res === "KAYBETTİK" ? "#ff6b6b" : "#f4b24a");
     var m = (live2.mt && live2.mt.m) || {};
+    var ligName = (window.FIKSTUR_DATA && window.FIKSTUR_DATA.ligler && window.FIKSTUR_DATA.ligler[m.lig]) ||
+      (m.lig === "SA" ? "Serie A" : m.lig === "1L" ? "TFF 1. Lig" : m.lig === "2L" ? "TFF 2. Lig" : "Trendyol Süper Lig");
     var compName = m.turnuva
       ? ((m.kupaAdi || "Hazırlık Turnuvası") + (m.tur ? " · " + m.tur + ". Maç Günü" : ""))
-      : "Trendyol Süper Lig";
+      : ligName;
     var meta = [compName, m.tarih, m.stadyum].filter(Boolean).join(" · ");
 
     $("mresWrap").innerHTML =
@@ -3423,6 +3708,8 @@
         goals: p.goals || 0, assists: p.assists || 0, shots: p.shots || 0,
         keyPasses: p.keyPasses || 0, saves: p.saves || 0,
         yellowCards: p.yellowCards || 0, redCards: p.red ? 1 : 0,
+        distanceRun: Math.round(p.distanceRun || 0),
+        energyEnd: Math.round(p.energy != null ? p.energy : 100),
         injury: p.matchInjury || null
       });
     }
@@ -3448,6 +3735,9 @@
       events: r.events,
       duration: r.duration,
       firstHalfEnd: r.firstHalfEnd,
+      uzatma: !!r.extraTime,
+      pen: r.pen ? r.pen.slice() : null,
+      penWinner: r.penWinner || null,
       ratings: ratingsOfTeam(r, 0).concat(ratingsOfTeam(r, 1))
     });
     if (window.MACTAKTIK && typeof window.MACTAKTIK.clearMatchState === "function") {

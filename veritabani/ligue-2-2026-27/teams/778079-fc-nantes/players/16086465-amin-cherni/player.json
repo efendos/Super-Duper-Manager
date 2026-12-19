@@ -1,0 +1,187 @@
+{
+  "id": 16086465,
+  "transfermarkt_id": null,
+  "name": "Amin Cherni",
+  "slug": "amin-cherni",
+  "jersey_number": 75,
+  "position": "Stoper",
+  "position_detail": "Stoper",
+  "position_full": "Stoper - Stoper",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": 181,
+  "birthplace": "Tunus",
+  "nationality": "Tunus",
+  "nationalities": [
+    "Tunus"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "FC Nantes",
+  "joined": null,
+  "joined_from": "Göztepe SK",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Göztepe SK",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/k92i3w1769091357.jpg",
+  "photo_file": "players/16086465-amin-cherni/photo.webp",
+  "photo_path": "teams/778079-fc-nantes/players/16086465-amin-cherni/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Amin_Cherni",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 57,
+      "uzun_pas": 65,
+      "ara_pas": 49,
+      "sut": 35,
+      "bitiricilik": 35,
+      "kafa_vurusu": 69,
+      "vole": 42,
+      "dripling": 42,
+      "top_kontrolu": 64,
+      "ilk_dokunus": 64,
+      "calim": 34,
+      "top_kapma": 69,
+      "markaj": 69,
+      "ortalar": 51,
+      "duran_top": 56,
+      "korner": 46,
+      "penalti": 49
+    },
+    "fiziksel": {
+      "hiz": 55,
+      "hizlanma": 58,
+      "patlayici_guc": 62,
+      "dayaniklilik": 67,
+      "guc": 65,
+      "ziplama": 66,
+      "ceviklik": 53,
+      "denge": 62,
+      "reaksiyon": 63,
+      "esneklik": 56,
+      "koordinasyon": 61,
+      "hava_topu_gucu": 66,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 61,
+      "mucadele_gucu": 65,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 58
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "oyun_gorusu": 51,
+      "karar_alma": 61,
+      "konsantrasyon": 60,
+      "sogukkanlilik": 59,
+      "agresiflik": 64,
+      "liderlik": 59,
+      "calisma_azmi": 63,
+      "cesaret": 61,
+      "takim_oyunu": 63,
+      "tutarlilik": 57,
+      "saha_okuma": 67,
+      "kararlilik": 62,
+      "bos_alan_bulma": 44,
+      "baski_yonetimi": 59,
+      "caliskanlik": 63,
+      "onsezi": 66
+    }
+  },
+  "potential": 65,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Konumcu Stoper",
+      "fm_role": "Central Defender",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Konumcu Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 63,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Top Süren Stoper",
+      "fm_role": "Ball-Playing Defender",
+      "uyum": 59,
+      "pozisyonlar": [
+        "CB"
+      ],
+      "aciklama": "Top Süren Stoper rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 57,
+    "uyum": 72,
+    "baski_direnci": 55,
+    "sadakat": 66,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16086465-amin-cherni"
+}

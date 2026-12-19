@@ -1,0 +1,201 @@
+{
+  "id": 16417577,
+  "transfermarkt_id": null,
+  "name": "Jeffrey de Lange",
+  "slug": "jeffrey-de-lange",
+  "jersey_number": 1,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "01.04.1998",
+  "birth_date_iso": "1998-04-01",
+  "age": 28,
+  "height_cm": 190,
+  "birthplace": "Hollanda",
+  "nationality": "Hollanda",
+  "nationalities": [
+    "Hollanda"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique de Marseille",
+  "joined": null,
+  "joined_from": "Go Ahead Eagles",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3560000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p239559.png?padding=0.7",
+  "photo_file": "players/16417577-jeffrey-de-lange/photo.webp",
+  "photo_path": "teams/242-olympique-marseille/players/16417577-jeffrey-de-lange/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Jeffrey_de_Lange",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 73,
+      "uzun_degaj": 76,
+      "oyun_kurma": 76,
+      "top_tutma": 74,
+      "kurtaris": 75,
+      "yumruklama": 74,
+      "refleks_kurtaris": 75,
+      "cizgi_kurtarisi": 75,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 71,
+      "top_kapma": 75,
+      "markaj": 76,
+      "ortalar_hakimiyeti": 76,
+      "duran_top_kurtarma": 76,
+      "degaj_isabeti": 76,
+      "penalti_kurtarma": 75
+    },
+    "fiziksel": {
+      "hiz": 40,
+      "hizlanma": 40,
+      "patlayici_guc": 74,
+      "dayaniklilik": 74,
+      "guc": 72,
+      "ziplama": 75,
+      "ceviklik": 73,
+      "denge": 71,
+      "reaksiyon": 77,
+      "esneklik": 76,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 73,
+      "toparlanma": 70,
+      "sprint_dayanikliligi": 73,
+      "mucadele_gucu": 72,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 73
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "oyun_gorusu": 73,
+      "karar_alma": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 75,
+      "agresiflik": 55,
+      "liderlik": 67,
+      "calisma_azmi": 72,
+      "cesaret": 55,
+      "defans_orgutleme": 76,
+      "tutarlilik": 73,
+      "saha_okuma": 75,
+      "kararlilik": 72,
+      "cikis_zamanlamasi": 76,
+      "baski_yonetimi": 72,
+      "caliskanlik": 73,
+      "onsezi": 76
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 74 + 14 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Uzun Top Pası",
+        "ea_playstyle": "Long Ball Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Uzun Atış",
+        "ea_playstyle": "Far Throw",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 1
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 73,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 73,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Süpürücü Kaleci",
+      "fm_role": "Sweeper Keeper",
+      "uyum": 62,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Süpürücü Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 66,
+    "uyum": 72,
+    "baski_direnci": 72,
+    "sadakat": 41,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16417577-jeffrey-de-lange"
+}

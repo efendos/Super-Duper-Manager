@@ -1,0 +1,98 @@
+{
+  "id": 566927,
+  "transfermarkt_id": 566927,
+  "name": "Giovanni Corradini",
+  "slug": "giovanni-corradini",
+  "jersey_number": 8,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "12.11.2002",
+  "birth_date_iso": "2002-11-12",
+  "age": 24,
+  "height_cm": 182,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Ascoli Calcio 1898 FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 500000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/566927-giovanni-corradini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/408-ascoli/players/566927-giovanni-corradini/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 70,
+  "potential": 70,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 67,
+      "ara_pas": 65,
+      "uzun_pas": 66,
+      "top_kontrolu": 68,
+      "ilk_dokunus": 72,
+      "dripling": 68,
+      "calim": 64,
+      "sut": 62,
+      "bitiricilik": 60,
+      "ortalar": 64,
+      "kafa_vurusu": 56,
+      "top_kapma": 80,
+      "markaj": 80,
+      "duran_top": 63,
+      "korner": 56,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 75,
+      "hizlanma": 68,
+      "dayaniklilik": 75,
+      "guc": 79,
+      "mucadele_gucu": 72,
+      "denge": 62,
+      "esneklik": 75,
+      "ceviklik": 69,
+      "ziplama": 67,
+      "hava_mucadelesi": 61,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 62,
+      "sprint_dayanikliligi": 67,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 64,
+      "oyun_gorusu": 70,
+      "karar_alma": 74,
+      "kararlilik": 69,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 63,
+      "liderlik": 58,
+      "caliskanlik": 70,
+      "agresiflik": 77,
+      "cesaret": 65,
+      "onsezi": 72,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 62
+    }
+  }
+}

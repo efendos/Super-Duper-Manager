@@ -1,0 +1,98 @@
+{
+  "id": 686592,
+  "transfermarkt_id": 686592,
+  "name": "Lorenzo Caferri",
+  "slug": "lorenzo-caferri",
+  "jersey_number": 28,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "26.04.1999",
+  "birth_date_iso": "1999-04-26",
+  "age": 27,
+  "height_cm": 179,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/686592-lorenzo-caferri/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/686592-lorenzo-caferri/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 68,
+      "ara_pas": 61,
+      "uzun_pas": 61,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 62,
+      "dripling": 68,
+      "calim": 66,
+      "sut": 60,
+      "bitiricilik": 53,
+      "ortalar": 70,
+      "kafa_vurusu": 55,
+      "top_kapma": 79,
+      "markaj": 68,
+      "duran_top": 58,
+      "korner": 64,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 67,
+      "dayaniklilik": 76,
+      "guc": 61,
+      "mucadele_gucu": 75,
+      "denge": 70,
+      "esneklik": 68,
+      "ceviklik": 77,
+      "ziplama": 66,
+      "hava_mucadelesi": 68,
+      "vucut_kontrolu": 64,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 63,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 74,
+      "saha_okuma": 71,
+      "oyun_gorusu": 69,
+      "karar_alma": 63,
+      "kararlilik": 73,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 73,
+      "liderlik": 68,
+      "caliskanlik": 73,
+      "agresiflik": 63,
+      "cesaret": 62,
+      "onsezi": 66,
+      "takim_oyunu": 71,
+      "baski_yonetimi": 68
+    }
+  }
+}

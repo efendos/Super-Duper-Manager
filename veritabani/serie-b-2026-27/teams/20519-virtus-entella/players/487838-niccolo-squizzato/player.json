@@ -1,0 +1,98 @@
+{
+  "id": 487838,
+  "transfermarkt_id": 487838,
+  "name": "Niccolò Squizzato",
+  "slug": "niccolo-squizzato",
+  "jersey_number": 5,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "07.01.2002",
+  "birth_date_iso": "2002-01-07",
+  "age": 24,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Virtus Entella",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/487838-niccolo-squizzato/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/20519-virtus-entella/players/487838-niccolo-squizzato/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 61,
+      "uzun_pas": 59,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 65,
+      "dripling": 61,
+      "calim": 52,
+      "sut": 57,
+      "bitiricilik": 57,
+      "ortalar": 55,
+      "kafa_vurusu": 64,
+      "top_kapma": 70,
+      "markaj": 74,
+      "duran_top": 70,
+      "korner": 56,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 69,
+      "dayaniklilik": 65,
+      "guc": 70,
+      "mucadele_gucu": 69,
+      "denge": 68,
+      "esneklik": 66,
+      "ceviklik": 71,
+      "ziplama": 60,
+      "hava_mucadelesi": 58,
+      "vucut_kontrolu": 72,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 77,
+      "saha_okuma": 76,
+      "oyun_gorusu": 65,
+      "karar_alma": 69,
+      "kararlilik": 66,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 64,
+      "liderlik": 59,
+      "caliskanlik": 67,
+      "agresiflik": 61,
+      "cesaret": 72,
+      "onsezi": 72,
+      "takim_oyunu": 64,
+      "baski_yonetimi": 61
+    }
+  }
+}

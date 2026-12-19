@@ -1,0 +1,100 @@
+{
+  "id": 406806,
+  "transfermarkt_id": 406806,
+  "name": "Emil Bohinen",
+  "slug": "emil-bohinen",
+  "jersey_number": 32,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": "12.03.1999",
+  "birth_date_iso": "1999-03-12",
+  "age": 27,
+  "height_cm": 189,
+  "nationality": "Norveç",
+  "nationalities": [
+    "Norveç"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Cesena FC",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1000000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Venezia FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/406806-emil-bohinen/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1429-cesena/players/406806-emil-bohinen/photo.webp",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 72,
+  "potential": 72,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 73,
+      "uzun_pas": 68,
+      "top_kontrolu": 67,
+      "ilk_dokunus": 69,
+      "dripling": 61,
+      "calim": 56,
+      "sut": 68,
+      "bitiricilik": 53,
+      "ortalar": 65,
+      "kafa_vurusu": 67,
+      "top_kapma": 83,
+      "markaj": 80,
+      "duran_top": 71,
+      "korner": 61,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 67,
+      "dayaniklilik": 74,
+      "guc": 78,
+      "mucadele_gucu": 80,
+      "denge": 70,
+      "esneklik": 75,
+      "ceviklik": 70,
+      "ziplama": 65,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 67,
+      "patlayici_guc": 77,
+      "sprint_dayanikliligi": 77,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 75,
+      "saha_okuma": 68,
+      "oyun_gorusu": 71,
+      "karar_alma": 78,
+      "kararlilik": 72,
+      "konsantrasyon": 64,
+      "sogukkanlilik": 65,
+      "liderlik": 67,
+      "caliskanlik": 72,
+      "agresiflik": 66,
+      "cesaret": 63,
+      "onsezi": 77,
+      "takim_oyunu": 78,
+      "baski_yonetimi": 75
+    }
+  }
+}

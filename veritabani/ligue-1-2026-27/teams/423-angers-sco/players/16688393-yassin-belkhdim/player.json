@@ -1,0 +1,199 @@
+{
+  "id": 16688393,
+  "transfermarkt_id": null,
+  "name": "Yassin Belkhdim",
+  "slug": "yassin-belkhdim",
+  "jersey_number": 14,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "14.02.2002",
+  "birth_date_iso": "2002-02-14",
+  "age": 24,
+  "height_cm": 175,
+  "birthplace": "Marokko",
+  "nationality": "Marokko",
+  "nationalities": [
+    "Marokko"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "Formé au club",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 3010000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p269729.png?padding=0.7",
+  "photo_file": "players/16688393-yassin-belkhdim/photo.webp",
+  "photo_path": "teams/423-angers-sco/players/16688393-yassin-belkhdim/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Yassin_Belkhdim",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 75,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 78,
+      "uzun_pas": 77,
+      "ara_pas": 76,
+      "sut": 64,
+      "bitiricilik": 62,
+      "kafa_vurusu": 59,
+      "vole": 47,
+      "dripling": 71,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 72,
+      "top_kapma": 77,
+      "markaj": 71,
+      "ortalar": 64,
+      "duran_top": 55,
+      "korner": 64,
+      "penalti": 58
+    },
+    "fiziksel": {
+      "hiz": 57,
+      "hizlanma": 57,
+      "patlayici_guc": 57,
+      "dayaniklilik": 94,
+      "guc": 64,
+      "ziplama": 64,
+      "ceviklik": 74,
+      "denge": 77,
+      "reaksiyon": 69,
+      "esneklik": 76,
+      "koordinasyon": 74,
+      "hava_topu_gucu": 64,
+      "toparlanma": 94,
+      "sprint_dayanikliligi": 94,
+      "mucadele_gucu": 69,
+      "hava_mucadelesi": 64,
+      "vucut_kontrolu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 74,
+      "karar_alma": 72,
+      "konsantrasyon": 72,
+      "sogukkanlilik": 72,
+      "agresiflik": 74,
+      "liderlik": 52,
+      "calisma_azmi": 94,
+      "cesaret": 59,
+      "takim_oyunu": 76,
+      "tutarlilik": 72,
+      "saha_okuma": 72,
+      "kararlilik": 69,
+      "bos_alan_bulma": 69,
+      "baski_yonetimi": 72,
+      "caliskanlik": 94,
+      "onsezi": 66
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 73 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kutu-Kutuya",
+      "fm_role": "Box-to-Box Midfielder",
+      "uyum": 78,
+      "pozisyonlar": [
+        "CM"
+      ],
+      "aciklama": "Kutu-Kutuya rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 74,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 55,
+    "uyum": 72,
+    "baski_direnci": 43,
+    "sadakat": 62,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16688393-yassin-belkhdim"
+}

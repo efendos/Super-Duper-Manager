@@ -1,0 +1,76 @@
+{
+  "id": 257660,
+  "transfermarkt_id": 257660,
+  "name": "Marco Festa",
+  "slug": "marco-festa",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "06.06.1992",
+  "birth_date_iso": "1992-06-06",
+  "age": 34,
+  "height_cm": 190,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "paragoz",
+  "photo_file": "players/257660-marco-festa/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/257660-marco-festa/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 62,
+  "potential": 62,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 72,
+      "top_tutma": 71,
+      "refleks_kurtaris": 80,
+      "cizgi_kurtarisi": 67,
+      "ortalar_hakimiyeti": 72,
+      "pas": 65,
+      "top_kontrolu": 59,
+      "uzun_pas": 68
+    },
+    "fiziksel": {
+      "hiz": 54,
+      "dayaniklilik": 74,
+      "guc": 78,
+      "mucadele_gucu": 67,
+      "esneklik": 69,
+      "ceviklik": 68,
+      "ziplama": 81,
+      "hava_topu_gucu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 71,
+      "konsantrasyon": 72,
+      "karar_alma": 78,
+      "sogukkanlilik": 70,
+      "liderlik": 53,
+      "cesaret": 61
+    }
+  }
+}

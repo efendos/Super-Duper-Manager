@@ -1,0 +1,76 @@
+{
+  "id": 337360,
+  "transfermarkt_id": 337360,
+  "name": "Riccardo Gagno",
+  "slug": "riccardo-gagno",
+  "jersey_number": 16,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "26.07.1997",
+  "birth_date_iso": "1997-07-26",
+  "age": 29,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "LR Vicenza",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 600000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "kibirli",
+  "photo_file": "players/337360-riccardo-gagno/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2655-vicenza/players/337360-riccardo-gagno/photo.webp",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "goalkeeper",
+    "teknik": {
+      "kurtaris": 79,
+      "top_tutma": 90,
+      "refleks_kurtaris": 85,
+      "cizgi_kurtarisi": 81,
+      "ortalar_hakimiyeti": 76,
+      "pas": 64,
+      "top_kontrolu": 64,
+      "uzun_pas": 85
+    },
+    "fiziksel": {
+      "hiz": 61,
+      "dayaniklilik": 75,
+      "guc": 88,
+      "mucadele_gucu": 83,
+      "esneklik": 80,
+      "ceviklik": 88,
+      "ziplama": 84,
+      "hava_topu_gucu": 87
+    },
+    "mental": {
+      "pozisyon_alma": 80,
+      "konsantrasyon": 90,
+      "karar_alma": 86,
+      "sogukkanlilik": 77,
+      "liderlik": 59,
+      "cesaret": 66
+    }
+  }
+}

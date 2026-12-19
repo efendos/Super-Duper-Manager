@@ -1,0 +1,100 @@
+{
+  "id": 815787,
+  "transfermarkt_id": 815787,
+  "name": "Luigi Caccavo",
+  "slug": "luigi-caccavo",
+  "jersey_number": 20,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "03.02.2004",
+  "birth_date_iso": "2004-02-03",
+  "age": 22,
+  "height_cm": 192,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "SS Juve Stabia",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 400000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Bologna FC",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "paragoz",
+  "photo_file": "players/815787-luigi-caccavo/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/5587-juve-stabia/players/815787-luigi-caccavo/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 72,
+      "ara_pas": 64,
+      "uzun_pas": 64,
+      "top_kontrolu": 63,
+      "ilk_dokunus": 64,
+      "dripling": 65,
+      "calim": 58,
+      "sut": 70,
+      "bitiricilik": 71,
+      "ortalar": 54,
+      "kafa_vurusu": 70,
+      "top_kapma": 47,
+      "markaj": 50,
+      "duran_top": 70,
+      "korner": 59,
+      "penalti": 60
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 73,
+      "dayaniklilik": 76,
+      "guc": 70,
+      "mucadele_gucu": 70,
+      "denge": 75,
+      "esneklik": 62,
+      "ceviklik": 68,
+      "ziplama": 79,
+      "hava_mucadelesi": 70,
+      "vucut_kontrolu": 74,
+      "patlayici_guc": 74,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 68
+    },
+    "mental": {
+      "pozisyon_alma": 70,
+      "saha_okuma": 59,
+      "oyun_gorusu": 59,
+      "karar_alma": 63,
+      "kararlilik": 76,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 72,
+      "liderlik": 66,
+      "caliskanlik": 74,
+      "agresiflik": 58,
+      "cesaret": 62,
+      "onsezi": 66,
+      "takim_oyunu": 69,
+      "baski_yonetimi": 63
+    }
+  }
+}

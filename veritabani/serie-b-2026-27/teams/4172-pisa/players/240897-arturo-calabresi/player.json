@@ -1,0 +1,98 @@
+{
+  "id": 240897,
+  "transfermarkt_id": 240897,
+  "name": "Arturo Calabresi",
+  "slug": "arturo-calabresi",
+  "jersey_number": 33,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "17.03.1996",
+  "birth_date_iso": "1996-03-17",
+  "age": 30,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Pisa Sporting Club",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "sadik",
+  "photo_file": "players/240897-arturo-calabresi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/4172-pisa/players/240897-arturo-calabresi/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 66,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 62,
+      "ara_pas": 64,
+      "uzun_pas": 68,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 67,
+      "dripling": 58,
+      "calim": 54,
+      "sut": 58,
+      "bitiricilik": 57,
+      "ortalar": 50,
+      "kafa_vurusu": 69,
+      "top_kapma": 69,
+      "markaj": 78,
+      "duran_top": 57,
+      "korner": 58,
+      "penalti": 54
+    },
+    "fiziksel": {
+      "hiz": 67,
+      "hizlanma": 59,
+      "dayaniklilik": 63,
+      "guc": 63,
+      "mucadele_gucu": 66,
+      "denge": 66,
+      "esneklik": 64,
+      "ceviklik": 58,
+      "ziplama": 66,
+      "hava_mucadelesi": 65,
+      "vucut_kontrolu": 65,
+      "patlayici_guc": 59,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 63
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 66,
+      "oyun_gorusu": 59,
+      "karar_alma": 66,
+      "kararlilik": 61,
+      "konsantrasyon": 62,
+      "sogukkanlilik": 64,
+      "liderlik": 64,
+      "caliskanlik": 64,
+      "agresiflik": 72,
+      "cesaret": 59,
+      "onsezi": 70,
+      "takim_oyunu": 60,
+      "baski_yonetimi": 70
+    }
+  }
+}

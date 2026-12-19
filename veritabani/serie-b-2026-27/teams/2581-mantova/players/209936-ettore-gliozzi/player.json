@@ -1,0 +1,98 @@
+{
+  "id": 209936,
+  "transfermarkt_id": 209936,
+  "name": "Ettore Gliozzi",
+  "slug": "ettore-gliozzi",
+  "jersey_number": 9,
+  "position": "Forvet",
+  "position_detail": "Santrafor",
+  "position_full": "Forvet - Santrafor",
+  "birth_date": "23.09.1995",
+  "birth_date_iso": "1995-09-23",
+  "age": 31,
+  "height_cm": 186,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 750000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/209936-ettore-gliozzi/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/209936-ettore-gliozzi/photo.webp",
+  "positions_playable": {
+    "primary": "Santrafor",
+    "primary_code": "ST",
+    "primary_category": "Forvet",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Santrafor",
+        "code": "ST",
+        "category": "Forvet"
+      }
+    ]
+  },
+  "ovr": 69,
+  "potential": 69,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 71,
+      "ara_pas": 62,
+      "uzun_pas": 72,
+      "top_kontrolu": 70,
+      "ilk_dokunus": 67,
+      "dripling": 78,
+      "calim": 65,
+      "sut": 71,
+      "bitiricilik": 76,
+      "ortalar": 53,
+      "kafa_vurusu": 70,
+      "top_kapma": 49,
+      "markaj": 53,
+      "duran_top": 65,
+      "korner": 58,
+      "penalti": 66
+    },
+    "fiziksel": {
+      "hiz": 72,
+      "hizlanma": 75,
+      "dayaniklilik": 67,
+      "guc": 79,
+      "mucadele_gucu": 69,
+      "denge": 71,
+      "esneklik": 71,
+      "ceviklik": 60,
+      "ziplama": 72,
+      "hava_mucadelesi": 80,
+      "vucut_kontrolu": 73,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 65,
+      "toparlanma": 70
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "saha_okuma": 61,
+      "oyun_gorusu": 67,
+      "karar_alma": 64,
+      "kararlilik": 72,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 72,
+      "liderlik": 61,
+      "caliskanlik": 69,
+      "agresiflik": 65,
+      "cesaret": 66,
+      "onsezi": 68,
+      "takim_oyunu": 77,
+      "baski_yonetimi": 72
+    }
+  }
+}

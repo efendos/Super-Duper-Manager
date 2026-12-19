@@ -1,0 +1,98 @@
+{
+  "id": 160986,
+  "transfermarkt_id": 160986,
+  "name": "Matteo Bianchetti",
+  "slug": "matteo-bianchetti",
+  "jersey_number": 15,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "17.03.1993",
+  "birth_date_iso": "1993-03-17",
+  "age": 33,
+  "height_cm": 189,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "US Cremonese",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 800000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/160986-matteo-bianchetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2239-cremonese/players/160986-matteo-bianchetti/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 68,
+  "potential": 68,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 57,
+      "uzun_pas": 60,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 68,
+      "dripling": 58,
+      "calim": 63,
+      "sut": 61,
+      "bitiricilik": 55,
+      "ortalar": 64,
+      "kafa_vurusu": 76,
+      "top_kapma": 74,
+      "markaj": 67,
+      "duran_top": 62,
+      "korner": 63,
+      "penalti": 65
+    },
+    "fiziksel": {
+      "hiz": 66,
+      "hizlanma": 69,
+      "dayaniklilik": 76,
+      "guc": 76,
+      "mucadele_gucu": 65,
+      "denge": 61,
+      "esneklik": 64,
+      "ceviklik": 67,
+      "ziplama": 67,
+      "hava_mucadelesi": 72,
+      "vucut_kontrolu": 70,
+      "patlayici_guc": 66,
+      "sprint_dayanikliligi": 62,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 69,
+      "saha_okuma": 66,
+      "oyun_gorusu": 63,
+      "karar_alma": 65,
+      "kararlilik": 75,
+      "konsantrasyon": 65,
+      "sogukkanlilik": 64,
+      "liderlik": 54,
+      "caliskanlik": 72,
+      "agresiflik": 64,
+      "cesaret": 62,
+      "onsezi": 62,
+      "takim_oyunu": 63,
+      "baski_yonetimi": 64
+    }
+  }
+}

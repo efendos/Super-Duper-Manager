@@ -1,0 +1,98 @@
+{
+  "id": 1058344,
+  "transfermarkt_id": 1058344,
+  "name": "Martino Odero",
+  "slug": "martino-odero",
+  "jersey_number": 15,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "02.06.2007",
+  "birth_date_iso": "2007-06-02",
+  "age": 19,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 3,
+  "current_club": "Modena FC 2018",
+  "contract_until": "30.06.2029",
+  "market_value_eur": 200000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "bilge",
+  "photo_file": "players/1058344-martino-odero/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/1385-modena/players/1058344-martino-odero/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 55,
+      "ara_pas": 51,
+      "uzun_pas": 60,
+      "top_kontrolu": 59,
+      "ilk_dokunus": 63,
+      "dripling": 68,
+      "calim": 68,
+      "sut": 56,
+      "bitiricilik": 42,
+      "ortalar": 64,
+      "kafa_vurusu": 62,
+      "top_kapma": 70,
+      "markaj": 68,
+      "duran_top": 55,
+      "korner": 54,
+      "penalti": 62
+    },
+    "fiziksel": {
+      "hiz": 70,
+      "hizlanma": 70,
+      "dayaniklilik": 69,
+      "guc": 53,
+      "mucadele_gucu": 66,
+      "denge": 69,
+      "esneklik": 64,
+      "ceviklik": 65,
+      "ziplama": 58,
+      "hava_mucadelesi": 55,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 56,
+      "sprint_dayanikliligi": 64,
+      "toparlanma": 66
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "saha_okuma": 62,
+      "oyun_gorusu": 56,
+      "karar_alma": 56,
+      "kararlilik": 60,
+      "konsantrasyon": 66,
+      "sogukkanlilik": 62,
+      "liderlik": 59,
+      "caliskanlik": 61,
+      "agresiflik": 61,
+      "cesaret": 61,
+      "onsezi": 57,
+      "takim_oyunu": 65,
+      "baski_yonetimi": 66
+    }
+  }
+}

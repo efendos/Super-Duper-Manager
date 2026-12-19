@@ -1,0 +1,172 @@
+{
+  "id": 17391438,
+  "transfermarkt_id": null,
+  "name": "Orlando Gill",
+  "slug": "orlando-gill",
+  "jersey_number": 12,
+  "position": "Kaleci",
+  "position_detail": "Kaleci",
+  "position_full": "Kaleci - Kaleci",
+  "birth_date": "11.06.2000",
+  "birth_date_iso": "2000-06-11",
+  "age": 26,
+  "height_cm": 199,
+  "birthplace": "Paraguay",
+  "nationality": "Paraguay",
+  "nationalities": [
+    "Paraguay"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "LOSC Lille",
+  "joined": null,
+  "joined_from": "CA San Lorenzo",
+  "transfer_fee": null,
+  "contract_until": "30.06.2031",
+  "market_value_eur": 4060000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/ea2ba9a759376d8963cb9bb3abe639fc.jpg",
+  "photo_file": "players/17391438-orlando-gill/photo.webp",
+  "photo_path": "teams/191-losc-lille/players/17391438-orlando-gill/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Orlando_Gill",
+  "positions_playable": {
+    "primary": "Kaleci",
+    "primary_code": "GK",
+    "primary_category": "Kaleci",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Kaleci",
+        "code": "GK",
+        "category": "Kaleci",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 65,
+  "stats": {
+    "template": "goalkeeper",
+    "count": 50,
+    "teknik": {
+      "pas": 60,
+      "uzun_degaj": 65,
+      "oyun_kurma": 61,
+      "top_tutma": 70,
+      "kurtaris": 70,
+      "yumruklama": 62,
+      "refleks_kurtaris": 67,
+      "cizgi_kurtarisi": 63,
+      "top_kontrolu": 61,
+      "ilk_dokunus": 60,
+      "top_kapma": 64,
+      "markaj": 66,
+      "ortalar_hakimiyeti": 68,
+      "duran_top_kurtarma": 63,
+      "degaj_isabeti": 64,
+      "penalti_kurtarma": 58
+    },
+    "fiziksel": {
+      "hiz": 41,
+      "hizlanma": 43,
+      "patlayici_guc": 64,
+      "dayaniklilik": 64,
+      "guc": 66,
+      "ziplama": 69,
+      "ceviklik": 57,
+      "denge": 62,
+      "reaksiyon": 66,
+      "esneklik": 65,
+      "koordinasyon": 62,
+      "hava_topu_gucu": 66,
+      "toparlanma": 60,
+      "sprint_dayanikliligi": 63,
+      "mucadele_gucu": 65,
+      "hava_mucadelesi": 69,
+      "vucut_kontrolu": 63
+    },
+    "mental": {
+      "pozisyon_alma": 63,
+      "oyun_gorusu": 62,
+      "karar_alma": 64,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 65,
+      "agresiflik": 55,
+      "liderlik": 61,
+      "calisma_azmi": 60,
+      "cesaret": 58,
+      "defans_orgutleme": 64,
+      "tutarlilik": 64,
+      "saha_okuma": 65,
+      "kararlilik": 62,
+      "cikis_zamanlamasi": 65,
+      "baski_yonetimi": 62,
+      "caliskanlik": 62,
+      "onsezi": 63
+    }
+  },
+  "potential": 75,
+  "potential_detail": {
+    "growth": 10,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)"
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Klasik Kaleci",
+      "fm_role": "Goalkeeper",
+      "uyum": 64,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Klasik Kaleci rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Penaltı Karşılayıcı",
+      "fm_role": "Penalty Stopping GK",
+      "uyum": 61,
+      "pozisyonlar": [
+        "GK"
+      ],
+      "aciklama": "Penaltı Karşılayıcı rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 55,
+    "uyum": 72,
+    "baski_direnci": 62,
+    "sadakat": 50,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "17391438-orlando-gill"
+}

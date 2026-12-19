@@ -1,0 +1,238 @@
+{
+  "id": 9727460,
+  "transfermarkt_id": null,
+  "name": "Ousmane Dembélé",
+  "slug": "ousmane-dembele",
+  "jersey_number": 10,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "15.05.1997",
+  "birth_date_iso": "1997-05-15",
+  "age": 29,
+  "height_cm": 178,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Paris Saint-Germain FC",
+  "joined": null,
+  "joined_from": "FC Barcelone",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 112380000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p231443.png?padding=0.7",
+  "photo_file": "players/9727460-ousmane-dembele/photo.webp",
+  "photo_path": "teams/583-paris-saint-germain/players/9727460-ousmane-dembele/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ousmane_Dembélé",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 90,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 89,
+      "uzun_pas": 78,
+      "ara_pas": 86,
+      "sut": 90,
+      "bitiricilik": 90,
+      "kafa_vurusu": 75,
+      "vole": 79,
+      "dripling": 94,
+      "top_kontrolu": 94,
+      "ilk_dokunus": 94,
+      "calim": 94,
+      "top_kapma": 55,
+      "markaj": 55,
+      "ortalar": 80,
+      "duran_top": 68,
+      "korner": 82,
+      "penalti": 80
+    },
+    "fiziksel": {
+      "hiz": 88,
+      "hizlanma": 93,
+      "patlayici_guc": 90,
+      "dayaniklilik": 75,
+      "guc": 67,
+      "ziplama": 84,
+      "ceviklik": 94,
+      "denge": 80,
+      "reaksiyon": 91,
+      "esneklik": 87,
+      "koordinasyon": 89,
+      "hava_topu_gucu": 76,
+      "toparlanma": 75,
+      "sprint_dayanikliligi": 75,
+      "mucadele_gucu": 68,
+      "hava_mucadelesi": 84,
+      "vucut_kontrolu": 80
+    },
+    "mental": {
+      "pozisyon_alma": 95,
+      "oyun_gorusu": 84,
+      "karar_alma": 88,
+      "konsantrasyon": 88,
+      "sogukkanlilik": 88,
+      "agresiflik": 68,
+      "liderlik": 59,
+      "calisma_azmi": 75,
+      "cesaret": 59,
+      "takim_oyunu": 86,
+      "tutarlilik": 88,
+      "saha_okuma": 70,
+      "kararlilik": 91,
+      "bos_alan_bulma": 87,
+      "baski_yonetimi": 88,
+      "caliskanlik": 75,
+      "onsezi": 93
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 90 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 90,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Sert Yerden Şut",
+        "ea_playstyle": "Low Driven Shot",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Oyun Değiştirici",
+        "ea_playstyle": "Gamechanger",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yaratıcı",
+        "ea_playstyle": "Inventive",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Rüzgar",
+        "ea_playstyle": "Rapid",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Adam Geçen",
+        "ea_playstyle": "Trickster",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Hızlı Adım",
+        "ea_playstyle": "Quick Step",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Finesse Şutu",
+        "ea_playstyle": "Finesse Shot+",
+        "aciklama": "EA FC 27 resmi playstyle+",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 5,
+      "skill_moves": 5
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Hızlı Kanat",
+      "fm_role": "Inside Forward",
+      "uyum": 92,
+      "pozisyonlar": [
+        "CF",
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Hızlı Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Geniş Kanat",
+      "fm_role": "Winger",
+      "uyum": 89,
+      "pozisyonlar": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "aciklama": "Geniş Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ters Kanat",
+      "fm_role": "Inverted Winger",
+      "uyum": 88,
+      "pozisyonlar": [
+        "LW",
+        "RW"
+      ],
+      "aciklama": "Ters Kanat rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 76,
+    "uyum": 75,
+    "baski_direnci": 48,
+    "sadakat": 65,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "9727460-ousmane-dembele"
+}

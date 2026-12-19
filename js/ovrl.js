@@ -534,9 +534,16 @@ function __synMevki(player, posKey){
   return Math.max(15, Math.min(85, Math.round(60 + (po - no) * 1.4 * syn)));
 }
 
+function asstSynergyBonusPct(){
+  if (typeof window === "undefined") return 0;
+  var f = window.__asstSynergyBonus;
+  return typeof f === "function" ? Math.max(0, Math.min(10, f() || 0)) : 0;
+}
+
 function tacticalSynergy(player, posKey, tplKey){
   if (!player) return { v: 50, mevki: 50, oz: 50, tak: 50 };
-  var cur = (typeof player.devOvr === "number") ? player.devOvr : "b";
+  var asstPct = asstSynergyBonusPct();
+  var cur = ((typeof player.devOvr === "number") ? player.devOvr : "b") + "|a" + asstPct;
   var key = posKey + "|" + tplKey;
   var c = player._syn;
   if (c && c.k === cur && c.m[key]) return c.m[key];
@@ -551,7 +558,8 @@ function tacticalSynergy(player, posKey, tplKey){
   var tplAvg   = __synProfileAvg(player, tplProf);
   var oz  = (nat === posKey) ? 100 : __synRelFit(natAvg > 0 ? roleAvg / natAvg : 1);
   var tak = __synRelFit(natAvg > 0 ? tplAvg / natAvg : 1);
-  var v = Math.max(5, Math.min(99, Math.round(mev * 0.4 + oz * 0.35 + tak * 0.25)));
+  var baseV = Math.max(5, Math.min(99, Math.round(mev * 0.4 + oz * 0.35 + tak * 0.25)));
+  var v = asstPct > 0 ? Math.min(99, Math.round(baseV * (1 + asstPct * 0.01))) : baseV;
   var out = { v: v, mevki: mev, oz: oz, tak: tak };
   if (!player._syn || player._syn.k !== cur) player._syn = { k: cur, m: {} };
   player._syn.m[key] = out;

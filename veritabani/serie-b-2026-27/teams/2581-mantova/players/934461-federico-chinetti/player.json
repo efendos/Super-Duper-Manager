@@ -1,0 +1,100 @@
+{
+  "id": 934461,
+  "transfermarkt_id": 934461,
+  "name": "Federico Chinetti",
+  "slug": "federico-chinetti",
+  "jersey_number": 71,
+  "position": "Kanat",
+  "position_detail": "Sağ Kanat",
+  "position_full": "Kanat - Sağ Kanat",
+  "birth_date": "04.11.2005",
+  "birth_date_iso": "2005-11-04",
+  "age": 21,
+  "height_cm": 180,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2027",
+  "market_value_eur": 300000,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "Como 1907",
+    "loan_end": "30.06.2027"
+  },
+  "personality": "kayitsiz",
+  "photo_file": "players/934461-federico-chinetti/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/934461-federico-chinetti/photo.webp",
+  "positions_playable": {
+    "primary": "Sağ Kanat",
+    "primary_code": "RW",
+    "primary_category": "Kanat",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Kanat",
+        "code": "RW",
+        "category": "Kanat"
+      }
+    ]
+  },
+  "ovr": 63,
+  "potential": 66,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 61,
+      "ara_pas": 50,
+      "uzun_pas": 64,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 66,
+      "dripling": 65,
+      "calim": 66,
+      "sut": 64,
+      "bitiricilik": 71,
+      "ortalar": 72,
+      "kafa_vurusu": 57,
+      "top_kapma": 41,
+      "markaj": 42,
+      "duran_top": 56,
+      "korner": 55,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 62,
+      "hizlanma": 63,
+      "dayaniklilik": 70,
+      "guc": 54,
+      "mucadele_gucu": 64,
+      "denge": 60,
+      "esneklik": 56,
+      "ceviklik": 66,
+      "ziplama": 60,
+      "hava_mucadelesi": 56,
+      "vucut_kontrolu": 63,
+      "patlayici_guc": 60,
+      "sprint_dayanikliligi": 57,
+      "toparlanma": 65
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "saha_okuma": 56,
+      "oyun_gorusu": 61,
+      "karar_alma": 61,
+      "kararlilik": 61,
+      "konsantrasyon": 61,
+      "sogukkanlilik": 69,
+      "liderlik": 63,
+      "caliskanlik": 63,
+      "agresiflik": 52,
+      "cesaret": 54,
+      "onsezi": 53,
+      "takim_oyunu": 67,
+      "baski_yonetimi": 63
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": 3835441,
+  "transfermarkt_id": null,
+  "name": "Steven Nzonzi",
+  "slug": "steven-nzonzi",
+  "jersey_number": 15,
+  "position": "Orta Saha",
+  "position_detail": "Ön Libero",
+  "position_full": "Orta Saha - Ön Libero",
+  "birth_date": null,
+  "birth_date_iso": null,
+  "age": null,
+  "height_cm": 196,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "USL Dunkerque",
+  "joined": null,
+  "joined_from": "Stoke City",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1300000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p187936.png?padding=0.7",
+  "photo_file": "players/3835441-steven-nzonzi/photo.webp",
+  "photo_path": "teams/703598-usl-dunkerque/players/3835441-steven-nzonzi/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Steven_Nzonzi",
+  "positions_playable": {
+    "primary": "Ön Libero",
+    "primary_code": "CDM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Ön Libero",
+        "code": "CDM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 71,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 72,
+      "uzun_pas": 70,
+      "ara_pas": 70,
+      "sut": 58,
+      "bitiricilik": 53,
+      "kafa_vurusu": 74,
+      "vole": 52,
+      "dripling": 69,
+      "top_kontrolu": 71,
+      "ilk_dokunus": 71,
+      "calim": 52,
+      "top_kapma": 71,
+      "markaj": 72,
+      "ortalar": 60,
+      "duran_top": 42,
+      "korner": 64,
+      "penalti": 59
+    },
+    "fiziksel": {
+      "hiz": 32,
+      "hizlanma": 36,
+      "patlayici_guc": 34,
+      "dayaniklilik": 40,
+      "guc": 87,
+      "ziplama": 76,
+      "ceviklik": 36,
+      "denge": 33,
+      "reaksiyon": 67,
+      "esneklik": 34,
+      "koordinasyon": 46,
+      "hava_topu_gucu": 82,
+      "toparlanma": 40,
+      "sprint_dayanikliligi": 40,
+      "mucadele_gucu": 82,
+      "hava_mucadelesi": 76,
+      "vucut_kontrolu": 33
+    },
+    "mental": {
+      "pozisyon_alma": 62,
+      "oyun_gorusu": 68,
+      "karar_alma": 73,
+      "konsantrasyon": 73,
+      "sogukkanlilik": 73,
+      "agresiflik": 76,
+      "liderlik": 57,
+      "calisma_azmi": 40,
+      "cesaret": 56,
+      "takim_oyunu": 70,
+      "tutarlilik": 73,
+      "saha_okuma": 70,
+      "kararlilik": 67,
+      "bos_alan_bulma": 66,
+      "baski_yonetimi": 73,
+      "caliskanlik": 40,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 69 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 71,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Yıkıcı Ön Libero",
+      "fm_role": "Ball-Winning Midfielder",
+      "uyum": 73,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Yıkıcı Ön Libero rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Çapa",
+      "fm_role": "Anchor Man",
+      "uyum": 69,
+      "pozisyonlar": [
+        "CB",
+        "CDM",
+        "DM"
+      ],
+      "aciklama": "Çapa rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 68,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 75,
+    "uyum": 55,
+    "baski_direnci": 48,
+    "sadakat": 79,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "3835441-steven-nzonzi"
+}

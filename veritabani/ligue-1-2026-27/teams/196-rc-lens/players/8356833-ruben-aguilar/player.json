@@ -1,0 +1,196 @@
+{
+  "id": 8356833,
+  "transfermarkt_id": null,
+  "name": "Ruben Aguilar",
+  "slug": "ruben-aguilar",
+  "jersey_number": 2,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "26.04.1993",
+  "birth_date_iso": "1993-04-26",
+  "age": 33,
+  "height_cm": 172,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Racing Club de Lens",
+  "joined": null,
+  "joined_from": "AS Monaco",
+  "transfer_fee": null,
+  "contract_until": "30.06.2028",
+  "market_value_eur": 6700000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p223597.png?padding=0.7",
+  "photo_file": "players/8356833-ruben-aguilar/photo.webp",
+  "photo_path": "teams/196-rc-lens/players/8356833-ruben-aguilar/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Ruben_Aguilar",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 78,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 75,
+      "uzun_pas": 71,
+      "ara_pas": 74,
+      "sut": 61,
+      "bitiricilik": 50,
+      "kafa_vurusu": 58,
+      "vole": 53,
+      "dripling": 74,
+      "top_kontrolu": 76,
+      "ilk_dokunus": 76,
+      "calim": 74,
+      "top_kapma": 80,
+      "markaj": 76,
+      "ortalar": 75,
+      "duran_top": 34,
+      "korner": 69,
+      "penalti": 39
+    },
+    "fiziksel": {
+      "hiz": 58,
+      "hizlanma": 74,
+      "patlayici_guc": 66,
+      "dayaniklilik": 88,
+      "guc": 67,
+      "ziplama": 71,
+      "ceviklik": 74,
+      "denge": 77,
+      "reaksiyon": 79,
+      "esneklik": 75,
+      "koordinasyon": 75,
+      "hava_topu_gucu": 69,
+      "toparlanma": 88,
+      "sprint_dayanikliligi": 88,
+      "mucadele_gucu": 75,
+      "hava_mucadelesi": 71,
+      "vucut_kontrolu": 77
+    },
+    "mental": {
+      "pozisyon_alma": 72,
+      "oyun_gorusu": 73,
+      "karar_alma": 75,
+      "konsantrasyon": 75,
+      "sogukkanlilik": 75,
+      "agresiflik": 84,
+      "liderlik": 66,
+      "calisma_azmi": 88,
+      "cesaret": 59,
+      "takim_oyunu": 74,
+      "tutarlilik": 75,
+      "saha_okuma": 75,
+      "kararlilik": 79,
+      "bos_alan_bulma": 76,
+      "baski_yonetimi": 75,
+      "caliskanlik": 88,
+      "onsezi": 75
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 77 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 78,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [
+      {
+        "ad": "Fırçalı Orta",
+        "ea_playstyle": "Whipped Pass",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      },
+      {
+        "ad": "Yorulmaz",
+        "ea_playstyle": "Relentless",
+        "aciklama": "EA FC 27 resmi playstyle",
+        "kaynak": "EA FC 27 resmi"
+      }
+    ],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "EA SPORTS FC 27 resmi player ratings (ea.com)",
+      "weak_foot": 2,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 77,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 76,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 66,
+    "uyum": 70,
+    "baski_direnci": 62,
+    "sadakat": 44,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "8356833-ruben-aguilar"
+}

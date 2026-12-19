@@ -1,0 +1,183 @@
+{
+  "id": 10609920,
+  "transfermarkt_id": null,
+  "name": "Carlens Arcus",
+  "slug": "carlens-arcus",
+  "jersey_number": 2,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "28.06.1996",
+  "birth_date_iso": "1996-06-28",
+  "age": 30,
+  "height_cm": 180,
+  "birthplace": "Haiti",
+  "nationality": "Haiti",
+  "nationalities": [
+    "Haiti"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Angers SCO",
+  "joined": null,
+  "joined_from": "Vitesse Arnhem",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 3550000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p228591.png?padding=0.7",
+  "photo_file": "players/10609920-carlens-arcus/photo.webp",
+  "photo_path": "teams/423-angers-sco/players/10609920-carlens-arcus/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Carlens_Arcus",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 76,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 77,
+      "uzun_pas": 68,
+      "ara_pas": 71,
+      "sut": 50,
+      "bitiricilik": 40,
+      "kafa_vurusu": 65,
+      "vole": 43,
+      "dripling": 67,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 73,
+      "calim": 68,
+      "top_kapma": 75,
+      "markaj": 69,
+      "ortalar": 72,
+      "duran_top": 41,
+      "korner": 69,
+      "penalti": 45
+    },
+    "fiziksel": {
+      "hiz": 83,
+      "hizlanma": 78,
+      "patlayici_guc": 80,
+      "dayaniklilik": 84,
+      "guc": 79,
+      "ziplama": 82,
+      "ceviklik": 70,
+      "denge": 78,
+      "reaksiyon": 69,
+      "esneklik": 74,
+      "koordinasyon": 72,
+      "hava_topu_gucu": 80,
+      "toparlanma": 84,
+      "sprint_dayanikliligi": 84,
+      "mucadele_gucu": 76,
+      "hava_mucadelesi": 82,
+      "vucut_kontrolu": 78
+    },
+    "mental": {
+      "pozisyon_alma": 67,
+      "oyun_gorusu": 65,
+      "karar_alma": 68,
+      "konsantrasyon": 68,
+      "sogukkanlilik": 68,
+      "agresiflik": 73,
+      "liderlik": 65,
+      "calisma_azmi": 84,
+      "cesaret": 59,
+      "takim_oyunu": 71,
+      "tutarlilik": 68,
+      "saha_okuma": 67,
+      "kararlilik": 69,
+      "bos_alan_bulma": 72,
+      "baski_yonetimi": 68,
+      "caliskanlik": 84,
+      "onsezi": 68
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 74 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 76,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 3,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 79,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 74,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 71,
+    "uyum": 72,
+    "baski_direnci": 62,
+    "sadakat": 56,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "10609920-carlens-arcus"
+}

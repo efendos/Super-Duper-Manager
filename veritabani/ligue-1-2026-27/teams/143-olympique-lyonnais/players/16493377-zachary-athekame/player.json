@@ -1,0 +1,183 @@
+{
+  "id": 16493377,
+  "transfermarkt_id": null,
+  "name": "Zachary Athekame",
+  "slug": "zachary-athekame",
+  "jersey_number": 13,
+  "position": "Bek",
+  "position_detail": "Sağ Bek",
+  "position_full": "Bek - Sağ Bek",
+  "birth_date": "13.12.2004",
+  "birth_date_iso": "2004-12-13",
+  "age": 21,
+  "height_cm": 181,
+  "birthplace": "İsviçre",
+  "nationality": "İsviçre",
+  "nationalities": [
+    "İsviçre"
+  ],
+  "foot": "Sağ ayak",
+  "current_club": "Olympique Lyonnais",
+  "joined": null,
+  "joined_from": "AC Milan",
+  "transfer_fee": null,
+  "contract_until": "30.06.2027",
+  "market_value_eur": 1110000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": true,
+    "parent_club": "AC Milan",
+    "loan_end": "30.06.2027",
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": "Wikipedia kadro tablosu (prêt entrant)"
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p279782.png?padding=0.7",
+  "photo_file": "players/16493377-zachary-athekame/photo.webp",
+  "photo_path": "teams/143-olympique-lyonnais/players/16493377-zachary-athekame/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Zachary_Athekame",
+  "positions_playable": {
+    "primary": "Sağ Bek",
+    "primary_code": "RB",
+    "primary_category": "Bek",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Sağ Bek",
+        "code": "RB",
+        "category": "Bek",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 70,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 64,
+      "uzun_pas": 50,
+      "ara_pas": 57,
+      "sut": 50,
+      "bitiricilik": 47,
+      "kafa_vurusu": 61,
+      "vole": 50,
+      "dripling": 64,
+      "top_kontrolu": 69,
+      "ilk_dokunus": 69,
+      "calim": 68,
+      "top_kapma": 68,
+      "markaj": 63,
+      "ortalar": 70,
+      "duran_top": 32,
+      "korner": 59,
+      "penalti": 38
+    },
+    "fiziksel": {
+      "hiz": 80,
+      "hizlanma": 83,
+      "patlayici_guc": 82,
+      "dayaniklilik": 56,
+      "guc": 69,
+      "ziplama": 78,
+      "ceviklik": 73,
+      "denge": 76,
+      "reaksiyon": 67,
+      "esneklik": 74,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 74,
+      "toparlanma": 56,
+      "sprint_dayanikliligi": 56,
+      "mucadele_gucu": 73,
+      "hava_mucadelesi": 78,
+      "vucut_kontrolu": 76
+    },
+    "mental": {
+      "pozisyon_alma": 60,
+      "oyun_gorusu": 50,
+      "karar_alma": 58,
+      "konsantrasyon": 58,
+      "sogukkanlilik": 58,
+      "agresiflik": 77,
+      "liderlik": 48,
+      "calisma_azmi": 56,
+      "cesaret": 57,
+      "takim_oyunu": 57,
+      "tutarlilik": 58,
+      "saha_okuma": 56,
+      "kararlilik": 67,
+      "bos_alan_bulma": 63,
+      "baski_yonetimi": 58,
+      "caliskanlik": 56,
+      "onsezi": 64
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 68 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 70,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Right",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 2
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Kanat Beki",
+      "fm_role": "Wing-Back",
+      "uyum": 64,
+      "pozisyonlar": [
+        "LB",
+        "LWB",
+        "RB",
+        "RWB"
+      ],
+      "aciklama": "Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Ofansif Kanat Beki",
+      "fm_role": "Complete Wing-Back",
+      "uyum": 63,
+      "pozisyonlar": [
+        "LB",
+        "RB"
+      ],
+      "aciklama": "Ofansif Kanat Beki rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 60,
+    "uyum": 72,
+    "baski_direnci": 69,
+    "sadakat": 52,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16493377-zachary-athekame"
+}

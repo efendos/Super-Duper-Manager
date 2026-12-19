@@ -1,0 +1,98 @@
+{
+  "id": 540333,
+  "transfermarkt_id": 540333,
+  "name": "Tomas Suslov",
+  "slug": "tomas-suslov",
+  "jersey_number": 10,
+  "position": "Orta Saha",
+  "position_detail": "On Numara",
+  "position_full": "Orta Saha - On Numara",
+  "birth_date": "07.06.2002",
+  "birth_date_iso": "2002-06-07",
+  "age": 24,
+  "height_cm": 174,
+  "nationality": "Slovakya",
+  "nationalities": [
+    "Slovakya"
+  ],
+  "foot": "Sol ayak",
+  "weak_foot": 3,
+  "current_club": "Hellas Verona FC",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 4000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "atesli",
+  "photo_file": "players/540333-tomas-suslov/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/276-hellas-verona/players/540333-tomas-suslov/photo.webp",
+  "positions_playable": {
+    "primary": "On Numara",
+    "primary_code": "CAM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "On Numara",
+        "code": "CAM",
+        "category": "Orta Saha"
+      }
+    ]
+  },
+  "ovr": 75,
+  "potential": 75,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 79,
+      "uzun_pas": 69,
+      "top_kontrolu": 72,
+      "ilk_dokunus": 74,
+      "dripling": 78,
+      "calim": 68,
+      "sut": 82,
+      "bitiricilik": 83,
+      "ortalar": 61,
+      "kafa_vurusu": 63,
+      "top_kapma": 58,
+      "markaj": 60,
+      "duran_top": 65,
+      "korner": 77,
+      "penalti": 78
+    },
+    "fiziksel": {
+      "hiz": 78,
+      "hizlanma": 73,
+      "dayaniklilik": 84,
+      "guc": 71,
+      "mucadele_gucu": 73,
+      "denge": 72,
+      "esneklik": 69,
+      "ceviklik": 71,
+      "ziplama": 66,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 83,
+      "patlayici_guc": 70,
+      "sprint_dayanikliligi": 75,
+      "toparlanma": 76
+    },
+    "mental": {
+      "pozisyon_alma": 81,
+      "saha_okuma": 70,
+      "oyun_gorusu": 79,
+      "karar_alma": 83,
+      "kararlilik": 74,
+      "konsantrasyon": 78,
+      "sogukkanlilik": 82,
+      "liderlik": 68,
+      "caliskanlik": 74,
+      "agresiflik": 72,
+      "cesaret": 71,
+      "onsezi": 71,
+      "takim_oyunu": 76,
+      "baski_yonetimi": 73
+    }
+  }
+}

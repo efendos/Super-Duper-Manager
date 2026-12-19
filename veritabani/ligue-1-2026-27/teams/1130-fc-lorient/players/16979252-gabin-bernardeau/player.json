@@ -1,0 +1,193 @@
+{
+  "id": 16979252,
+  "transfermarkt_id": null,
+  "name": "Gabin Bernardeau",
+  "slug": "gabin-bernardeau",
+  "jersey_number": 33,
+  "position": "Orta Saha",
+  "position_detail": "Merkez Orta Saha",
+  "position_full": "Orta Saha - Merkez Orta Saha",
+  "birth_date": "24.01.2006",
+  "birth_date_iso": "2006-01-24",
+  "age": 20,
+  "height_cm": 181,
+  "birthplace": "Fransa",
+  "nationality": "Fransa",
+  "nationalities": [
+    "Fransa"
+  ],
+  "foot": "Sol ayak",
+  "current_club": "FC Lorient",
+  "joined": null,
+  "joined_from": "OGC Nice",
+  "transfer_fee": null,
+  "contract_until": "30.06.2030",
+  "market_value_eur": 890000,
+  "agent": null,
+  "outfitter": null,
+  "loan": {
+    "is_loaned": false,
+    "parent_club": null,
+    "loan_end": null,
+    "buy_option": null,
+    "obligation_to_buy": null,
+    "option_conditional": null,
+    "loan_fee_note": null,
+    "source": null
+  },
+  "photo_url": "https://ratings-images-prod.pulse.ea.com/FC25/full/player-portraits/p78765.png?padding=0.7",
+  "photo_file": "players/16979252-gabin-bernardeau/photo.webp",
+  "photo_path": "teams/1130-fc-lorient/players/16979252-gabin-bernardeau/photo.webp",
+  "profile_url": "https://fr.wikipedia.org/wiki/Gabin_Bernardeau",
+  "positions_playable": {
+    "primary": "Merkez Orta Saha",
+    "primary_code": "CM",
+    "primary_category": "Orta Saha",
+    "confidence": "yüksek",
+    "sources_count": 1,
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Merkez Orta Saha",
+        "code": "CM",
+        "category": "Orta Saha",
+        "sources": [
+          "Wikipedia (infobox) + analist"
+        ]
+      }
+    ],
+    "note": "Bu pakette EA/SoccerWiki erişimi olmadığından tek kaynaklı sıralama; analist doğrulaması AN tablosuyla"
+  },
+  "ovr": 69,
+  "stats": {
+    "template": "outfield",
+    "count": 51,
+    "teknik": {
+      "pas": 71,
+      "uzun_pas": 69,
+      "ara_pas": 70,
+      "sut": 60,
+      "bitiricilik": 61,
+      "kafa_vurusu": 27,
+      "vole": 65,
+      "dripling": 76,
+      "top_kontrolu": 74,
+      "ilk_dokunus": 74,
+      "calim": 74,
+      "top_kapma": 48,
+      "markaj": 25,
+      "ortalar": 61,
+      "duran_top": 50,
+      "korner": 64,
+      "penalti": 48
+    },
+    "fiziksel": {
+      "hiz": 68,
+      "hizlanma": 68,
+      "patlayici_guc": 68,
+      "dayaniklilik": 59,
+      "guc": 67,
+      "ziplama": 53,
+      "ceviklik": 72,
+      "denge": 65,
+      "reaksiyon": 57,
+      "esneklik": 68,
+      "koordinasyon": 71,
+      "hava_topu_gucu": 60,
+      "toparlanma": 59,
+      "sprint_dayanikliligi": 59,
+      "mucadele_gucu": 59,
+      "hava_mucadelesi": 53,
+      "vucut_kontrolu": 65
+    },
+    "mental": {
+      "pozisyon_alma": 61,
+      "oyun_gorusu": 68,
+      "karar_alma": 69,
+      "konsantrasyon": 69,
+      "sogukkanlilik": 69,
+      "agresiflik": 51,
+      "liderlik": 49,
+      "calisma_azmi": 59,
+      "cesaret": 56,
+      "takim_oyunu": 70,
+      "tutarlilik": 69,
+      "saha_okuma": 45,
+      "kararlilik": 57,
+      "bos_alan_bulma": 60,
+      "baski_yonetimi": 69,
+      "caliskanlik": 59,
+      "onsezi": 59
+    },
+    "meta": {
+      "analist_duzeltmesi": "EA FC 27 resmi rating'e sabitlendi (OVR 67 + 48 özellik doğrudan EA değerlerinden)",
+      "source": "EA SPORTS FC 27 resmi player ratings (ea.com)"
+    }
+  },
+  "potential": 69,
+  "potential_detail": {
+    "growth": 0,
+    "method": "MV tavanı (SL eğrisi) + yaş faktörü"
+  },
+  "playstyles": {
+    "rozetler": [],
+    "fc_abilities": {
+      "foot": "Left",
+      "kaynak": "çıkarım (ayak bilgisi Wikipedia/analist)",
+      "weak_foot": 4,
+      "skill_moves": 3
+    }
+  },
+  "specialist_roles": [
+    {
+      "role": "Ofansif Orta Saha",
+      "fm_role": "Advanced Playmaker",
+      "uyum": 67,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Ofansif Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Oyun Kurucu Orta Saha",
+      "fm_role": "Mezzala",
+      "uyum": 66,
+      "pozisyonlar": [
+        "CAM",
+        "CM"
+      ],
+      "aciklama": "Oyun Kurucu Orta Saha rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    },
+    {
+      "role": "Derin Oyun Kurucu",
+      "fm_role": "Deep-Lying Playmaker",
+      "uyum": 65,
+      "pozisyonlar": [
+        "CDM",
+        "CM",
+        "DM"
+      ],
+      "aciklama": "Derin Oyun Kurucu rolü stat uyumu",
+      "kaynak": "çıkarım (FM rol taksonomisi + statlar)"
+    }
+  ],
+  "gizli_statlar": {
+    "profesyonellik": 60,
+    "uyum": 76,
+    "baski_direnci": 48,
+    "sadakat": 49,
+    "aciklama": "FM tarzı gizli özellikler — oyuncunun yeteneğiyle (OVR) ölçeklenmez; karakter/karar özellikleridir",
+    "yontem": "deterministik (tohum = oyuncu ID); sinyaller: yaş, kulüpte yıl, uyruk (yurt dışı)",
+    "olcek": "FM 1-20 × 5 → 1-99",
+    "tanimlar": {
+      "profesyonellik": "Antrenmana ve hayat tarzına profesyonel yaklaşım; düşükse gelişim yavaşlar",
+      "uyum": "Yeni kulüp/şehir/ülkeye uyum sağlama hızı",
+      "baski_direnci": "Önemli maçlarda ve yüksek baskı altında performansını koruma",
+      "sadakat": "Kulübüne bağlılık; transfer tekliflerine karşı direnç"
+    }
+  },
+  "folder": "16979252-gabin-bernardeau"
+}

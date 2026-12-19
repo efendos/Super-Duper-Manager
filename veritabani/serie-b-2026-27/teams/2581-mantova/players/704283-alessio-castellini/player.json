@@ -1,0 +1,98 @@
+{
+  "id": 704283,
+  "transfermarkt_id": 704283,
+  "name": "Alessio Castellini",
+  "slug": "alessio-castellini",
+  "jersey_number": 27,
+  "position": "Defans",
+  "position_detail": "Stoper",
+  "position_full": "Defans - Stoper",
+  "birth_date": "01.04.2003",
+  "birth_date_iso": "2003-04-01",
+  "age": 23,
+  "height_cm": 185,
+  "nationality": "İtalya",
+  "nationalities": [
+    "İtalya"
+  ],
+  "foot": "Sağ ayak",
+  "weak_foot": 4,
+  "current_club": "Mantova 1911",
+  "contract_until": "30.06.2028",
+  "market_value_eur": 2000000,
+  "loan": {
+    "is_loaned": false
+  },
+  "personality": "alcakgonullu",
+  "photo_file": "players/704283-alessio-castellini/photo.webp",
+  "photo_path": "veritabani/serie-b-2026-27/teams/2581-mantova/players/704283-alessio-castellini/photo.webp",
+  "positions_playable": {
+    "primary": "Stoper",
+    "primary_code": "CB",
+    "primary_category": "Stoper",
+    "confidence": "yüksek",
+    "ranked": [
+      {
+        "rank": 1,
+        "position": "Stoper",
+        "code": "CB",
+        "category": "Stoper"
+      }
+    ]
+  },
+  "ovr": 71,
+  "potential": 71,
+  "stats": {
+    "template": "outfield",
+    "teknik": {
+      "pas": 73,
+      "ara_pas": 57,
+      "uzun_pas": 71,
+      "top_kontrolu": 73,
+      "ilk_dokunus": 72,
+      "dripling": 67,
+      "calim": 65,
+      "sut": 59,
+      "bitiricilik": 47,
+      "ortalar": 56,
+      "kafa_vurusu": 74,
+      "top_kapma": 69,
+      "markaj": 82,
+      "duran_top": 60,
+      "korner": 61,
+      "penalti": 57
+    },
+    "fiziksel": {
+      "hiz": 69,
+      "hizlanma": 57,
+      "dayaniklilik": 69,
+      "guc": 70,
+      "mucadele_gucu": 73,
+      "denge": 72,
+      "esneklik": 68,
+      "ceviklik": 71,
+      "ziplama": 65,
+      "hava_mucadelesi": 73,
+      "vucut_kontrolu": 69,
+      "patlayici_guc": 69,
+      "sprint_dayanikliligi": 76,
+      "toparlanma": 71
+    },
+    "mental": {
+      "pozisyon_alma": 65,
+      "saha_okuma": 75,
+      "oyun_gorusu": 71,
+      "karar_alma": 65,
+      "kararlilik": 74,
+      "konsantrasyon": 63,
+      "sogukkanlilik": 74,
+      "liderlik": 59,
+      "caliskanlik": 66,
+      "agresiflik": 72,
+      "cesaret": 71,
+      "onsezi": 68,
+      "takim_oyunu": 75,
+      "baski_yonetimi": 69
+    }
+  }
+}
